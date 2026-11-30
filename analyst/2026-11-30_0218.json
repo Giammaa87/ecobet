@@ -1,0 +1,4835 @@
+{
+ "schema": "ECOBET_AI_ANALYST_DAY_V1",
+ "status": "OK",
+ "date": "2026-11-30",
+ "publication_id": "2026-11-30_0218",
+ "master_run": {
+  "logical_run_id": "ECOBET_LRUN_d2a684be8c07495f909999b073a46be8",
+  "publication_id": "2026-11-30_0218",
+  "fixture_count": 3,
+  "first_kickoff_utc": "2026-11-30T17:30:00Z"
+ },
+ "analyst": {
+  "assignment_version": "ANALYST_ASSIGNMENT_V2",
+  "assignment_sha256": "af8e73d9167c9271dc56d9e4da58e035afe976af12e7cd9c21f177c14762f6aa",
+  "package_sha256": "d14739b4d18965716394ba950ed43e52c3247c0aed4cfcdb0237a75ddd94e9b6",
+  "execution_path": "SCHEDULED_WINDOWS_TASK_V1"
+ },
+ "fixtures_total": 3,
+ "fixtures_reviewed": 3,
+ "fixtures_not_eligible": 0,
+ "original_ranking_rules": "RANKING_RULES_V1",
+ "reviewed_ranking_basis": "KI-Gegencheck V2: Rang nach Status, Robustheit, unabhängigen wesentlichen Risiken, Wesentlichkeit, weiteren bestätigten Prüfcodes, Belegstärke; Quote nur als letztes Gleichstandskriterium. Bewertet wird ausschliesslich der ECOBET FAVOURITE; Alternativmärkte zählen nicht.",
+ "no_result_knowledge_statement": "Diese Gegenprüfung verwendet ausschließlich Informationen von vor Anpfiff (Aufstellungen, Ausfälle, Form- und Saisonwerte bis zum 29./30.11.2026, Quellen aus research_log der Phase Q); keine Ergebnisse der hier geprüften Spiele wurden eingesehen, gesucht oder verwendet.",
+ "games": [
+  {
+   "fixture_id": "ITA2627_705e642ce387",
+   "match": "Cagliari – AC Milan",
+   "competition": "ITA_SERIE_A",
+   "kickoff_utc": "2026-11-30T19:45:00Z",
+   "eligibility": {
+    "status": "ELIGIBLE",
+    "reason": "Anstoss in 855 min (>= 30)"
+   },
+   "original": {
+    "rank": 3,
+    "score": 0.41,
+    "best_path": "BALANCED",
+    "best_market": "Cagliari Team Goals Under 1.5",
+    "fixture_category": "PARTIAL_AGREEMENT",
+    "published_odds": null
+   },
+   "ecobet": {
+    "FAVOURITE": {
+     "market": "Cagliari Team Goals Under 1.5",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": null,
+     "supplement_odds": {
+      "decimal_odds": 1.27,
+      "supplement_id": "ODDS_SUPPLEMENT_2026-11-30_0218_20261130T022026Z",
+      "artifact_utc": "2026-11-30T02:20:26Z",
+      "bookmaker": "Pinnacle",
+      "bookmaker_count": 7
+     }
+    },
+    "SAFE": {
+     "market": "AC Milan Draw No Bet",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.277
+    },
+    "BALANCED": {
+     "market": "Cagliari Team Goals Under 1.5",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": null,
+     "supplement_odds": {
+      "decimal_odds": 1.27,
+      "supplement_id": "ODDS_SUPPLEMENT_2026-11-30_0218_20261130T022026Z",
+      "artifact_utc": "2026-11-30T02:20:26Z",
+      "bookmaker": "Pinnacle",
+      "bookmaker_count": 7
+     }
+    },
+    "AGGRESSIVE": {
+     "market": "Match Total Under 3.5",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.353
+    }
+   },
+   "ki_top_computational": {
+    "market": "AC Milan Team Goals Over 0.5",
+    "p_low": 0.8,
+    "p_high": 0.9,
+    "worst_case_p": 0.75,
+    "origin": "PILOT05_UNCHANGED"
+   },
+   "home": "Cagliari",
+   "away": "AC Milan",
+   "ki_top_qualitative": {
+    "market": "AC Milan to win",
+    "confidence": "HIGH",
+    "reasoning": "Der Basis-Elo-Abstand (-177 zugunsten Milans trotz Cagliari-Heimrecht) weitet sich nach XI-Anpassung auf -194.3, weil Cagliaris Ausfaelle (u. a. Mina, Mendy, Felici, Winks unsicher) die Kaderstaerke staerker druecken als Milans eigene, zahlreiche aber tiefenwirksame Absenzen (Pavlović, Gabbia, Loftus-Cheek, Modrić, Chukwueze, Bartesaghi, Saelemaekers). Aktuelle Vorberichte (28.-29.11.) bestaetigen, dass Ramos und Camarda entgegen der Pack-Markierung DOUBTFUL inzwischen einsatzbereit sind, was Milans Offensive stuetzt; gleichzeitig bleibt Cagliaris Angriff nach dem Ausfall von Mendy fast vollstaendig von Daniel Maldini (5 Saisontore) abhaengig. Milans Saisonform (ppg 2.25, GF_avg 2.33, over_1.5 in 100 Prozent der letzten 10 Spiele) steht einer schwachen Cagliari-Offensive (GF_avg 0.83) gegenueber. Der direkte Vergleich (nur 1 Heimsieg in den letzten 5 Duellen) stuetzt zusaetzlich die Auswaertsdominanz. Die Recherche liefert keinen Hinweis, der diese eigene Einschaetzung infrage stellt.",
+    "differs_from_computational": true,
+    "difference_explanation": "Der qualitative KI TOP (AC Milan to win) unterscheidet sich vom rechnerischen KI TOP 'AC Milan Team Goals Over 0.5': Phase Q stützt sich auf den vollständigen Elo-Vorteil (-194.3 nach XI-Anpassung) und Cagliaris fast vollständig auf Maldini reduzierten Angriff, also auf den Spielausgang insgesamt, während das rechnerische Modell nur Milans eigene Mindest-Torschwelle als stabilsten Einzelmarkt ausweist. Beide Markttexte teilen dieselbe Grundannahme der Milan-Überlegenheit, unterscheiden sich aber im Markttyp (Sieg vs. Team-Tore-Schwelle).",
+    "difference_explanation_origin": "POST_DISCLOSURE_REVIEW",
+    "q_seal_sha256": "4738f43132601e6b2553e6c101d66212b3042e1112a1c57bd9450c376d31d3d2"
+   },
+   "phase_q": {
+    "sealed_utc": "2026-11-30T06:12:24Z",
+    "result_sha256": "1f85fdc1c925619c7ccadc434117530d3d6d748c0029101c2a4177e0edaae9f5",
+    "xi_elo_check": {
+     "status": "CHECKED",
+     "summary": "Reproduktion: Heim (Cagliari) strength_ratio 0.881859 -> 351.1135 x ln(0.881859) = -44.15 (Pack: -44.143); Auswaerts (Milan) strength_ratio 0.926502 -> 351.1135 x ln(0.926502) = -26.80 (Pack: -26.804). base_elo_gap 1657-1834=-177; final_elo 1612.86 vs 1807.20, adjusted_gap -194.3 - Rechnung korrekt reproduziert. Eingabe weitgehend plausibel: Milans Gate ist READY/Coverage 1.0 trotz 8 UNAVAILABLE-Markierungen, weil die verbleibenden Stammspieler (Rabiot, Pulisic, Musah, Jashari, Moreira, Maignan, De Winter) den Wert tragen; current_xi_strength 12.35 vs reference 13.33 spiegelt den echten Qualitaetsverlust (Pavlović, Chukwueze, Saelemaekers, Loftus-Cheek fehlen) angemessen wider. Rafael Leão fehlt im Kader komplett, aber zu Recht: offizielle Bestaetigung eines Wechsels zu Galatasaray (30.08.2026) - kein Dateneingabefehler. Cagliaris PARTIAL-Gate (Coverage 0.874, current_xi_strength 9.16 vs reference 10.39) ist durch Ramos/Camarda-Gegenstueck nicht zu relativieren: die Recherche bestaetigt Mina, Felici, Idrissi, Liteta, Mendy als tatsaechlich fehlend; bei Winks bleibt der Status nach aktuellen Quellen unklar (DOUBTFUL statt klar OUT oder AVAILABLE)."
+    },
+    "research_log": [
+     {
+      "source": "https://www.eurosport.it/calcio/serie-a/2026-2027/cagliari-milan-probabili-formazioni-statistiche-quando-e-dove-vederla_sto23358996/story.shtml",
+      "retrieved_utc": "2026-11-30T06:06:53.455Z",
+      "claim": "Indisponibili Cagliari: Winks, Felici, Mina, Liteta, Mendy; Milan mit Maignan und Ramos in der voraussichtlichen Aufstellung, weitere Ausfaelle Gabbia, Chukwueze, Loftus-Cheek, Saelemaekers, Bartesaghi, Terracciano.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_01MXGLXGVCeuRUtP6ryE3DuV",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:06:46.806Z"
+      }
+     },
+     {
+      "source": "https://www.milannews.it/news/probabile-formazione-milan-cagliari-amorim-rabiot-pulisic-moreira-gila-ramos-637656",
+      "retrieved_utc": "2026-11-30T06:06:53.455Z",
+      "claim": "Voraussichtliche Milan-Elf im 4-3-3 mit Rabiot, Pulisic, Moreira, Gila, Ramos; Tomori als moegliche Option in der Abwehr genannt.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_01MXGLXGVCeuRUtP6ryE3DuV",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:06:46.806Z"
+      }
+     },
+     {
+      "source": "https://www.goal.com/en-in/news/milan-unconcerned-by-ramos-injury-strong-chance-he-starts-against-cagliari-as-amorim-hopes-to-recover-pavlovic-and-modric/bltf9d70f1beeafac0d",
+      "retrieved_utc": "2026-11-30T06:06:52.548Z",
+      "claim": "Ramos hat laut Amorim gute Chancen zu starten; Pavlović und Modrić werden auf eine moegliche Rueckkehr gegen Cagliari gepruft, Stand zu diesem Zeitpunkt noch unsicher.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_017xc7zM4BYCKFzLJkEqY6h2",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:06:47.435Z"
+      }
+     },
+     {
+      "source": "https://milanreports.com/2026/11/28/gazzetta-ramos-already-recovers-and-pavlovic-wants-to-be-available/",
+      "retrieved_utc": "2026-11-30T06:06:52.548Z",
+      "claim": "Ramos ist bereits genesen; Modrić wird bewusst geschont und bekommt eine weitere Pause, Pavlović und Bartesaghi sind noch nicht ganz erholt und bleiben draussen.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_017xc7zM4BYCKFzLJkEqY6h2",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:06:47.435Z"
+      }
+     },
+     {
+      "source": "https://www.acmilan.com/en/news/articles/media/2026-08-30/official-statement-rafael-leao",
+      "retrieved_utc": "2026-11-30T06:07:11.100Z",
+      "claim": "Offizielle Vereinsmitteilung: Rafael Leão wechselt endgueltig zu Galatasaray (30.08.2026).",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_01JQkXLnuYVXDrkdcUcxnVBa",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:07:06.349Z"
+      }
+     },
+     {
+      "source": "https://www.unionesarda.it/en/cagliari-reunites-with-winks-he39-s-back-in-the-squad-and-recovered-for-the-lazio-match-vhs3hqlz",
+      "retrieved_utc": "2026-11-30T06:07:12.345Z",
+      "claim": "Winks galt im Oktober als wieder einsatzbereit fuer das Lazio-Spiel; zu diesem Zeitpunkt fehlten bei Cagliari nur noch die Langzeitausfaelle Felici und Idrissi.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_01LTHGMKdFQ7mqcpSpqhNrND",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:07:06.803Z"
+      }
+     },
+     {
+      "source": "https://www.fantacalcio.it/news/calcio-italia/29_10_2026/cagliari-con-la-lazio-puo-tornare-winks-le-ultime-di-formazione-499956",
+      "retrieved_utc": "2026-11-30T06:07:12.345Z",
+      "claim": "Winks absolvierte zwischenzeitlich individuelles Training; sein Status sollte beim naechsten Training neu beurteilt werden.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_01LTHGMKdFQ7mqcpSpqhNrND",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:07:06.803Z"
+      }
+     }
+    ]
+   },
+   "ecobet_agreement": {
+    "FAVOURITE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "EXACT",
+     "assumption_comment": "Anderer Markttyp (Cagliaris Team-Tore vs. Milans Sieg), aber identische Grundannahme: Cagliaris Angriff ist durch Mendy/Felici praktisch auf Maldini reduziert, Milan dominiert."
+    },
+    "SAFE": {
+     "market_agreement": "COMPATIBLE",
+     "assumption_agreement": "EXACT",
+     "assumption_comment": "AC Milan to win liegt innerhalb von AC Milan Draw No Bet (ein Sieg erfüllt automatisch die DNB); direkt durch den eigenen Top-Pick gestützt."
+    },
+    "BALANCED": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "EXACT",
+     "assumption_comment": "Identischer Markt wie FAVOURITE (Cagliari Team Goals Under 1.5); gleiche Beurteilung."
+    },
+    "AGGRESSIVE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "PARTIAL",
+     "assumption_comment": "Milans starke Offensivform (over_1.5 in 100% der letzten 10 Spiele) und die fortbestehenden Milan-Abwehrausfälle (Q4) stehen in leichter Spannung zu einer niedrigen Gesamttorlinie; Pilot 05 selbst stuft diesen Pfad bereits als NEGATIVE Value ein."
+    }
+   },
+   "findings": [
+    {
+     "finding_id": "Q1",
+     "finding": {
+      "text": "Gonçalo Ramos und Francesco Camarda sind im Pack als DOUBTFUL markiert, aber bereits als PREDICTED_STARTER mit vollem Wert eingerechnet; aktuelle Berichte (28.11.) bestaetigen, dass beide fuer das Spiel einsatzbereit sind.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S3",
+       "S4"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Keine Aenderung der berechneten current_xi_strength (12.35), da beide bereits als Starter mit vollem Wert erfasst waren; die Bestaetigung reduziert aber das Risiko eines kurzfristigen Ausfalls und stuetzt die Verlaesslichkeit der Milan-Offensivmaerkte.",
+     "affected_markets_neutral": [
+      {
+       "market": "AC Milan to win",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "AC Milan Team Goals Over 1.5",
+       "effect": "gestuetzt"
+      }
+     ],
+     "materiality": {
+      "area": "SPIELER_XI",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "market_text": "Cagliari Team Goals Under 1.5",
+       "effect": "nicht betroffen",
+       "why": "Betrifft Milans eigene Offensive, nicht Cagliaris Torerwartung."
+      },
+      {
+       "path": "SAFE",
+       "market_text": "AC Milan Draw No Bet",
+       "effect": "gestützt",
+       "why": "Bestätigte Verfügbarkeit von Ramos/Camarda reduziert das Risiko eines kurzfristigen Ausfalls in Milans Offensive."
+      },
+      {
+       "path": "BALANCED",
+       "market_text": "Cagliari Team Goals Under 1.5",
+       "effect": "nicht betroffen",
+       "why": "Siehe FAVOURITE."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "market_text": "Match Total Under 3.5",
+       "effect": "leicht geschwächt",
+       "why": "Zuverlässigere Milan-Offensive erhöht die Gesamttorerwartung geringfügig."
+      },
+      {
+       "path": "KI_TOP",
+       "market_text": "AC Milan to win",
+       "effect": "gestützt",
+       "why": "Verlässlichere Offensivbesetzung stützt einen Milan-Sieg."
+      }
+     ],
+     "decision_effect": "Keine Änderung der berechneten Kaderstärke, da bereits mit vollem Wert erfasst; reduziert nur das Resturisiko."
+    },
+    {
+     "finding_id": "Q2",
+     "finding": {
+      "text": "Harry Winks' Verfuegbarkeit bleibt nach aktuellen Quellen unklar: eine Vorschau (28.-29.11.) listet ihn als fehlend, waehrend er im Oktober zwischenzeitlich wieder einsatzbereit war und danach erneut individuell trainierte.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S1",
+       "S6",
+       "S7"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Stuetzt im Basisfall die Pack-Markierung OUT, laesst aber eine Restunsicherheit ueber Cagliaris Mittelfeldbesetzung, die bereits defensiv unterbesetzte Elf zusaetzlich fragiler macht.",
+     "affected_markets_neutral": [
+      {
+       "market": "Cagliari Draw No Bet",
+       "effect": "leicht geschwaecht"
+      },
+      {
+       "market": "AC Milan to win",
+       "effect": "nicht betroffen"
+      }
+     ],
+     "materiality": {
+      "area": "SPIELER_XI",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "market_text": "Cagliari Team Goals Under 1.5",
+       "effect": "leicht gestützt",
+       "why": "Eine zusätzliche Unsicherheit in Cagliaris Mittelfeld schwächt dessen ohnehin dünne Offensive weiter."
+      },
+      {
+       "path": "SAFE",
+       "market_text": "AC Milan Draw No Bet",
+       "effect": "nicht betroffen",
+       "why": "Laut Phase Q ohne direkten Effekt auf Milans Ergebnis."
+      },
+      {
+       "path": "BALANCED",
+       "market_text": "Cagliari Team Goals Under 1.5",
+       "effect": "leicht gestützt",
+       "why": "Siehe FAVOURITE."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "market_text": "Match Total Under 3.5",
+       "effect": "leicht gestützt",
+       "why": "Schwächeres Cagliari-Mittelfeld dämpft die Gesamttorerwartung marginal."
+      },
+      {
+       "path": "KI_TOP",
+       "market_text": "AC Milan to win",
+       "effect": "nicht betroffen",
+       "why": "Laut Phase Q ohne Effekt."
+      }
+     ],
+     "decision_effect": "Keine Änderung der Marktentscheidung; stützt die Maldini-Abhängigkeits-These zusätzlich."
+    },
+    {
+     "finding_id": "Q3",
+     "finding": {
+      "text": "Mit Paul Mendy (1 Tor/1 Assist in 646 Minuten, zweitproduktivster Angreifer) und Mattia Felici fehlen Cagliari zwei Angriffsoptionen; verbleiben im Angriff praktisch nur Daniel Maldini (5 Saisontore) und M'Bala Nzola (ohne Statistik).",
+      "origin": "REPRODUCED",
+      "source_ids": [
+       "S1"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Cagliaris Torgefahr haengt dadurch fast vollstaendig von einem einzigen Spieler (Maldini) ab; ein gezieltes Zustellen dieses Spielers wuerde die Offensive weitgehend neutralisieren.",
+     "affected_markets_neutral": [
+      {
+       "market": "Cagliari Team Goals Under 0.5",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "Beide Teams treffen: Nein",
+       "effect": "leicht gestuetzt"
+      },
+      {
+       "market": "AC Milan to win",
+       "effect": "gestuetzt"
+      }
+     ],
+     "materiality": {
+      "area": "SPIELER_XI",
+      "level": "M2"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "market_text": "Cagliari Team Goals Under 1.5",
+       "effect": "gestützt",
+       "why": "Kernbegründung: Mit Mendy und Felici fehlen zwei Angriffsoptionen, Cagliaris Torgefahr hängt fast vollständig von Maldini ab."
+      },
+      {
+       "path": "SAFE",
+       "market_text": "AC Milan Draw No Bet",
+       "effect": "gestützt",
+       "why": "Ein auf Maldini reduzierter Cagliari-Angriff stützt indirekt auch Milans Ergebnissicherheit."
+      },
+      {
+       "path": "BALANCED",
+       "market_text": "Cagliari Team Goals Under 1.5",
+       "effect": "gestützt",
+       "why": "Siehe FAVOURITE."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "market_text": "Match Total Under 3.5",
+       "effect": "gestützt",
+       "why": "Weniger Cagliari-Torgefahr stützt eine niedrige Gesamttorlinie."
+      },
+      {
+       "path": "KI_TOP",
+       "market_text": "AC Milan to win",
+       "effect": "gestützt",
+       "why": "Kernbegründung des eigenen Top-Picks."
+      }
+     ],
+     "decision_effect": "Stärkt FAVOURITE und den qualitativen KI TOP in dieselbe Richtung; zentrale Stütze der Marktentscheidung."
+    },
+    {
+     "finding_id": "Q4",
+     "finding": {
+      "text": "Pavlović und Bartesaghi sind laut aktuellstem Bericht (28.11.) 'noch nicht ganz erholt' und bleiben draussen; Modrić wird bewusst geschont statt zurueckgeholt.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S4"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Bestaetigt, dass Milans im Pack bereits beruecksichtigte Abwehr-/Mittelfeldschwaechung (-26.8 Elo) nicht kurzfristig durch Rueckkehrer gemildert wird; Milans Innenverteidigung bleibt auf unerfahrenere Optionen (De Winter, Diawara/Tomori) angewiesen.",
+     "affected_markets_neutral": [
+      {
+       "market": "Cagliari Team Goals Over 0.5",
+       "effect": "leicht gestuetzt"
+      },
+      {
+       "market": "Match Total Over 2.5",
+       "effect": "leicht gestuetzt"
+      },
+      {
+       "market": "AC Milan to win",
+       "effect": "nicht betroffen"
+      }
+     ],
+     "materiality": {
+      "area": "ELO_ADJUSTMENT",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "market_text": "Cagliari Team Goals Under 1.5",
+       "effect": "leicht geschwächt",
+       "why": "Weiterhin geschwächte Milan-Abwehr (Pavlović, Bartesaghi nicht ganz fit) erhöht Cagliaris Torchancen geringfügig, bereits im Pack eingepreist."
+      },
+      {
+       "path": "SAFE",
+       "market_text": "AC Milan Draw No Bet",
+       "effect": "nicht betroffen",
+       "why": "Laut Phase Q ohne Effekt auf Milans Ergebnis."
+      },
+      {
+       "path": "BALANCED",
+       "market_text": "Cagliari Team Goals Under 1.5",
+       "effect": "leicht geschwächt",
+       "why": "Siehe FAVOURITE."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "market_text": "Match Total Under 3.5",
+       "effect": "leicht geschwächt",
+       "why": "Mehr Gegentorrisiko für Milan erhöht die Gesamttorerwartung geringfügig."
+      },
+      {
+       "path": "KI_TOP",
+       "market_text": "AC Milan to win",
+       "effect": "nicht betroffen",
+       "why": "Laut Phase Q ohne Effekt auf das Ergebnis."
+      }
+     ],
+     "decision_effect": "Bestätigt nur die bereits im Pack vorgenommene Abwertung; keine neue Information, kein Risiko gegen den FAVOURITE."
+    },
+    {
+     "finding_id": "Q5",
+     "finding": {
+      "text": "Rafael Leão erscheint im Pack-Kader von AC Milan ueberhaupt nicht (weder als Starter noch als UNAVAILABLE).",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S5"
+      ]
+     },
+     "material": false,
+     "sporting_effect": "Kein Effekt: offizielle Vereinsmitteilung bestaetigt einen endgueltigen Wechsel zu Galatasaray bereits im August 2026, das Fehlen im Kader ist korrekt und kein Dateneingabefehler.",
+     "affected_markets_neutral": [
+      {
+       "market": "AC Milan to win",
+       "effect": "nicht betroffen"
+      }
+     ],
+     "not_material_reason": "Verifiziert als korrekte Kaderrealitaet (Transfer bereits im August abgeschlossen), keine Korrektur der Elo-Eingabe notwendig.",
+     "phase": "Q"
+    }
+   ],
+   "decision": {
+    "value": "CONFIRM_FAVOURITE",
+    "preferred_market": {
+     "source": "FAVOURITE",
+     "market_text": "Cagliari Team Goals Under 1.5"
+    },
+    "reasoning": "Cagliaris Angriff ist durch die bestätigten Ausfälle von Mendy und Felici fast vollständig auf Daniel Maldini reduziert; die einzige Unsicherheit (Winks) ändert daran nichts. Milans eigene Absenzen sind bereits korrekt im Elo-Modell eingepreist. Kein aktuelles Risiko gegen den FAVOURITE gefunden.",
+    "chain_refs": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ]
+   },
+   "favourite_market_confirmed": true,
+   "machine_checks": {
+    "availability": [
+     {
+      "player": "Yerry Mina",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Yerry Mina",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Mattia Felici",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S6"
+      ],
+      "pack_name": "Mattia Felici",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Riyad Idrissi",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S6"
+      ],
+      "pack_name": "Riyad Idrissi",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Paul Mendy",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Paul Mendy",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Joseph Liteta",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Joseph Liteta",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Harry Winks",
+      "team": "home",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S1",
+       "S6",
+       "S7"
+      ],
+      "pack_name": "Harry Winks",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Strahinja Pavlović",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S3",
+       "S4"
+      ],
+      "pack_name": "Strahinja Pavlović",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Matteo Gabbia",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Matteo Gabbia",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Pietro Terracciano",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Pietro Terracciano",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Ruben Loftus-Cheek",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Ruben Loftus-Cheek",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Luka Modrić",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S3",
+       "S4"
+      ],
+      "pack_name": "Luka Modrić",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Samuel Chukwueze",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Samuel Chukwueze",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Davide Bartesaghi",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S4"
+      ],
+      "pack_name": "Davide Bartesaghi",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Alexis Saelemaekers",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Alexis Saelemaekers",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Gonçalo Ramos",
+      "team": "away",
+      "analyst_status": "AVAILABLE",
+      "source_ids": [
+       "S3",
+       "S4"
+      ],
+      "pack_name": "Gonçalo Ramos",
+      "pack_status": "DOUBTFUL",
+      "pack_role": "PREDICTED_STARTER",
+      "relation": "KEIN_UNTERSCHIED",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Francesco Camarda",
+      "team": "away",
+      "analyst_status": "AVAILABLE",
+      "source_ids": [
+       "S4"
+      ],
+      "pack_name": "Francesco Camarda",
+      "pack_status": "DOUBTFUL",
+      "pack_role": "PREDICTED_STARTER",
+      "relation": "KEIN_UNTERSCHIED",
+      "xi_adjustment_active": true
+     }
+    ],
+    "availability_claims_missing": false,
+    "xi_adjustment_active": {
+     "home": true,
+     "away": true
+    },
+    "pack_claim_conflicts": []
+   },
+   "preferred_market_fragility_assessment": {
+    "text": "Cagliari Team Goals Under 1.5 ist aktuell bei ECOBET nicht verfügbar (PROVIDER_MARKET_NOT_COVERED); die sportliche Analyse bleibt gültig, die Umsetzbarkeit dieses konkreten Pfades ist aber eingeschränkt (SAFE mit AC Milan Draw No Bet bietet die handelbare Alternative). Inhaltlich hängt die Prognose fast vollständig von der Abwesenheit Mendys und Felicis ab; fiele diese Prämisse weg, stiege das Risiko eines zweiten Cagliari-Tores deutlich. Milans eigene Abwehr bleibt durch mehrere Dauerausfälle (Pavlović, Loftus-Cheek, Chukwueze u. a.) spürbar geschwächt, was Cagliari theoretisch mehr Chancen eröffnen könnte als das Modell einpreist."
+   },
+   "detail_md": "**Cagliari – AC Milan, FAVOURITE: Cagliari Team Goals Under 1.5 (nicht buchbar, SAFE-Alternative AC Milan Draw No Bet 1.277)**\n\nDie Elo/XI-Berechnung wurde reproduziert und ist plausibel; Rafael Leãos Fehlen im Kader ist korrekt (Transfer im August). Zentraler Befund: Mit Mendy und Felici fehlen Cagliari zwei Angriffsoptionen, der Angriff hängt praktisch nur noch an Daniel Maldini – das trägt sowohl den FAVOURITE als auch den qualitativen KI TOP (AC Milan to win), der sich vom rechnerischen KI TOP (AC Milan Team Goals Over 0.5) im Markttyp unterscheidet, aber dieselbe Grundannahme teilt. Milans eigene, zahlreiche Ausfälle sind bereits korrekt eingepreist; aktuelle Berichte bestätigen lediglich, dass Pavlović/Bartesaghi weiterhin fehlen und Ramos/Camarda einsatzbereit sind. Kein aktuelles Risiko mit Gegenwirkung auf den FAVOURITE; einzige Einschränkung ist die fehlende Buchbarkeit des exakten FAVOURITE-Marktes und Milans schlechte ECOBET-Lesbarkeit (8/14) als Kontext.",
+   "_pos": null,
+   "gegencheck": {
+    "status": "BESTAETIGUNG",
+    "status_model": "BESTAETIGUNG",
+    "allowed_status": [
+     "VORSICHT",
+     "BESTAETIGUNG"
+    ],
+    "skip_basis": [],
+    "blockers_confirmation": [],
+    "robustness": "BELASTBAR",
+    "evidence_grade": "A",
+    "evidence_reasons": [],
+    "normalization": [],
+    "rule_trace": [],
+    "material_risks": [],
+    "independent_risks": [],
+    "unanswered_codes": [],
+    "history_recurrence_used": null,
+    "assumption": "Cagliaris Angriff ist durch die Ausfälle von Mendy und Felici praktisch auf Daniel Maldini reduziert und bleibt gegen eine überlegene Milan-Mannschaft bei höchstens einem Tor.",
+    "break_scenario": {
+     "text": "Maldini erzielt einen Treffer und ein weiterer Cagliari-Spieler (z. B. über einen Standard) legt nach, während Milans ohnehin löchrige Abwehr (mehrere Dauerausfälle) ein zweites Gegentor zulässt.",
+     "beleg": "S1"
+    },
+    "findings": [
+     {
+      "id": "G1",
+      "bereich": "PERSONAL",
+      "ursache": "milan-rueckkehrer-bestaetigt-ramos-camarda",
+      "text": "Ramos und Camarda sind laut aktuellen Berichten (28.11.) einsatzbereit, waren im Pack aber bereits als PREDICTED_STARTER mit vollem Wert erfasst.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M1",
+      "kategorie": "BERUECKSICHTIGT",
+      "belege": [
+       "Q1"
+      ]
+     },
+     {
+      "id": "G2",
+      "bereich": "PERSONAL",
+      "ursache": "cagliari-winks-unklar",
+      "text": "Harry Winks' Verfügbarkeit bleibt widersprüchlich (aktuell als fehlend gelistet, im Oktober zwischenzeitlich wieder einsatzbereit); schwächt im Basisfall Cagliaris Mittelfeld zusätzlich.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M1",
+      "kategorie": "NEU",
+      "belege": [
+       "Q2"
+      ]
+     },
+     {
+      "id": "G3",
+      "bereich": "PERSONAL",
+      "ursache": "cagliari-angriff-maldini-abhaengig",
+      "text": "Mit Mendy (zweitproduktivster Angreifer) und Felici fehlen Cagliari zwei Offensivoptionen; der Angriff hängt praktisch nur noch an Daniel Maldini.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M2",
+      "kategorie": "UNTERSCHAETZT",
+      "belege": [
+       "Q3"
+      ]
+     },
+     {
+      "id": "G4",
+      "bereich": "ELO_XI",
+      "ursache": "milan-abwehr-dauerausfaelle-bestaetigt",
+      "text": "Pavlović und Bartesaghi sind laut aktuellstem Bericht noch nicht ganz erholt, Modrić wird bewusst geschont; Milans im Pack bereits eingepreiste Abwehrschwächung wird damit bestätigt, nicht neu verschärft.",
+      "wirkung": "NEUTRAL",
+      "wesentlichkeit": "M1",
+      "kategorie": "BERUECKSICHTIGT",
+      "belege": [
+       "Q4"
+      ]
+     },
+     {
+      "id": "G5",
+      "bereich": "HISTORIE",
+      "ursache": "milan-schwer-lesbar",
+      "text": "AC Milan war in den letzten 14 ECOBET-Fällen in 8 davon schwer lesbar/fehlbewertet, was auf erhöhte Prognoseunsicherheit für dieses Team hindeutet.",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M1",
+      "kategorie": "HISTORISCHES_SIGNAL",
+      "belege": [
+       "A6"
+      ]
+     }
+    ],
+    "code_answers": {
+     "A3": {
+      "antwort": "ENTKRAEFTET",
+      "begruendung": "Die einzige Abweichung (Winks, G2) bleibt im Status unklar und ändert nichts an Cagliaris Grundproblem der fehlenden Angriffsoptionen (G3); kein Risiko gegen den FAVOURITE.",
+      "befund": "G2"
+     },
+     "A6": {
+      "antwort": "RISIKO_BESTAETIGT",
+      "begruendung": "Milans schwache Lesbarkeit in ECOBET ist real (G5), bleibt aber ein historischer Kontextpunkt ohne aktuelle Zählung.",
+      "befund": "G5"
+     }
+    },
+    "history_recurrence": [],
+    "fazit": "Kein aktuelles Risiko; Maldini-Abhängigkeit bestätigt; Markt derzeit nicht buchbar (SAFE verfügbar).",
+    "main_risk": "Markt aktuell nicht buchbar (PROVIDER_MARKET_NOT_COVERED).",
+    "sort_values": {
+     "status": 0,
+     "robustness": 0,
+     "independent_risks": 0,
+     "max_level": 0,
+     "extra_confirmed_codes": 0,
+     "evidence": 0,
+     "odds_missing": 0,
+     "odds": 1.27
+    },
+    "favourite": {
+     "market": "Cagliari Team Goals Under 1.5",
+     "odds": 1.27,
+     "odds_source": "ODDS_SUPPLEMENT_2026-11-30_0218_20261130T022026Z",
+     "implied_probability_raw": 0.787,
+     "stability": {
+      "score": 66.0,
+      "tier": "HOCH",
+      "favourite": "Cagliari Team Goals Under 1.5",
+      "publication_id": "2026-11-30_0218",
+      "rank": 1,
+      "light": "YELLOW",
+      "file": "2026-11-30_0218.json"
+     }
+    },
+    "triggered_codes": [
+     "A3",
+     "A6"
+    ],
+    "codes": [
+     {
+      "code": "A1",
+      "name": "Elo/XI-Anpassung in Bezug auf den FAVOURITE",
+      "kind": "AKTUELL",
+      "domain": "ELO_XI",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "base_gap_home_minus_away": -177.0,
+       "adjusted_gap_home_minus_away": -194.3,
+       "xi_shift": -17.3,
+       "direction_reversal": false,
+       "shift_in_favour_of": "AC Milan",
+       "team_adjustments": {
+        "home": -44.143005591612365,
+        "away": -26.80364473691479
+       },
+       "adjustment_status": "ACTIVE",
+       "support_shift": 17.3,
+       "effect": "GERING"
+      },
+      "text": "XI-Anpassung verschiebt das Verhältnis um 17 Punkte zugunsten AC Milan. Wirkung auf den FAVOURITE gering."
+     },
+     {
+      "code": "A2",
+      "name": "Linienpuffer aus Toren oder xG negativ",
+      "kind": "AKTUELL",
+      "domain": "LEISTUNG",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "buffer_goals_all": 0.25,
+       "buffer_goals_same_matches": 0.3,
+       "buffer_xg_same_matches": 0.103,
+       "matches": {
+        "home": 10,
+        "away": 10
+       },
+       "xg_coverage": {
+        "home": "10/10",
+        "away": "6/10"
+       },
+       "xg_comparable": true
+      },
+      "text": "Torpuffer aller Spiele +0.25; in denselben Spielen (xG-Abdeckung 10/10 und 6/10): Tore +0.30, xG +0.10."
+     },
+     {
+      "code": "A3",
+      "name": "Verfügbarkeitsangabe weicht vom Eingabestand ab",
+      "kind": "AKTUELL",
+      "domain": "PERSONAL",
+      "status": "AUSGELOEST",
+      "values": {
+       "claims": 16,
+       "deviations": [
+        {
+         "player": "Harry Winks",
+         "team": "home",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "OUT",
+         "pack_role": "UNAVAILABLE",
+         "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+         "xi_adjustment_active": true
+        }
+       ]
+      },
+      "text": "1 Angabe(n) neu oder widersprüchlich: Harry Winks"
+     },
+     {
+      "code": "A4",
+      "name": "Stability HOCH bei skeptischer Quote (Prüfauftrag)",
+      "kind": "AKTUELL",
+      "domain": "MARKTPREIS",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "stability_tier": "HOCH",
+       "stability_score": 66.0,
+       "odds": 1.27,
+       "implied_probability_raw": 0.787,
+       "stability_is_probability": false
+      },
+      "text": "Stability HOCH (Index, keine Wahrscheinlichkeit); Quote 1.27 entspricht roh 79 %."
+     },
+     {
+      "code": "A5",
+      "name": "Marktgruppe mit anhaltend schwacher ECOBET-Historie",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "market_group": "Team-Tore Under",
+       "group": {
+        "hit": 28,
+        "n": 37,
+        "rate": 0.757
+       },
+       "recent": {
+        "hit": 21,
+        "n": 25,
+        "rate": 0.84
+       },
+       "all_favourites_rate": 0.746,
+       "price_comparison": {
+        "hit": 15,
+        "n": 18,
+        "rate": 0.833,
+        "ci95": [
+         0.608,
+         0.942
+        ],
+        "grade": "B",
+        "mean_implied": 0.778
+       },
+       "today_implied_probability_raw": 0.787
+      },
+      "text": "Team-Tore Under historisch 28/37 (76 %), letzte 25: 21/25; alle FAVOURITES 75 %. Getrennt davon der Preis (18 Fälle mit Quote): Treffer 83 % bei roh implizit 78 %."
+     },
+     {
+      "code": "A6",
+      "name": "Mannschaft in ECOBET zuletzt schwer lesbar",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "AUSGELOEST",
+      "values": {
+       "home": {
+        "name": "Cagliari",
+        "hit": 7,
+        "n": 9,
+        "rate": 0.778
+       },
+       "away": {
+        "name": "AC Milan",
+        "hit": 8,
+        "n": 14,
+        "rate": 0.571
+       }
+      },
+      "text": "Schwer lesbar: AC Milan 8/14"
+     },
+     {
+      "code": "A7",
+      "name": "Daten veraltet, fehlend oder widersprüchlich",
+      "kind": "DATENLAGE",
+      "domain": "DATENLAGE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "home": {
+        "sealed_rows": 40,
+        "sealed_last": "2026-11-21",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-21",
+        "days_since_latest": 9,
+        "name": "Cagliari"
+       },
+       "away": {
+        "sealed_rows": 40,
+        "sealed_last": "2026-11-26",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-26",
+        "days_since_latest": 4,
+        "name": "AC Milan"
+       }
+      },
+      "text": "Spielverlauf vollständig gegen die bekannten Resultate."
+     },
+     {
+      "code": "A8",
+      "name": "Master-Anomalie oder Trust LOW",
+      "kind": "AKTUELL",
+      "domain": "MASTERMODELL",
+      "status": "NICHT_PRUEFBAR",
+      "values": {
+       "anomaly_present": null,
+       "anomaly_status": "NOT_TESTABLE",
+       "favourite_affected": null,
+       "trust": "UNKNOWN"
+      },
+      "text": "Nicht prüfbar (Anomalie: NOT_TESTABLE, Trust: UNKNOWN). Keine Aussage über Risikofreiheit; die eigene Anomalieprüfung bleibt nötig."
+     }
+    ],
+    "history": {
+     "momentum": {
+      "home": {
+       "name": "Cagliari",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "NNNSN",
+         "w": 1,
+         "d": 0,
+         "l": 4,
+         "gf_avg": 0.8,
+         "ga_avg": 2.0,
+         "xgf_avg": 1.06,
+         "xga_avg": 1.95,
+         "xg_n": 5,
+         "opp_ppg10_avg": 1.96,
+         "opp_n": 5,
+         "btts_share": 0.4,
+         "over_2_5_share": 0.4,
+         "same_matches": {
+          "n": 5,
+          "of": 5,
+          "gf_avg": 0.8,
+          "ga_avg": 2.0,
+          "xgf_avg": 1.06,
+          "xga_avg": 1.95
+         },
+         "supplemented": 0,
+         "from": "2026-10-24",
+         "to": "2026-11-21"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "SSSUNNNNSN",
+         "w": 4,
+         "d": 1,
+         "l": 5,
+         "gf_avg": 0.9,
+         "ga_avg": 1.6,
+         "xgf_avg": 1.27,
+         "xga_avg": 1.77,
+         "xg_n": 10,
+         "opp_ppg10_avg": 1.63,
+         "opp_n": 10,
+         "btts_share": 0.4,
+         "over_2_5_share": 0.4,
+         "same_matches": {
+          "n": 10,
+          "of": 10,
+          "gf_avg": 0.9,
+          "ga_avg": 1.6,
+          "xgf_avg": 1.27,
+          "xga_avg": 1.77
+         },
+         "supplemented": 0,
+         "from": "2026-09-07",
+         "to": "2026-11-21"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-21",
+        "input_last": "2026-11-21"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 4,
+         "n": 5,
+         "rate": 0.8,
+         "ci95": [
+          0.376,
+          0.964
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 7,
+         "n": 9,
+         "rate": 0.778,
+         "ci95": [
+          0.453,
+          0.937
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 7,
+         "n": 9,
+         "rate": 0.778,
+         "ci95": [
+          0.453,
+          0.937
+         ],
+         "grade": "C"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+           0.207,
+           1.0
+          ],
+          "grade": "C"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 4,
+          "n": 6,
+          "rate": 0.667,
+          "ci95": [
+           0.3,
+           0.903
+          ],
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+           0.342,
+           1.0
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 0,
+         "ZU_VIELE": 0
+        },
+        "misses": [
+         {
+          "d": "2026-09-12",
+          "match": "Atalanta - Cagliari",
+          "market": "1X",
+          "score": "1:2"
+         },
+         {
+          "d": "2026-11-07",
+          "match": "Cagliari - Frosinone",
+          "market": "Frosinone Draw No Bet",
+          "score": "1:0"
+         }
+        ]
+       }
+      },
+      "away": {
+       "name": "AC Milan",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "SNSSS",
+         "w": 4,
+         "d": 0,
+         "l": 1,
+         "gf_avg": 2.8,
+         "ga_avg": 1.4,
+         "xgf_avg": 1.39,
+         "xga_avg": 1.48,
+         "xg_n": 3,
+         "opp_ppg10_avg": 2.14,
+         "opp_n": 5,
+         "btts_share": 0.8,
+         "over_2_5_share": 0.8,
+         "same_matches": {
+          "n": 3,
+          "of": 5,
+          "gf_avg": 3.33,
+          "ga_avg": 1.0,
+          "xgf_avg": 1.39,
+          "xga_avg": 1.48
+         },
+         "supplemented": 0,
+         "from": "2026-10-31",
+         "to": "2026-11-26"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "SSNSNSNSSS",
+         "w": 7,
+         "d": 0,
+         "l": 3,
+         "gf_avg": 2.5,
+         "ga_avg": 1.6,
+         "xgf_avg": 2.0,
+         "xga_avg": 1.52,
+         "xg_n": 6,
+         "opp_ppg10_avg": 1.8,
+         "opp_n": 10,
+         "btts_share": 0.6,
+         "over_2_5_share": 0.8,
+         "same_matches": {
+          "n": 6,
+          "of": 10,
+          "gf_avg": 2.83,
+          "ga_avg": 1.5,
+          "xgf_avg": 2.0,
+          "xga_avg": 1.52
+         },
+         "supplemented": 0,
+         "from": "2026-10-15",
+         "to": "2026-11-26"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-26",
+        "input_last": "2026-11-26"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 2,
+         "n": 5,
+         "rate": 0.4,
+         "ci95": [
+          0.118,
+          0.769
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 5,
+         "n": 10,
+         "rate": 0.5,
+         "ci95": [
+          0.237,
+          0.763
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 8,
+         "n": 14,
+         "rate": 0.571,
+         "ci95": [
+          0.326,
+          0.786
+         ],
+         "grade": "B"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+           0.376,
+           0.964
+          ],
+          "grade": "C"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 1,
+          "n": 2,
+          "rate": 0.5,
+          "ci95": [
+           0.095,
+           0.905
+          ],
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 3,
+          "n": 7,
+          "rate": 0.429,
+          "ci95": [
+           0.158,
+           0.75
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 1,
+         "ZU_VIELE": 3
+        },
+        "misses": [
+         {
+          "d": "2026-10-28",
+          "match": "AC Milan - Bologna",
+          "market": "AC Milan or Draw",
+          "score": "2:4"
+         },
+         {
+          "d": "2026-10-31",
+          "match": "AC Milan - Inter",
+          "market": "Inter Draw No Bet",
+          "score": "3:1"
+         },
+         {
+          "d": "2026-11-05",
+          "match": "Milan - Ferencváros",
+          "market": "Both Teams To Score: Yes",
+          "score": "0:2"
+         },
+         {
+          "d": "2026-11-26",
+          "match": "Olympiacos - Milan",
+          "market": "Match Total Under 4.5",
+          "score": "2:4"
+         }
+        ]
+       }
+      }
+     },
+     "competition": {
+      "code": "ITA",
+      "in_scope": true,
+      "sport": {
+       "name": "Serie A",
+       "data_until": "2026-11-29",
+       "status": "AKTUELL",
+       "metrics": {
+        "goals_per_match": {
+         "blended": 2.852,
+         "current": 3.102,
+         "history": 2.532
+        },
+        "over_2_5": {
+         "blended": 0.547,
+         "current": 0.602,
+         "history": 0.477
+        },
+        "btts": {
+         "blended": 0.521,
+         "current": 0.539,
+         "history": 0.497
+        }
+       }
+      },
+      "all_competitions_sport": {
+       "goals_per_match": 2.888,
+       "over_2_5": 0.552,
+       "btts": 0.549,
+       "home_win": 0.447,
+       "draw": 0.239,
+       "away_win": 0.315,
+       "n": 7573
+      },
+      "ecobet_favourite": {
+       "hit": 77,
+       "n": 98,
+       "rate": 0.786,
+       "ci95": [
+        0.695,
+        0.855
+       ],
+       "grade": "A"
+      },
+      "ecobet_trend": {
+       "last_25": {
+        "hit": 19,
+        "n": 25,
+        "rate": 0.76,
+        "ci95": [
+         0.566,
+         0.885
+        ],
+        "grade": "B"
+       },
+       "earlier": {
+        "hit": 58,
+        "n": 73,
+        "rate": 0.795,
+        "ci95": [
+         0.688,
+         0.871
+        ],
+        "grade": "A"
+       }
+      },
+      "market_cell": {
+       "hit": 5,
+       "n": 7,
+       "rate": 0.714,
+       "ci95": [
+        0.359,
+        0.918
+       ],
+       "grade": "C",
+       "last_10": {
+        "hit": 5,
+        "n": 7,
+        "rate": 0.714,
+        "ci95": [
+         0.359,
+         0.918
+        ],
+        "grade": "C"
+       },
+       "earlier": {
+        "hit": 0,
+        "n": 0,
+        "rate": null,
+        "ci95": null,
+        "grade": "C"
+       }
+      },
+      "market_group": "Team-Tore Under",
+      "market_group_all": {
+       "hit": 28,
+       "n": 37,
+       "rate": 0.757,
+       "ci95": [
+        0.599,
+        0.866
+       ],
+       "grade": "A"
+      },
+      "all_favourites": {
+       "hit": 518,
+       "n": 694,
+       "rate": 0.746,
+       "ci95": [
+        0.713,
+        0.777
+       ],
+       "grade": "A"
+      }
+     },
+     "comparable_cases": {
+      "criteria": {
+       "market_group": "Team-Tore Under",
+       "market_side": "AUSWAERTS",
+       "same_line": true,
+       "odds_within": 0.2,
+       "goal_buffer_within": 0.6
+      },
+      "pool": 15,
+      "matching": 6,
+      "cases": [
+       {
+        "d": "2026-11-07",
+        "match": "Parma - Bologna",
+        "comp": "ITA",
+        "market": "Parma Team Goals Under 1.5",
+        "odds": 1.25,
+        "buffer_goals": 0.55,
+        "result": "HIT",
+        "score": "1:2",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-07",
+        "match": "Nottingham Forest - Manchester City",
+        "comp": "ENG",
+        "market": "Nottingham Forest Team Goals Under 1.5",
+        "odds": 1.38,
+        "buffer_goals": 0.55,
+        "result": "MISS",
+        "score": "3:1",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-03",
+        "match": "Manchester Utd - Roma",
+        "comp": "UCL",
+        "market": "Manchester Utd Team Goals Under 1.5",
+        "odds": null,
+        "buffer_goals": 0.35,
+        "result": "MISS",
+        "score": "3:2",
+        "matched_on": [
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-10-24",
+        "match": "Valencia - Villarreal",
+        "comp": "ESP",
+        "market": "Valencia Team Goals Under 1.5",
+        "odds": null,
+        "buffer_goals": 0.35,
+        "result": "HIT",
+        "score": "1:2",
+        "matched_on": [
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-10-28",
+        "match": "Genoa - Juventus",
+        "comp": "ITA",
+        "market": "Genoa Team Goals Under 1.5",
+        "odds": null,
+        "buffer_goals": 0.55,
+        "result": "MISS",
+        "score": "2:0",
+        "matched_on": [
+         "PUFFER"
+        ]
+       }
+      ],
+      "note": "Einzelfaelle zur Veranschaulichung, keine Trefferquote."
+     },
+     "data_notes": []
+    },
+    "history_pack_sha256": "30fe24be844289649d437722db73fb62e6e2ef73f9a6f4c9b0c76b10e8257fc3",
+    "market_choice": {
+     "relation_to_favourite": "GLEICH",
+     "preferred": "Cagliari Team Goals Under 1.5",
+     "label": "GLEICH"
+    },
+    "ki_top_relation": {
+     "qualitative": "ANDERE_AUSSAGE",
+     "computational": "ANDERE_AUSSAGE"
+    },
+    "rank": 1,
+    "rank_of": 3,
+    "comparison_ranks": {
+     "code_only": 1,
+     "price": 2,
+     "stability": 1,
+     "ecobet_order": 2,
+     "pilot05": 3
+    },
+    "publication_position": 2
+   },
+   "rank": {
+    "original": 3,
+    "reviewed": 1,
+    "original_relative": 3,
+    "change": 2,
+    "reason": "Kein aktuelles Risiko; Maldini-Abhängigkeit bestätigt; Markt derzeit nicht buchbar (SAFE verfügbar).",
+    "basis": "KIGEGENCHECK_V2_FAVOURITE"
+   },
+   "playable_top": true
+  },
+  {
+   "fixture_id": "ITA2627_95d2c442a125",
+   "match": "Lecce – Atalanta",
+   "competition": "ITA_SERIE_A",
+   "kickoff_utc": "2026-11-30T17:30:00Z",
+   "eligibility": {
+    "status": "ELIGIBLE",
+    "reason": "Anstoss in 720 min (>= 30)"
+   },
+   "original": {
+    "rank": 2,
+    "score": 0.5027,
+    "best_path": "BALANCED",
+    "best_market": "Match Total Over 1.5",
+    "fixture_category": "PARTIAL_AGREEMENT",
+    "published_odds": 1.183
+   },
+   "ecobet": {
+    "FAVOURITE": {
+     "market": "Atalanta Draw No Bet",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.371
+    },
+    "SAFE": {
+     "market": "Atalanta Draw No Bet",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.371
+    },
+    "BALANCED": {
+     "market": "Match Total Over 1.5",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.183
+    },
+    "AGGRESSIVE": {
+     "market": "Atalanta Team Goals Over 1.5",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": null,
+     "supplement_odds": {
+      "decimal_odds": 1.67,
+      "supplement_id": "ODDS_SUPPLEMENT_2026-11-30_0218_20261130T022026Z",
+      "artifact_utc": "2026-11-30T02:20:26Z",
+      "bookmaker": "1xBet",
+      "bookmaker_count": 7
+     }
+    }
+   },
+   "ki_top_computational": {
+    "market": "Atalanta Team Goals Over 0.5",
+    "p_low": 0.85,
+    "p_high": 0.95,
+    "worst_case_p": 0.8,
+    "origin": "PILOT05_UNCHANGED"
+   },
+   "home": "Lecce",
+   "away": "Atalanta",
+   "ki_top_qualitative": {
+    "market": "Match Total Over 2.5",
+    "confidence": "HIGH",
+    "reasoning": "Beide Teams liefern unabhaengig vom Ausgang viele Tore: Lecces Defensive ist saisonweit die schwaechste der drei heutigen Pakete (GA_avg season 2.08, xGA 2.16, over_1.5 in 92 Prozent der letzten 10 Spiele), Atalantas Offensive bleibt trotz mehrerer Ausfaelle durch den formstarken Nikola Krstović (6 Tore/2 Assists in nur 446 Minuten) gefaehrlich (over_2.5 in 75 Prozent der Saisonspiele). Der direkte Vergleich stuetzt dies zusaetzlich: in den letzten 5 Duellen fielen im Schnitt 3.2 Tore pro Spiel (Atalanta 2.8, Lecce 0.4), bei 4 Atalanta-Siegen und 0 Lecce-Siegen. Atalantas Ausfaelle (Carnesecchi, Raspadori, Hien, Kossounou, Pompei) betreffen primär Verteidigung/Rotation, nicht den Hauptangriffspunkt Krstović/De Ketelaere/Elmas. Lecces eigene Ausfaelle (Ilić, Pierotti, Kaba) schwaechen vor allem das Mittelfeld, nicht die Grundanfaelligkeit der Abwehr. Insgesamt sprechen Form, H2H und Kaderlage konvergent fuer ein torreiches Spiel, unabhaengig vom genauen Resultat.",
+    "differs_from_computational": true,
+    "difference_explanation": "Der qualitative KI TOP (Match Total Over 2.5) unterscheidet sich vom rechnerischen KI TOP 'Atalanta Team Goals Over 0.5': Phase Q sieht das Torpotenzial beidseitig begründet (Lecces schwache Abwehr plus Atalantas trotz Ausfällen intakte Offensive mit Krstović), während das rechnerische Modell nur Atalantas eigene Torschwelle als stabilsten Einzelmarkt ausweist. Beide Markttexte stützen dieselbe Grundannahme eines torreichen, von Atalanta dominierten Spiels, unterscheiden sich aber im Markttyp (Gesamttore vs. Team-Tore).",
+    "difference_explanation_origin": "POST_DISCLOSURE_REVIEW",
+    "q_seal_sha256": "4738f43132601e6b2553e6c101d66212b3042e1112a1c57bd9450c376d31d3d2"
+   },
+   "phase_q": {
+    "sealed_utc": "2026-11-30T06:12:24Z",
+    "result_sha256": "fd19bed73b4bcaebef1734640e5bf93abdf8e6dcc3c22b0bb0010ca17ccc6b8b",
+    "xi_elo_check": {
+     "status": "CHECKED",
+     "summary": "Reproduktion: Heim (Lecce) strength_ratio 0.967712 -> 351.1135 x ln(0.967712) = -11.52 (Pack: -11.524); Auswaerts (Atalanta) strength_ratio 0.947917 -> 351.1135 x ln(0.947917) = -18.78 (Pack: -18.78). base_elo_gap 1608-1782=-174; final_elo 1596.48 vs 1763.22, adjusted_gap -166.7 - Rechnung korrekt reproduziert. Auffaellig: Atalantas Gate ist trotz current_xi_value_coverage 1.0 als PARTIAL/LOW_PLAYER_VALUE_COVERAGE markiert (widerspruechlich wirkende Kombination, aber ohne erkennbaren Rechenfehler). Die Eingabe ist in zwei Punkten zu konservativ fuer Atalanta: Gianluca Gaetano (Pack: OUT) wird von einer aktuellen Quelle namentlich im Reisekader fuer Lecce gefuehrt, ohne Verletzungsvermerk; Thomas Kristensen (Pack: OUT) wird von zwei Quellen als erholt und im Rennen um einen Startplatz beschrieben. Beide wuerden, falls sie tatsaechlich zur Verfuegung stehen, current_xi_strength (12.95 vs reference 13.66) leicht anheben und den adjusted_gap tendenziell wieder naeher an den Basis-Abstand von -174 bringen. Carnesecchi-Ausfall ist schwerer als ein einfacher Verletzungsflag nahelegt (Meniskus-Operation, Rueckkehr erst zum Jahreswechsel erwartet) - Richtung der Pack-Abwertung bestaetigt. Hien und Kossounou sind im Pack nur als SQUAD_OTHER ohne OUT-Flag gefuehrt, aber ebenfalls tatsaechlich verletzt/nicht verfuegbar - deckt sich praktisch mit der Berechnung, da sie ohnehin nicht als current_xi gezaehlt wurden."
+    },
+    "research_log": [
+     {
+      "source": "https://www.pianetatalanta.it/primo-piano/lecce-atalanta-ecco-le-probabili-formazioni-del-match-5073",
+      "retrieved_utc": "2026-11-30T06:10:12.495Z",
+      "claim": "Raspadori faellt wegen Ueberlastung der Beugesehne aus; Sportiello ersetzt Carnesecchi im Tor; voraussichtliche Aufstellungen beider Teams genannt.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_01V4wFbyJGjts1EVSGF6YfvF",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:10:05.426Z"
+      }
+     },
+     {
+      "source": "https://www.direttafanta.com/kristensen-torna-dal-1-ngom-in-regia-le-probabili-formazioni-di-lecce-atalanta/",
+      "retrieved_utc": "2026-11-30T06:10:12.495Z",
+      "claim": "Kristensen gilt als erholt und im Rennen um einen Platz in der Startelf.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_01V4wFbyJGjts1EVSGF6YfvF",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:10:05.426Z"
+      }
+     },
+     {
+      "source": "https://sports.yahoo.com/soccer/articles/raspadori-joins-atalanta-injury-list-171800422.html",
+      "retrieved_utc": "2026-11-30T06:10:12.128Z",
+      "claim": "Offizielle Vereinsmitteilung: Raspadori reist wegen einer muskulaeren Problematik im rechten Oberschenkelbeuger nicht nach Lecce.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_016nUD7au8PNn9yeN1aNpSfX",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:10:06.011Z"
+      }
+     },
+     {
+      "source": "https://www.tufutbolero.com/en/news/kaba-suffers-a-grade-one-hamstring-injury-ahead-of-atalanta-f6d0fb",
+      "retrieved_utc": "2026-11-30T06:10:12.128Z",
+      "claim": "Kaba erlitt eine Grad-1-Verletzung des Musculus biceps femoris im rechten Oberschenkel.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_016nUD7au8PNn9yeN1aNpSfX",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:10:06.011Z"
+      }
+     },
+     {
+      "source": "https://www.tufutbolero.com/en/news/lecce-atalanta-preview-lecce-arrive-with-three-absences-feb442",
+      "retrieved_utc": "2026-11-30T06:10:12.128Z",
+      "claim": "Lecce reist mit drei Ausfaellen: Pierotti, Ilić und Kaba.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_016nUD7au8PNn9yeN1aNpSfX",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:10:06.011Z"
+      }
+     },
+     {
+      "source": "https://www.archyde.com/injury-updates-inter-roma-lecce-fiorentina-atalanta-and-genoa/",
+      "retrieved_utc": "2026-11-30T06:10:12.128Z",
+      "claim": "Sarris Atalanta fehlen vier Abwehrspieler: Hien, Pompei, Kossounou und Torhueter Carnesecchi; Gaetano wird im Reisekader fuer Lecce ohne Verletzungsvermerk genannt.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_016nUD7au8PNn9yeN1aNpSfX",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:10:06.011Z"
+      }
+     }
+    ]
+   },
+   "ecobet_agreement": {
+    "FAVOURITE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "EXACT",
+     "assumption_comment": "Unterschiedlicher Markttyp (Tore vs. Ergebnisschutz), aber dieselbe Grundannahme der Atalanta-Überlegenheit; vom Elo-Check bestätigt und durch H2H (4 Siege/0 Niederlagen in 5) zusätzlich gestützt."
+    },
+    "SAFE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "EXACT",
+     "assumption_comment": "Identischer Markt wie FAVOURITE (Atalanta Draw No Bet); gleiche Beurteilung."
+    },
+    "BALANCED": {
+     "market_agreement": "COMPATIBLE",
+     "assumption_agreement": "EXACT",
+     "assumption_comment": "Match Total Over 1.5 liegt innerhalb des eigenen Top-Picks Over 2.5 und wird von derselben Form- und H2H-Analyse getragen."
+    },
+    "AGGRESSIVE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "COMPATIBLE",
+     "assumption_comment": "Marktspezifisch nicht identisch mit dem Top-Pick, aber laut Befund Q4 ausdrücklich gestützte Richtung (mehr Atalanta-Tore); Markt bei ECOBET aktuell nicht verfügbar."
+    }
+   },
+   "findings": [
+    {
+     "finding_id": "Q1",
+     "finding": {
+      "text": "Gianluca Gaetano (Pack: OUT) wird von einer aktuellen Quelle namentlich im Reisekader Atalantas fuer das Lecce-Spiel gefuehrt, ohne jede Verletzungserwaehnung.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S6"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Falls tatsaechlich einsatzbereit, liegt Atalantas current_xi_strength minimal hoeher als die berechneten 12.95; verstaerkt tendenziell den ohnehin grossen Qualitaetsvorteil Atalantas zusaetzlich leicht.",
+     "affected_markets_neutral": [
+      {
+       "market": "Atalanta to win",
+       "effect": "leicht gestuetzt"
+      },
+      {
+       "market": "Match Total Over 2.5",
+       "effect": "nicht betroffen"
+      }
+     ],
+     "materiality": {
+      "area": "SPIELER_XI",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "market_text": "Atalanta Draw No Bet",
+       "effect": "leicht gestützt",
+       "why": "Ein zusätzlicher einsatzbereiter Rotationsspieler stärkt Atalantas Kaderbreite geringfügig."
+      },
+      {
+       "path": "SAFE",
+       "market_text": "Atalanta Draw No Bet",
+       "effect": "leicht gestützt",
+       "why": "Siehe FAVOURITE, identischer Markt."
+      },
+      {
+       "path": "BALANCED",
+       "market_text": "Match Total Over 1.5",
+       "effect": "nicht betroffen",
+       "why": "Betrifft Kaderbreite, nicht die Torerwartung direkt."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "market_text": "Atalanta Team Goals Over 1.5",
+       "effect": "leicht gestützt",
+       "why": "Mehr verfügbare Offensivoptionen stützen Atalantas eigene Torschwelle marginal."
+      },
+      {
+       "path": "KI_TOP",
+       "market_text": "Match Total Over 2.5",
+       "effect": "nicht betroffen",
+       "why": "Laut Phase Q kein Effekt auf die Gesamttorerwartung."
+      }
+     ],
+     "decision_effect": "Stärkt FAVOURITE/SAFE geringfügig, ändert die Marktentscheidung nicht."
+    },
+    {
+     "finding_id": "Q2",
+     "finding": {
+      "text": "Thomas Kristensen (Pack: OUT) wird von einer Quelle als erholt und im Rennen um einen Startplatz beschrieben.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Wuerde Atalantas Abwehroptionen geringfuegig verbreitern; Wert des Spielers im Pack ohne Statistik, daher begrenzte quantitative Auswirkung.",
+     "affected_markets_neutral": [
+      {
+       "market": "Atalanta to win",
+       "effect": "nicht betroffen"
+      },
+      {
+       "market": "Lecce CF Team Goals Over 0.5",
+       "effect": "nicht betroffen"
+      }
+     ],
+     "materiality": {
+      "area": "SPIELER_XI",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "market_text": "Atalanta Draw No Bet",
+       "effect": "nicht betroffen",
+       "why": "Spielerwert im Pack ohne Statistik geführt, begrenzte quantitative Auswirkung laut Phase Q."
+      },
+      {
+       "path": "SAFE",
+       "market_text": "Atalanta Draw No Bet",
+       "effect": "nicht betroffen",
+       "why": "Siehe FAVOURITE."
+      },
+      {
+       "path": "BALANCED",
+       "market_text": "Match Total Over 1.5",
+       "effect": "nicht betroffen",
+       "why": "Keine Verbindung zur Torerwartung."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "market_text": "Atalanta Team Goals Over 1.5",
+       "effect": "nicht betroffen",
+       "why": "Abwehrspieler ohne erkennbaren Offensiveffekt."
+      },
+      {
+       "path": "KI_TOP",
+       "market_text": "Match Total Over 2.5",
+       "effect": "nicht betroffen",
+       "why": "Laut Phase Q ohne Markteffekt."
+      }
+     ],
+     "decision_effect": "Keine Marktwirkung; reine Kaderbreiten-Randnotiz."
+    },
+    {
+     "finding_id": "Q3",
+     "finding": {
+      "text": "Carnesecchis Ausfall ist schwerer als ein einfacher Verletzungsflag: Meniskus-Operation, Rueckkehr laut Berichten erst zum Jahreswechsel erwartet.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S1",
+       "S6"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Bestaetigt die Richtung der Pack-Abwertung fuer Atalanta; leicht erhoehtes Gegentorrisiko trotz adaequatem Ersatz (Sportiello), da Sportiello ohne Saisonstatistik im Pack gefuehrt wird.",
+     "affected_markets_neutral": [
+      {
+       "market": "Lecce Team Goals Over 0.5",
+       "effect": "leicht gestuetzt"
+      },
+      {
+       "market": "Match Total Over 2.5",
+       "effect": "leicht gestuetzt"
+      }
+     ],
+     "materiality": {
+      "area": "ELO_ADJUSTMENT",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "market_text": "Atalanta Draw No Bet",
+       "effect": "neutral",
+       "why": "Carnesecchi war im Eingabestand bereits vollständig als Ausfall (OUT/UNAVAILABLE) berücksichtigt; der Befund bestätigt nur die Richtung, ohne neuen Effekt."
+      },
+      {
+       "path": "SAFE",
+       "market_text": "Atalanta Draw No Bet",
+       "effect": "neutral",
+       "why": "Siehe FAVOURITE."
+      },
+      {
+       "path": "BALANCED",
+       "market_text": "Match Total Over 1.5",
+       "effect": "leicht gestützt",
+       "why": "Ein statistisch nicht erfasster Ersatztorhüter erhöht das Gegentorrisiko Atalantas geringfügig, was Over-Märkte stützt."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "market_text": "Atalanta Team Goals Over 1.5",
+       "effect": "nicht betroffen",
+       "why": "Betrifft Atalantas Abwehr, nicht den eigenen Angriff."
+      },
+      {
+       "path": "KI_TOP",
+       "market_text": "Match Total Over 2.5",
+       "effect": "leicht gestützt",
+       "why": "Siehe BALANCED."
+      }
+     ],
+     "decision_effect": "Keine Änderung der FAVOURITE-Bewertung; stützt zusätzlich die Over-Markt-Richtung des qualitativen KI TOP."
+    },
+    {
+     "finding_id": "Q4",
+     "finding": {
+      "text": "H2H-Historie und Formdaten zeigen uebereinstimmend ein torreiches, einseitiges Muster: letzte 5 Duelle im Schnitt 3.2 Tore/Spiel (Atalanta 2.8, Lecce 0.4), 4 Atalanta-Siege, 0 Lecce-Siege; saisonweit Lecce GA 2.08/xGA 2.16 (schwaechste Defensive der heutigen Pakete), Atalanta-Stuermer Krstović mit 6 Toren in 446 Minuten.",
+      "origin": "REPRODUCED",
+      "source_ids": [
+       "S1"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Stuetzt ein torreiches Spiel unabhaengig vom genauen Ausgang; erhoeht die Wahrscheinlichkeit sowohl fuer einen deutlichen Atalanta-Sieg als auch fuer hohe Gesamttorzahlen.",
+     "affected_markets_neutral": [
+      {
+       "market": "Match Total Over 2.5",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "Atalanta Team Goals Over 1.5",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "Atalanta to win",
+       "effect": "gestuetzt"
+      }
+     ],
+     "materiality": {
+      "area": "FORM_STATISTIK",
+      "level": "M2"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "market_text": "Atalanta Draw No Bet",
+       "effect": "gestützt",
+       "why": "H2H-Dominanz Atalantas (4 Siege/0 Niederlagen in 5 Spielen) stützt direkt die Wahrscheinlichkeit, dass Atalanta nicht verliert."
+      },
+      {
+       "path": "SAFE",
+       "market_text": "Atalanta Draw No Bet",
+       "effect": "gestützt",
+       "why": "Siehe FAVOURITE."
+      },
+      {
+       "path": "BALANCED",
+       "market_text": "Match Total Over 1.5",
+       "effect": "gestützt",
+       "why": "Torreiche H2H-Historie (Schnitt 3.2 Tore/Spiel) stützt Over-Märkte direkt."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "market_text": "Atalanta Team Goals Over 1.5",
+       "effect": "gestützt",
+       "why": "Atalanta traf in 4 der letzten 5 direkten Duelle mindestens zweimal."
+      },
+      {
+       "path": "KI_TOP",
+       "market_text": "Match Total Over 2.5",
+       "effect": "gestützt",
+       "why": "Kernbegründung des eigenen Top-Picks."
+      }
+     ],
+     "decision_effect": "Stärkt FAVOURITE und den qualitativen KI TOP gleichermassen; kein Zielkonflikt zwischen den Pfaden."
+    },
+    {
+     "finding_id": "Q5",
+     "finding": {
+      "text": "Hien und Kossounou sind im Pack als SQUAD_OTHER/UNKNOWN gefuehrt, nicht als OUT; Recherche bestaetigt, dass beide tatsaechlich verletzt/nicht verfuegbar sind, auch wenn der Pack-Status sie nicht als Ausfall kennzeichnet.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S6"
+      ]
+     },
+     "material": false,
+     "sporting_effect": "Kein numerischer Effekt, da beide ohnehin nicht als current_xi-Starter gezaehlt wurden (SQUAD_OTHER wird bereits ausgeschlossen).",
+     "affected_markets_neutral": [
+      {
+       "market": "Atalanta to win",
+       "effect": "nicht betroffen"
+      }
+     ],
+     "not_material_reason": "Praktisch bereits korrekt abgebildet: Spieler waren im Pack schon nicht Teil der current_xi-Berechnung, nur die explizite OUT-Kennzeichnung fehlt.",
+     "phase": "Q"
+    }
+   ],
+   "decision": {
+    "value": "CONFIRM_FAVOURITE",
+    "preferred_market": {
+     "source": "FAVOURITE",
+     "market_text": "Atalanta Draw No Bet"
+    },
+    "reasoning": "Keine materiellen aktuellen Risiken gegen Atalantas Überlegenheit gefunden; die eigene Recherche bestätigt und verstärkt den Elo-Vorteil sogar leicht (Gaetano/Kristensen eher verfügbar als im Eingabestand), während H2H und Form zusätzlich für Atalanta sprechen.",
+    "chain_refs": [
+     "Q1",
+     "Q2",
+     "Q3",
+     "Q4"
+    ]
+   },
+   "favourite_market_confirmed": true,
+   "machine_checks": {
+    "availability": [
+     {
+      "player": "Ivan Ilić",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S5"
+      ],
+      "pack_name": "Ivan Ilić",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Santiago Pierotti",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S5"
+      ],
+      "pack_name": "Santiago Pierotti",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Mohamed Kaba",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S4",
+       "S5"
+      ],
+      "pack_name": "Mohamed Kaba",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Giacomo Raspadori",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S3"
+      ],
+      "pack_name": "Giacomo Raspadori",
+      "pack_status": "OUT",
+      "pack_role": "PREDICTED_BENCH",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Marco Carnesecchi",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S6"
+      ],
+      "pack_name": "Marco Carnesecchi",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Thomas Pompei",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S6"
+      ],
+      "pack_name": "Thomas Pompei",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Isak Hien",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S6"
+      ],
+      "pack_name": "Isak Hien",
+      "pack_status": "UNKNOWN",
+      "pack_role": "SQUAD_OTHER",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Odilon Kossounou",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S6"
+      ],
+      "pack_name": "Odilon Kossounou",
+      "pack_status": "UNKNOWN",
+      "pack_role": "SQUAD_OTHER",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Thomas Kristensen",
+      "team": "away",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S2"
+      ],
+      "pack_name": "Thomas Kristensen",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Gianluca Gaetano",
+      "team": "away",
+      "analyst_status": "AVAILABLE",
+      "source_ids": [
+       "S6"
+      ],
+      "pack_name": "Gianluca Gaetano",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+      "xi_adjustment_active": true
+     }
+    ],
+    "availability_claims_missing": false,
+    "xi_adjustment_active": {
+     "home": true,
+     "away": true
+    },
+    "pack_claim_conflicts": []
+   },
+   "preferred_market_fragility_assessment": {
+    "text": "Draw No Bet schützt nur vor einer Niederlage, nicht vor einem Remis; bei einer frühen Lecce-Führung könnte das Team zuhause defensiv kompakt bleiben, auch wenn Pilot 05 dieses Szenario selbst nur als LOW-Wahrscheinlichkeit einstuft. Mehrere Atalanta-Abwehrausfälle (Carnesecchi, Hien, Kossounou) erhöhen zusätzlich das Gegentorrisiko, was bei einem schlechten Tag auch eine Niederlage begünstigen könnte, auch wenn dies bereits im Modell eingepreist ist. Die DNB-Marktgruppe performt in der ECOBET-Historie mit 57 % (letzte 25: 60 %) deutlich unter dem FAVOURITE-Schnitt von 75 %, was trotz der klaren aktuellen Qualitätsdifferenz zu Vorsicht mahnt."
+   },
+   "detail_md": "**Lecce – Atalanta, FAVOURITE: Atalanta Draw No Bet (1.371)**\n\nDie Elo/XI-Berechnung wurde reproduziert und ist korrekt; die eigene Recherche zeigt sogar eine leichte Unterschätzung von Atalantas Kaderbreite (Gaetano, Kristensen eher verfügbar als im Eingabestand). Carnesecchis Ausfall ist schwerer als ein Flag suggeriert, war aber bereits vollständig eingepreist. H2H (4:0 Siege, Schnitt 3.2 Tore/Spiel) und Saisonform stützen sowohl den FAVOURITE als auch den eigenen qualitativen Top-Markt (Match Total Over 2.5), der sich vom rechnerischen KI TOP (Atalanta Team Goals Over 0.5) im Markttyp unterscheidet, aber dieselbe Grundannahme teilt. Kein aktuelles Risiko mit Gegenwirkung auf den FAVOURITE gefunden; einzige Einschränkung ist die historisch unterdurchschnittliche DNB-Marktgruppe (57 % vs. 75 %) und Atalantas schlechte Lesbarkeit in ECOBET (8/14), beide nur als Kontext, nicht als Gegenbeweis.",
+   "_pos": null,
+   "gegencheck": {
+    "status": "BESTAETIGUNG",
+    "status_model": "BESTAETIGUNG",
+    "allowed_status": [
+     "VORSICHT",
+     "BESTAETIGUNG"
+    ],
+    "skip_basis": [],
+    "blockers_confirmation": [],
+    "robustness": "BELASTBAR",
+    "evidence_grade": "A",
+    "evidence_reasons": [],
+    "normalization": [],
+    "rule_trace": [],
+    "material_risks": [],
+    "independent_risks": [],
+    "unanswered_codes": [],
+    "history_recurrence_used": null,
+    "assumption": "Atalanta ist qualitativ und zustandsbedingt klar stärker als Lecce und verliert das Spiel nicht, selbst mit mehreren Abwehrausfällen.",
+    "break_scenario": {
+     "text": "Lecce nutzt eine frühe Führung, zieht sich defensiv zusammen und verteidigt gegen eine durch Ausfälle (Carnesecchi, Hien, Kossounou) geschwächte Atalanta-Abwehr einen Überraschungssieg.",
+     "beleg": "A5"
+    },
+    "findings": [
+     {
+      "id": "G1",
+      "bereich": "PERSONAL",
+      "ursache": "atalanta-kaderbreite-unterschaetzt",
+      "text": "Gaetano und Kristensen stehen laut aktuellen Quellen eher zur Verfügung, obwohl der Eingabestand sie als OUT bzw. fraglich führt; Atalantas tatsächliche Kaderbreite ist minimal größer als berechnet.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M1",
+      "kategorie": "UNTERSCHAETZT",
+      "belege": [
+       "Q1",
+       "Q2",
+       "S2",
+       "S6"
+      ]
+     },
+     {
+      "id": "G2",
+      "bereich": "PERSONAL",
+      "ursache": "ausfall-bereits-berücksichtigt-nebenspieler",
+      "text": "Hien und Kossounou sind trotz fehlender OUT-Kennzeichnung bereits praktisch aus der current_xi-Berechnung ausgeschlossen (SQUAD_OTHER).",
+      "wirkung": "NEUTRAL",
+      "wesentlichkeit": "M0",
+      "kategorie": "BERUECKSICHTIGT",
+      "belege": [
+       "Q5"
+      ]
+     },
+     {
+      "id": "G3",
+      "bereich": "ELO_XI",
+      "ursache": "carnesecchi-abwertung-bestaetigt",
+      "text": "Carnesecchis Ausfall ist schwerer als ein einfacher Flag suggeriert (Meniskus-OP, Rückkehr erst zum Jahreswechsel); die im Pack bereits vorgenommene volle Abwertung ist damit in der Richtung bestätigt, nicht übertrieben.",
+      "wirkung": "NEUTRAL",
+      "wesentlichkeit": "M1",
+      "kategorie": "BERUECKSICHTIGT",
+      "belege": [
+       "Q3",
+       "S1",
+       "S6"
+      ]
+     },
+     {
+      "id": "G4",
+      "bereich": "HISTORIE",
+      "ursache": "h2h-und-form-torreich-atalanta-dominant",
+      "text": "Letzte 5 direkte Duelle: 4 Atalanta-Siege, 0 Lecce-Siege, Schnitt 3.2 Tore/Spiel; Saisonformdaten bestätigen Lecces Defensivschwäche (GA 2.08, xGA 2.16) und Atalantas Offensivstärke trotz Ausfällen.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M2",
+      "kategorie": "HISTORISCHES_SIGNAL",
+      "belege": [
+       "Q4",
+       "S1"
+      ]
+     },
+     {
+      "id": "G5",
+      "bereich": "HISTORIE",
+      "ursache": "dnb-marktgruppe-unterdurchschnittlich",
+      "text": "Draw No Bet trifft in der ECOBET-Historie nur zu 57 % (letzte 25: 60 %), deutlich unter dem Schnitt aller FAVOURITES von 75 %; preisbasiert separat 61 % Treffer gegenüber 73 % roh implizit.",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M2",
+      "kategorie": "HISTORISCHES_SIGNAL",
+      "belege": [
+       "PAKET:MARKT_GRUPPE"
+      ]
+     },
+     {
+      "id": "G6",
+      "bereich": "HISTORIE",
+      "ursache": "atalanta-schwer-lesbar",
+      "text": "Atalanta war in den letzten 14 ECOBET-Fällen in 8 davon schwer lesbar/fehlbewertet, was auf erhöhte Prognoseunsicherheit für dieses Team hindeutet.",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M1",
+      "kategorie": "HISTORISCHES_SIGNAL",
+      "belege": [
+       "A6"
+      ]
+     }
+    ],
+    "code_answers": {
+     "A3": {
+      "antwort": "ENTKRAEFTET",
+      "begruendung": "Die vier Abweichungen betreffen entweder Spieler, die ohnehin nicht als current_xi gezählt wurden (Hien, Kossounou, G2), oder Spieler, die entgegen dem Eingabestand verfügbar sind und Atalanta damit eher stärken als schwächen (Gaetano, Kristensen, G1). Kein Risiko gegen den FAVOURITE.",
+      "befund": "G1"
+     },
+     "A5": {
+      "antwort": "RISIKO_BESTAETIGT",
+      "begruendung": "Die schwache historische Trefferquote der DNB-Marktgruppe ist real und dokumentiert (G5), zählt aber laut Regelwerk als Bereich HISTORIE nicht als aktuelles Risiko gegen den FAVOURITE.",
+      "befund": "G5"
+     },
+     "A6": {
+      "antwort": "RISIKO_BESTAETIGT",
+      "begruendung": "Atalantas schlechte Lesbarkeit in ECOBET ist dokumentiert (G6), bleibt aber ein historischer, kein aktueller Befund.",
+      "befund": "G6"
+     }
+    },
+    "history_recurrence": [],
+    "fazit": "Keine aktuellen Risiken; Q-Recherche stärkt Atalantas Vorteil; DNB-Historie (57%) nur als Kontext.",
+    "main_risk": "DNB historisch nur 57% Trefferquote (Kontext, kein aktuelles Risiko).",
+    "sort_values": {
+     "status": 0,
+     "robustness": 0,
+     "independent_risks": 0,
+     "max_level": 0,
+     "extra_confirmed_codes": 0,
+     "evidence": 0,
+     "odds_missing": 0,
+     "odds": 1.371
+    },
+    "favourite": {
+     "market": "Atalanta Draw No Bet",
+     "odds": 1.371,
+     "odds_source": "PUBLIZIERTE_QUOTE",
+     "implied_probability_raw": 0.729,
+     "stability": {
+      "score": 45.0,
+      "tier": "MITTEL",
+      "favourite": "Atalanta Draw No Bet",
+      "publication_id": "2026-11-30_0218",
+      "rank": 3,
+      "light": "YELLOW",
+      "file": "2026-11-30_0218.json"
+     }
+    },
+    "triggered_codes": [
+     "A3",
+     "A5",
+     "A6"
+    ],
+    "codes": [
+     {
+      "code": "A1",
+      "name": "Elo/XI-Anpassung in Bezug auf den FAVOURITE",
+      "kind": "AKTUELL",
+      "domain": "ELO_XI",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "base_gap_home_minus_away": -174.0,
+       "adjusted_gap_home_minus_away": -166.7,
+       "xi_shift": 7.3,
+       "direction_reversal": false,
+       "shift_in_favour_of": "Lecce",
+       "team_adjustments": {
+        "home": -11.523857214343597,
+        "away": -18.780373445794805
+       },
+       "adjustment_status": "ACTIVE",
+       "support_shift": -7.3,
+       "effect": "GERING"
+      },
+      "text": "XI-Anpassung verschiebt das Verhältnis um 7 Punkte zugunsten Lecce. Wirkung auf den FAVOURITE gering."
+     },
+     {
+      "code": "A2",
+      "name": "Linienpuffer aus Toren oder xG negativ",
+      "kind": "AKTUELL",
+      "domain": "LEISTUNG",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "buffer_goals_all": 0.45,
+       "buffer_goals_same_matches": 0.3,
+       "buffer_xg_same_matches": 0.573,
+       "matches": {
+        "home": 10,
+        "away": 10
+       },
+       "xg_coverage": {
+        "home": "10/10",
+        "away": "6/10"
+       },
+       "xg_comparable": true
+      },
+      "text": "Torpuffer aller Spiele +0.45; in denselben Spielen (xG-Abdeckung 10/10 und 6/10): Tore +0.30, xG +0.57."
+     },
+     {
+      "code": "A3",
+      "name": "Verfügbarkeitsangabe weicht vom Eingabestand ab",
+      "kind": "AKTUELL",
+      "domain": "PERSONAL",
+      "status": "AUSGELOEST",
+      "values": {
+       "claims": 10,
+       "deviations": [
+        {
+         "player": "Isak Hien",
+         "team": "away",
+         "analyst_status": "OUT",
+         "pack_status": "UNKNOWN",
+         "pack_role": "SQUAD_OTHER",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": true
+        },
+        {
+         "player": "Odilon Kossounou",
+         "team": "away",
+         "analyst_status": "OUT",
+         "pack_status": "UNKNOWN",
+         "pack_role": "SQUAD_OTHER",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": true
+        },
+        {
+         "player": "Thomas Kristensen",
+         "team": "away",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "OUT",
+         "pack_role": "UNAVAILABLE",
+         "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+         "xi_adjustment_active": true
+        },
+        {
+         "player": "Gianluca Gaetano",
+         "team": "away",
+         "analyst_status": "AVAILABLE",
+         "pack_status": "OUT",
+         "pack_role": "UNAVAILABLE",
+         "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+         "xi_adjustment_active": true
+        }
+       ]
+      },
+      "text": "4 Angabe(n) neu oder widersprüchlich: Isak Hien, Odilon Kossounou, Thomas Kristensen, Gianluca Gaetano"
+     },
+     {
+      "code": "A4",
+      "name": "Stability HOCH bei skeptischer Quote (Prüfauftrag)",
+      "kind": "AKTUELL",
+      "domain": "MARKTPREIS",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "stability_tier": "MITTEL",
+       "stability_score": 45.0,
+       "odds": 1.371,
+       "implied_probability_raw": 0.729,
+       "stability_is_probability": false
+      },
+      "text": "Stability MITTEL (Index, keine Wahrscheinlichkeit); Quote 1.37 entspricht roh 73 %."
+     },
+     {
+      "code": "A5",
+      "name": "Marktgruppe mit anhaltend schwacher ECOBET-Historie",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "AUSGELOEST",
+      "values": {
+       "market_group": "Draw No Bet",
+       "group": {
+        "hit": 33,
+        "n": 58,
+        "rate": 0.569
+       },
+       "recent": {
+        "hit": 15,
+        "n": 25,
+        "rate": 0.6
+       },
+       "all_favourites_rate": 0.746,
+       "price_comparison": {
+        "hit": 14,
+        "n": 23,
+        "rate": 0.609,
+        "ci95": [
+         0.408,
+         0.778
+        ],
+        "grade": "B",
+        "mean_implied": 0.77
+       },
+       "today_implied_probability_raw": 0.729
+      },
+      "text": "Draw No Bet historisch 33/58 (57 %), letzte 25: 15/25; alle FAVOURITES 75 %. Getrennt davon der Preis (23 Fälle mit Quote): Treffer 61 % bei roh implizit 77 %."
+     },
+     {
+      "code": "A6",
+      "name": "Mannschaft in ECOBET zuletzt schwer lesbar",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "AUSGELOEST",
+      "values": {
+       "home": {
+        "name": "Lecce",
+        "hit": 8,
+        "n": 10,
+        "rate": 0.8
+       },
+       "away": {
+        "name": "Atalanta",
+        "hit": 8,
+        "n": 14,
+        "rate": 0.571
+       }
+      },
+      "text": "Schwer lesbar: Atalanta 8/14"
+     },
+     {
+      "code": "A7",
+      "name": "Daten veraltet, fehlend oder widersprüchlich",
+      "kind": "DATENLAGE",
+      "domain": "DATENLAGE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "home": {
+        "sealed_rows": 40,
+        "sealed_last": "2026-11-21",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-21",
+        "days_since_latest": 9,
+        "name": "Lecce"
+       },
+       "away": {
+        "sealed_rows": 40,
+        "sealed_last": "2026-11-26",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-26",
+        "days_since_latest": 4,
+        "name": "Atalanta"
+       }
+      },
+      "text": "Spielverlauf vollständig gegen die bekannten Resultate."
+     },
+     {
+      "code": "A8",
+      "name": "Master-Anomalie oder Trust LOW",
+      "kind": "AKTUELL",
+      "domain": "MASTERMODELL",
+      "status": "NICHT_PRUEFBAR",
+      "values": {
+       "anomaly_present": null,
+       "anomaly_status": "NOT_TESTABLE",
+       "favourite_affected": null,
+       "trust": "UNKNOWN"
+      },
+      "text": "Nicht prüfbar (Anomalie: NOT_TESTABLE, Trust: UNKNOWN). Keine Aussage über Risikofreiheit; die eigene Anomalieprüfung bleibt nötig."
+     }
+    ],
+    "history": {
+     "momentum": {
+      "home": {
+       "name": "Lecce",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "NNNUN",
+         "w": 0,
+         "d": 1,
+         "l": 4,
+         "gf_avg": 0.6,
+         "ga_avg": 2.6,
+         "xgf_avg": 0.97,
+         "xga_avg": 1.71,
+         "xg_n": 5,
+         "opp_ppg10_avg": 1.68,
+         "opp_n": 5,
+         "btts_share": 0.6,
+         "over_2_5_share": 0.6,
+         "same_matches": {
+          "n": 5,
+          "of": 5,
+          "gf_avg": 0.6,
+          "ga_avg": 2.6,
+          "xgf_avg": 0.97,
+          "xga_avg": 1.71
+         },
+         "supplemented": 0,
+         "from": "2026-10-25",
+         "to": "2026-11-21"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "NSNNSNNNUN",
+         "w": 2,
+         "d": 1,
+         "l": 7,
+         "gf_avg": 1.0,
+         "ga_avg": 2.1,
+         "xgf_avg": 1.3,
+         "xga_avg": 1.86,
+         "xg_n": 10,
+         "opp_ppg10_avg": 1.36,
+         "opp_n": 10,
+         "btts_share": 0.5,
+         "over_2_5_share": 0.7,
+         "same_matches": {
+          "n": 10,
+          "of": 10,
+          "gf_avg": 1.0,
+          "ga_avg": 2.1,
+          "xgf_avg": 1.3,
+          "xga_avg": 1.86
+         },
+         "supplemented": 0,
+         "from": "2026-09-07",
+         "to": "2026-11-21"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-21",
+        "input_last": "2026-11-21"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 4,
+         "n": 5,
+         "rate": 0.8,
+         "ci95": [
+          0.376,
+          0.964
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 8,
+         "n": 10,
+         "rate": 0.8,
+         "ci95": [
+          0.49,
+          0.943
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 8,
+         "n": 10,
+         "rate": 0.8,
+         "ci95": [
+          0.49,
+          0.943
+         ],
+         "grade": "C"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+           0.207,
+           1.0
+          ],
+          "grade": "C"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 6,
+          "n": 7,
+          "rate": 0.857,
+          "ci95": [
+           0.487,
+           0.974
+          ],
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 1,
+          "n": 2,
+          "rate": 0.5,
+          "ci95": [
+           0.095,
+           0.905
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 0,
+         "ZU_VIELE": 1
+        },
+        "misses": [
+         {
+          "d": "2026-08-23",
+          "match": "Venezia - Lecce",
+          "market": "1X",
+          "score": "0:2"
+         },
+         {
+          "d": "2026-10-29",
+          "match": "Frosinone - Lecce",
+          "market": "Match Total Under 4.5",
+          "score": "5:1"
+         }
+        ]
+       }
+      },
+      "away": {
+       "name": "Atalanta",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "NUSUS",
+         "w": 2,
+         "d": 2,
+         "l": 1,
+         "gf_avg": 1.8,
+         "ga_avg": 2.0,
+         "xgf_avg": 2.45,
+         "xga_avg": 1.75,
+         "xg_n": 3,
+         "opp_ppg10_avg": 1.18,
+         "opp_n": 5,
+         "btts_share": 0.6,
+         "over_2_5_share": 0.6,
+         "same_matches": {
+          "n": 3,
+          "of": 5,
+          "gf_avg": 1.67,
+          "ga_avg": 2.33,
+          "xgf_avg": 2.45,
+          "xga_avg": 1.75
+         },
+         "supplemented": 0,
+         "from": "2026-11-02",
+         "to": "2026-11-26"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "SNNUUNUSUS",
+         "w": 3,
+         "d": 4,
+         "l": 3,
+         "gf_avg": 2.0,
+         "ga_avg": 2.2,
+         "xgf_avg": 2.47,
+         "xga_avg": 1.88,
+         "xg_n": 6,
+         "opp_ppg10_avg": 1.31,
+         "opp_n": 10,
+         "btts_share": 0.7,
+         "over_2_5_share": 0.7,
+         "same_matches": {
+          "n": 6,
+          "of": 10,
+          "gf_avg": 2.17,
+          "ga_avg": 2.67,
+          "xgf_avg": 2.47,
+          "xga_avg": 1.88
+         },
+         "supplemented": 0,
+         "from": "2026-10-15",
+         "to": "2026-11-26"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-26",
+        "input_last": "2026-11-26"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 2,
+         "n": 5,
+         "rate": 0.4,
+         "ci95": [
+          0.118,
+          0.769
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 5,
+         "n": 10,
+         "rate": 0.5,
+         "ci95": [
+          0.237,
+          0.763
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 8,
+         "n": 14,
+         "rate": 0.571,
+         "ci95": [
+          0.326,
+          0.786
+         ],
+         "grade": "B"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 4,
+          "n": 7,
+          "rate": 0.571,
+          "ci95": [
+           0.25,
+           0.842
+          ],
+          "grade": "C"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+           0.438,
+           1.0
+          ],
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 1,
+          "n": 4,
+          "rate": 0.25,
+          "ci95": [
+           0.046,
+           0.699
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 2,
+         "ZU_VIELE": 2
+        },
+        "misses": [
+         {
+          "d": "2026-10-18",
+          "match": "AC Milan - Atalanta",
+          "market": "First half under 1.5 goals",
+          "score": "3:2"
+         },
+         {
+          "d": "2026-11-02",
+          "match": "Atalanta - Parma",
+          "market": "Atalanta Draw No Bet",
+          "score": "0:3"
+         },
+         {
+          "d": "2026-11-08",
+          "match": "Monza - Atalanta",
+          "market": "Both Teams To Score: Yes",
+          "score": "0:1"
+         },
+         {
+          "d": "2026-11-26",
+          "match": "B. Banja Luka - Atalanta",
+          "market": "Match Total Under 3.5",
+          "score": "2:3"
+         }
+        ]
+       }
+      }
+     },
+     "competition": {
+      "code": "ITA",
+      "in_scope": true,
+      "sport": {
+       "name": "Serie A",
+       "data_until": "2026-11-29",
+       "status": "AKTUELL",
+       "metrics": {
+        "goals_per_match": {
+         "blended": 2.852,
+         "current": 3.102,
+         "history": 2.532
+        },
+        "over_2_5": {
+         "blended": 0.547,
+         "current": 0.602,
+         "history": 0.477
+        },
+        "btts": {
+         "blended": 0.521,
+         "current": 0.539,
+         "history": 0.497
+        }
+       }
+      },
+      "all_competitions_sport": {
+       "goals_per_match": 2.888,
+       "over_2_5": 0.552,
+       "btts": 0.549,
+       "home_win": 0.447,
+       "draw": 0.239,
+       "away_win": 0.315,
+       "n": 7573
+      },
+      "ecobet_favourite": {
+       "hit": 77,
+       "n": 98,
+       "rate": 0.786,
+       "ci95": [
+        0.695,
+        0.855
+       ],
+       "grade": "A"
+      },
+      "ecobet_trend": {
+       "last_25": {
+        "hit": 19,
+        "n": 25,
+        "rate": 0.76,
+        "ci95": [
+         0.566,
+         0.885
+        ],
+        "grade": "B"
+       },
+       "earlier": {
+        "hit": 58,
+        "n": 73,
+        "rate": 0.795,
+        "ci95": [
+         0.688,
+         0.871
+        ],
+        "grade": "A"
+       }
+      },
+      "market_cell": {
+       "hit": 15,
+       "n": 20,
+       "rate": 0.75,
+       "ci95": [
+        0.531,
+        0.888
+       ],
+       "grade": "B",
+       "last_10": {
+        "hit": 6,
+        "n": 10,
+        "rate": 0.6,
+        "ci95": [
+         0.313,
+         0.832
+        ],
+        "grade": "C"
+       },
+       "earlier": {
+        "hit": 9,
+        "n": 10,
+        "rate": 0.9,
+        "ci95": [
+         0.596,
+         0.982
+        ],
+        "grade": "C"
+       }
+      },
+      "market_group": "Draw No Bet",
+      "market_group_all": {
+       "hit": 33,
+       "n": 58,
+       "rate": 0.569,
+       "ci95": [
+        0.441,
+        0.688
+       ],
+       "grade": "A"
+      },
+      "all_favourites": {
+       "hit": 518,
+       "n": 694,
+       "rate": 0.746,
+       "ci95": [
+        0.713,
+        0.777
+       ],
+       "grade": "A"
+      }
+     },
+     "comparable_cases": {
+      "criteria": {
+       "market_group": "Draw No Bet",
+       "market_side": "AUSWAERTS",
+       "same_line": true,
+       "odds_within": 0.2,
+       "goal_buffer_within": 0.6
+      },
+      "pool": 25,
+      "matching": 9,
+      "cases": [
+       {
+        "d": "2026-11-08",
+        "match": "Elche - Real Betis",
+        "comp": "ESP",
+        "market": "Real Betis Draw No Bet",
+        "odds": 1.5,
+        "buffer_goals": 0.25,
+        "result": "HIT",
+        "score": "0:2",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-28",
+        "match": "Le Mans - Lille",
+        "comp": "FRA",
+        "market": "Lille Draw No Bet",
+        "odds": 1.451,
+        "buffer_goals": 0.589,
+        "result": "MISS",
+        "score": "2:1",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-08",
+        "match": "Genoa - AC Milan",
+        "comp": "ITA",
+        "market": "AC Milan Draw No Bet",
+        "odds": 1.322,
+        "buffer_goals": 0.75,
+        "result": "HIT",
+        "score": "1:2",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-10-27",
+        "match": "Sassuolo - Lazio",
+        "comp": "ITA",
+        "market": "Lazio Draw No Bet",
+        "odds": 1.546,
+        "buffer_goals": 0.8,
+        "result": "HIT",
+        "score": "2:6",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-10-31",
+        "match": "Schalke 04 - RB Leipzig",
+        "comp": "GER",
+        "market": "RB Leipzig Draw No Bet",
+        "odds": null,
+        "buffer_goals": 0.414,
+        "result": "HIT",
+        "score": "0:2",
+        "matched_on": [
+         "PUFFER"
+        ]
+       }
+      ],
+      "note": "Einzelfaelle zur Veranschaulichung, keine Trefferquote."
+     },
+     "data_notes": []
+    },
+    "history_pack_sha256": "c16528a553637f9f47866bb7926dac8a14eb563928f70aab7824577f3b1bf0b2",
+    "market_choice": {
+     "relation_to_favourite": "GLEICH",
+     "preferred": "Atalanta Draw No Bet",
+     "label": "GLEICH"
+    },
+    "ki_top_relation": {
+     "qualitative": "ANDERE_AUSSAGE",
+     "computational": "ANDERE_AUSSAGE"
+    },
+    "rank": 2,
+    "rank_of": 3,
+    "comparison_ranks": {
+     "code_only": 2,
+     "price": 3,
+     "stability": 3,
+     "ecobet_order": 3,
+     "pilot05": 2
+    },
+    "publication_position": 3
+   },
+   "rank": {
+    "original": 2,
+    "reviewed": 2,
+    "original_relative": 2,
+    "change": 0,
+    "reason": "Keine aktuellen Risiken; Q-Recherche stärkt Atalantas Vorteil; DNB-Historie (57%) nur als Kontext.",
+    "basis": "KIGEGENCHECK_V2_FAVOURITE"
+   },
+   "playable_top": true
+  },
+  {
+   "fixture_id": "ESP2627_cf9fcf48e78c",
+   "match": "RCD Espanyol de Barcelona – Getafe CF",
+   "competition": "ESP_LA_LIGA",
+   "kickoff_utc": "2026-11-30T20:00:00Z",
+   "eligibility": {
+    "status": "ELIGIBLE",
+    "reason": "Anstoss in 870 min (>= 30)"
+   },
+   "original": {
+    "rank": 1,
+    "score": 0.5793,
+    "best_path": "FAVOURITE",
+    "best_market": "Match Total Under 3.5",
+    "fixture_category": "STRONG_FAMILY_AGREEMENT",
+    "published_odds": 1.19
+   },
+   "ecobet": {
+    "FAVOURITE": {
+     "market": "Match Total Under 3.5",
+     "pilot05_category": "STRONG_FAMILY_AGREEMENT",
+     "published_odds": 1.19
+    },
+    "SAFE": {
+     "market": "Match Total Under 3.5",
+     "pilot05_category": "STRONG_FAMILY_AGREEMENT",
+     "published_odds": 1.19
+    },
+    "BALANCED": {
+     "market": "RCD Espanyol de Barcelona Draw No Bet",
+     "pilot05_category": "DIVERGENT",
+     "published_odds": 1.398
+    },
+    "AGGRESSIVE": {
+     "market": "Both Teams To Score: No",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.702
+    }
+   },
+   "ki_top_computational": {
+    "market": "Match Total Under 4.5",
+    "p_low": 0.8,
+    "p_high": 0.95,
+    "worst_case_p": 0.75,
+    "origin": "PILOT05_UNCHANGED"
+   },
+   "home": "RCD Espanyol de Barcelona",
+   "away": "Getafe CF",
+   "ki_top_qualitative": {
+    "market": "Getafe CF Team Goals Under 0.5",
+    "confidence": "MEDIUM",
+    "reasoning": "Getafe ist saisonweit die mit Abstand schwaechste Offensive der Begegnung (season_to_date xG_for 0.82, GF 0.62) und laut Recherche in sechs Auswaertsligaspielen bislang ohne eigenes Tor und ohne Punkt (14 Gegentore, Tabellenplatz 18, Tordifferenz -13, vier Pflichtspielniederlagen in Folge). Espanyols Abwehr liefert trotz erhoehter xGA (1.23-1.42) tatsaechlich wenige Gegentore (0.6-1.0 je Spiel in L5/L10), und mit Edu Expósito (Rueckkehr in die Startelf erwartet) ist Espanyols Mittelfeld stabiler als vom angepassten Elo unterstellt, was zusaetzlichen Druck auf Getafes Angriff ausuebt. Gegenargumente: kleine Stichprobe der reinen Auswaertsstatistik (6 Spiele), Espanyol selbst seit Saisonbeginn ohne Heimsieg, daher nur MEDIUM statt HIGH. Eigene Einschaetzung: Erwartete Getafe-Tore eher 0.5-0.7, P(0 Tore) ueber dem Marktdurchschnitt fuer ein Team mit diesem Auswaertsprofil.",
+    "differs_from_computational": true,
+    "difference_explanation": "Der qualitative KI TOP (Getafe CF Team Goals Under 0.5) unterscheidet sich vom rechnerischen KI TOP 'Match Total Under 4.5': Phase Q fokussiert sich auf Getafes extremes Offensivdefizit (0 Tore in 6 Auswärtsligaspielen) als engsten, am stärksten belegten Einzelmarkt, während das rechnerische Modell eine breitere Gesamttorlinie als stabilsten Markt ausweist. Beide Markttexte teilen dieselbe Grundannahme eines torarmen, von Getafes Offensivschwäche geprägten Spiels, unterscheiden sich aber im Markttyp (Team-Tore vs. Gesamttore) und in der Linienbreite.",
+    "difference_explanation_origin": "POST_DISCLOSURE_REVIEW",
+    "q_seal_sha256": "4738f43132601e6b2553e6c101d66212b3042e1112a1c57bd9450c376d31d3d2"
+   },
+   "phase_q": {
+    "sealed_utc": "2026-11-30T06:12:24Z",
+    "result_sha256": "97a57b07fe0404b26f12cf03a9b46f38939de86e6b4c6852f198839f1cf04886",
+    "xi_elo_check": {
+     "status": "CHECKED",
+     "summary": "Reproduktion: Heim (Espanyol) strength_ratio 0.91037 -> 351.1135 x ln(0.91037) = -33.0 (Pack: -32.97); Auswaerts (Getafe) strength_ratio 1.00778 -> 351.1135 x ln(1.00778) = 2.72 (Pack: 2.72). base_elo_gap 1698-1661=37; final_elo 1665.03 vs 1663.72, adjusted_gap 1.3 - Rechnung korrekt reproduziert. Eingabe aber fraglich: Espanyols Gate ist PARTIAL/LOW_PLAYER_VALUE_COVERAGE (Coverage 0.895), current_xi_strength 9.14 vs reference_xi 10.04, u. a. weil Edu Expósito (Wert 10.4, HIGH) im Pack als OUT gefuehrt wird; zwei unabhaengige Vorberichte (El1900, SportsGambler) zeigen ihn uebereinstimmend und ohne Zweifel in der voraussichtlichen Startelf. Die -33-Elo-Strafe duerfte dadurch ueberzeichnet sein; der wahre Abstand liegt vermutlich naeher an oder ueber dem Basis-Abstand von 37 zugunsten Espanyols statt bei den im Pack berechneten 1.3. Getafes Gate ist READY/Coverage 1.0, aber der dort als 'SUSPENDED' markierte Orel Mangala wird von beiden Vorberichten unwidersprochen als Stammspieler gefuehrt (keine Sperre erwaehnt); da er im Pack bereits als PREDICTED_STARTER mit vollem Wert in die Berechnung eingeht, aendert das Mislabel die Zahl nicht, ist aber ein Datenqualitaetsproblem."
+    },
+    "research_log": [
+     {
+      "source": "https://el1900.com/espanyol-ilusionar-getafe-deprimido-previa-laliga",
+      "retrieved_utc": "2026-11-30T06:02:59.539Z",
+      "claim": "Espanyol fehlen verletzt Kike García, Calatrava und Urko González, gesperrt Riedel; Edu Expósito nach Trainingsrueckkehr wieder im Startelf-Kader erwartet, ohne Zweifel genannt.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_WEBFETCH",
+       "tool": "WebFetch",
+       "tool_use_id": "toolu_017oPKy6A8FK4gp9Y6aeLoUA",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:02:59.162Z"
+      }
+     },
+     {
+      "source": "https://el1900.com/espanyol-ilusionar-getafe-deprimido-previa-laliga",
+      "retrieved_utc": "2026-11-30T06:02:59.539Z",
+      "claim": "Getafe fehlt gesperrt Djené, verletzt Uche und Juanmi; Carvajal, Abqar und Boselli praktisch ausgeschlossen laut Trainer Bordalás (drei sichere Ausfaelle plus Fitnesstests).",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_WEBFETCH",
+       "tool": "WebFetch",
+       "tool_use_id": "toolu_017oPKy6A8FK4gp9Y6aeLoUA",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:02:59.162Z"
+      }
+     },
+     {
+      "source": "https://el1900.com/espanyol-ilusionar-getafe-deprimido-previa-laliga",
+      "retrieved_utc": "2026-11-30T06:02:59.539Z",
+      "claim": "Getafe steht auf Abstiegsplatz, sechs Ligaspiele ohne Sieg mit 14 Gegentoren und ohne eigenes Tor, auswaerts punkt- und torlos; Espanyol unter neuem Trainer Sarabia 7 von 9 Punkten, aber im RCDE Stadium seit Saisonbeginn ohne Sieg.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_WEBFETCH",
+       "tool": "WebFetch",
+       "tool_use_id": "toolu_017oPKy6A8FK4gp9Y6aeLoUA",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:02:59.162Z"
+      }
+     },
+     {
+      "source": "https://www.sportsgambler.com/betting-tips/football/espanyol-vs-getafe-prediction-lineups-odds-2026-11-30/",
+      "retrieved_utc": "2026-11-30T06:03:26.650Z",
+      "claim": "Voraussichtliche Startelf Espanyol (5-3-2) inklusive Expósito; Getafe (4-4-2) inklusive Mangala, Gudelj nach abgesessener Sperre zurueck; Abqar, Boselli und Carvajal als Fitnesstests vor dem Spiel gelistet.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_WEBFETCH",
+       "tool": "WebFetch",
+       "tool_use_id": "toolu_011uS3LKsLPp8skzYyLQTCaq",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:03:02.950Z"
+      }
+     },
+     {
+      "source": "https://www.sportsgambler.com/betting-tips/football/espanyol-vs-getafe-prediction-lineups-odds-2026-11-30/",
+      "retrieved_utc": "2026-11-30T06:03:26.650Z",
+      "claim": "Tabellenstand: Getafe Platz 18 mit 12 Punkten, Tordifferenz -13, Auswaertsbilanz letzte 10 Spiele 1 Sieg-1 Remis-8 Niederlagen; Espanyol Platz 12 mit 15 Punkten, Heimbilanz letzte 10 Spiele 2-4-4.",
+      "retrieved_utc_model_value": "2026-11-30T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_WEBFETCH",
+       "tool": "WebFetch",
+       "tool_use_id": "toolu_011uS3LKsLPp8skzYyLQTCaq",
+       "session_id": "3a16f028-454a-4a7e-9d0d-c81a837c9d4c",
+       "tool_call_utc": "2026-11-30T06:03:02.950Z"
+      }
+     }
+    ]
+   },
+   "ecobet_agreement": {
+    "FAVOURITE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "EXACT",
+     "assumption_comment": "Getafe CF Team Goals Under 0.5 ist enger als Match Total Under 3.5, teilt aber dieselbe Grundannahme eines torarmen, Espanyol-kontrollierten Spiels; durch Getafes bestätigte Auswärtsschwäche und Expósitos Rückkehr zusätzlich gestützt."
+    },
+    "SAFE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "EXACT",
+     "assumption_comment": "Identischer Markt wie FAVOURITE (Match Total Under 3.5); gleiche Beurteilung."
+    },
+    "BALANCED": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "PARTIAL",
+     "assumption_comment": "Espanyol Draw No Bet profitiert zwar von Expósitos bestätigter Verfügbarkeit (G1), doch Espanyols sieglose Heimserie unter Sarabia (G3) dämpft die Zuversicht in einen reinen Espanyol-Erfolgsmarkt; mit DIVERGENT bereits im Pilot-05-Ranking als abweichend markiert."
+    },
+    "AGGRESSIVE": {
+     "market_agreement": "COMPATIBLE",
+     "assumption_agreement": "EXACT",
+     "assumption_comment": "Bleibt Getafe ohne eigenes Tor (eigener Top-Pick), ist Both Teams To Score: No automatisch erfüllt, unabhängig vom Espanyol-Ergebnis; direkte logische Stützung."
+    }
+   },
+   "findings": [
+    {
+     "finding_id": "Q1",
+     "finding": {
+      "text": "Edu Expósito (Pack: Wert 10.4, HIGH, als OUT gefuehrt) wird von zwei unabhaengigen Vorberichten (El1900, SportsGambler) uebereinstimmend und ohne Zweifel als Startelfspieler gefuehrt.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S1",
+       "S2"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Espanyols Mittelfeld-/Kreativwert ist hoeher als die Pack-Berechnung (current_xi_strength 9.14 vs reference 10.04) unterstellt; der angepasste Elo-Nachteil von -33 fuer Espanyol ist damit vermutlich ueberzeichnet, der wahre Staerkeabstand liegt naeher am Basiswert von +37 zugunsten Espanyols statt bei den berechneten +1.3.",
+     "affected_markets_neutral": [
+      {
+       "market": "RCD Espanyol de Barcelona to win",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "RCD Espanyol de Barcelona Draw No Bet",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "RCD Espanyol de Barcelona or Draw",
+       "effect": "leicht gestuetzt"
+      },
+      {
+       "market": "Getafe CF to win",
+       "effect": "geschwaecht"
+      }
+     ],
+     "materiality": {
+      "area": "ELO_ADJUSTMENT",
+      "level": "M2"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "market_text": "Match Total Under 3.5",
+       "effect": "leicht gestützt",
+       "why": "Ein stärkeres, kontrollierendes Espanyol-Mittelfeld begünstigt ein ruhigeres, weniger offenes Spiel mit weniger Torchancen für beide Seiten."
+      },
+      {
+       "path": "SAFE",
+       "market_text": "Match Total Under 3.5",
+       "effect": "leicht gestützt",
+       "why": "Siehe FAVOURITE."
+      },
+      {
+       "path": "BALANCED",
+       "market_text": "RCD Espanyol de Barcelona Draw No Bet",
+       "effect": "gestützt",
+       "why": "Espanyols tatsächliche XI-Stärke liegt näher am Basis-Elo-Vorteil (+37) als am berechneten Abstand (+1.3), was eine Niederlage unwahrscheinlicher macht."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "market_text": "Both Teams To Score: No",
+       "effect": "leicht gestützt",
+       "why": "Mehr Kontrolle für Espanyol senkt tendenziell die Zahl offener Gegenangriffe, über die Getafe treffen könnte."
+      },
+      {
+       "path": "KI_TOP",
+       "market_text": "Getafe CF Team Goals Under 0.5",
+       "effect": "gestützt",
+       "why": "Getafe to win wird laut Phase Q geschwächt, was indirekt Getafes Torchancen weiter einschränkt."
+      }
+     ],
+     "decision_effect": "Zentraler Befund: korrigiert eine Unterschätzung von Espanyols Stärke im Eingabestand und stützt FAVOURITE und KI_TOP in dieselbe Richtung."
+    },
+    {
+     "finding_id": "Q2",
+     "finding": {
+      "text": "Getafes Auswaertsbilanz dieser Saison ist extremer als die Pack-Gesamtwerte zeigen: 0 Tore und 0 Punkte in bisher 6 Auswaerts-Ligaspielen, 14 Gegentore, Tabellenplatz 18 mit Tordifferenz -13, vier Niederlagen in Folge ueber alle Wettbewerbe.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S1",
+       "S2"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Verstaerkt die bereits im Pack schwache Offensivkennzahl (season xG_for 0.82) zusaetzlich; die Wahrscheinlichkeit, dass Getafe in diesem Spiel torlos bleibt oder kaum trifft, ist hoeher als die Saison-Gesamtzahlen allein nahelegen.",
+     "affected_markets_neutral": [
+      {
+       "market": "Getafe CF Team Goals Under 0.5",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "Beide Teams treffen: Nein",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "RCD Espanyol de Barcelona to win",
+       "effect": "gestuetzt"
+      }
+     ],
+     "materiality": {
+      "area": "FORM_STATISTIK",
+      "level": "M2"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "market_text": "Match Total Under 3.5",
+       "effect": "gestützt",
+       "why": "Getafes bestätigte Torlosigkeit in 6 Auswärtsspielen senkt die Gesamttorerwartung direkt."
+      },
+      {
+       "path": "SAFE",
+       "market_text": "Match Total Under 3.5",
+       "effect": "gestützt",
+       "why": "Siehe FAVOURITE."
+      },
+      {
+       "path": "BALANCED",
+       "market_text": "RCD Espanyol de Barcelona Draw No Bet",
+       "effect": "gestützt",
+       "why": "Ein offensiv wirkungsloser Gegner erhöht die Wahrscheinlichkeit, dass Espanyol nicht verliert."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "market_text": "Both Teams To Score: No",
+       "effect": "gestützt",
+       "why": "Direkt relevant: ein torloses Getafe erfüllt automatisch Both Teams To Score: No."
+      },
+      {
+       "path": "KI_TOP",
+       "market_text": "Getafe CF Team Goals Under 0.5",
+       "effect": "gestützt",
+       "why": "Kernbegründung des eigenen Top-Picks."
+      }
+     ],
+     "decision_effect": "Verstärkt FAVOURITE, AGGRESSIVE und den qualitativen KI TOP in dieselbe Richtung; zentrale Stütze."
+    },
+    {
+     "finding_id": "Q3",
+     "finding": {
+      "text": "Espanyol hat unter dem neuen Trainer Sarabia im RCDE Stadium noch keinen Sieg geholt (seit Saisonbeginn am 16. August ohne Heimsieg, 2-4-4 in den letzten 10 Heimligaspielen), obwohl das Team insgesamt 7 der letzten 9 Punkte holte.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S1",
+       "S2"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Daempft die Zuversicht in reine Espanyol-Sieg-/Tormaerkte trotz Gegners Krise; erhoeht das Restrisiko eines Remis oder einer torarmen Partie insgesamt.",
+     "affected_markets_neutral": [
+      {
+       "market": "RCD Espanyol de Barcelona to win",
+       "effect": "leicht geschwaecht"
+      },
+      {
+       "market": "RCD Espanyol de Barcelona Draw No Bet",
+       "effect": "leicht geschwaecht"
+      },
+      {
+       "market": "Getafe CF Team Goals Under 0.5",
+       "effect": "nicht betroffen"
+      }
+     ],
+     "materiality": {
+      "area": "FORM_STATISTIK",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "market_text": "Match Total Under 3.5",
+       "effect": "nicht betroffen",
+       "why": "Laut Phase Q ohne Effekt auf die Gesamttorlinie."
+      },
+      {
+       "path": "SAFE",
+       "market_text": "Match Total Under 3.5",
+       "effect": "nicht betroffen",
+       "why": "Siehe FAVOURITE."
+      },
+      {
+       "path": "BALANCED",
+       "market_text": "RCD Espanyol de Barcelona Draw No Bet",
+       "effect": "leicht geschwächt",
+       "why": "Espanyols Heimsiegflaute seit Saisonbeginn dämpft die Zuversicht in einen reinen Espanyol-Erfolgsmarkt."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "market_text": "Both Teams To Score: No",
+       "effect": "nicht betroffen",
+       "why": "Kein erkennbarer Effekt auf das Torverhalten beider Teams."
+      },
+      {
+       "path": "KI_TOP",
+       "market_text": "Getafe CF Team Goals Under 0.5",
+       "effect": "nicht betroffen",
+       "why": "Betrifft Espanyols Erfolgsmärkte, nicht Getafes Torschwelle."
+      }
+     ],
+     "decision_effect": "Keine Wirkung auf den FAVOURITE; relevante Fragilitätsnotiz für den Alternativpfad BALANCED."
+    },
+    {
+     "finding_id": "Q4",
+     "finding": {
+      "text": "Getafes Abwehr hat neben dem gesperrten Djené drei weitere Fitnessfragen (Abqar, Carvajal, Boselli); die Ersatzoptionen (u. a. Sazonov, Davinchi) haben kaum Pack-Statistik (mehrere Werte ohne Minuten/Score).",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S1",
+       "S2"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Zusaetzliche defensive Instabilitaet bei Getafe stuetzt Espanyol-Torerwartung; der im Pack berechnete geringe Adjustment fuer Getafe (+2.7, Gate READY) duerfte dieses Risiko unterschaetzen, da die Ersatzspieler kaum Saisondaten liefern.",
+     "affected_markets_neutral": [
+      {
+       "market": "RCD Espanyol de Barcelona Team Goals Over 0.5",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "Match Total Over 1.5",
+       "effect": "leicht gestuetzt"
+      },
+      {
+       "market": "Getafe CF Team Goals Under 0.5",
+       "effect": "nicht betroffen (betrifft Getafes Angriff, nicht Abwehr)"
+      }
+     ],
+     "materiality": {
+      "area": "SPIELER_XI",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "market_text": "Match Total Under 3.5",
+       "effect": "nicht betroffen",
+       "why": "Betrifft Getafes Abwehr, nicht den für den FAVOURITE relevanten Gesamttorfokus auf Getafes Angriffsschwäche."
+      },
+      {
+       "path": "SAFE",
+       "market_text": "Match Total Under 3.5",
+       "effect": "nicht betroffen",
+       "why": "Siehe FAVOURITE."
+      },
+      {
+       "path": "BALANCED",
+       "market_text": "RCD Espanyol de Barcelona Draw No Bet",
+       "effect": "leicht gestützt",
+       "why": "Eine schwächere Getafe-Abwehr erhöht die Espanyol-Torchancen und damit die Siegwahrscheinlichkeit geringfügig."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "market_text": "Both Teams To Score: No",
+       "effect": "leicht geschwächt",
+       "why": "Mehr erwartete Espanyol-Tore erhöhen zwar nicht Getafes eigene Trefferchance, verschieben aber die Gesamtdynamik leicht Richtung mehr Toren."
+      },
+      {
+       "path": "KI_TOP",
+       "market_text": "Getafe CF Team Goals Under 0.5",
+       "effect": "nicht betroffen",
+       "why": "Betrifft Getafes Abwehr, nicht dessen eigene Torschwelle."
+      }
+     ],
+     "decision_effect": "Keine Wirkung auf den FAVOURITE; geringe Nebenwirkung auf BALANCED und AGGRESSIVE."
+    },
+    {
+     "finding_id": "Q5",
+     "finding": {
+      "text": "Orel Mangala wird im Pack-XI-Status als 'SUSPENDED' gefuehrt, aber gleichzeitig als PREDICTED_STARTER mit vollem Wert gezaehlt; zwei Vorberichte (El1900, SportsGambler) fuehren ihn unwidersprochen als Stammspieler ohne jede Sperren-Erwaehnung.",
+      "origin": "INFERRED",
+      "source_ids": [
+       "S1",
+       "S2"
+      ]
+     },
+     "material": false,
+     "sporting_effect": "Kein Effekt auf die berechnete Staerke, da Mangala im Pack trotz Fehlkennzeichnung bereits als Starter mit vollem Wert eingerechnet ist.",
+     "affected_markets_neutral": [
+      {
+       "market": "Getafe CF to win",
+       "effect": "nicht betroffen"
+      }
+     ],
+     "not_material_reason": "Datenqualitaets-/Label-Fehler ohne numerische Auswirkung: Mangala ist im Pack-Gate bereits als Starter mit vollem Wert erfasst (Coverage 1.0, READY); keine Research-Quelle nennt eine Sperre.",
+     "phase": "Q"
+    },
+    {
+     "finding_id": "Q6",
+     "finding": {
+      "text": "Eine Quelle (SportsGambler) zeigt einen internen Widerspruch: Pol Lozano ist dort sowohl in der vorhergesagten Startelf als auch in einer Verletzten-/Sperrentabelle mit Gelbsperren-Vermerk gelistet.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S2"
+      ]
+     },
+     "material": false,
+     "sporting_effect": "Unklar und nicht durch eine zweite Quelle bestaetigt; Lozano ist ein Rotationsspieler ohne hohen Pack-Wert, Effekt auf die Marktaussagen vernachlaessigbar.",
+     "affected_markets_neutral": [
+      {
+       "market": "RCD Espanyol de Barcelona to win",
+       "effect": "nicht betroffen"
+      }
+     ],
+     "not_material_reason": "Widerspruch innerhalb einer einzelnen Quelle, nicht durch El1900 oder andere Quelle bestaetigt; geringer Pack-Wert des Spielers, kein belastbarer Marktbezug.",
+     "phase": "Q"
+    }
+   ],
+   "decision": {
+    "value": "CONFIRM_FAVOURITE",
+    "preferred_market": {
+     "source": "FAVOURITE",
+     "market_text": "Match Total Under 3.5"
+    },
+    "reasoning": "Getafes extremes Offensivdefizit auswärts (0 Tore in 6 Ligaspielen, 14 Gegentore) ist durch aktuelle Quellen bestätigt und sogar schärfer als die Saison-Gesamtzahlen; Expósitos tatsächliche Verfügbarkeit stärkt Espanyols Kontrolle zusätzlich. Kein aktuelles Risiko gegen den FAVOURITE gefunden.",
+    "chain_refs": [
+     "Q1",
+     "Q2"
+    ]
+   },
+   "favourite_market_confirmed": true,
+   "machine_checks": {
+    "availability": [
+     {
+      "player": "Kike García",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Kike García",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Urko González",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Urko González",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Edu Expósito",
+      "team": "home",
+      "analyst_status": "AVAILABLE",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Edu Expósito",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Álex Calatrava",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Álex Calatrava",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Clemens Riedel",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Clemens Riedel",
+      "pack_status": "SUSPENDED",
+      "pack_role": "UNAVAILABLE",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Djené",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Djené",
+      "pack_status": "SUSPENDED",
+      "pack_role": "UNAVAILABLE",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Abdel Abqar",
+      "team": "away",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Abdel Abqar",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Dani Carvajal",
+      "team": "away",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Dani Carvajal",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Sebastián Boselli",
+      "team": "away",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Sebastián Boselli",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Orel Mangala",
+      "team": "away",
+      "analyst_status": "AVAILABLE",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Orel Mangala",
+      "pack_status": "SUSPENDED",
+      "pack_role": "PREDICTED_STARTER",
+      "relation": "KEIN_UNTERSCHIED",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Christantus Uche",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Christantus Uche",
+      "pack_status": "UNKNOWN",
+      "pack_role": "SQUAD_OTHER",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Juanmi",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Juanmi",
+      "pack_status": "UNKNOWN",
+      "pack_role": "SQUAD_OTHER",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Nemanja Gudelj",
+      "team": "away",
+      "analyst_status": "AVAILABLE",
+      "source_ids": [
+       "S2"
+      ],
+      "pack_name": "Nemanja Gudelj",
+      "pack_status": "UNKNOWN",
+      "pack_role": "PREDICTED_STARTER",
+      "relation": "KEIN_UNTERSCHIED",
+      "xi_adjustment_active": true
+     }
+    ],
+    "availability_claims_missing": false,
+    "xi_adjustment_active": {
+     "home": true,
+     "away": true
+    },
+    "pack_claim_conflicts": []
+   },
+   "preferred_market_fragility_assessment": {
+    "text": "Match Total Under 3.5 ist mit Quote 1.19 eine statistisch grosszügige Linie (bis zu drei Tore erlaubt) und damit grundsätzlich robust, auch wenn das genaue Quoten-Kohortenergebnis dieser Marktgruppe mit 64 % etwas unter dem roh implizierten Wert von 73 % liegt (Kontext, kein Gegenbeweis). Haupt-Bruchpfad: Espanyol sucht unter dem neuen Trainer intensiv den ersten Heimsieg der Saison und öffnet das Spiel, wodurch bei einem gelungenen Getafe-Konter trotz dessen schwacher Auswärtsbilanz mehr Tore fallen könnten als die ruhige Grundprognose nahelegt."
+   },
+   "detail_md": "**RCD Espanyol – Getafe CF, FAVOURITE: Match Total Under 3.5 (1.19)**\n\nZentraler Befund: Edu Expósito (Pack: Wert 10.4 HIGH, als OUT geführt) ist laut zwei unabhängigen Quellen Stammspieler; Espanyols tatsächliche XI-Stärke liegt daher näher am Basis-Elo-Vorteil (+37) als am berechneten Abstand (+1.3) – eine Unterschätzung, die FAVOURITE und den qualitativen KI TOP (Getafe CF Team Goals Under 0.5) stützt, der sich vom rechnerischen KI TOP (Match Total Under 4.5) nur in Markttyp und Linienbreite unterscheidet. Getafes Auswärtsschwäche ist durch aktuelle Quellen noch schärfer belegt als die Saisonzahlen (0 Tore, 0 Punkte in 6 Spielen). Die acht gemeldeten Verfügbarkeitsabweichungen sind überwiegend Label-Ungenauigkeiten ohne numerischen Effekt oder stützen zusätzlich die Grundrichtung. Kein aktuelles Risiko mit Gegenwirkung auf den FAVOURITE; als Kontext bleiben Espanyols sieglose Heimserie (relevant für den Alternativpfad BALANCED, nicht für FAVOURITE) und eine leicht unterdurchschnittliche Quoten-Performance der Marktgruppe.",
+   "_pos": null,
+   "gegencheck": {
+    "status": "BESTAETIGUNG",
+    "status_model": "BESTAETIGUNG",
+    "allowed_status": [
+     "VORSICHT",
+     "BESTAETIGUNG"
+    ],
+    "skip_basis": [],
+    "blockers_confirmation": [],
+    "robustness": "BELASTBAR",
+    "evidence_grade": "B",
+    "evidence_reasons": [
+     "nur 2 belegte Quelle(n)"
+    ],
+    "normalization": [],
+    "rule_trace": [],
+    "material_risks": [],
+    "independent_risks": [],
+    "unanswered_codes": [],
+    "history_recurrence_used": null,
+    "assumption": "Getafe bleibt auswärts offensiv praktisch wirkungslos und Espanyol kontrolliert das Spiel ausreichend, damit insgesamt höchstens drei Tore fallen.",
+    "break_scenario": {
+     "text": "Espanyol öffnet das Spiel auf der Suche nach dem ersten Heimsieg der Saison, Getafe nutzt eine Kontermöglichkeit, und am Ende treffen beide Mannschaften mehrfach in einer offenen Partie.",
+     "beleg": "S1"
+    },
+    "findings": [
+     {
+      "id": "G1",
+      "bereich": "ELO_XI",
+      "ursache": "exposito-verfuegbar-staerke-unterschaetzt",
+      "text": "Edu Expósito (Pack: Wert 10.4 HIGH, als OUT geführt) wird von zwei unabhängigen Quellen übereinstimmend als Stammspieler geführt; Espanyols tatsächliche XI-Stärke liegt daher näher am Basis-Elo-Vorteil (+37) als am berechneten adjustierten Abstand (+1.3).",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M2",
+      "kategorie": "UNTERSCHAETZT",
+      "belege": [
+       "Q1",
+       "S1",
+       "S2"
+      ]
+     },
+     {
+      "id": "G2",
+      "bereich": "LEISTUNG",
+      "ursache": "getafe-auswaerts-torlos-saison",
+      "text": "Getafe ist in 6 Ligaauswärtsspielen dieser Saison ohne eigenes Tor und ohne Punkt, mit Tabellenplatz 18 und Tordifferenz -13; das ist deutlicher als die Saison-Gesamtkennzahl (xG_for 0.82) allein nahelegt.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M2",
+      "kategorie": "UNTERSCHAETZT",
+      "belege": [
+       "Q2",
+       "S1",
+       "S2"
+      ]
+     },
+     {
+      "id": "G3",
+      "bereich": "KONTEXT",
+      "ursache": "espanyol-heimsiegserie-negativ",
+      "text": "Espanyol hat unter Trainer Sarabia noch keinen Heimsieg geholt (2-4-4 in den letzten 10 Heimligaspielen), trotz guter Gesamtform (7 von 9 Punkten zuletzt).",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M1",
+      "kategorie": "BERUECKSICHTIGT",
+      "belege": [
+       "Q3"
+      ]
+     },
+     {
+      "id": "G4",
+      "bereich": "PERSONAL",
+      "ursache": "getafe-abwehr-fitnesszweifel",
+      "text": "Neben dem gesperrten Djené bestehen bei Getafe drei weitere Fitnessfragen (Abqar, Carvajal, Boselli); die Ersatzoptionen liefern kaum Saisondaten.",
+      "wirkung": "NEUTRAL",
+      "wesentlichkeit": "M1",
+      "kategorie": "BERUECKSICHTIGT",
+      "belege": [
+       "Q4"
+      ]
+     },
+     {
+      "id": "G5",
+      "bereich": "MARKTPREIS",
+      "ursache": "match-under-preis-vs-treffer-abweichung",
+      "text": "Die Marktgruppe Match Under trifft preisbasiert nur zu 64 % gegenüber 73 % roh implizit; insgesamt liegt die Gruppe mit 73 % nahe am FAVOURITE-Schnitt von 75 %, die letzten 25 Fälle aber nur bei 56 %.",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M1",
+      "kategorie": "HISTORISCHES_SIGNAL",
+      "belege": [
+       "PAKET:MARKT_GRUPPE"
+      ]
+     }
+    ],
+    "code_answers": {
+     "A3": {
+      "antwort": "ENTKRAEFTET",
+      "begruendung": "Die acht Abweichungen sind entweder Label-Ungenauigkeiten ohne numerischen Effekt (Riedel, Djené als SUSPENDED bereits korrekt als UNAVAILABLE gezählt; Uche, Juanmi als SQUAD_OTHER ohnehin ausgeschlossen) oder stützen die Grundrichtung des FAVOURITE: Expósitos tatsächliche Verfügbarkeit stärkt Espanyols Kontrolle (G1), Getafes Fitnesszweifel (Abqar, Carvajal, Boselli) schwächen dessen Abwehr, nicht den torarmen Angriffsfokus des FAVOURITE.",
+      "befund": "G1"
+     }
+    },
+    "history_recurrence": [],
+    "fazit": "Expósito-Rückkehr und Getafes Auswärtsschwäche stützen FAVOURITE zusätzlich; kein aktuelles Risiko.",
+    "main_risk": "Espanyols sieglose Heimserie könnte das Spiel öffnen (Kontextrisiko).",
+    "sort_values": {
+     "status": 0,
+     "robustness": 0,
+     "independent_risks": 0,
+     "max_level": 0,
+     "extra_confirmed_codes": 0,
+     "evidence": 1,
+     "odds_missing": 0,
+     "odds": 1.19
+    },
+    "favourite": {
+     "market": "Match Total Under 3.5",
+     "odds": 1.19,
+     "odds_source": "PUBLIZIERTE_QUOTE",
+     "implied_probability_raw": 0.84,
+     "stability": {
+      "score": 57.0,
+      "tier": "HOCH",
+      "favourite": "Match Total Under 3.5",
+      "publication_id": "2026-11-30_0218",
+      "rank": 2,
+      "light": "YELLOW",
+      "file": "2026-11-30_0218.json"
+     }
+    },
+    "triggered_codes": [
+     "A3"
+    ],
+    "codes": [
+     {
+      "code": "A1",
+      "name": "Elo/XI-Anpassung in Bezug auf den FAVOURITE",
+      "kind": "AKTUELL",
+      "domain": "ELO_XI",
+      "status": "NICHT_ANWENDBAR",
+      "values": {
+       "base_gap_home_minus_away": 37.0,
+       "adjusted_gap_home_minus_away": 1.3,
+       "xi_shift": -35.7,
+       "direction_reversal": false,
+       "shift_in_favour_of": "Getafe CF",
+       "team_adjustments": {
+        "home": -32.972598939419946,
+        "away": 2.7221511816087984
+       },
+       "adjustment_status": "ACTIVE",
+       "effect": "NICHT_EINDEUTIG"
+      },
+      "text": "XI-Anpassung verschiebt das Verhältnis um 36 Punkte zugunsten Getafe CF. Für diesen Markt folgt daraus keine eindeutige Richtung."
+     },
+     {
+      "code": "A2",
+      "name": "Linienpuffer aus Toren oder xG negativ",
+      "kind": "AKTUELL",
+      "domain": "LEISTUNG",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "buffer_goals_all": 1.1,
+       "buffer_goals_same_matches": 1.05,
+       "buffer_xg_same_matches": 0.94,
+       "matches": {
+        "home": 10,
+        "away": 10
+       },
+       "xg_coverage": {
+        "home": "10/10",
+        "away": "6/10"
+       },
+       "xg_comparable": true
+      },
+      "text": "Torpuffer aller Spiele +1.10; in denselben Spielen (xG-Abdeckung 10/10 und 6/10): Tore +1.05, xG +0.94."
+     },
+     {
+      "code": "A3",
+      "name": "Verfügbarkeitsangabe weicht vom Eingabestand ab",
+      "kind": "AKTUELL",
+      "domain": "PERSONAL",
+      "status": "AUSGELOEST",
+      "values": {
+       "claims": 13,
+       "deviations": [
+        {
+         "player": "Edu Expósito",
+         "team": "home",
+         "analyst_status": "AVAILABLE",
+         "pack_status": "OUT",
+         "pack_role": "UNAVAILABLE",
+         "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+         "xi_adjustment_active": true
+        },
+        {
+         "player": "Clemens Riedel",
+         "team": "home",
+         "analyst_status": "OUT",
+         "pack_status": "SUSPENDED",
+         "pack_role": "UNAVAILABLE",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": true
+        },
+        {
+         "player": "Djené",
+         "team": "away",
+         "analyst_status": "OUT",
+         "pack_status": "SUSPENDED",
+         "pack_role": "UNAVAILABLE",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": true
+        },
+        {
+         "player": "Abdel Abqar",
+         "team": "away",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "OUT",
+         "pack_role": "UNAVAILABLE",
+         "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+         "xi_adjustment_active": true
+        },
+        {
+         "player": "Dani Carvajal",
+         "team": "away",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "OUT",
+         "pack_role": "UNAVAILABLE",
+         "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+         "xi_adjustment_active": true
+        },
+        {
+         "player": "Sebastián Boselli",
+         "team": "away",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "OUT",
+         "pack_role": "UNAVAILABLE",
+         "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+         "xi_adjustment_active": true
+        },
+        {
+         "player": "Christantus Uche",
+         "team": "away",
+         "analyst_status": "OUT",
+         "pack_status": "UNKNOWN",
+         "pack_role": "SQUAD_OTHER",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": true
+        },
+        {
+         "player": "Juanmi",
+         "team": "away",
+         "analyst_status": "OUT",
+         "pack_status": "UNKNOWN",
+         "pack_role": "SQUAD_OTHER",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": true
+        }
+       ]
+      },
+      "text": "8 Angabe(n) neu oder widersprüchlich: Edu Expósito, Clemens Riedel, Djené, Abdel Abqar, Dani Carvajal, Sebastián Boselli, Christantus Uche, Juanmi"
+     },
+     {
+      "code": "A4",
+      "name": "Stability HOCH bei skeptischer Quote (Prüfauftrag)",
+      "kind": "AKTUELL",
+      "domain": "MARKTPREIS",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "stability_tier": "HOCH",
+       "stability_score": 57.0,
+       "odds": 1.19,
+       "implied_probability_raw": 0.84,
+       "stability_is_probability": false
+      },
+      "text": "Stability HOCH (Index, keine Wahrscheinlichkeit); Quote 1.19 entspricht roh 84 %."
+     },
+     {
+      "code": "A5",
+      "name": "Marktgruppe mit anhaltend schwacher ECOBET-Historie",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "market_group": "Match Under",
+       "group": {
+        "hit": 81,
+        "n": 111,
+        "rate": 0.73
+       },
+       "recent": {
+        "hit": 14,
+        "n": 25,
+        "rate": 0.56
+       },
+       "all_favourites_rate": 0.746,
+       "price_comparison": {
+        "hit": 21,
+        "n": 33,
+        "rate": 0.636,
+        "ci95": [
+         0.466,
+         0.778
+        ],
+        "grade": "A",
+        "mean_implied": 0.732
+       },
+       "today_implied_probability_raw": 0.84
+      },
+      "text": "Match Under historisch 81/111 (73 %), letzte 25: 14/25; alle FAVOURITES 75 %. Getrennt davon der Preis (33 Fälle mit Quote): Treffer 64 % bei roh implizit 73 %."
+     },
+     {
+      "code": "A6",
+      "name": "Mannschaft in ECOBET zuletzt schwer lesbar",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "home": {
+        "name": "RCD Espanyol de Barcelona",
+        "hit": 6,
+        "n": 9,
+        "rate": 0.667
+       },
+       "away": {
+        "name": "Getafe CF",
+        "hit": 10,
+        "n": 13,
+        "rate": 0.769
+       }
+      },
+      "text": "Kein Team unter der Schwelle."
+     },
+     {
+      "code": "A7",
+      "name": "Daten veraltet, fehlend oder widersprüchlich",
+      "kind": "DATENLAGE",
+      "domain": "DATENLAGE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "home": {
+        "sealed_rows": 40,
+        "sealed_last": "2026-11-20",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-20",
+        "days_since_latest": 10,
+        "name": "RCD Espanyol de Barcelona"
+       },
+       "away": {
+        "sealed_rows": 40,
+        "sealed_last": "2026-11-26",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-26",
+        "days_since_latest": 4,
+        "name": "Getafe CF"
+       }
+      },
+      "text": "Spielverlauf vollständig gegen die bekannten Resultate."
+     },
+     {
+      "code": "A8",
+      "name": "Master-Anomalie oder Trust LOW",
+      "kind": "AKTUELL",
+      "domain": "MASTERMODELL",
+      "status": "NICHT_PRUEFBAR",
+      "values": {
+       "anomaly_present": null,
+       "anomaly_status": "NOT_TESTABLE",
+       "favourite_affected": null,
+       "trust": "UNKNOWN"
+      },
+      "text": "Nicht prüfbar (Anomalie: NOT_TESTABLE, Trust: UNKNOWN). Keine Aussage über Risikofreiheit; die eigene Anomalieprüfung bleibt nötig."
+     }
+    ],
+    "history": {
+     "momentum": {
+      "home": {
+       "name": "RCD Espanyol de Barcelona",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "NNSUS",
+         "w": 2,
+         "d": 1,
+         "l": 2,
+         "gf_avg": 0.6,
+         "ga_avg": 0.6,
+         "xgf_avg": 0.58,
+         "xga_avg": 1.42,
+         "xg_n": 5,
+         "opp_ppg10_avg": 1.46,
+         "opp_n": 5,
+         "btts_share": 0.2,
+         "over_2_5_share": 0.2,
+         "same_matches": {
+          "n": 5,
+          "of": 5,
+          "gf_avg": 0.6,
+          "ga_avg": 0.6,
+          "xgf_avg": 0.58,
+          "xga_avg": 1.42
+         },
+         "supplemented": 0,
+         "from": "2026-10-17",
+         "to": "2026-11-20"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "USNNUNNSUS",
+         "w": 3,
+         "d": 3,
+         "l": 4,
+         "gf_avg": 0.9,
+         "ga_avg": 1.0,
+         "xgf_avg": 0.98,
+         "xga_avg": 1.23,
+         "xg_n": 10,
+         "opp_ppg10_avg": 1.21,
+         "opp_n": 10,
+         "btts_share": 0.5,
+         "over_2_5_share": 0.3,
+         "same_matches": {
+          "n": 10,
+          "of": 10,
+          "gf_avg": 0.9,
+          "ga_avg": 1.0,
+          "xgf_avg": 0.98,
+          "xga_avg": 1.23
+         },
+         "supplemented": 0,
+         "from": "2026-09-06",
+         "to": "2026-11-20"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-20",
+        "input_last": "2026-11-20"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 3,
+         "n": 5,
+         "rate": 0.6,
+         "ci95": [
+          0.231,
+          0.882
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 6,
+         "n": 9,
+         "rate": 0.667,
+         "ci95": [
+          0.354,
+          0.879
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 6,
+         "n": 9,
+         "rate": 0.667,
+         "ci95": [
+          0.354,
+          0.879
+         ],
+         "grade": "C"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+           0.0,
+           0.793
+          ],
+          "grade": "C"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+           0.061,
+           0.792
+          ],
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+           0.566,
+           1.0
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 0,
+         "ZU_VIELE": 0
+        },
+        "misses": [
+         {
+          "d": "2026-09-12",
+          "match": "CA Osasuna - RCD Espanyol de Barcelona",
+          "market": "1X",
+          "score": "0:2"
+         },
+         {
+          "d": "2026-09-18",
+          "match": "RCD Espanyol de Barcelona - Elche CF",
+          "market": "Espanyol or Draw",
+          "score": "1:3"
+         },
+         {
+          "d": "2026-10-30",
+          "match": "Villarreal - Espanyol",
+          "market": "Villarreal Draw No Bet",
+          "score": "0:1"
+         }
+        ]
+       }
+      },
+      "away": {
+       "name": "Getafe CF",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "SNNNN",
+         "w": 1,
+         "d": 0,
+         "l": 4,
+         "gf_avg": 0.6,
+         "ga_avg": 1.6,
+         "xgf_avg": 0.98,
+         "xga_avg": 2.42,
+         "xg_n": 3,
+         "opp_ppg10_avg": 1.54,
+         "opp_n": 5,
+         "btts_share": 0.2,
+         "over_2_5_share": 0.4,
+         "same_matches": {
+          "n": 3,
+          "of": 5,
+          "gf_avg": 1.0,
+          "ga_avg": 2.0,
+          "xgf_avg": 0.98,
+          "xga_avg": 2.42
+         },
+         "supplemented": 0,
+         "from": "2026-11-01",
+         "to": "2026-11-26"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "NUUNNSNNNN",
+         "w": 1,
+         "d": 2,
+         "l": 7,
+         "gf_avg": 0.7,
+         "ga_avg": 2.2,
+         "xgf_avg": 0.72,
+         "xga_avg": 2.19,
+         "xg_n": 6,
+         "opp_ppg10_avg": 1.75,
+         "opp_n": 10,
+         "btts_share": 0.4,
+         "over_2_5_share": 0.5,
+         "same_matches": {
+          "n": 6,
+          "of": 10,
+          "gf_avg": 0.67,
+          "ga_avg": 2.33,
+          "xgf_avg": 0.72,
+          "xga_avg": 2.19
+         },
+         "supplemented": 0,
+         "from": "2026-10-10",
+         "to": "2026-11-26"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-26",
+        "input_last": "2026-11-26"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 4,
+         "n": 5,
+         "rate": 0.8,
+         "ci95": [
+          0.376,
+          0.964
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 8,
+         "n": 10,
+         "rate": 0.8,
+         "ci95": [
+          0.49,
+          0.943
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 10,
+         "n": 13,
+         "rate": 0.769,
+         "ci95": [
+          0.497,
+          0.918
+         ],
+         "grade": "B"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+           0.207,
+           1.0
+          ],
+          "grade": "C"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 4,
+          "n": 5,
+          "rate": 0.8,
+          "ci95": [
+           0.376,
+           0.964
+          ],
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 5,
+          "n": 7,
+          "rate": 0.714,
+          "ci95": [
+           0.359,
+           0.918
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 0,
+         "ZU_VIELE": 2
+        },
+        "misses": [
+         {
+          "d": "2026-08-23",
+          "match": "Getafe CF - Racing Santander",
+          "market": "X2",
+          "score": "1:0"
+         },
+         {
+          "d": "2026-10-15",
+          "match": "Universitatea Craiova - Getafe",
+          "market": "Both Teams To Score — No",
+          "score": "1:1"
+         },
+         {
+          "d": "2026-11-01",
+          "match": "Getafe - Sevilla",
+          "market": "Match Total Under 3.5",
+          "score": "3:1"
+         }
+        ]
+       }
+      }
+     },
+     "competition": {
+      "code": "ESP",
+      "in_scope": true,
+      "sport": {
+       "name": "La Liga",
+       "data_until": "2026-11-29",
+       "status": "LUECKEN",
+       "metrics": {
+        "goals_per_match": {
+         "blended": 2.829,
+         "current": 2.957,
+         "history": 2.653
+        },
+        "over_2_5": {
+         "blended": 0.53,
+         "current": 0.565,
+         "history": 0.482
+        },
+        "btts": {
+         "blended": 0.561,
+         "current": 0.58,
+         "history": 0.534
+        }
+       }
+      },
+      "all_competitions_sport": {
+       "goals_per_match": 2.888,
+       "over_2_5": 0.552,
+       "btts": 0.549,
+       "home_win": 0.447,
+       "draw": 0.239,
+       "away_win": 0.315,
+       "n": 7573
+      },
+      "ecobet_favourite": {
+       "hit": 74,
+       "n": 101,
+       "rate": 0.733,
+       "ci95": [
+        0.639,
+        0.809
+       ],
+       "grade": "A"
+      },
+      "ecobet_trend": {
+       "last_25": {
+        "hit": 17,
+        "n": 25,
+        "rate": 0.68,
+        "ci95": [
+         0.484,
+         0.828
+        ],
+        "grade": "B"
+       },
+       "earlier": {
+        "hit": 57,
+        "n": 76,
+        "rate": 0.75,
+        "ci95": [
+         0.642,
+         0.834
+        ],
+        "grade": "A"
+       }
+      },
+      "market_cell": {
+       "hit": 18,
+       "n": 22,
+       "rate": 0.818,
+       "ci95": [
+        0.615,
+        0.927
+       ],
+       "grade": "B",
+       "last_10": {
+        "hit": 7,
+        "n": 10,
+        "rate": 0.7,
+        "ci95": [
+         0.397,
+         0.892
+        ],
+        "grade": "C"
+       },
+       "earlier": {
+        "hit": 11,
+        "n": 12,
+        "rate": 0.917,
+        "ci95": [
+         0.646,
+         0.985
+        ],
+        "grade": "B"
+       }
+      },
+      "market_group": "Match Under",
+      "market_group_all": {
+       "hit": 81,
+       "n": 111,
+       "rate": 0.73,
+       "ci95": [
+        0.64,
+        0.804
+       ],
+       "grade": "A"
+      },
+      "all_favourites": {
+       "hit": 518,
+       "n": 694,
+       "rate": 0.746,
+       "ci95": [
+        0.713,
+        0.777
+       ],
+       "grade": "A"
+      }
+     },
+     "comparable_cases": {
+      "criteria": {
+       "market_group": "Match Under",
+       "market_side": "OHNE_SEITE",
+       "same_line": true,
+       "odds_within": 0.2,
+       "goal_buffer_within": 0.6
+      },
+      "pool": 111,
+      "matching": 18,
+      "cases": [
+       {
+        "d": "2026-11-29",
+        "match": "Sunderland - Tottenham Hotspur",
+        "comp": "ENG",
+        "market": "Match Total Under 3.5",
+        "odds": 1.308,
+        "buffer_goals": 1.4,
+        "result": "HIT",
+        "score": "0:2",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-01",
+        "match": "Lecce - Genoa",
+        "comp": "ITA",
+        "market": "Match Total Under 3.5",
+        "odds": 1.19,
+        "buffer_goals": 0.9,
+        "result": "HIT",
+        "score": "1:2",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-10-28",
+        "match": "Parma - Udinese",
+        "comp": "ITA",
+        "market": "Match Total Under 3.5",
+        "odds": 1.22,
+        "buffer_goals": 0.95,
+        "result": "HIT",
+        "score": "0:0",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-07",
+        "match": "Espanyol - Deportivo La Coruna",
+        "comp": "ESP",
+        "market": "Match Total Under 3.5",
+        "odds": 1.285,
+        "buffer_goals": 1.0,
+        "result": "HIT",
+        "score": "0:0",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-01",
+        "match": "Getafe - Sevilla",
+        "comp": "ESP",
+        "market": "Match Total Under 3.5",
+        "odds": 1.127,
+        "buffer_goals": 0.9,
+        "result": "MISS",
+        "score": "3:1",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       }
+      ],
+      "note": "Einzelfaelle zur Veranschaulichung, keine Trefferquote."
+     },
+     "data_notes": []
+    },
+    "history_pack_sha256": "16a01ed9d6ae465389589667ed7e38d1ea02c83a7439b59d3e4244b6d6946930",
+    "market_choice": {
+     "relation_to_favourite": "GLEICH",
+     "preferred": "Match Total Under 3.5",
+     "label": "GLEICH"
+    },
+    "ki_top_relation": {
+     "qualitative": "ANDERE_AUSSAGE",
+     "computational": "BREITER"
+    },
+    "rank": 3,
+    "rank_of": 3,
+    "comparison_ranks": {
+     "code_only": 3,
+     "price": 1,
+     "stability": 2,
+     "ecobet_order": 1,
+     "pilot05": 1
+    },
+    "publication_position": 1
+   },
+   "rank": {
+    "original": 1,
+    "reviewed": 3,
+    "original_relative": 1,
+    "change": -2,
+    "reason": "Expósito-Rückkehr und Getafes Auswärtsschwäche stützen FAVOURITE zusätzlich; kein aktuelles Risiko.",
+    "basis": "KIGEGENCHECK_V2_FAVOURITE"
+   },
+   "playable_top": true
+  }
+ ],
+ "summary": {
+  "playable_count": 3,
+  "skip_count": 0,
+  "top5": [
+   {
+    "rank": 1,
+    "fixture_id": "ITA2627_705e642ce387",
+    "match": "Cagliari – AC Milan",
+    "decision": "BESTAETIGUNG",
+    "market": "Cagliari Team Goals Under 1.5"
+   },
+   {
+    "rank": 2,
+    "fixture_id": "ITA2627_95d2c442a125",
+    "match": "Lecce – Atalanta",
+    "decision": "BESTAETIGUNG",
+    "market": "Atalanta Draw No Bet"
+   },
+   {
+    "rank": 3,
+    "fixture_id": "ESP2627_cf9fcf48e78c",
+    "match": "RCD Espanyol de Barcelona – Getafe CF",
+    "decision": "BESTAETIGUNG",
+    "market": "Match Total Under 3.5"
+   }
+  ],
+  "top8": [
+   {
+    "rank": 1,
+    "fixture_id": "ITA2627_705e642ce387",
+    "match": "Cagliari – AC Milan",
+    "decision": "BESTAETIGUNG",
+    "market": "Cagliari Team Goals Under 1.5"
+   },
+   {
+    "rank": 2,
+    "fixture_id": "ITA2627_95d2c442a125",
+    "match": "Lecce – Atalanta",
+    "decision": "BESTAETIGUNG",
+    "market": "Atalanta Draw No Bet"
+   },
+   {
+    "rank": 3,
+    "fixture_id": "ESP2627_cf9fcf48e78c",
+    "match": "RCD Espanyol de Barcelona – Getafe CF",
+    "decision": "BESTAETIGUNG",
+    "market": "Match Total Under 3.5"
+   }
+  ],
+  "top10": [
+   {
+    "rank": 1,
+    "fixture_id": "ITA2627_705e642ce387",
+    "match": "Cagliari – AC Milan",
+    "decision": "BESTAETIGUNG",
+    "market": "Cagliari Team Goals Under 1.5"
+   },
+   {
+    "rank": 2,
+    "fixture_id": "ITA2627_95d2c442a125",
+    "match": "Lecce – Atalanta",
+    "decision": "BESTAETIGUNG",
+    "market": "Atalanta Draw No Bet"
+   },
+   {
+    "rank": 3,
+    "fixture_id": "ESP2627_cf9fcf48e78c",
+    "match": "RCD Espanyol de Barcelona – Getafe CF",
+    "decision": "BESTAETIGUNG",
+    "market": "Match Total Under 3.5"
+   }
+  ]
+ },
+ "supplement_odds_notes": [],
+ "evaluation": {
+  "status": "NOT_EVALUATED",
+  "results": null
+ },
+ "compiled_utc": "2026-11-30T06:24:50Z",
+ "fixtures_review_failed": 0,
+ "fixtures_late": 0,
+ "status_detail": "OK",
+ "gegencheck_version": "KIGEGENCHECK_V2",
+ "gegencheck": {
+  "version": "KIGEGENCHECK_V2",
+  "counts": {
+   "BESTAETIGUNG": 3,
+   "VORSICHT": 0,
+   "SKIP": 0,
+   "NICHT_GEPRUEFT": 0
+  },
+  "checked": 3,
+  "total": 3,
+  "notice": "Keine Trefferwahrscheinlichkeit. Ein Mehrwert der Selektion ist noch nicht nachgewiesen.",
+  "ranking_basis": "KI-Gegencheck V2: Rang nach Status, Robustheit, unabhängigen wesentlichen Risiken, Wesentlichkeit, weiteren bestätigten Prüfcodes, Belegstärke; Quote nur als letztes Gleichstandskriterium. Bewertet wird ausschliesslich der ECOBET FAVOURITE; Alternativmärkte zählen nicht.",
+  "rules": {
+   "version": "KIGEGENCHECK_RULES_V2",
+   "pattern_min_n": 12,
+   "pattern_gap": 0.1,
+   "evidence_a_min_sources": 3,
+   "evidence_a_min_paired_xg": 5,
+   "never_counted_areas": [
+    "MARKTPREIS",
+    "DATENLAGE",
+    "HISTORIE"
+   ],
+   "independence_groups": {
+    "ELO_XI": "MODELL",
+    "MASTERMODELL": "MODELL"
+   },
+   "counting_evidence": "mindestens ein Beleg ausserhalb von Datenlage, Marktpreis und Historie (Quelle, Befund mit Quelle, aktueller Code oder konkrete neue Resultate)",
+   "same_new_results_only_is_one_risk": true,
+   "ranking": [
+    "Status",
+    "Robustheit",
+    "Zahl unabhängiger wesentlicher Risiken",
+    "höchste Wesentlichkeit",
+    "weitere bestätigte Prüfcodes",
+    "Belegstaerke",
+    "Quote (nur letzter Gleichstand; ohne Quote hinten)",
+    "Reihenfolge der ECOBET-Publikation"
+   ]
+  },
+  "rules_sha256": "0fbb3b9b236c93ad75bd45d8585b15b251aeab05f74b9f1e51ff889643f6c43f",
+  "codes_version": "KIGEGENCHECK_CODES_V2",
+  "code_thresholds": {
+   "A1_xi_shift_relevant": 50.0,
+   "A1_direction_reversal": true,
+   "A2_btts_floor": 0.8,
+   "A2_window": 10,
+   "A2_min_paired_xg": 5,
+   "A4_stability_tier": "HOCH",
+   "A4_implied_below": 0.65,
+   "A5_min_n": 30,
+   "A5_gap_below_all": 0.1,
+   "A5_recent_window": 25,
+   "A6_team_min_n": 5,
+   "A6_team_max_rate": 0.6,
+   "A7_missing_played_matches_min": 1,
+   "A8_trust_values": [
+    "LOW"
+   ]
+  },
+  "codes_sha256": "7f15c0d607d5c3819e51719034973796cb585f746613ea3e085ac8d27cb48093",
+  "evidence_grades": {
+   "A": "Quellen und Spieldaten vollständig",
+   "B": "Einschränkungen: aktuelle Spiele ohne xG, wenige Quellen oder keine Historie",
+   "C": "Lückenhaft: Spielverlauf oder belegte Quellen fehlen"
+  },
+  "history_status": "OK",
+  "history_provenance": {
+   "mode": "TAGESLAUF",
+   "statement": "Quellen im Zustand zum Laufzeitpunkt (Datei-Hashes im Manifest).",
+   "sources_total": 229,
+   "sources_modified_after_run_day_deadline": 0,
+   "latest_audit_generated": "2026-11-29T22:30:14+00:00",
+   "audit_age_days": 1,
+   "audit_outdated": false
+  },
+  "history_manifest_sha256": "6bc17e9320d4fefc69a4a3d1224344eb69071e1e4264a4202c59adcf7ac85bf8",
+  "numeric_index": null,
+  "numeric_index_reason": "Nicht ohne willkürliche Gewichtung aus der Rangfolge ableitbar; es gilt der ordinale Rang."
+ }
+}
