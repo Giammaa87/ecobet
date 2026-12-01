@@ -5,7 +5,7 @@
 var SCHEMA="ECOBET_AI_ANALYST_DAY_V1",PATHS=["FAVOURITE","SAFE","BALANCED","AGGRESSIVE"];
 var DEC={CONFIRM_FAVOURITE:"FAVOURITE-Markt bestätigt",OTHER_ECOBET_PATH:"Anderer ECOBET-Pfad",KI_TOP:"KI TOP",SKIP:"SKIP – nicht spielen"};
 var AG={EXACT:"exakt",COMPATIBLE:"vereinbar",PARTIAL:"teilweise",CONTRADICTORY:"widersprüchlich",NOT_ASSESSABLE:"nicht beurteilbar"};
-var STAT={NULL_DAY:"Bestätigter Nulltag – keine Spiele, keine Analyse.",MASTER_MISSING:"Kein Master-Ergebnis vorhanden – keine Analyse, keine Ersatzprognosen.",MASTER_FAILED:"Master fehlerhaft – keine Analyse, keine Ersatzprognosen.",MASTER_PARTIAL:"Master unvollständig – keine Analyse, keine Ersatzprognosen.",ANALYST_ERROR:"Analyst-Lauf fehlgeschlagen – keine Ersatzprognosen."};
+var STAT={NO_ANALYSABLE_FIXTURES:"Kein Spiel analysierbar – keine Analyse, keine Ersatzprognosen. Die Gründe stehen unten.",NULL_DAY:"Bestätigter Nulltag – keine Spiele, keine Analyse.",MASTER_MISSING:"Kein Master-Ergebnis vorhanden – keine Analyse, keine Ersatzprognosen.",MASTER_FAILED:"Master fehlerhaft – keine Analyse, keine Ersatzprognosen.",MASTER_PARTIAL:"Master unvollständig – keine Analyse, keine Ersatzprognosen.",ANALYST_ERROR:"Analyst-Lauf fehlgeschlagen – keine Ersatzprognosen."};
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
 function md(s){ // minimales, sicheres Markdown: Absaetze, **fett**, - Listen
@@ -125,7 +125,7 @@ function render(root,doc){
   root.innerHTML="";
   if(doc.gegencheck_version==="KIGEGENCHECK_V2"&&!STAT[doc.status]){renderV2(root,doc);return}
   root.insertAdjacentHTML("beforeend",'<div class="an-intro"><div class="eyebrow">KI-Gegencheck · '+esc(doc.date||"–")+'</div><h3>Unabhängige Analyse aller Spiele</h3><p>Gegenprüfung aller Spiele – mit Quellen, XI-/Elo-Prüfung und Entscheidungsgründen. Keine garantierte Trefferwahrscheinlichkeit.</p></div>');
-  if(STAT[doc.status]){root.insertAdjacentHTML("beforeend",'<p class="an-status">'+esc(STAT[doc.status])+'</p>');if(doc.abbruch)root.insertAdjacentHTML("beforeend",g2abort(doc.abbruch,true));return;}
+  if(STAT[doc.status]){root.insertAdjacentHTML("beforeend",'<p class="an-status">'+esc(STAT[doc.status])+'</p>');if(doc.abbruch)root.insertAdjacentHTML("beforeend",g2abort(doc.abbruch,true));root.insertAdjacentHTML("beforeend",g2excluded(doc));return;}
   var games=(doc.games||[]).slice().sort(function(a,b){var x=a.rank&&a.rank.reviewed,y=b.rank&&b.rank.reviewed;return (x==null?9999:x)-(y==null?9999:y)});
   var changed=games.filter(function(g){return g.decision&&g.decision.value!=="SKIP"&&!favConfirmed(g)}).length;
   var confirmed=games.filter(favConfirmed).length;
@@ -268,11 +268,18 @@ function g2abort(ab,withList){
   return '<div class="g2-abort" role="alert"><b>'+(ab.analysiert?"Teilbericht: Der Lauf wurde abgebrochen":"Der Lauf wurde abgebrochen: kein Spiel analysiert")+'</b><p>'+esc(ab.anzeige||ab.text||"")+'.</p><p>Analysiert: '+esc(ab.analysiert||0)+' · nicht analysiert: '+m.length+'. Für nicht analysierte Spiele gibt es keine Einschätzung und keine Ersatzprognose.</p>'+
     (withList&&m.length?'<ul>'+m.map(function(x){return '<li>'+esc(x.match)+' <span class="g2-dim">'+esc(timeCH(x.kickoff_utc))+'</span></li>'}).join("")+'</ul>':"")+'</div>';
 }
+var G2_EXCL={TECHNICAL_BLOCKER:"Technischer Blocker im ECOBET-Master",NOT_PREMATCH_PROCESSABLE:"Im Master vor dem Prognosekern ausgeschlossen",NOT_ELIGIBLE_LATE:"Zeitschutz: weniger als 30 Minuten bis Anpfiff oder bereits begonnen",NOT_ASSESSABLE_DATA:"Anstosszeit nicht lesbar"};
+// Spiele der Master-Tagesliste ohne Analyse (technischer Blocker, Vorab-Ausschluss, Zeitschutz): jedes mit Grund; keine Einschaetzung, kein Rang, keine Ersatzprognose.
+function g2excluded(doc){
+  var ex=doc.excluded_fixtures||[];if(!ex.length)return "";
+  return '<div class="g2-excl" role="status"><b>'+ex.length+(ex.length===1?" Spiel":" Spiele")+' ohne KI-Gegencheck</b><p>Diese Spiele gehören zum Masterlauf, wurden aber nicht analysiert. Sie haben keinen Rang, keinen Status und keine Ersatzprognose. '+((doc.games||[]).length?'Die übrigen '+esc((doc.games||[]).length)+' Spiele sind in der Liste unten.':'Es wurde kein Spiel analysiert.')+'</p><ul>'+ex.map(function(x){return '<li><b>'+esc(x.match)+'</b> <span class="g2-dim">'+esc(timeCH(x.kickoff_utc))+'</span><br>'+esc(G2_EXCL[x.category]||x.category)+(x.reason_codes&&x.reason_codes.length?' <span class="g2-dim">('+esc(x.reason_codes.join(", "))+')</span>':"")+(x.reason_text?'<br><small>'+esc(x.reason_text)+'</small>':"")+'</li>'}).join("")+'</ul></div>';
+}
 function renderV2(root,doc){
   var gg=doc.gegencheck||{},counts=gg.counts||{},games=(doc.games||[]).slice().sort(function(a,b){var x=a.gegencheck&&a.gegencheck.rank,y=b.gegencheck&&b.gegencheck.rank;return (x==null?9999:x)-(y==null?9999:y)});
   var box=el("div","g2");
   var h='<div class="an-intro"><div class="eyebrow">KI-Gegencheck · '+esc(doc.date||"–")+'</div><h3>Robustheit der ECOBET FAVOURITES</h3><p>Rang und Status bewerten ausschliesslich den ursprünglichen ECOBET FAVOURITE. '+esc(gg.notice||"Keine Trefferwahrscheinlichkeit.")+'</p></div>';
   if(doc.abbruch)h+=g2abort(doc.abbruch,false);
+  h+=g2excluded(doc);
   var prov=gg.history_provenance||{};
   if(gg.history_status&&gg.history_status!=="OK")h+='<p class="g2-alert">Historie und Momentum sind für diesen Lauf '+(gg.history_status==="PARTIAL"?"nur teilweise":"nicht")+' verfügbar.</p>';
   if(prov.mode==="NACHLAUF")h+='<p class="g2-alert">Nachträglich erstellte Historie: Sie belegt nicht, was zum Entscheidzeitpunkt verfügbar war.</p>';
@@ -288,7 +295,7 @@ function renderV2(root,doc){
   h+='<details class="an-nested"><summary>Alternativmärkte und KI TOP (eigene Liste, ohne Einfluss auf den Rang)</summary>'+g2table(["FAV-Rang","Spiel","ECOBET FAVOURITE","Bevorzugter KI-Markt","KI TOP qualitativ","KI TOP rechnerisch"],alt.map(function(g){var m=g.gegencheck.market_choice||{};
     return [esc(g.gegencheck.rank),esc(g.match),esc(g.gegencheck.favourite.market),m.preferred?esc(m.preferred)+(m.label==="ABWEICHEND"?'<small>'+esc(G2_REL[m.relation_to_favourite])+'</small>':''):"kein Markt",esc(g.ki_top_qualitative&&g.ki_top_qualitative.market||"–"),esc(g.ki_top_computational&&g.ki_top_computational.market||"–")]}),"g2-t-alt")+'</details>';
   h+='<details class="an-nested"><summary>So entstehen Status und Rang</summary><p>'+esc(gg.ranking_basis||"")+'</p><p>Skip nur bei nicht belastbarer Robustheit und zwei unabhängigen wesentlichen aktuellen Risiken, einem besonders schwerwiegenden Risiko oder einem belegten historischen Fehlermuster zusammen mit einem aktuellen Modellrisiko. Historie, Quote oder Datenlücken allein führen nie zu Skip. Es gibt keine Quote für Skips.</p><p class="g2-dim">Regeln '+esc(gg.rules&&gg.rules.version)+' · Codes '+esc(gg.codes_version)+'</p></details>';
-  h+='<p class="an-footer-note">Stand '+esc(doc.compiled_utc?timeCH(doc.compiled_utc):doc.date)+' · '+esc(doc.analyst&&doc.analyst.assignment_version||"")+' · '+esc(gg.checked)+' von '+esc(gg.total)+' Spielen geprüft</p>';
+  h+='<p class="an-footer-note">Stand '+esc(doc.compiled_utc?timeCH(doc.compiled_utc):doc.date)+' · '+esc(doc.analyst&&doc.analyst.assignment_version||"")+' · '+esc(gg.checked)+' von '+esc(gg.total)+' Spielen geprüft'+(doc.fixtures_excluded?' · '+esc(doc.fixtures_excluded)+' ohne Analyse (siehe oben)':'')+'</p>';
   box.innerHTML=h;root.appendChild(box);
   var nav=document.querySelector(".nav-shell");if(nav&&getComputedStyle(nav).position==="sticky")box.style.setProperty("--g2-top",nav.offsetHeight+"px");  // Kopfzeile bleibt an grossen Spieltagen sichtbar
   box.addEventListener("click",function(e){
@@ -307,6 +314,7 @@ function renderV2(root,doc){
 var G2COLS="46px minmax(130px,1.3fr) minmax(130px,1.4fr) 52px 70px 92px 50px 116px minmax(140px,1.6fr) minmax(110px,1.2fr)";
 var CSS_V2=
  '.g2{container-type:inline-size;min-width:0}.g2 [hidden]{display:none!important}'+
+ '.g2-excl{margin:10px 0;padding:11px 14px;border:1px solid #e0b45a;border-left-width:5px;border-radius:8px;background:rgba(190,140,40,.14);font-size:.85rem;line-height:1.5;overflow-wrap:anywhere}.g2-excl p{margin:4px 0}.g2-excl ul{margin:6px 0 0;padding-left:18px}.g2-excl li{margin:4px 0}'+
  '.g2-abort{margin:10px 0;padding:11px 14px;border:1px solid #ff9d92;border-left-width:5px;border-radius:8px;background:rgba(160,60,50,.16);font-size:.85rem;line-height:1.5;overflow-wrap:anywhere}.g2-abort p{margin:4px 0}.g2-abort ul{margin:6px 0 0;padding-left:18px;columns:2 260px}'+
  '.g2-filters{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.g2-filter{appearance:none;display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:104px;padding:8px 14px;border-radius:9px;border:1px solid rgba(125,164,177,.3);background:rgba(92,145,159,.12);color:inherit;font:inherit;cursor:pointer}'+
  '.g2-filter b{font-size:1.25rem;line-height:1.15}.g2-filter span{font-size:.78rem;opacity:.85}.g2-filter[aria-pressed="true"]{background:rgba(65,184,191,.22);border-color:#80dfe2;box-shadow:inset 0 0 0 1px #80dfe2}'+
@@ -475,7 +483,7 @@ function boot(){
    if(!active||active===doc.publication_id)return;
    get("runs/"+encodeURIComponent(active)+".json").then(function(run){
      if(token!==requestSerial||currentDay()!==day||run.run?.publication_id!==active||run.run?.date!==day)return;
-     var seen={};(doc.games||[]).concat(doc.abbruch&&doc.abbruch.nicht_analysiert||[]).forEach(function(g){seen[g.fixture_id]=true});
+     var seen={};(doc.games||[]).concat(doc.abbruch&&doc.abbruch.nicht_analysiert||[],doc.excluded_fixtures||[]).forEach(function(g){seen[g.fixture_id]=true});
      var missing=(run.matches||[]).filter(function(m){return !seen[m.fixture_id]});
      if(!missing.length)return;
      var title=panel.querySelector(".an-intro h3");
