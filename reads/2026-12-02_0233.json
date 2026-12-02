@@ -1,0 +1,608 @@
+{
+ "counts": {
+  "derived": 10,
+  "fixtures": 10,
+  "owner_favourite": {
+   "SELECTED": 9,
+   "TIE": 1
+  }
+ },
+ "data_status": "AUTOMATIC_UNVALIDATED",
+ "data_status_note": null,
+ "disclaimer": "Modellinterne Einschaetzung, abgeleitet aus bereits veroeffentlichten ECOBET V2.4 Prediction-Ergebnissen. Keine Wahrscheinlichkeit, keine Quote, keine Erfolgsgarantie. Noch nicht validiert.",
+ "fixtures": [
+  {
+   "away": "Sunderland",
+   "direction": {
+    "coverage_status": "STAERKER_ABGEDECKT",
+    "covered_by": {
+     "expression": "Liverpool to win",
+     "roles": [
+      "BALANCED"
+     ]
+    },
+    "evidence": "MEDIUM",
+    "read": "1X",
+    "read_text": "Heimsieg oder Unentschieden",
+    "status": "READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Liverpool Team Goals Over 1.5",
+    "balanced": "Liverpool to win",
+    "favourite": "Liverpool to win",
+    "favourite_source": "BALANCED",
+    "safe": "Liverpool Draw No Bet"
+   },
+   "fixture_id": "ENG2627_0c9dc59ccc3a",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "goals_max": 3,
+    "goals_min": 2,
+    "read": "Gesamtspiel 2-3",
+    "scope": "TOTAL",
+    "status": "READ",
+    "team": null
+   },
+   "home": "Liverpool",
+   "kickoff_utc": "2026-12-02T19:30:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "Gesamtspiel 2-3",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "Gesamtspiel 2-3",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-02_0233",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-02T04:05:01.658431+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Crystal Palace",
+   "direction": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "read": "1X",
+    "read_text": "Heimsieg oder Unentschieden",
+    "status": "READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Both Teams To Score: Yes",
+    "balanced": "Chelsea Team Goals Over 1.5",
+    "favourite": "Chelsea Team Goals Over 1.5",
+    "favourite_source": "BALANCED",
+    "safe": "Match Total Over 1.5"
+   },
+   "fixture_id": "ENG2627_83afb532a142",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "MEDIUM",
+    "goals_max": 4,
+    "goals_min": 3,
+    "read": "Gesamtspiel 3-4",
+    "scope": "TOTAL",
+    "status": "READ",
+    "team": null
+   },
+   "home": "Chelsea",
+   "kickoff_utc": "2026-12-02T19:30:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "1X",
+      "source": "DIRECTION"
+     },
+     {
+      "evidence": "MEDIUM",
+      "read": "Gesamtspiel 3-4",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "hoehere Evidenzstufe (STRONG gegen MEDIUM)",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "1X",
+     "source": "DIRECTION"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-02_0233",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-02T04:05:01.658431+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Manchester United",
+   "direction": {
+    "coverage_status": "STAERKER_ABGEDECKT",
+    "covered_by": {
+     "expression": "Newcastle United to win",
+     "roles": [
+      "AGGRESSIVE"
+     ]
+    },
+    "evidence": "MEDIUM",
+    "read": "1X",
+    "read_text": "Heimsieg oder Unentschieden",
+    "status": "READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Newcastle United to win",
+    "balanced": "Newcastle United Draw No Bet",
+    "favourite": "Manchester United Team Goals Under 2.5",
+    "favourite_source": "SAFE",
+    "safe": "Manchester United Team Goals Under 2.5"
+   },
+   "fixture_id": "ENG2627_8900922a4589",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "MEDIUM",
+    "goals_max": 1,
+    "goals_min": 0,
+    "read": "Manchester United 0-1",
+    "scope": "AWAY",
+    "status": "READ",
+    "team": "Manchester United"
+   },
+   "home": "Newcastle United",
+   "kickoff_utc": "2026-12-02T20:15:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "MEDIUM",
+      "read": "Manchester United 0-1",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "MEDIUM",
+     "read": "Manchester United 0-1",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-02_0233",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-02T04:05:01.658431+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Brighton & Hove Albion",
+   "direction": {
+    "coverage_status": "GLEICHWERTIG",
+    "covered_by": {
+     "expression": "Bournemouth or Draw",
+     "roles": [
+      "FAVOURITE"
+     ]
+    },
+    "evidence": "MEDIUM",
+    "read": "1X",
+    "read_text": "Heimsieg oder Unentschieden",
+    "status": "READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Both Teams To Score: No",
+    "balanced": "Bournemouth Team Goals Over 1.5",
+    "favourite": "Bournemouth or Draw",
+    "favourite_source": "SAFE",
+    "safe": "Bournemouth or Draw"
+   },
+   "fixture_id": "ENG2627_98c00d89bdda",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "MEDIUM",
+    "goals_max": 1,
+    "goals_min": 0,
+    "read": "Brighton & Hove Albion 0-1",
+    "scope": "AWAY",
+    "status": "READ",
+    "team": "Brighton & Hove Albion"
+   },
+   "home": "Bournemouth",
+   "kickoff_utc": "2026-12-02T20:15:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "MEDIUM",
+      "read": "Brighton & Hove Albion 0-1",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "MEDIUM",
+     "read": "Brighton & Hove Albion 0-1",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-02_0233",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-02T04:05:01.658431+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Arsenal",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Both Teams To Score: Yes",
+    "balanced": "Arsenal Team Goals Over 0.5",
+    "favourite": "Arsenal Team Goals Over 0.5",
+    "favourite_source": "BALANCED",
+    "safe": "Match Total Under 4.5"
+   },
+   "fixture_id": "ENG2627_b1a891552e91",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "MEDIUM",
+    "goals_max": 3,
+    "goals_min": 2,
+    "read": "Gesamtspiel 2-3",
+    "scope": "TOTAL",
+    "status": "READ",
+    "team": null
+   },
+   "home": "Brentford",
+   "kickoff_utc": "2026-12-02T20:15:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "MEDIUM",
+      "read": "Gesamtspiel 2-3",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "MEDIUM",
+     "read": "Gesamtspiel 2-3",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-02_0233",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-02T04:05:01.658431+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Leeds United",
+   "direction": {
+    "coverage_status": "STAERKER_ABGEDECKT",
+    "covered_by": {
+     "expression": "Manchester City to win",
+     "roles": [
+      "AGGRESSIVE"
+     ]
+    },
+    "evidence": "STRONG",
+    "read": "1X",
+    "read_text": "Heimsieg oder Unentschieden",
+    "status": "READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Manchester City to win",
+    "balanced": "Manchester City Team Goals Over 1.5",
+    "favourite": "Manchester City Team Goals Over 1.5",
+    "favourite_source": "BALANCED",
+    "safe": "Manchester City Team Goals Over 0.5"
+   },
+   "fixture_id": "ENG2627_d68a22e7fb37",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "MEDIUM",
+    "goals_max": 3,
+    "goals_min": 2,
+    "read": "Gesamtspiel 2-3",
+    "scope": "TOTAL",
+    "status": "READ",
+    "team": null
+   },
+   "home": "Manchester City",
+   "kickoff_utc": "2026-12-02T19:30:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "MEDIUM",
+      "read": "Gesamtspiel 2-3",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "MEDIUM",
+     "read": "Gesamtspiel 2-3",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-02_0233",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-02T04:05:01.658431+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Nottingham Forest",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Match Total Under 3.5",
+    "balanced": "Hull City Team Goals Under 2.5",
+    "favourite": "Hull City Team Goals Under 2.5",
+    "favourite_source": "BALANCED",
+    "safe": "Match Total Under 4.5"
+   },
+   "fixture_id": "ENG2627_f8b52f77cfb0",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "MEDIUM",
+    "goals_max": 3,
+    "goals_min": 2,
+    "read": "Gesamtspiel 2-3",
+    "scope": "TOTAL",
+    "status": "READ",
+    "team": null
+   },
+   "home": "Hull City",
+   "kickoff_utc": "2026-12-02T19:30:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "MEDIUM",
+      "read": "Gesamtspiel 2-3",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "MEDIUM",
+     "read": "Gesamtspiel 2-3",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-02_0233",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-02T04:05:01.658431+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Everton",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "First Half Under 1.5",
+    "balanced": "Match Total Under 3.5",
+    "favourite": "Match Total Under 3.5",
+    "favourite_source": "BALANCED",
+    "safe": "Everton Team Goals Under 2.5"
+   },
+   "fixture_id": "ENG2627_fdfa45d7da06",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "goals_max": 3,
+    "goals_min": 1,
+    "read": "Gesamtspiel 1-3",
+    "scope": "TOTAL",
+    "status": "READ",
+    "team": null
+   },
+   "home": "Aston Villa",
+   "kickoff_utc": "2026-12-02T20:15:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "Gesamtspiel 1-3",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "Gesamtspiel 1-3",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-02_0233",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-02T04:05:01.658431+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Atlético de Madrid",
+   "direction": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "MEDIUM",
+    "read": "1X",
+    "read_text": "Heimsieg oder Unentschieden",
+    "status": "READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Match Total Over 3.5",
+    "balanced": "FC Barcelona Team Goals Over 1.5",
+    "favourite": "FC Barcelona Team Goals Over 1.5",
+    "favourite_source": "BALANCED",
+    "safe": "Match Total Over 1.5"
+   },
+   "fixture_id": "ESP2627_e5c497bf4398",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "MEDIUM",
+    "goals_max": 3,
+    "goals_min": 2,
+    "read": "FC Barcelona 2-3",
+    "scope": "HOME",
+    "status": "READ",
+    "team": "FC Barcelona"
+   },
+   "home": "FC Barcelona",
+   "kickoff_utc": "2026-12-02T20:30:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "MEDIUM",
+      "read": "1X",
+      "source": "DIRECTION"
+     },
+     {
+      "evidence": "MEDIUM",
+      "read": "FC Barcelona 2-3",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "gleiche Evidenzstufe (MEDIUM), keine Rangfolge erzwungen",
+    "selected": null,
+    "status": "TIE"
+   },
+   "run_id": "2026-12-02_0233",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-02T04:05:01.658431+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Real Madrid",
+   "direction": {
+    "coverage_status": "GLEICHWERTIG",
+    "covered_by": {
+     "expression": "Real Madrid or Draw",
+     "roles": [
+      "SAFE"
+     ]
+    },
+    "evidence": "STRONG",
+    "read": "X2",
+    "read_text": "Auswaertssieg oder Unentschieden",
+    "status": "READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Both Teams To Score: Yes",
+    "balanced": "Real Madrid Team Goals Over 1.5",
+    "favourite": "Real Madrid Team Goals Over 1.5",
+    "favourite_source": "BALANCED",
+    "safe": "Real Madrid or Draw"
+   },
+   "fixture_id": "ESP2627_f9b804a53ee0",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "MEDIUM",
+    "goals_max": 4,
+    "goals_min": 3,
+    "read": "Gesamtspiel 3-4",
+    "scope": "TOTAL",
+    "status": "READ",
+    "team": null
+   },
+   "home": "Real Sociedad",
+   "kickoff_utc": "2026-12-02T18:00:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "MEDIUM",
+      "read": "Gesamtspiel 3-4",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "MEDIUM",
+     "read": "Gesamtspiel 3-4",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-02_0233",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-02T04:05:01.658431+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  }
+ ],
+ "generated_at_utc": "2026-12-02T04:05:01.658431+00:00",
+ "logical_run_id": "ECOBET_LRUN_638109b6db60432991c1b50826d73a18",
+ "publication_id": "2026-12-02_0233",
+ "rules": {
+  "coverage_and_owner_favourite": "RULES_COVERAGE_OWNERFAV_v1",
+  "direction": "DIRECTION_READ_SCENARIO_V1",
+  "goal_range": "GOAL_RANGE_EXT_V1_V2_STAB_MIN_0.67",
+  "imported_pins": {
+   "C:\\ECOBET\\reports\\OWNERFAV_V1_20261105\\RULES_COVERAGE_OWNERFAV_v1.md": "646b9b144e2d4bb88e1e91a61fbce0b2a57b961908abfbe1c67ff663a6ffa497",
+   "C:\\ECOBET\\reports\\OWNERFAV_V1_20261105\\coverage_ownerfav.py": "9af22a43803db0a6b21987ff216358f3d1f5451e0a605d7851216cd9be079158",
+   "C:\\ECOBET\\reports\\READS_SHADOW_V1\\RULES_READS_v1.md": "13dfcde3b206f858bbd41f1a5f62dc7625576c6ea9fd816a5402c3da2484bc60",
+   "C:\\ECOBET\\reports\\READS_SHADOW_V1\\reads_runner.py": "c025df64a96c1b46c62937528767bc03a96fc4d10a65f08b38a5da5f4b057089"
+  },
+  "rules_sha256": "7484a1a98baf3905f255f1ba65955ea4580b2fdaa84d9eb495c90f2aa505bf75",
+  "runner": "READS_RUNNER_V2_1"
+ },
+ "run_date": "2026-12-02",
+ "run_id": "2026-12-02_0233",
+ "schema": "ECOBET_READS_PUBLIC_V1",
+ "source": {
+  "derived_file_sha256": "23e2b3e7dc339b6085383bd0153ad4afb7ac0162b719d342da2a99964c3fbb54",
+  "published_at_utc": "2026-12-02T02:34:38.689214+00:00",
+  "record_content_hash": "sha256:64ccce90cb62d21559b13b920b49f417ec74f1575ccd506dfe6c5c0883661b35",
+  "source_file_sha256": "d6b002258631202a8483fcf863de96602831fda637ef06ab58425b821fcfb61b"
+ }
+}
