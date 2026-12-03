@@ -1,0 +1,171 @@
+{
+ "content_sha256": "535636d0cbe0d2ed8f8ea7f1ad461eaab389d5b336e1c87830e3a2d505b74f37",
+ "counts": {
+  "excluded": 0,
+  "fixtures": 1,
+  "not_evaluable": 0,
+  "ranked": 1,
+  "tiers": {
+   "HOCH": 0,
+   "MITTEL": 0,
+   "NIEDRIG": 1
+  }
+ },
+ "data_status": "AUTOMATIC_UNVALIDATED",
+ "data_status_note": null,
+ "disclaimer": "Modellinterne Stabilitaet der bestehenden FAVOURITE Prediction. Keine Trefferwahrscheinlichkeit, keine Quote, keine Erfolgsaussage. Punkte sind Ordnungspunkte, keine Prozent.",
+ "excluded": [],
+ "fixture_timing": {
+  "ENG2627_0dbabb7381d9": "PRE_KICKOFF"
+ },
+ "generated_at_utc": "2026-12-03T04:10:01.682546+00:00",
+ "module_sha256": "245175de4afabec36ccd3b948a181d8f0eb7ea6dba25ddae6f72c3f2571fc9eb",
+ "not_evaluable": [],
+ "publication": {
+  "derived_file_sha256": "a475cb6dac6f1a01cb4a8075e919ce6929f0ae367fa3c183477f97cd8a2707f4",
+  "logical_run_id": "ECOBET_LRUN_bceb4cf108b744adbc4e6c517d7a84c6",
+  "publication_id": "2026-12-03_0211",
+  "run_date": "2026-12-03"
+ },
+ "publication_id": "2026-12-03_0211",
+ "ranked": [
+  {
+   "away": "Fulham",
+   "competition": "Premier League",
+   "coverage": {
+    "all": {
+     "confirmed": 2,
+     "of": 3,
+     "push": 1
+    },
+    "four": {
+     "confirmed": 2,
+     "of": 3,
+     "scores": [
+      {
+       "confirms": true,
+       "result": "HIT",
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "result": "HIT",
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": null,
+       "result": "PUSH",
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      },
+      {
+       "confirms": false,
+       "result": "MISS",
+       "role": "TAIL",
+       "score": "1-2"
+      }
+     ],
+     "text": "2/3"
+    },
+    "modal_confirms": true,
+    "push_scenarios_four": 1
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -3,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-03",
+   "favourite": "Tottenham Hotspur Draw No Bet",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ENG2627_0dbabb7381d9",
+   "home": "Tottenham Hotspur",
+   "kickoff_utc": "2026-12-03T20:00:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [
+    "DNB_PUSH_SZENARIEN_NEUTRAL_1",
+    "KEINE_GEGENWELT_SZENARIEN"
+   ],
+   "path_support": [
+    {
+     "expression": "Match Total Under 4.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Tottenham Hotspur Team Goals Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-03_0211",
+   "rank": 1,
+   "reason": "2/3 Szenarien bestaetigen (modales Szenario bestaetigt), 1 Remis-Szenario(s) als PUSH neutral (weder HIT noch MISS). Hauptwelt traegt; Gegenwelt traegt mit; Tail 0/1; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt MITTEL. Datenlage 3 Abzug. Punkte 31.7 -> NIEDRIG.",
+   "run_id": "ECOBET_LRUN_bceb4cf108b744adbc4e6c517d7a84c6",
+   "stability": {
+    "components": {
+     "A_scenarios": 20.0,
+     "B_worlds": 6.0,
+     "C_paths": 2,
+     "D_penalty": -3,
+     "E_market": 6.7,
+     "contradictions_penalty": 0
+    },
+    "score": 31.7,
+    "tier": "NIEDRIG"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_alt_level_low_event",
+     "s_primary_controlled_home"
+    ],
+    "competing_scenarios": {
+     "confirmed": 0,
+     "of": 0
+    },
+    "competing_supports": true,
+    "competing_world": "s_alt_level_low_event",
+    "primary_supports": true,
+    "primary_world": "s_primary_controlled_home",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 0,
+     "of": 1
+    }
+   }
+  }
+ ],
+ "rules_sha256": "dbe03a83d9ebc39ec708ccaa3735af832f8d7802035ff3b749af1bb335aff307",
+ "rules_version": "FAVOURITE_STABILITY_V1_2",
+ "run_date": "2026-12-03",
+ "run_id": "ECOBET_LRUN_bceb4cf108b744adbc4e6c517d7a84c6",
+ "run_status": "RUN_COMPLETE",
+ "schema": "ECOBET_FAVOURITE_STABILITY_V1",
+ "source": {
+  "record_content_hash": "sha256:d0a2f3f8daab9bfb52a6afdce6e8a719cf09d41066c2617cfb90f2be7d9d2b48",
+  "source_file_sha256": "ffcf879635234a4a8fd831c52af19b0a21e3813703836a8514f726918d50b3df",
+  "source_schema": "2.1"
+ },
+ "tier_thresholds": {
+  "HOCH": 55,
+  "MITTEL": 40
+ }
+}
