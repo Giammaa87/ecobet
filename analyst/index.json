@@ -153,7 +153,10 @@
    "schema": "ECOBET_AI_ANALYST_DAY_V1",
    "seal_sha256": "b951ca4e302c22e698d73efc6c99358166891179d8c8be31a23a2c63f282a3c0",
    "status": "OK"
-  },
+  }
+ },
+ "schema": "ECOBET_AI_ANALYST_INDEX_V1",
+ "superseded": {
   "2026-12-04_ANALYST_ERROR": {
    "bytes_sha256": "157f292defc50f64dc20d5a8bd63be12ad748eee193261a658463328343e0179",
    "bytes_sha256_sealed_file": "157f292defc50f64dc20d5a8bd63be12ad748eee193261a658463328343e0179",
@@ -164,8 +167,10 @@
    "reviewed": 0,
    "schema": "ECOBET_AI_ANALYST_DAY_V1",
    "seal_sha256": "7a95dc59ded5d95fa1ed0f0f412e602670670e3069dc9a060d310ff54887dff0",
-   "status": "ANALYST_ERROR"
+   "status": "ANALYST_ERROR",
+   "superseded_at_utc": "2026-12-04T11:10:53Z",
+   "superseded_by": "2026-12-04_0219",
+   "superseded_reason": "RECOVERY_OHNE_MODELLAUFRUF"
   }
- },
- "schema": "ECOBET_AI_ANALYST_INDEX_V1"
+ }
 }
