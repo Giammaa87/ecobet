@@ -1,0 +1,5519 @@
+{
+ "schema": "ECOBET_AI_ANALYST_DAY_V1",
+ "status": "OK",
+ "date": "2026-12-04",
+ "publication_id": "2026-12-04_0219",
+ "master_run": {
+  "logical_run_id": "ECOBET_LRUN_426837e492df4ac2a4dab6ffc0b8b78f",
+  "publication_id": "2026-12-04_0219",
+  "fixture_count": 4,
+  "first_kickoff_utc": "2026-12-04T19:30:00Z",
+  "queue_fixture_count": 4
+ },
+ "analyst": {
+  "assignment_version": "ANALYST_ASSIGNMENT_V2",
+  "assignment_sha256": "bdfcb5b7bdc5f0b378959269644f1b271c983383d77583dcc32538acd54331d8",
+  "package_sha256": "34684d2587e2a0af6a31cf731351c219b8d958a6d86820806a3a1bf24eee518b",
+  "execution_path": "RECOVERY_OHNE_MODELLAUFRUF",
+  "recovery": {
+   "art": "NEUAUFBAU_AUS_VORHANDENEN_ANALYSEN_OHNE_MODELLAUFRUF",
+   "utc": "2026-12-04T11:07:19Z",
+   "grund": "Berichtspruefung wertete chain_mapping bei Befunden der Gegenpruefung nicht aus",
+   "validierungspaket_sha256": "8238b59703f30df75018046d0cd926cd7e394cb6fd8b58ffd3e6cb3ab7ae0582",
+   "reviews_sha256": "5d1000db5a22245fb96c2bf92a34872fcac1d17e4c7772345977e8fb7da5403a",
+   "urspruenglicher_ausfuehrungsweg": "SCHEDULED_WINDOWS_TASK_V1"
+  }
+ },
+ "fixtures_total": 4,
+ "fixtures_reviewed": 4,
+ "fixtures_not_eligible": 0,
+ "original_ranking_rules": "RANKING_RULES_V1",
+ "reviewed_ranking_basis": "KI-Gegencheck V2: Rang nach Status, Robustheit, unabhängigen wesentlichen Risiken, Wesentlichkeit, weiteren bestätigten Prüfcodes, Belegstärke; Quote nur als letztes Gleichstandskriterium. Bewertet wird ausschliesslich der ECOBET FAVOURITE; Alternativmärkte zählen nicht.",
+ "no_result_knowledge_statement": "Diese Gegenprüfung (Block 1: GER2627_0e7405566548, FRA2627_163a77cb478f, ITA2627_af9da1e6b2af, ESP2627_806c08315ec6) beruht ausschließlich auf Informationen vor Anpfiff aus Phase-Q-Paketen, Prüfpaketen (an_digest.py) und dem Verfügbarkeitsabgleich; es wurden keine Spielresultate eingesehen oder verwendet.",
+ "games": [
+  {
+   "fixture_id": "FRA2627_163a77cb478f",
+   "match": "Toulouse – Paris Saint-Germain",
+   "competition": "FRA_LIGUE_1",
+   "kickoff_utc": "2026-12-04T19:45:00Z",
+   "eligibility": {
+    "status": "ELIGIBLE",
+    "reason": "Anstoss in 855 min (>= 30)"
+   },
+   "original": {
+    "rank": 2,
+    "score": 0.4673,
+    "best_path": "FAVOURITE",
+    "best_market": "Match Total Over 1.5",
+    "fixture_category": "PARTIAL_AGREEMENT",
+    "published_odds": 1.117
+   },
+   "ecobet": {
+    "FAVOURITE": {
+     "market": "Match Total Over 1.5",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.117
+    },
+    "SAFE": {
+     "market": "Match Total Over 1.5",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.117
+    },
+    "BALANCED": {
+     "market": "Paris Saint-Germain Draw No Bet",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.174
+    },
+    "AGGRESSIVE": {
+     "market": "Paris Saint-Germain to win",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.475
+    }
+   },
+   "ki_top_computational": {
+    "market": "Paris Saint-Germain Team Goals Over 0.5",
+    "p_low": 0.8,
+    "p_high": 0.9,
+    "worst_case_p": 0.8,
+    "origin": "PILOT05_UNCHANGED"
+   },
+   "home": "Toulouse",
+   "away": "Paris Saint-Germain",
+   "ki_top_qualitative": {
+    "market": "Paris Saint-Germain Draw No Bet",
+    "confidence": "HIGH",
+    "reasoning": "PSG ist trotz drei fehlender Offensiv-/Defensivspieler (Kvaratskhelia, Doue, Nuno Mendes) weiterhin in der Breite deutlich ueberlegen (Hakimi, Dembele, Vitinha, Zaire-Emery, Ferran Torres als Ersatz im Zentrum) und dominiert den direkten Vergleich klar (4 von 5 letzten Duellen gewonnen, 2.8 Tore/Spiel auswaerts in diesen Duellen). Season-Form bestaetigt die Kluft: PSG 2.25 Tore/Spiel bei xG 2.4 und xGA nur 1.29, Toulouse mit soliderer Offensive (xG 1.73) aber deutlich durchlaessigerer Abwehr. Draw No Bet statt reinem Sieg, weil Toulouse zuhause zuletzt ueberdurchschnittlich punktete und PSGs XI-Wertabdeckung mit 84.1 Prozent nur PARTIAL ist.",
+    "differs_from_computational": true,
+    "difference_explanation": "Der rechnerische KI TOP lautet 'Paris Saint-Germain Team Goals Over 0.5'. Phase Q wählte blind die breitere Absicherung 'Paris Saint-Germain Draw No Bet', gestützt auf Kaderbreite, Head-to-Head (4 von 5 Siegen) und Saisonform. Beide Stände teilen dieselbe Grundannahme einer klaren PSG-Überlegenheit; der rechnerische Markt verlangt nur ein PSG-Tor und ist damit angesichts einer Saison-Trefferquote von 2.25 Toren/Spiel sogar enger und sicherer gefasst als Phase Qs DNB-Wahl.",
+    "difference_explanation_origin": "POST_DISCLOSURE_REVIEW",
+    "q_seal_sha256": "e37d620c3d405145e56781ddba0f428ef67984f0eacddeb34831f019880df995"
+   },
+   "phase_q": {
+    "sealed_utc": "2026-12-04T06:09:23Z",
+    "result_sha256": "4ae969be8fe4d9f16be6a33698173d0ed5e451c63e5b3c9a0232a7858b7107c9",
+    "xi_elo_check": {
+     "status": "CHECKED",
+     "summary": "Basis-Elo-Abstand -285.0 (1704 Toulouse minus 1989 PSG). Modus EMPIRICAL_BOTH ACTIVE: Toulouse strength_ratio 0.98 -> effective_adjustment 351.1135 x ln(0.98) = rund -7.09 (Paket: -7.028, Rundungsdifferenz aus gerundetem ratio); PSG strength_ratio 1.002 -> 351.1135 x ln(1.002) = rund 0.70 (Paket: 0.712). Final_elo Toulouse 1696.972, PSG 1989.712, adjusted_gap -292.7 bestaetigt. Die Anpassung vertieft den PSG-Vorteil leicht trotz drei bekannter PSG-Ausfaelle, weil PSGs Wertabdeckung mit 84.1 Prozent (LOW_PLAYER_VALUE_COVERAGE, Gate PARTIAL) nur teilweise auf die fehlenden Spieler reagiert; die Rechnung selbst ist korrekt nachvollzogen."
+    },
+    "research_log": [
+     {
+      "source": "https://thehardtackle.com/round-up/2026/12/03/toulouse-vs-psg-preview-prediction-probable-lineups-tactics-team-news-key-stats/",
+      "retrieved_utc": "2026-12-04T06:01:17.674Z",
+      "claim": "Nicolaisen grosser Zweifel nach Pausenauswechslung, McKenzie Zweifel (Hamstring), Messali fehlt (Oberschenkel). PSG ohne Kvaratskhelia und Doue (Kreuzband), ohne Nuno Mendes (Bein); Longoni und Marquinhos Zweifelsfaelle.",
+      "retrieved_utc_model_value": "2026-12-04T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_WEBFETCH",
+       "tool": "WebFetch",
+       "tool_use_id": "toolu_01YWcq14fHC2Qma6G7QPLpAz",
+       "session_id": "ad41e2f6-e5c8-47cd-92b3-c63a424438c3",
+       "tool_call_utc": "2026-12-04T06:01:17.455Z"
+      }
+     },
+     {
+      "source": "https://thefootballfaithful.com/psg-xi-vs-toulouse-predicted-lineup/",
+      "retrieved_utc": "2026-12-04T06:01:19.728Z",
+      "claim": "PSG ohne Kvaratskhelia, Doue (beide Kreuzband) und Nuno Mendes (Bein); Longoni Zweifel (Oberschenkel); Ferran Torres als Mittelstuermer erwartet.",
+      "retrieved_utc_model_value": "2026-12-04T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_WEBFETCH",
+       "tool": "WebFetch",
+       "tool_use_id": "toolu_01W27e3mVi2sQgayvktvYnr8",
+       "session_id": "ad41e2f6-e5c8-47cd-92b3-c63a424438c3",
+       "tool_call_utc": "2026-12-04T06:01:19.323Z"
+      }
+     }
+    ]
+   },
+   "ecobet_agreement": {
+    "FAVOURITE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "COMPATIBLE",
+     "assumption_comment": "Phase Q sah PSG klar überlegen (Draw No Bet, HIGH), was die Grundannahme von 'Match Total Over 1.5' (ausreichend Tore, v. a. durch PSG) stützt, aber Q äußerte sich nicht direkt zur Gesamttor-Linie."
+    },
+    "SAFE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "COMPATIBLE",
+     "assumption_comment": "Identischer Markt wie FAVOURITE (Match Total Over 1.5)."
+    },
+    "BALANCED": {
+     "market_agreement": "EXACT",
+     "assumption_agreement": "EXACT",
+     "assumption_comment": "BALANCED (Paris Saint-Germain Draw No Bet) ist wortgleich mit dem qualitativen KI TOP aus Phase Q."
+    },
+    "AGGRESSIVE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "PARTIAL",
+     "assumption_comment": "Phase Q wählte bewusst Draw No Bet statt reinem Sieg, weil Toulouse zuhause zuletzt überdurchschnittlich punktete und PSGs Wertabdeckung nur PARTIAL ist (84.1%)."
+    }
+   },
+   "findings": [
+    {
+     "finding_id": "Q1",
+     "finding": {
+      "text": "Fuer Fabian Ruiz, im Paket als OUT gefuehrt, wurde in den verfuegbaren Vorberichten keine Verletzungs- oder Sperr-Meldung gefunden.",
+      "origin": "EXTERNAL",
+      "source_ids": []
+     },
+     "material": false,
+     "sporting_effect": "Keine neue Information; Ruiz ist ohnehin Rotationsspieler mit begrenztem Effekt auf die Marktbewertung.",
+     "affected_markets_neutral": [],
+     "not_material_reason": "Keine Quelle gefunden, die den Ausfall bestaetigt oder widerspricht; PSGs Kader-Tiefe im Mittelfeld (Vitinha, Zaire-Emery, Neves) macht den Effekt ohnehin klein.",
+     "phase": "Q"
+    },
+    {
+     "finding_id": "Q2",
+     "finding": {
+      "text": "Mark McKenzie wird von Toulouse-Vorberichten als Zweifelsfall (Hamstring) gefuehrt; im Paket ist er als PREDICTED_STARTER ohne Verfuegbarkeits-Flag erfasst.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S1"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Faellt McKenzie als Innenverteidiger aus, schwaecht das zusaetzlich eine ohnehin unterlegene Toulouse-Abwehr gegen PSGs Offensive weiter.",
+     "affected_markets_neutral": [
+      {
+       "market": "Paris Saint-Germain to win",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "Paris Saint-Germain Draw No Bet",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "Match Total Over 2.5",
+       "effect": "leicht gestuetzt"
+      }
+     ],
+     "materiality": {
+      "area": "SPIELER_XI",
+      "level": "M2"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "effect": "gestützt",
+       "why": "McKenzie (Innenverteidiger) ist laut Vorbericht Zweifelsfall, im Paket aber als PREDICTED_STARTER ohne Flag geführt; fällt er aus, schwächt das eine ohnehin unterlegene Toulouse-Abwehr weiter, mehr Tore wahrscheinlicher."
+      },
+      {
+       "path": "BALANCED",
+       "effect": "gestützt",
+       "why": "schwächere Toulouse-Abwehr stützt auch PSG Draw No Bet."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "effect": "gestützt",
+       "why": "ebenso beim PSG-Sieg-Markt."
+      }
+     ],
+     "decision_effect": "Stützt die Robustheit des FAVOURITE zusätzlich; kein Gegenrisiko."
+    },
+    {
+     "finding_id": "Q3",
+     "finding": {
+      "text": "Reproduktion: PSGs angepasster Elo steigt trotz drei bestaetigter Ausfaelle (Kvaratskhelia, Doue, Nuno Mendes) leicht (+0.712 bzw. +0.70 nachgerechnet), weil die Wertabdeckung mit 84.1 Prozent nur PARTIAL ist (LOW_PLAYER_VALUE_COVERAGE) und die verbleibende Kadertiefe (Dembele, Hakimi, Vitinha, Zaire-Emery) die current_xi_strength (13.21) dennoch hoch haelt.",
+      "origin": "REPRODUCED",
+      "source_ids": [
+       "S1",
+       "S2"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Der PSG-Vorteil im angepassten Elo (-292.7) ist nicht durch eine Unterschaetzung der Ausfaelle verzerrt, sondern spiegelt echte Kadertiefe; die Rechnung bleibt damit sportlich plausibel trotz der drei Abgaenge.",
+     "affected_markets_neutral": [
+      {
+       "market": "Paris Saint-Germain Draw No Bet",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "Toulouse or Draw",
+       "effect": "geschwaecht"
+      }
+     ],
+     "materiality": {
+      "area": "ELO_ADJUSTMENT",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "BALANCED",
+       "effect": "gestützt",
+       "why": "PSGs angepasster Elo-Vorteil (-292.7) bleibt trotz drei Ausfällen bestehen und spiegelt echte Kadertiefe (Dembele, Hakimi, Vitinha, Zaire-Emery)."
+      },
+      {
+       "path": "FAVOURITE",
+       "effect": "neutral, bereits eingepreist",
+       "why": "Marktwert hängt nicht direkt vom Elo-Abstand ab, bestätigt aber die generelle PSG-Dominanz."
+      }
+     ],
+     "decision_effect": "BERUECKSICHTIGT: Kvaratskhelia/Doue/Nuno Mendes sind bereits korrekt in der aktiven XI-Anpassung (EMPIRICAL_BOTH) eingepreist, kein zusätzliches Risiko."
+    },
+    {
+     "finding_id": "Q4",
+     "finding": {
+      "text": "Head-to-Head: PSG gewann 4 der letzten 5 Duelle mit 14:7 Toren, davon 2 von 3 Auswaertsspielen am selben Ort; Saisonform PSG 2.25 Tore/Spiel bei xGA 1.29 auswaerts, Toulouse season_to_date xGA 1.39.",
+      "origin": "REPRODUCED",
+      "source_ids": []
+     },
+     "material": true,
+     "sporting_effect": "Historische und aktuelle Form stuetzen einen klaren PSG-Vorteil, der auch ohne die drei Ausfaelle Bestand haette.",
+     "affected_markets_neutral": [
+      {
+       "market": "Paris Saint-Germain Draw No Bet",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "Match Total Over 2.5",
+       "effect": "leicht gestuetzt"
+      }
+     ],
+     "materiality": {
+      "area": "FORM_STATISTIK",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "effect": "gestützt",
+       "why": "PSG 2.25 Tore/Spiel, xGA 1.29 auswärts; 4 von 5 der letzten Duelle gewonnen (14:7 Tore)."
+      },
+      {
+       "path": "BALANCED",
+       "effect": "gestützt",
+       "why": "gleiche Form-/Historiendaten stützen PSG Draw No Bet."
+      }
+     ],
+     "decision_effect": "Stützt CONFIRM_FAVOURITE eigenständig."
+    },
+    {
+     "finding_id": "PD1",
+     "finding": {
+      "text": "Laut AVAILABILITY_CHECK sind Alessandro Longoni und Marquinhos (beide PSG, laut Quelle Zweifelsfälle) im Eingabestand nicht als Ausfall erfasst (NICHT_ALS_AUSFALL_ERFASST).",
+      "origin": "AVAILABILITY_CHECK",
+      "source_ids": [
+       "S1",
+       "S2"
+      ]
+     },
+     "material": false,
+     "sporting_effect": "Beide sind Rotations-/Ersatzspieler ohne Stammplatz; PSGs Kadertiefe macht einen etwaigen Ausfall sportlich vernachlässigbar.",
+     "affected_markets_neutral": [],
+     "not_material_reason": "Longoni und Marquinhos sind laut Paket PREDICTED_BENCH ohne Stammplatz-Rolle; selbst bei Ausfall ändert sich die PSG-XI-Stärke praktisch nicht.",
+     "phase": "POST_DISCLOSURE"
+    }
+   ],
+   "decision": {
+    "value": "CONFIRM_FAVOURITE",
+    "preferred_market": {
+     "source": "FAVOURITE",
+     "market_text": "Match Total Over 1.5"
+    },
+    "reasoning": "Kein wesentliches aktuelles Risiko gegen den FAVOURITE: Die drei bestätigten PSG-Ausfälle sind bereits über die aktive XI-Anpassung eingepreist (G3), McKenzies Zweifel schwächt Toulouse zusätzlich (G2), und Form/Historie stützen eindeutig ausreichend Tore (G4); die einzige Gegenkorrektur (Nicolaisen milder als im Paket) ist zu gering (M1), um die Annahme zu gefährden."
+   },
+   "favourite_market_confirmed": true,
+   "machine_checks": {
+    "availability": [
+     {
+      "player": "Rasmus Nicolaisen",
+      "team": "home",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Rasmus Nicolaisen",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Mark McKenzie",
+      "team": "home",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Mark McKenzie",
+      "pack_status": "UNKNOWN",
+      "pack_role": "PREDICTED_STARTER",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Rafik Messali",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Rafik Messali",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Khvicha Kvaratskhelia",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Khvicha Kvaratskhelia",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Désiré Doué",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Désiré Doué",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Nuno Mendes",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Nuno Mendes",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Alessandro Longoni",
+      "team": "away",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Alessandro Longoni",
+      "pack_status": "UNKNOWN",
+      "pack_role": "PREDICTED_BENCH",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Marquinhos",
+      "team": "away",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Marquinhos",
+      "pack_status": "UNKNOWN",
+      "pack_role": "PREDICTED_BENCH",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     }
+    ],
+    "availability_claims_missing": false,
+    "xi_adjustment_active": {
+     "home": true,
+     "away": true
+    },
+    "pack_claim_conflicts": []
+   },
+   "preferred_market_fragility_assessment": {
+    "text": "Der FAVOURITE (Match Total Over 1.5, Quote 1.117, Stability MITTEL 42) ist strukturell gut gestützt, bleibt aber ein Gesamttor-Markt mit vergleichsweise geringem Puffer. Das Pilot-05-Modell stuft das Szenario 'frühe PSG-Führung wird verwaltet, Spiel bleibt unter 1.5 Toren' selbst für diesen Markt nur als NIEDRIG wahrscheinlich ein, was die Einschätzung stützt. Die DNB-Variante (BALANCED) wäre defensiver, verzichtet jedoch auf diesen für die Grunddominanz ausreichenden Puffer nicht."
+   },
+   "detail_md": "## Toulouse – Paris Saint-Germain (FRA2627_163a77cb478f)\n\n**FAVOURITE:** Match Total Over 1.5 (Quote 1.117, Stability MITTEL 42).\n\nPhase Q bestätigt über die Reproduktion der Elo-Anpassung (EMPIRICAL_BOTH ACTIVE), dass die drei bekannten PSG-Ausfälle (Kvaratskhelia, Doué, Nuno Mendes) bereits korrekt in der XI-Wertabdeckung (84.1%, PARTIAL) verarbeitet sind und der PSG-Vorteil (-292.7) echte Kadertiefe widerspiegelt (G3, BERUECKSICHTIGT). Zusätzlich fand Phase Q, dass Toulouse-Verteidiger McKenzie laut Vorbericht Zweifelsfall ist, im Paket aber ohne Flag geführt wird (G2, M2, STUETZT) – das schwächt Toulouses Abwehr weiter zugunsten von mehr Toren. Die einzige Gegenkorrektur betrifft Nicolaisen (laut Quelle nur Zweifelsfall statt OUT, G1, M1) und ist zu gering, um ein wesentliches Risiko zu begründen. Head-to-Head (4/5 Siege, 14:7 Tore) und Saisonform (PSG 2.25 Tore/Spiel) stützen zusätzlich (G4). Kein wesentliches aktuelles Risiko gegen den FAVOURITE identifiziert. Belegstärke B. Entscheidung: CONFIRM_FAVOURITE, Status BESTAETIGUNG.",
+   "_pos": null,
+   "gegencheck": {
+    "status": "BESTAETIGUNG",
+    "status_model": "BESTAETIGUNG",
+    "allowed_status": [
+     "VORSICHT",
+     "BESTAETIGUNG"
+    ],
+    "skip_basis": [],
+    "blockers_confirmation": [],
+    "robustness": "BELASTBAR",
+    "evidence_grade": "B",
+    "evidence_reasons": [
+     "nur 2 belegte Quelle(n)"
+    ],
+    "normalization": [],
+    "rule_trace": [],
+    "material_risks": [],
+    "independent_risks": [],
+    "unanswered_codes": [],
+    "history_recurrence_used": null,
+    "assumption": "Im Spiel Toulouse gegen Paris Saint-Germain fallen insgesamt mindestens zwei Tore, hauptsächlich getragen von PSGs Offensivstärke.",
+    "break_scenario": {
+     "text": "PSG erzielt früh ein Tor und verwaltet die Führung kontrolliert, während Toulouse offensiv harmlos bleibt und das Spiel insgesamt unter zwei Toren endet.",
+     "beleg": "NICHT_BELEGT"
+    },
+    "findings": [
+     {
+      "id": "G1",
+      "bereich": "PERSONAL",
+      "ursache": "nicolaisen_status_milder_als_eingabestand",
+      "text": "Nicolaisen ist laut Vorbericht nur großer Zweifelsfall nach Pausenauswechslung, im Paket aber als OUT geführt; Toulouses Abwehr könnte real geringfügig stabiler sein als modelliert.",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M1",
+      "kategorie": "UNTERSCHAETZT",
+      "belege": [
+       "S1",
+       "A3"
+      ]
+     },
+     {
+      "id": "G2",
+      "bereich": "PERSONAL",
+      "ursache": "mckenzie_zweifel_nicht_erfasst",
+      "text": "McKenzie wird von Toulouse-Vorberichten als Zweifelsfall (Hamstring) geführt, im Paket aber ohne Verfügbarkeits-Flag als PREDICTED_STARTER erfasst; fällt er aus, schwächt das die ohnehin unterlegene Abwehr zusätzlich.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M2",
+      "kategorie": "NEU",
+      "belege": [
+       "S1",
+       "Q2",
+       "A3"
+      ]
+     },
+     {
+      "id": "G3",
+      "bereich": "ELO_XI",
+      "ursache": "psg_ausfaelle_bereits_eingepreist",
+      "text": "Die drei bestätigten PSG-Ausfälle (Kvaratskhelia, Doué, Nuno Mendes) sind bereits über die aktive XI-Anpassung (EMPIRICAL_BOTH, Wertabdeckung 84.1%) im angepassten Elo verarbeitet; die Rechnung bleibt sportlich plausibel.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M1",
+      "kategorie": "BERUECKSICHTIGT",
+      "belege": [
+       "Q3"
+      ]
+     },
+     {
+      "id": "G4",
+      "bereich": "LEISTUNG",
+      "ursache": "psg_form_und_h2h_dominanz",
+      "text": "PSG gewann 4 von 5 der letzten Duelle (14:7 Tore) und erzielt saisonal 2.25 Tore/Spiel bei xGA 1.29 auswärts; Toulouse season_to_date xGA 1.39.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M1",
+      "kategorie": "HYPOTHESE",
+      "belege": [
+       "Q4"
+      ]
+     }
+    ],
+    "code_answers": {
+     "A3": {
+      "antwort": "RISIKO_BESTAETIGT",
+      "begruendung": "Mehrere Verfügbarkeitsangaben weichen vom Eingabestand ab (Nicolaisen milder, McKenzie-Zweifel nicht erfasst, Longoni/Marquinhos nicht erfasst); per Saldo überwiegt die zusätzliche Schwächung Toulouses (McKenzie) leicht gegenüber der Entlastung (Nicolaisen).",
+      "befund": "G2"
+     }
+    },
+    "history_recurrence": [],
+    "fazit": "Kein wesentliches Risiko gegen den FAVOURITE; PSG-Ausfälle bereits eingepreist, Toulouse-Abwehr eher schwächer.",
+    "main_risk": "Keines wesentlich",
+    "sort_values": {
+     "status": 0,
+     "robustness": 0,
+     "independent_risks": 0,
+     "max_level": 0,
+     "extra_confirmed_codes": 0,
+     "evidence": 1,
+     "odds_missing": 0,
+     "odds": 1.117
+    },
+    "favourite": {
+     "market": "Match Total Over 1.5",
+     "odds": 1.117,
+     "odds_source": "PUBLIZIERTE_QUOTE",
+     "implied_probability_raw": 0.895,
+     "stability": {
+      "score": 42.0,
+      "tier": "MITTEL",
+      "favourite": "Match Total Over 1.5",
+      "publication_id": "2026-12-04_0219",
+      "rank": 3,
+      "light": "YELLOW",
+      "file": "2026-12-04_0219.json"
+     }
+    },
+    "triggered_codes": [
+     "A3"
+    ],
+    "codes": [
+     {
+      "code": "A1",
+      "name": "Elo/XI-Anpassung in Bezug auf den FAVOURITE",
+      "kind": "AKTUELL",
+      "domain": "ELO_XI",
+      "status": "NICHT_ANWENDBAR",
+      "values": {
+       "base_gap_home_minus_away": -285.0,
+       "adjusted_gap_home_minus_away": -292.7,
+       "xi_shift": -7.7,
+       "direction_reversal": false,
+       "shift_in_favour_of": "Paris Saint-Germain",
+       "team_adjustments": {
+        "home": -7.028119153676027,
+        "away": 0.7117943518971009
+       },
+       "adjustment_status": "ACTIVE",
+       "effect": "NICHT_EINDEUTIG"
+      },
+      "text": "XI-Anpassung verschiebt das Verhältnis um 8 Punkte zugunsten Paris Saint-Germain. Für diesen Markt folgt daraus keine eindeutige Richtung."
+     },
+     {
+      "code": "A2",
+      "name": "Linienpuffer aus Toren oder xG negativ",
+      "kind": "AKTUELL",
+      "domain": "LEISTUNG",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "buffer_goals_all": 2.1,
+       "buffer_goals_same_matches": 1.667,
+       "buffer_xg_same_matches": 1.604,
+       "matches": {
+        "home": 10,
+        "away": 10
+       },
+       "xg_coverage": {
+        "home": "10/10",
+        "away": "6/10"
+       },
+       "xg_comparable": true
+      },
+      "text": "Torpuffer aller Spiele +2.10; in denselben Spielen (xG-Abdeckung 10/10 und 6/10): Tore +1.67, xG +1.60."
+     },
+     {
+      "code": "A3",
+      "name": "Verfügbarkeitsangabe weicht vom Eingabestand ab",
+      "kind": "AKTUELL",
+      "domain": "PERSONAL",
+      "status": "AUSGELOEST",
+      "values": {
+       "claims": 8,
+       "deviations": [
+        {
+         "player": "Rasmus Nicolaisen",
+         "team": "home",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "OUT",
+         "pack_role": "UNAVAILABLE",
+         "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+         "xi_adjustment_active": true
+        },
+        {
+         "player": "Mark McKenzie",
+         "team": "home",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "UNKNOWN",
+         "pack_role": "PREDICTED_STARTER",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": true
+        },
+        {
+         "player": "Alessandro Longoni",
+         "team": "away",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "UNKNOWN",
+         "pack_role": "PREDICTED_BENCH",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": true
+        },
+        {
+         "player": "Marquinhos",
+         "team": "away",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "UNKNOWN",
+         "pack_role": "PREDICTED_BENCH",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": true
+        }
+       ]
+      },
+      "text": "4 Angabe(n) neu oder widersprüchlich: Rasmus Nicolaisen, Mark McKenzie, Alessandro Longoni, Marquinhos"
+     },
+     {
+      "code": "A4",
+      "name": "Stability HOCH bei skeptischer Quote (Prüfauftrag)",
+      "kind": "AKTUELL",
+      "domain": "MARKTPREIS",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "stability_tier": "MITTEL",
+       "stability_score": 42.0,
+       "odds": 1.117,
+       "implied_probability_raw": 0.895,
+       "stability_is_probability": false
+      },
+      "text": "Stability MITTEL (Index, keine Wahrscheinlichkeit); Quote 1.12 entspricht roh 90 %."
+     },
+     {
+      "code": "A5",
+      "name": "Marktgruppe mit anhaltend schwacher ECOBET-Historie",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "market_group": "Match Over",
+       "group": {
+        "hit": 104,
+        "n": 130,
+        "rate": 0.8
+       },
+       "recent": {
+        "hit": 18,
+        "n": 25,
+        "rate": 0.72
+       },
+       "all_favourites_rate": 0.75,
+       "price_comparison": {
+        "hit": 26,
+        "n": 36,
+        "rate": 0.722,
+        "ci95": [
+         0.56,
+         0.842
+        ],
+        "grade": "A",
+        "mean_implied": 0.835
+       },
+       "today_implied_probability_raw": 0.895
+      },
+      "text": "Match Over historisch 104/130 (80 %), letzte 25: 18/25; alle FAVOURITES 75 %. Getrennt davon der Preis (36 Fälle mit Quote): Treffer 72 % bei roh implizit 84 %."
+     },
+     {
+      "code": "A6",
+      "name": "Mannschaft in ECOBET zuletzt schwer lesbar",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "home": {
+        "name": "Toulouse",
+        "hit": 6,
+        "n": 9,
+        "rate": 0.667
+       },
+       "away": {
+        "name": "Paris Saint-Germain",
+        "hit": 11,
+        "n": 13,
+        "rate": 0.846
+       }
+      },
+      "text": "Kein Team unter der Schwelle."
+     },
+     {
+      "code": "A7",
+      "name": "Daten veraltet, fehlend oder widersprüchlich",
+      "kind": "DATENLAGE",
+      "domain": "DATENLAGE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "home": {
+        "sealed_rows": 40,
+        "sealed_last": "2026-11-29",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-29",
+        "days_since_latest": 5,
+        "name": "Toulouse"
+       },
+       "away": {
+        "sealed_rows": 40,
+        "sealed_last": "2026-11-28",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-28",
+        "days_since_latest": 6,
+        "name": "Paris Saint-Germain"
+       }
+      },
+      "text": "Spielverlauf vollständig gegen die bekannten Resultate."
+     },
+     {
+      "code": "A8",
+      "name": "Master-Anomalie oder Trust LOW",
+      "kind": "AKTUELL",
+      "domain": "MASTERMODELL",
+      "status": "NICHT_PRUEFBAR",
+      "values": {
+       "anomaly_present": null,
+       "anomaly_status": "NOT_TESTABLE",
+       "favourite_affected": null,
+       "trust": "UNKNOWN"
+      },
+      "text": "Nicht prüfbar (Anomalie: NOT_TESTABLE, Trust: UNKNOWN). Keine Aussage über Risikofreiheit; die eigene Anomalieprüfung bleibt nötig."
+     }
+    ],
+    "history": {
+     "momentum": {
+      "home": {
+       "name": "Toulouse",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "UNSUS",
+         "w": 2,
+         "d": 2,
+         "l": 1,
+         "gf_avg": 1.4,
+         "ga_avg": 1.2,
+         "xgf_avg": 1.33,
+         "xga_avg": 1.31,
+         "xg_n": 5,
+         "opp_ppg10_avg": 0.99,
+         "opp_n": 5,
+         "btts_share": 0.6,
+         "over_2_5_share": 0.4,
+         "same_matches": {
+          "n": 5,
+          "of": 5,
+          "gf_avg": 1.4,
+          "ga_avg": 1.2,
+          "xgf_avg": 1.33,
+          "xga_avg": 1.31
+         },
+         "supplemented": 0,
+         "from": "2026-10-24",
+         "to": "2026-11-29"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "NUSUSUNSUS",
+         "w": 4,
+         "d": 4,
+         "l": 2,
+         "gf_avg": 1.7,
+         "ga_avg": 1.3,
+         "xgf_avg": 1.72,
+         "xga_avg": 1.23,
+         "xg_n": 10,
+         "opp_ppg10_avg": 1.24,
+         "opp_n": 10,
+         "btts_share": 0.6,
+         "over_2_5_share": 0.6,
+         "same_matches": {
+          "n": 10,
+          "of": 10,
+          "gf_avg": 1.7,
+          "ga_avg": 1.3,
+          "xgf_avg": 1.72,
+          "xga_avg": 1.23
+         },
+         "supplemented": 0,
+         "from": "2026-09-03",
+         "to": "2026-11-29"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-29",
+        "input_last": "2026-11-29"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 2,
+         "n": 5,
+         "rate": 0.4,
+         "ci95": [
+          0.118,
+          0.769
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 6,
+         "n": 9,
+         "rate": 0.667,
+         "ci95": [
+          0.354,
+          0.879
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 6,
+         "n": 9,
+         "rate": 0.667,
+         "ci95": [
+          0.354,
+          0.879
+         ],
+         "grade": "C"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+           0.207,
+           1.0
+          ],
+          "grade": "C"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 3,
+          "n": 4,
+          "rate": 0.75,
+          "ci95": [
+           0.301,
+           0.954
+          ],
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 2,
+          "n": 4,
+          "rate": 0.5,
+          "ci95": [
+           0.15,
+           0.85
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 2,
+         "ZU_VIELE": 1
+        },
+        "misses": [
+         {
+          "d": "2026-09-19",
+          "match": "Toulouse - Le Havre",
+          "market": "Under 2.5",
+          "score": "3:2"
+         },
+         {
+          "d": "2026-10-16",
+          "match": "Le Mans - Toulouse",
+          "market": "Le Mans over 0.5 team goals",
+          "score": "0:3"
+         },
+         {
+          "d": "2026-11-01",
+          "match": "Marseille - Toulouse",
+          "market": "Second Half Over 0.5",
+          "score": "2:0"
+         }
+        ]
+       }
+      },
+      "away": {
+       "name": "Paris Saint-Germain",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "SSSUS",
+         "w": 4,
+         "d": 1,
+         "l": 0,
+         "gf_avg": 2.8,
+         "ga_avg": 0.8,
+         "xgf_avg": 2.29,
+         "xga_avg": 0.97,
+         "xg_n": 3,
+         "opp_ppg10_avg": 1.48,
+         "opp_n": 5,
+         "btts_share": 0.4,
+         "over_2_5_share": 0.6,
+         "same_matches": {
+          "n": 3,
+          "of": 5,
+          "gf_avg": 2.0,
+          "ga_avg": 0.67,
+          "xgf_avg": 2.29,
+          "xga_avg": 0.97
+         },
+         "supplemented": 0,
+         "from": "2026-11-03",
+         "to": "2026-11-28"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "SSSSSSSSUS",
+         "w": 9,
+         "d": 1,
+         "l": 0,
+         "gf_avg": 3.2,
+         "ga_avg": 1.0,
+         "xgf_avg": 2.2,
+         "xga_avg": 1.06,
+         "xg_n": 6,
+         "opp_ppg10_avg": 1.65,
+         "opp_n": 10,
+         "btts_share": 0.6,
+         "over_2_5_share": 0.7,
+         "same_matches": {
+          "n": 6,
+          "of": 10,
+          "gf_avg": 2.67,
+          "ga_avg": 0.67,
+          "xgf_avg": 2.2,
+          "xga_avg": 1.06
+         },
+         "supplemented": 0,
+         "from": "2026-10-14",
+         "to": "2026-11-28"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-28",
+        "input_last": "2026-11-28"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 4,
+         "n": 5,
+         "rate": 0.8,
+         "ci95": [
+          0.376,
+          0.964
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 8,
+         "n": 10,
+         "rate": 0.8,
+         "ci95": [
+          0.49,
+          0.943
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 11,
+         "n": 13,
+         "rate": 0.846,
+         "ci95": [
+          0.578,
+          0.957
+         ],
+         "grade": "B"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 5,
+          "n": 6,
+          "rate": 0.833,
+          "ci95": [
+           0.436,
+           0.97
+          ],
+          "grade": "C"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": null,
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 6,
+          "n": 7,
+          "rate": 0.857,
+          "ci95": [
+           0.487,
+           0.974
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 2,
+         "ZU_VIELE": 0
+        },
+        "misses": [
+         {
+          "d": "2026-09-13",
+          "match": "Brest - Paris Saint-Germain",
+          "market": "O1.5",
+          "score": "0:1"
+         },
+         {
+          "d": "2026-11-07",
+          "match": "Paris Saint-Germain - Troyes",
+          "market": "Paris Saint-Germain Team Goals Over 1.5",
+          "score": "1:0"
+         }
+        ]
+       }
+      }
+     },
+     "competition": {
+      "code": "FRA",
+      "in_scope": true,
+      "sport": {
+       "name": "Ligue 1",
+       "data_until": "2026-11-29",
+       "status": "AKTUELL",
+       "metrics": {
+        "goals_per_match": {
+         "blended": 2.911,
+         "current": 2.982,
+         "history": 2.832
+        },
+        "over_2_5": {
+         "blended": 0.548,
+         "current": 0.559,
+         "history": 0.537
+        },
+        "btts": {
+         "blended": 0.568,
+         "current": 0.595,
+         "history": 0.538
+        }
+       }
+      },
+      "all_competitions_sport": {
+       "goals_per_match": 2.887,
+       "over_2_5": 0.551,
+       "btts": 0.549,
+       "home_win": 0.447,
+       "draw": 0.239,
+       "away_win": 0.314,
+       "n": 7588
+      },
+      "ecobet_favourite": {
+       "hit": 55,
+       "n": 76,
+       "rate": 0.724,
+       "ci95": [
+        0.614,
+        0.812
+       ],
+       "grade": "A"
+      },
+      "ecobet_trend": {
+       "last_25": {
+        "hit": 19,
+        "n": 25,
+        "rate": 0.76,
+        "ci95": [
+         0.566,
+         0.885
+        ],
+        "grade": "B"
+       },
+       "earlier": {
+        "hit": 36,
+        "n": 51,
+        "rate": 0.706,
+        "ci95": [
+         0.57,
+         0.813
+        ],
+        "grade": "A"
+       }
+      },
+      "market_cell": {
+       "hit": 11,
+       "n": 16,
+       "rate": 0.688,
+       "ci95": [
+        0.444,
+        0.858
+       ],
+       "grade": "B",
+       "last_10": {
+        "hit": 9,
+        "n": 10,
+        "rate": 0.9,
+        "ci95": [
+         0.596,
+         0.982
+        ],
+        "grade": "C"
+       },
+       "earlier": {
+        "hit": 2,
+        "n": 6,
+        "rate": 0.333,
+        "ci95": [
+         0.097,
+         0.7
+        ],
+        "grade": "C"
+       }
+      },
+      "market_group": "Match Over",
+      "market_group_all": {
+       "hit": 104,
+       "n": 130,
+       "rate": 0.8,
+       "ci95": [
+        0.723,
+        0.86
+       ],
+       "grade": "A"
+      },
+      "all_favourites": {
+       "hit": 531,
+       "n": 708,
+       "rate": 0.75,
+       "ci95": [
+        0.717,
+        0.78
+       ],
+       "grade": "A"
+      }
+     },
+     "comparable_cases": {
+      "criteria": {
+       "market_group": "Match Over",
+       "market_side": "OHNE_SEITE",
+       "same_line": true,
+       "odds_within": 0.2,
+       "goal_buffer_within": 0.6
+      },
+      "pool": 130,
+      "matching": 39,
+      "cases": [
+       {
+        "d": "2026-11-28",
+        "match": "Ipswich Town - Aston Villa",
+        "comp": "ENG",
+        "market": "Match Total Over 1.5",
+        "odds": 1.15,
+        "buffer_goals": 1.6,
+        "result": "HIT",
+        "score": "2:2",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-08",
+        "match": "Rennes - Lille",
+        "comp": "FRA",
+        "market": "Match Total Over 1.5",
+        "odds": 1.2,
+        "buffer_goals": 1.65,
+        "result": "HIT",
+        "score": "1:2",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-10-27",
+        "match": "Torino - Como",
+        "comp": "ITA",
+        "market": "Match Total Over 1.5",
+        "odds": 1.2,
+        "buffer_goals": 1.4,
+        "result": "HIT",
+        "score": "1:3",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-29",
+        "match": "Crystal Palace - Hull City",
+        "comp": "ENG",
+        "market": "Match Total Over 1.5",
+        "odds": 1.223,
+        "buffer_goals": 1.45,
+        "result": "HIT",
+        "score": "2:3",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-08",
+        "match": "Lens - Marseille",
+        "comp": "FRA",
+        "market": "Match Total Over 1.5",
+        "odds": 1.127,
+        "buffer_goals": 1.95,
+        "result": "HIT",
+        "score": "1:2",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       }
+      ],
+      "note": "Einzelfaelle zur Veranschaulichung, keine Trefferquote."
+     },
+     "data_notes": []
+    },
+    "history_pack_sha256": "0399f9e8ebdb944d76264e8462bd6ac984e0fd68f569ff27d0487e1998c07bff",
+    "market_choice": {
+     "relation_to_favourite": "GLEICH",
+     "preferred": "Match Total Over 1.5",
+     "label": "GLEICH"
+    },
+    "ki_top_relation": {
+     "qualitative": "ANDERE_AUSSAGE",
+     "computational": "ANDERE_AUSSAGE"
+    },
+    "rank": 1,
+    "rank_of": 4,
+    "comparison_ranks": {
+     "code_only": 1,
+     "price": 2,
+     "stability": 3,
+     "ecobet_order": 2,
+     "pilot05": 2
+    },
+    "publication_position": 2
+   },
+   "rank": {
+    "original": 2,
+    "reviewed": 1,
+    "original_relative": 2,
+    "change": 1,
+    "reason": "Kein wesentliches Risiko gegen den FAVOURITE; PSG-Ausfälle bereits eingepreist, Toulouse-Abwehr eher schwächer.",
+    "basis": "KIGEGENCHECK_V2_FAVOURITE"
+   },
+   "playable_top": true
+  },
+  {
+   "fixture_id": "GER2627_0e7405566548",
+   "match": "FC Bayern München – SC Paderborn 07",
+   "competition": "GER_BUNDESLIGA",
+   "kickoff_utc": "2026-12-04T19:30:00Z",
+   "eligibility": {
+    "status": "ELIGIBLE",
+    "reason": "Anstoss in 840 min (>= 30)"
+   },
+   "original": {
+    "rank": 4,
+    "score": 0.3526,
+    "best_path": "AGGRESSIVE",
+    "best_market": "FC Bayern München to win",
+    "fixture_category": "PARTIAL_AGREEMENT",
+    "published_odds": 1.152
+   },
+   "ecobet": {
+    "FAVOURITE": {
+     "market": "FC Bayern München Team Goals Over 1.5",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": null,
+     "supplement_odds": {
+      "decimal_odds": 1.1,
+      "supplement_id": "ODDS_SUPPLEMENT_2026-12-04_0219_20261204T022151Z",
+      "artifact_utc": "2026-12-04T02:21:51Z",
+      "bookmaker": "1xBet",
+      "bookmaker_count": 6
+     }
+    },
+    "SAFE": {
+     "market": "FC Bayern München Draw No Bet",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.039
+    },
+    "BALANCED": {
+     "market": "FC Bayern München Team Goals Over 1.5",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": null,
+     "supplement_odds": {
+      "decimal_odds": 1.1,
+      "supplement_id": "ODDS_SUPPLEMENT_2026-12-04_0219_20261204T022151Z",
+      "artifact_utc": "2026-12-04T02:21:51Z",
+      "bookmaker": "1xBet",
+      "bookmaker_count": 6
+     }
+    },
+    "AGGRESSIVE": {
+     "market": "FC Bayern München to win",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.152
+    }
+   },
+   "ki_top_computational": {
+    "market": "FC Bayern München Team Goals Over 0.5",
+    "p_low": 0.85,
+    "p_high": 0.95,
+    "worst_case_p": 0.8,
+    "origin": "PILOT05_UNCHANGED"
+   },
+   "home": "FC Bayern München",
+   "away": "SC Paderborn 07",
+   "ki_top_qualitative": {
+    "market": "FC Bayern München Draw No Bet",
+    "confidence": "MEDIUM",
+    "reasoning": "Bayern ist trotz einer ungewoehnlich langen Ausfallliste (Kane, Musiala, Saibari, Neuer, Urbig, Laimer out, Kimmich gesperrt, Gnabry/Davies Zweifel, dritter Torhueter Ulreich muss spielen) qualitativ weit vor einem laut Vorberichten fast vollzaehligen Paderborn (nur ein Rotationsspieler fehlt). Die Basis-Elo-Differenz von 352 Punkten duerfte angesichts der Ausfaelle nicht in voller Hoehe tragen, bleibt aber selbst halbiert noch gross genug fuer Heimvorteil ohne Niederlage, zumal Olise und Diaz verfuegbar sind und Paderborns Defensive saisonal durchlaessig ist (xGA 1.97). Mittlere statt hohe Konfidenz wegen der realen Schwaechung im Bayern-Angriff und -Tor, die im Elo nicht abgebildet ist.",
+    "differs_from_computational": true,
+    "difference_explanation": "Der rechnerische KI TOP lautet 'FC Bayern München Team Goals Over 0.5'. Phase Q wählte blind (ohne Kenntnis dieses rechnerischen Markts) die breitere Absicherung 'FC Bayern München Draw No Bet', weil die reale Schwächung im Bayern-Angriff (Kane, Musiala, Saibari out) ein Remis-Risiko offenlässt, das ein reiner Sieg- oder Torerwartungsmarkt nicht abdeckt. Beide Stände teilen dieselbe Grundannahme (Bayern bleibt trotz Ausfällen klar überlegen und verliert nicht); der rechnerische Markt ist mit nur einem geforderten Bayern-Tor sogar noch enger gefasst als Phase Qs DNB-Wahl und wird durch dieselbe Kaderbreite (Olise, Diaz) gestützt wie der FAVOURITE selbst.",
+    "difference_explanation_origin": "POST_DISCLOSURE_REVIEW",
+    "q_seal_sha256": "e37d620c3d405145e56781ddba0f428ef67984f0eacddeb34831f019880df995"
+   },
+   "phase_q": {
+    "sealed_utc": "2026-12-04T06:09:23Z",
+    "result_sha256": "b4931e8a01207248f9594e2492872755e9e1ca2f6992f5dc96ee83b5576cea8c",
+    "xi_elo_check": {
+     "status": "CHECKED",
+     "summary": "Basis-Elo-Abstand 352.0 = 2027.0 (Bayern) - 1675.0 (Paderborn). Beide Seiten BASE_FALLBACK_BOTH / gate_status SKIPPED wegen LOW_PLAYER_VALUE_COVERAGE (Bayern 93.6%, Paderborn 74.9%); strength_ratio (0.831 Bayern, 0.997 Paderborn) wird nicht via Steigung 351.1135 x ln(ratio) angewandt, final_elo = base_elo, adjusted_gap = base_gap = 352.0. Damit bleiben die sehr realen Bayern-Ausfaelle (siehe Befunde) ohne jede Elo-Wirkung, waehrend Paderborns fast vollzaehliger Kader ebenfalls ungeprueft bleibt; die Rechnung selbst ist korrekt, die Eingabedeckung aber zu luckenhaft."
+    },
+    "research_log": [
+     {
+      "source": "https://www.sportsmole.co.uk/football/bayern-munich/preview/bayern-vs-sc-paderborn-prediction-team-news-lineups_610370.html",
+      "retrieved_utc": "2026-12-04T06:01:24.439Z",
+      "claim": "Paderborn fehlt nur Timur Gayret. Bayern ohne Kane, Musiala, Saibari, Neuer, Laimer; Kimmich gesperrt; Gnabry und Davies Zweifelsfaelle; Olise verfuegbar; Ulreich soll im Tor stehen.",
+      "retrieved_utc_model_value": "2026-12-04T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_WEBFETCH",
+       "tool": "WebFetch",
+       "tool_use_id": "toolu_01T6WFcpnzkUc2HUwBWUGKhN",
+       "session_id": "ad41e2f6-e5c8-47cd-92b3-c63a424438c3",
+       "tool_call_utc": "2026-12-04T06:01:24.372Z"
+      }
+     },
+     {
+      "source": "https://bavarianfootballworks.com/bayern-munich-injuries/289293/bayern-munich-injuries-jonas-urbig-bruising-head-manuel-neuer",
+      "retrieved_utc": "2026-12-04T06:00:49.905Z",
+      "claim": "Urbig nach Kopfverletzung im Pokalspiel gegen Hertha fuer das Paderborn-Spiel unwahrscheinlich; Kimmich nach Platzverweis gegen Hamburger SV gesperrt.",
+      "retrieved_utc_model_value": "2026-12-04T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_SUCHTREFFER_WEBSEARCH",
+       "tool": "WebSearch",
+       "tool_use_id": "toolu_01Kn37oF98VuzqSFiabCPCLj",
+       "session_id": "ad41e2f6-e5c8-47cd-92b3-c63a424438c3",
+       "tool_call_utc": "2026-12-04T06:00:43.125Z"
+      }
+     }
+    ]
+   },
+   "ecobet_agreement": {
+    "FAVOURITE": {
+     "market_agreement": "COMPATIBLE",
+     "assumption_agreement": "COMPATIBLE",
+     "assumption_comment": "Phase Q sieht Bayern klar vorn (Draw No Bet, MEDIUM), was die Grundrichtung von 'Team Goals Over 1.5' stützt, aber nicht exakt denselben Markt trifft; Q betont ausdrücklich die reale Schwächung im Bayern-Angriff."
+    },
+    "SAFE": {
+     "market_agreement": "EXACT",
+     "assumption_agreement": "EXACT",
+     "assumption_comment": "SAFE (FC Bayern München Draw No Bet) ist wortgleich mit dem qualitativen KI TOP aus Phase Q."
+    },
+    "BALANCED": {
+     "market_agreement": "COMPATIBLE",
+     "assumption_agreement": "COMPATIBLE",
+     "assumption_comment": "Identischer Markt wie FAVOURITE (Team Goals Over 1.5); gleiche Einschätzung."
+    },
+    "AGGRESSIVE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "PARTIAL",
+     "assumption_comment": "Phase Q wählte bewusst Draw No Bet statt reinem Sieg, weil die reale Schwächung (Kane, Musiala, Saibari, Neuer, Urbig, Laimer, Kimmich gesperrt) ein Remis-Risiko offenlässt; der reine Sieg-Markt blendet dieses Risiko aus."
+    }
+   },
+   "findings": [
+    {
+     "finding_id": "Q1",
+     "finding": {
+      "text": "Laut Vorbericht fehlt Paderborn nur der Rotationsspieler Timur Gayret, waehrend Bayern acht Spieler als OUT/gesperrt fuehrt (Kane, Musiala, Saibari, Neuer, Urbig, Laimer, Kimmich) plus zwei Zweifelsfaelle (Gnabry, Upamecano); Elo-Anpassung ist aber wegen LOW_PLAYER_VALUE_COVERAGE auf beiden Seiten ausgesetzt (BASE_FALLBACK_BOTH).",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S1"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Der unveraenderte Basis-Elo-Abstand von 352 Punkten duerfte die aktuelle Bayern-Staerke (ohne Hauptstuermer, ohne beide Stamm-Torhueter, ohne gesperrten Kimmich) deutlich ueberzeichnen; das Spiel ist sportlich enger als die reine Elo-Zahl suggeriert, auch wenn Bayern wegen der Kaderbreite (Olise, Diaz, Tah, Pavlovic) weiterhin klar favorisiert bleibt.",
+     "affected_markets_neutral": [
+      {
+       "market": "FC Bayern München to win",
+       "effect": "geschwaecht"
+      },
+      {
+       "market": "FC Bayern München Team Goals Over 1.5",
+       "effect": "geschwaecht"
+      },
+      {
+       "market": "FC Bayern München Draw No Bet",
+       "effect": "leicht geschwaecht"
+      },
+      {
+       "market": "Match Total Under 2.5",
+       "effect": "leicht gestuetzt"
+      }
+     ],
+     "materiality": {
+      "area": "ELO_ADJUSTMENT",
+      "level": "M3"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "effect": "geschwächt",
+       "why": "Basis-Elo-Abstand 352 bleibt wegen BASE_FALLBACK_BOTH unverändert; die reale Bayern-Schwächung (7 Spieler OUT/gesperrt: Kane, Musiala, Saibari, Neuer, Urbig, Laimer, Kimmich) ist darin nicht eingepreist."
+      },
+      {
+       "path": "BALANCED",
+       "effect": "geschwächt",
+       "why": "identischer Markt wie FAVOURITE."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "effect": "geschwächt",
+       "why": "FC Bayern München to win beruht auf demselben unangepassten Elo-Abstand."
+      },
+      {
+       "path": "SAFE",
+       "effect": "leicht geschwächt",
+       "why": "Draw No Bet puffert einen Teil des Risikos durch den Unentschieden-Schutz, bleibt aber vom selben Elo-Problem mitbetroffen."
+      }
+     ],
+     "decision_effect": "Trägt das zentrale gegencheck-Risiko (G1) und stützt VORSICHT, ohne die Marktidentität des FAVOURITE zu ändern."
+    },
+    {
+     "finding_id": "Q2",
+     "finding": {
+      "text": "Serge Gnabry wird im Paket als OUT gefuehrt, im Vorbericht aber nur als Zweifelsfall (Hamstring); Alphonso Davies ist im Paket ohne Verfuegbarkeits-Flag erfasst, wird im Vorbericht aber ebenfalls als Zweifelsfall genannt; Michael Olise ist im Paket DOUBTFUL, laut Vorbericht aber verfuegbar.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S1"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Bayerns tatsaechlich einsetzbarer Flügel-/Offensivkader duerfte etwas breiter sein als das Paket-Bild (striktes OUT bei Gnabry) nahelegt, was die Schwaechung aus Q1 leicht abmildert.",
+     "affected_markets_neutral": [
+      {
+       "market": "FC Bayern München Team Goals Over 1.5",
+       "effect": "leicht gestuetzt"
+      },
+      {
+       "market": "FC Bayern München Draw No Bet",
+       "effect": "leicht gestuetzt"
+      }
+     ],
+     "materiality": {
+      "area": "SPIELER_XI",
+      "level": "M2"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "effect": "leicht gestützt",
+       "why": "Olise laut Vorbericht verfügbar statt DOUBTFUL, Gnabry/Davies nur Zweifel statt OUT; Bayern-Offensive real etwas breiter als das Paket-Bild."
+      },
+      {
+       "path": "SAFE",
+       "effect": "leicht gestützt",
+       "why": "breiterer einsetzbarer Kader stützt auch die Draw-No-Bet-These."
+      }
+     ],
+     "decision_effect": "Mildert das Q1-Risiko (G1) teilweise ab, hebt es aber nicht auf; gleiche Ursachengruppe wie G1 (Personallage)."
+    },
+    {
+     "finding_id": "Q3",
+     "finding": {
+      "text": "Timur Gayret wird vom Vorbericht als einziger Paderborn-Ausfall genannt; im Paket ist er als SQUAD_OTHER erfasst, nicht als OUT.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S1"
+      ]
+     },
+     "material": false,
+     "sporting_effect": "Geringe Auswirkung, da Gayret ohnehin kein Stammspieler im Referenz-XI ist.",
+     "affected_markets_neutral": [],
+     "not_material_reason": "Spieler ohne Rolle im erwarteten Paderborn-XI; Status-Differenz zum Paket aendert die Team-XI-Staerke praktisch nicht.",
+     "phase": "Q"
+    },
+    {
+     "finding_id": "Q4",
+     "finding": {
+      "text": "Paderborns Saisonform: 1.45 Tore/Spiel bei 1.97 Gegentoren-xG, over_2.5 in 55 Prozent der Spiele; Bayern erzielte saisonal 2.73 Tore/Spiel, aktuell aber ohne Kane/Musiala/Saibari.",
+      "origin": "REPRODUCED",
+      "source_ids": []
+     },
+     "material": true,
+     "sporting_effect": "Paderborns schwache Defensive haelt ein Bayern-Team-Tore-Ueber-Markt trotz geschwaechtem Angriff im Rahmen plausibel, die Variabilitaet ist aber hoeher als es die Saisonzahlen allein zeigen.",
+     "affected_markets_neutral": [
+      {
+       "market": "FC Bayern München Team Goals Over 1.5",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "Match Total Over 2.5",
+       "effect": "leicht gestuetzt"
+      }
+     ],
+     "materiality": {
+      "area": "FORM_STATISTIK",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "effect": "gestützt",
+       "why": "Paderborn xGA 1.97 und saisonale Over-2.5-Quote 55% stützen einen Bayern-Tore-Markt trotz geschwächtem Angriff."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "effect": "leicht gestützt",
+       "why": "schwache gegnerische Abwehr erhöht auch die Siegchance."
+      }
+     ],
+     "decision_effect": "Stützt CONFIRM_FAVOURITE trotz G1; eigenständige, von Q1/Q2 unabhängige Stützung aus der Formlage."
+    }
+   ],
+   "decision": {
+    "value": "CONFIRM_FAVOURITE",
+    "preferred_market": {
+     "source": "FAVOURITE",
+     "market_text": "FC Bayern München Team Goals Over 1.5"
+    },
+    "reasoning": "Trotz eines wesentlichen, unangepassten Elo-Risikos (G1: 7 Bayern-Ausfälle ohne Elo-Wirkung wegen BASE_FALLBACK_BOTH) bleibt der Markt durch Paderborns schwache Defensive (xGA 1.97), die bestätigte Verfügbarkeit von Olise und die hohe historische Trefferquote der Marktgruppe (81%, zuletzt 88%) ausreichend gestützt, um den FAVOURITE zu bestätigen; die Fragilität wird gesondert ausgewiesen."
+   },
+   "favourite_market_confirmed": true,
+   "machine_checks": {
+    "availability": [
+     {
+      "player": "Harry Kane",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Harry Kane",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Jamal Musiala",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Jamal Musiala",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Ismael Saibari",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Ismael Saibari",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Manuel Neuer",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Manuel Neuer",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Jonas Urbig",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Jonas Urbig",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Konrad Laimer",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Konrad Laimer",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Joshua Kimmich",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1",
+       "S2"
+      ],
+      "pack_name": "Joshua Kimmich",
+      "pack_status": "SUSPENDED",
+      "pack_role": "UNAVAILABLE",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Serge Gnabry",
+      "team": "home",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Serge Gnabry",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Dayot Upamecano",
+      "team": "home",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Dayot Upamecano",
+      "pack_status": "DOUBTFUL",
+      "pack_role": "PREDICTED_BENCH",
+      "relation": "BEREITS_ALS_FRAGLICH_ERFASST",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Michael Olise",
+      "team": "home",
+      "analyst_status": "AVAILABLE",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Michael Olise",
+      "pack_status": "DOUBTFUL",
+      "pack_role": "PREDICTED_STARTER",
+      "relation": "KEIN_UNTERSCHIED",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Alphonso Davies",
+      "team": "home",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Alphonso Davies",
+      "pack_status": "UNKNOWN",
+      "pack_role": "PREDICTED_BENCH",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Timur Gayret",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Timur Gayret",
+      "pack_status": "UNKNOWN",
+      "pack_role": "SQUAD_OTHER",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": false
+     }
+    ],
+    "availability_claims_missing": false,
+    "xi_adjustment_active": {
+     "home": false,
+     "away": false
+    },
+    "pack_claim_conflicts": []
+   },
+   "preferred_market_fragility_assessment": {
+    "text": "Der FAVOURITE (FC Bayern München Team Goals Over 1.5, Quote 1.1, Stability HOCH 58) wirkt bei isolierter Betrachtung der Quote sehr sicher, doch die Elo-Anpassung wurde wegen LOW_PLAYER_VALUE_COVERAGE auf beiden Seiten ausgesetzt (BASE_FALLBACK_BOTH): Sieben reale Bayern-Ausfälle/Sperren (Kane, Musiala, Saibari, Neuer, Urbig, Laimer, Kimmich) inklusive eines dritten Torhüters (Ulreich) fließen nicht in den Abstand von 352 Punkten ein. Das Pilot-05-Modell selbst stuft für den Siegmarkt (AGGRESSIVE, bester Pfad) das Szenario 'Bayern gewinnt nicht, Paderborn nutzt Konter/Standards' als HOCH wahrscheinlich ein – ein Hinweis darauf, dass Bayerns Kontrolle über das Spiel geringer sein könnte als der Elo-Abstand suggeriert, was auch das Erreichen von zwei Toren nicht garantiert. Olises bestätigte Verfügbarkeit und Paderborns durchlässige Abwehr (xGA 1.97) mildern dieses Risiko, beseitigen es aber nicht vollständig."
+   },
+   "detail_md": "## Bayern – Paderborn (GER2627_0e7405566548)\n\n**FAVOURITE:** FC Bayern München Team Goals Over 1.5 (Quote 1.1, Stability HOCH 58).\n\nPhase Q identifiziert eine außergewöhnlich lange Bayern-Ausfallliste (Kane, Musiala, Saibari, Neuer, Urbig, Laimer out; Kimmich gesperrt; Gnabry/Davies Zweifel) gegenüber einem fast vollzähligen Paderborn. Die xi_elo_check-Reproduktion bestätigt, dass die Elo-Anpassung wegen LOW_PLAYER_VALUE_COVERAGE auf beiden Seiten ausgesetzt wurde (BASE_FALLBACK_BOTH); der Basis-Abstand von 352 Punkten bleibt dadurch unverändert und blendet die reale Schwächung aus (G1, M2, GEGEN, ELO_XI, MODELLANOMALIE). Gegenläufig zeigt der Verfügbarkeitsabgleich, dass Olise tatsächlich verfügbar ist und Gnabry/Davies nur Zweifelsfälle sind statt OUT (G2, STUETZT), während Kimmichs Sperre im Paket nicht als Ausfall geführt wird (bestätigt über AVAILABILITY_CHECK: NICHT_ALS_AUSFALL_ERFASST) – dies verstärkt dieselbe Ursache wie G1, ohne ein zweites unabhängiges Risiko zu bilden. Paderborns durchlässige Abwehr (xGA 1.97, Over-2.5 in 55%) stützt den Markt eigenständig (G4). Belegstärke B (nur zwei verifizierte Quellen). Entscheidung: CONFIRM_FAVOURITE, Status VORSICHT wegen des ungelösten Elo-Risikos.",
+   "_pos": null,
+   "gegencheck": {
+    "status": "VORSICHT",
+    "status_model": "VORSICHT",
+    "allowed_status": [
+     "VORSICHT"
+    ],
+    "skip_basis": [],
+    "blockers_confirmation": [
+     "Robustheit eingeschränkt",
+     "wesentliches aktuelles Risiko (G1)"
+    ],
+    "robustness": "EINGESCHRAENKT",
+    "evidence_grade": "B",
+    "evidence_reasons": [
+     "nur 2 belegte Quelle(n)"
+    ],
+    "normalization": [],
+    "rule_trace": [],
+    "material_risks": [
+     "G1"
+    ],
+    "independent_risks": [
+     {
+      "ids": [
+       "G1"
+      ],
+      "level": "M2"
+     }
+    ],
+    "unanswered_codes": [],
+    "history_recurrence_used": null,
+    "assumption": "FC Bayern München erzielt trotz der ungewöhnlich langen Ausfallliste mindestens zwei Tore gegen SC Paderborn 07.",
+    "break_scenario": {
+     "text": "Bayerns dezimierter Angriff (ohne Kane, Musiala, Saibari) bleibt gegen eine kompakt verteidigende Paderborn-Elf unter zwei Toren, etwa bei einem frühen Gegentreffer, der das Spiel offen hält, oder bei individuellen Unsicherheiten im Tor (dritter Torhüter Ulreich).",
+     "beleg": "S1"
+    },
+    "findings": [
+     {
+      "id": "G1",
+      "bereich": "ELO_XI",
+      "ursache": "bayern_ausfallliste_ohne_elo_wirkung",
+      "text": "Sieben Bayern-Ausfälle/Sperren (Kane, Musiala, Saibari, Neuer, Urbig, Laimer, Kimmich) bleiben wegen BASE_FALLBACK_BOTH (LOW_PLAYER_VALUE_COVERAGE beidseitig) ohne jede Wirkung auf den Basis-Elo-Abstand von 352 Punkten.",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M2",
+      "kategorie": "MODELLANOMALIE",
+      "belege": [
+       "S1",
+       "S2",
+       "Q1"
+      ]
+     },
+     {
+      "id": "G2",
+      "bereich": "PERSONAL",
+      "ursache": "bayern_personal_tatsaechlich_breiter",
+      "text": "Olise ist laut Vorbericht verfügbar (Paket: DOUBTFUL), Gnabry und Davies sind nur Zweifelsfälle statt OUT; Bayerns real einsetzbarer Offensivkader ist etwas breiter als das Paket-Bild.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M1",
+      "kategorie": "NEU",
+      "belege": [
+       "S1",
+       "Q2"
+      ]
+     },
+     {
+      "id": "G3",
+      "bereich": "PERSONAL",
+      "ursache": "bayern_ausfallliste_ohne_elo_wirkung",
+      "text": "Laut AVAILABILITY_CHECK ist Kimmichs Sperre (pack_status SUSPENDED) nicht in der Paket-Ausfallliste (pack_unavailable) erfasst (NICHT_ALS_AUSFALL_ERFASST); Bayerns reale Schwächung ist damit noch umfassender als im Eingabestand sichtbar.",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M1",
+      "kategorie": "NEU",
+      "belege": [
+       "S1",
+       "S2"
+      ]
+     },
+     {
+      "id": "G4",
+      "bereich": "LEISTUNG",
+      "ursache": "paderborn_defensive_durchlaessig",
+      "text": "Paderborn kassiert saisonal 1.97 xG/Spiel und liegt bei Over 2.5 in 55% der Spiele; das stützt einen Bayern-Tore-Markt trotz des geschwächten Angriffs.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M1",
+      "kategorie": "HYPOTHESE",
+      "belege": [
+       "Q4"
+      ]
+     },
+     {
+      "id": "G5",
+      "bereich": "HISTORIE",
+      "ursache": "paderborn_schwer_lesbar",
+      "text": "Paderborn gilt in ECOBET zuletzt als schwer lesbar (4/7 korrekt), was auf erhöhte Varianz im Spielverlauf hindeutet.",
+      "wirkung": "NEUTRAL",
+      "wesentlichkeit": "M1",
+      "kategorie": "HISTORISCHES_SIGNAL",
+      "belege": [
+       "A6"
+      ]
+     }
+    ],
+    "code_answers": {
+     "A3": {
+      "antwort": "RISIKO_BESTAETIGT",
+      "begruendung": "Vier Verfügbarkeitsangaben weichen vom Eingabestand ab (Kimmich, Gnabry, Davies, Gayret); per Saldo überwiegt die zusätzliche Schwächung (Kimmich) leicht gegenüber der Entlastung (Gnabry/Davies milder).",
+      "befund": "G3"
+     },
+     "A6": {
+      "antwort": "NICHT_BEURTEILBAR",
+      "begruendung": "Schwer lesbare ECOBET-Trefferquote bei Paderborn (4/7) deutet auf erhöhte Varianz hin, erlaubt aber keine klare Richtung gegenüber dem FAVOURITE.",
+      "befund": "G5"
+     }
+    },
+    "history_recurrence": [],
+    "fazit": "FAVOURITE bestätigt, aber reale Bayern-Schwächung bleibt im Elo-Abstand unberücksichtigt (BASE_FALLBACK_BOTH).",
+    "main_risk": "Sieben Bayern-Ausfälle/Sperren ohne Elo-Wirkung (LOW_PLAYER_VALUE_COVERAGE).",
+    "sort_values": {
+     "status": 1,
+     "robustness": 1,
+     "independent_risks": 1,
+     "max_level": 2,
+     "extra_confirmed_codes": 0,
+     "evidence": 1,
+     "odds_missing": 0,
+     "odds": 1.1
+    },
+    "favourite": {
+     "market": "FC Bayern München Team Goals Over 1.5",
+     "odds": 1.1,
+     "odds_source": "ODDS_SUPPLEMENT_2026-12-04_0219_20261204T022151Z",
+     "implied_probability_raw": 0.909,
+     "stability": {
+      "score": 58.0,
+      "tier": "HOCH",
+      "favourite": "FC Bayern München Team Goals Over 1.5",
+      "publication_id": "2026-12-04_0219",
+      "rank": 2,
+      "light": "YELLOW",
+      "file": "2026-12-04_0219.json"
+     }
+    },
+    "triggered_codes": [
+     "A3",
+     "A6"
+    ],
+    "codes": [
+     {
+      "code": "A1",
+      "name": "Elo/XI-Anpassung in Bezug auf den FAVOURITE",
+      "kind": "AKTUELL",
+      "domain": "ELO_XI",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "base_gap_home_minus_away": 352.0,
+       "adjusted_gap_home_minus_away": 352.0,
+       "xi_shift": 0.0,
+       "direction_reversal": false,
+       "shift_in_favour_of": null,
+       "team_adjustments": {
+        "home": 0.0,
+        "away": 0.0
+       },
+       "adjustment_status": "BASE_FALLBACK",
+       "support_shift": 0.0,
+       "effect": "GERING"
+      },
+      "text": "XI-Anpassung verschiebt das Verhältnis um 0 Punkte zugunsten FC Bayern München. Wirkung auf den FAVOURITE gering."
+     },
+     {
+      "code": "A2",
+      "name": "Linienpuffer aus Toren oder xG negativ",
+      "kind": "AKTUELL",
+      "domain": "LEISTUNG",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "buffer_goals_all": 0.4,
+       "buffer_goals_same_matches": 0.467,
+       "buffer_xg_same_matches": 0.85,
+       "matches": {
+        "home": 10,
+        "away": 10
+       },
+       "xg_coverage": {
+        "home": "6/10",
+        "away": "10/10"
+       },
+       "xg_comparable": true
+      },
+      "text": "Torpuffer aller Spiele +0.40; in denselben Spielen (xG-Abdeckung 6/10 und 10/10): Tore +0.47, xG +0.85."
+     },
+     {
+      "code": "A3",
+      "name": "Verfügbarkeitsangabe weicht vom Eingabestand ab",
+      "kind": "AKTUELL",
+      "domain": "PERSONAL",
+      "status": "AUSGELOEST",
+      "values": {
+       "claims": 12,
+       "deviations": [
+        {
+         "player": "Joshua Kimmich",
+         "team": "home",
+         "analyst_status": "OUT",
+         "pack_status": "SUSPENDED",
+         "pack_role": "UNAVAILABLE",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": false
+        },
+        {
+         "player": "Serge Gnabry",
+         "team": "home",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "OUT",
+         "pack_role": "UNAVAILABLE",
+         "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+         "xi_adjustment_active": false
+        },
+        {
+         "player": "Alphonso Davies",
+         "team": "home",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "UNKNOWN",
+         "pack_role": "PREDICTED_BENCH",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": false
+        },
+        {
+         "player": "Timur Gayret",
+         "team": "away",
+         "analyst_status": "OUT",
+         "pack_status": "UNKNOWN",
+         "pack_role": "SQUAD_OTHER",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": false
+        }
+       ]
+      },
+      "text": "4 Angabe(n) neu oder widersprüchlich: Joshua Kimmich, Serge Gnabry, Alphonso Davies, Timur Gayret"
+     },
+     {
+      "code": "A4",
+      "name": "Stability HOCH bei skeptischer Quote (Prüfauftrag)",
+      "kind": "AKTUELL",
+      "domain": "MARKTPREIS",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "stability_tier": "HOCH",
+       "stability_score": 58.0,
+       "odds": 1.1,
+       "implied_probability_raw": 0.909,
+       "stability_is_probability": false
+      },
+      "text": "Stability HOCH (Index, keine Wahrscheinlichkeit); Quote 1.1 entspricht roh 91 %."
+     },
+     {
+      "code": "A5",
+      "name": "Marktgruppe mit anhaltend schwacher ECOBET-Historie",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "market_group": "Team-Tore Over",
+       "group": {
+        "hit": 114,
+        "n": 141,
+        "rate": 0.809
+       },
+       "recent": {
+        "hit": 22,
+        "n": 25,
+        "rate": 0.88
+       },
+       "all_favourites_rate": 0.75,
+       "price_comparison": {
+        "hit": 31,
+        "n": 37,
+        "rate": 0.838,
+        "ci95": [
+         0.689,
+         0.923
+        ],
+        "grade": "A",
+        "mean_implied": 0.792
+       },
+       "today_implied_probability_raw": 0.909
+      },
+      "text": "Team-Tore Over historisch 114/141 (81 %), letzte 25: 22/25; alle FAVOURITES 75 %. Getrennt davon der Preis (37 Fälle mit Quote): Treffer 84 % bei roh implizit 79 %."
+     },
+     {
+      "code": "A6",
+      "name": "Mannschaft in ECOBET zuletzt schwer lesbar",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "AUSGELOEST",
+      "values": {
+       "home": {
+        "name": "FC Bayern München",
+        "hit": 9,
+        "n": 11,
+        "rate": 0.818
+       },
+       "away": {
+        "name": "SC Paderborn 07",
+        "hit": 4,
+        "n": 7,
+        "rate": 0.571
+       }
+      },
+      "text": "Schwer lesbar: SC Paderborn 07 4/7"
+     },
+     {
+      "code": "A7",
+      "name": "Daten veraltet, fehlend oder widersprüchlich",
+      "kind": "DATENLAGE",
+      "domain": "DATENLAGE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "home": {
+        "sealed_rows": 40,
+        "sealed_last": "2026-11-28",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-28",
+        "days_since_latest": 6,
+        "name": "FC Bayern München"
+       },
+       "away": {
+        "sealed_rows": 11,
+        "sealed_last": "2026-11-28",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-28",
+        "days_since_latest": 6,
+        "name": "SC Paderborn 07"
+       }
+      },
+      "text": "Spielverlauf vollständig gegen die bekannten Resultate."
+     },
+     {
+      "code": "A8",
+      "name": "Master-Anomalie oder Trust LOW",
+      "kind": "AKTUELL",
+      "domain": "MASTERMODELL",
+      "status": "NICHT_PRUEFBAR",
+      "values": {
+       "anomaly_present": null,
+       "anomaly_status": "NOT_TESTABLE",
+       "favourite_affected": null,
+       "trust": "UNKNOWN"
+      },
+      "text": "Nicht prüfbar (Anomalie: NOT_TESTABLE, Trust: UNKNOWN). Keine Aussage über Risikofreiheit; die eigene Anomalieprüfung bleibt nötig."
+     }
+    ],
+    "history": {
+     "momentum": {
+      "home": {
+       "name": "FC Bayern München",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "SSUNU",
+         "w": 2,
+         "d": 2,
+         "l": 1,
+         "gf_avg": 1.2,
+         "ga_avg": 0.8,
+         "xgf_avg": 1.45,
+         "xga_avg": 1.11,
+         "xg_n": 3,
+         "opp_ppg10_avg": 1.42,
+         "opp_n": 5,
+         "btts_share": 0.6,
+         "over_2_5_share": 0.4,
+         "same_matches": {
+          "n": 3,
+          "of": 5,
+          "gf_avg": 1.0,
+          "ga_avg": 0.67,
+          "xgf_avg": 1.45,
+          "xga_avg": 1.11
+         },
+         "supplemented": 0,
+         "from": "2026-11-03",
+         "to": "2026-11-28"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "USUSUSSUNU",
+         "w": 4,
+         "d": 5,
+         "l": 1,
+         "gf_avg": 2.2,
+         "ga_avg": 1.3,
+         "xgf_avg": 2.68,
+         "xga_avg": 0.91,
+         "xg_n": 6,
+         "opp_ppg10_avg": 1.76,
+         "opp_n": 10,
+         "btts_share": 0.8,
+         "over_2_5_share": 0.7,
+         "same_matches": {
+          "n": 6,
+          "of": 10,
+          "gf_avg": 2.33,
+          "ga_avg": 1.0,
+          "xgf_avg": 2.68,
+          "xga_avg": 0.91
+         },
+         "supplemented": 0,
+         "from": "2026-10-13",
+         "to": "2026-11-28"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-28",
+        "input_last": "2026-11-28"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 3,
+         "n": 5,
+         "rate": 0.6,
+         "ci95": [
+          0.231,
+          0.882
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 8,
+         "n": 10,
+         "rate": 0.8,
+         "ci95": [
+          0.49,
+          0.943
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 9,
+         "n": 11,
+         "rate": 0.818,
+         "ci95": [
+          0.523,
+          0.949
+         ],
+         "grade": "C"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 4,
+          "n": 6,
+          "rate": 0.667,
+          "ci95": [
+           0.3,
+           0.903
+          ],
+          "grade": "C"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": null,
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci95": [
+           0.566,
+           1.0
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 2,
+         "ZU_VIELE": 0
+        },
+        "misses": [
+         {
+          "d": "2026-11-25",
+          "match": "Lille - Bayern Munich",
+          "market": "Bayern Munich Team Goals Over 1.5",
+          "score": "2:1"
+         },
+         {
+          "d": "2026-11-28",
+          "match": "Hamburger SV - Bayern Munich",
+          "market": "Bayern Munich Team Goals Over 1.5",
+          "score": "0:0"
+         }
+        ]
+       }
+      },
+      "away": {
+       "name": "SC Paderborn 07",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "SUUNS",
+         "w": 2,
+         "d": 2,
+         "l": 1,
+         "gf_avg": 2.2,
+         "ga_avg": 1.4,
+         "xgf_avg": 2.11,
+         "xga_avg": 1.78,
+         "xg_n": 5,
+         "opp_ppg10_avg": 1.3,
+         "opp_n": 5,
+         "btts_share": 0.4,
+         "over_2_5_share": 0.6,
+         "same_matches": {
+          "n": 5,
+          "of": 5,
+          "gf_avg": 2.2,
+          "ga_avg": 1.4,
+          "xgf_avg": 2.11,
+          "xga_avg": 1.78
+         },
+         "supplemented": 0,
+         "from": "2026-10-24",
+         "to": "2026-11-28"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "NNSNUSUUNS",
+         "w": 3,
+         "d": 3,
+         "l": 4,
+         "gf_avg": 1.6,
+         "ga_avg": 1.6,
+         "xgf_avg": 1.64,
+         "xga_avg": 2.02,
+         "xg_n": 10,
+         "opp_ppg10_avg": 1.4,
+         "opp_n": 10,
+         "btts_share": 0.4,
+         "over_2_5_share": 0.6,
+         "same_matches": {
+          "n": 10,
+          "of": 10,
+          "gf_avg": 1.6,
+          "ga_avg": 1.6,
+          "xgf_avg": 1.64,
+          "xga_avg": 2.02
+         },
+         "supplemented": 0,
+         "from": "2026-09-05",
+         "to": "2026-11-28"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-28",
+        "input_last": "2026-11-28"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 2,
+         "n": 5,
+         "rate": 0.4,
+         "ci95": [
+          0.118,
+          0.769
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 4,
+         "n": 7,
+         "rate": 0.571,
+         "ci95": [
+          0.25,
+          0.842
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 4,
+         "n": 7,
+         "rate": 0.571,
+         "ci95": [
+          0.25,
+          0.842
+         ],
+         "grade": "C"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": null,
+          "grade": "C"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 3,
+          "n": 4,
+          "rate": 0.75,
+          "ci95": [
+           0.301,
+           0.954
+          ],
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+           0.061,
+           0.792
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 0,
+         "ZU_VIELE": 2
+        },
+        "misses": [
+         {
+          "d": "2026-10-24",
+          "match": "SC Paderborn - Hamburger SV",
+          "market": "Hamburger SV or Draw",
+          "score": "1:0"
+         },
+         {
+          "d": "2026-11-07",
+          "match": "SC Paderborn - Eintracht Frankfurt",
+          "market": "Match Total Under 3.5",
+          "score": "2:2"
+         },
+         {
+          "d": "2026-11-28",
+          "match": "SC Paderborn - Schalke 04",
+          "market": "Match Total Under 3.5",
+          "score": "8:1"
+         }
+        ]
+       }
+      }
+     },
+     "competition": {
+      "code": "GER",
+      "in_scope": true,
+      "sport": {
+       "name": "Bundesliga",
+       "data_until": "2026-11-29",
+       "status": "AKTUELL",
+       "metrics": {
+        "goals_per_match": {
+         "blended": 3.33,
+         "current": 3.465,
+         "history": 3.196
+        },
+        "over_2_5": {
+         "blended": 0.658,
+         "current": 0.697,
+         "history": 0.62
+        },
+        "btts": {
+         "blended": 0.594,
+         "current": 0.586,
+         "history": 0.602
+        }
+       }
+      },
+      "all_competitions_sport": {
+       "goals_per_match": 2.887,
+       "over_2_5": 0.551,
+       "btts": 0.549,
+       "home_win": 0.447,
+       "draw": 0.239,
+       "away_win": 0.314,
+       "n": 7588
+      },
+      "ecobet_favourite": {
+       "hit": 52,
+       "n": 75,
+       "rate": 0.693,
+       "ci95": [
+        0.582,
+        0.786
+       ],
+       "grade": "A"
+      },
+      "ecobet_trend": {
+       "last_25": {
+        "hit": 17,
+        "n": 25,
+        "rate": 0.68,
+        "ci95": [
+         0.484,
+         0.828
+        ],
+        "grade": "B"
+       },
+       "earlier": {
+        "hit": 35,
+        "n": 50,
+        "rate": 0.7,
+        "ci95": [
+         0.562,
+         0.809
+        ],
+        "grade": "A"
+       }
+      },
+      "market_cell": {
+       "hit": 14,
+       "n": 18,
+       "rate": 0.778,
+       "ci95": [
+        0.548,
+        0.91
+       ],
+       "grade": "B",
+       "last_10": {
+        "hit": 9,
+        "n": 10,
+        "rate": 0.9,
+        "ci95": [
+         0.596,
+         0.982
+        ],
+        "grade": "C"
+       },
+       "earlier": {
+        "hit": 5,
+        "n": 8,
+        "rate": 0.625,
+        "ci95": [
+         0.306,
+         0.863
+        ],
+        "grade": "C"
+       }
+      },
+      "market_group": "Team-Tore Over",
+      "market_group_all": {
+       "hit": 114,
+       "n": 141,
+       "rate": 0.809,
+       "ci95": [
+        0.736,
+        0.865
+       ],
+       "grade": "A"
+      },
+      "all_favourites": {
+       "hit": 531,
+       "n": 708,
+       "rate": 0.75,
+       "ci95": [
+        0.717,
+        0.78
+       ],
+       "grade": "A"
+      }
+     },
+     "comparable_cases": {
+      "criteria": {
+       "market_group": "Team-Tore Over",
+       "market_side": "HEIM",
+       "same_line": true,
+       "odds_within": 0.2,
+       "goal_buffer_within": 0.6
+      },
+      "pool": 95,
+      "matching": 23,
+      "cases": [
+       {
+        "d": "2026-11-07",
+        "match": "Paris Saint-Germain - Troyes",
+        "comp": "FRA",
+        "market": "Paris Saint-Germain Team Goals Over 1.5",
+        "odds": 1.14,
+        "buffer_goals": 0.489,
+        "result": "MISS",
+        "score": "1:0",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-29",
+        "match": "Roma - Monza",
+        "comp": "ITA",
+        "market": "Roma Team Goals Over 1.5",
+        "odds": 1.18,
+        "buffer_goals": 0.8,
+        "result": "HIT",
+        "score": "4:0",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-07",
+        "match": "Borussia Dortmund - SV Elversberg",
+        "comp": "GER",
+        "market": "Borussia Dortmund Team Goals Over 1.5",
+        "odds": 1.25,
+        "buffer_goals": 0.45,
+        "result": "HIT",
+        "score": "2:1",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-25",
+        "match": "Inter - Stuttgart",
+        "comp": "UCL",
+        "market": "Inter Team Goals Over 1.5",
+        "odds": 1.25,
+        "buffer_goals": 0.7,
+        "result": "HIT",
+        "score": "2:0",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-12-02",
+        "match": "FC Barcelona - Atlético de Madrid",
+        "comp": "ESP",
+        "market": "FC Barcelona Team Goals Over 1.5",
+        "odds": 1.25,
+        "buffer_goals": 0.75,
+        "result": "HIT",
+        "score": "2:1",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       }
+      ],
+      "note": "Einzelfaelle zur Veranschaulichung, keine Trefferquote."
+     },
+     "data_notes": []
+    },
+    "history_pack_sha256": "e531ee8f4767761fbcaf61715b42be30f18bc61325b5fd29111a5a8c8afc5660",
+    "market_choice": {
+     "relation_to_favourite": "GLEICH",
+     "preferred": "FC Bayern München Team Goals Over 1.5",
+     "label": "GLEICH"
+    },
+    "ki_top_relation": {
+     "qualitative": "ANDERE_AUSSAGE",
+     "computational": "BREITER"
+    },
+    "rank": 2,
+    "rank_of": 4,
+    "comparison_ranks": {
+     "code_only": 2,
+     "price": 1,
+     "stability": 2,
+     "ecobet_order": 3,
+     "pilot05": 4
+    },
+    "publication_position": 3
+   },
+   "rank": {
+    "original": 4,
+    "reviewed": 2,
+    "original_relative": 4,
+    "change": 2,
+    "reason": "FAVOURITE bestätigt, aber reale Bayern-Schwächung bleibt im Elo-Abstand unberücksichtigt (BASE_FALLBACK_BOTH).",
+    "basis": "KIGEGENCHECK_V2_FAVOURITE"
+   },
+   "playable_top": true
+  },
+  {
+   "fixture_id": "ESP2627_806c08315ec6",
+   "match": "Deportivo Alavés – RCD Espanyol de Barcelona",
+   "competition": "ESP_LA_LIGA",
+   "kickoff_utc": "2026-12-04T20:00:00Z",
+   "eligibility": {
+    "status": "ELIGIBLE",
+    "reason": "Anstoss in 870 min (>= 30)"
+   },
+   "original": {
+    "rank": 1,
+    "score": 0.5919,
+    "best_path": "SAFE",
+    "best_market": "Match Total Under 3.5",
+    "fixture_category": "STRONG_FAMILY_AGREEMENT",
+    "published_odds": 1.26
+   },
+   "ecobet": {
+    "FAVOURITE": {
+     "market": "Deportivo Alavés Draw No Bet",
+     "pilot05_category": "DIVERGENT",
+     "published_odds": 1.403
+    },
+    "SAFE": {
+     "market": "Match Total Under 3.5",
+     "pilot05_category": "STRONG_FAMILY_AGREEMENT",
+     "published_odds": 1.26
+    },
+    "BALANCED": {
+     "market": "Deportivo Alavés Draw No Bet",
+     "pilot05_category": "DIVERGENT",
+     "published_odds": 1.403
+    },
+    "AGGRESSIVE": {
+     "market": "Deportivo Alavés Team Goals Over 1.5",
+     "pilot05_category": "DIVERGENT",
+     "published_odds": null,
+     "supplement_odds": {
+      "decimal_odds": 2.05,
+      "supplement_id": "ODDS_SUPPLEMENT_2026-12-04_0219_20261204T022151Z",
+      "artifact_utc": "2026-12-04T02:21:51Z",
+      "bookmaker": "Betano",
+      "bookmaker_count": 7
+     }
+    }
+   },
+   "ki_top_computational": {
+    "market": "Match Total Under 4.5",
+    "p_low": 0.85,
+    "p_high": 0.95,
+    "worst_case_p": 0.8,
+    "origin": "PILOT05_UNCHANGED"
+   },
+   "home": "Deportivo Alavés",
+   "away": "RCD Espanyol de Barcelona",
+   "ki_top_qualitative": {
+    "market": "Match Total Under 3.5",
+    "confidence": "MEDIUM",
+    "reasoning": "Beide Teams sind aktuell torarm: Alaves season_to_date 1.43 Tore/Spiel (xG 1.49), Espanyol nur 1.0 Tore/Spiel (xG 1.08) bei guter Defensivbilanz (clean_sheet 0.43, scoreless 0.21, btts 0.5). Erwartete Tore rund 2.5 bis 2.7 (eigene Ueberschlagsrechnung aus xG-Mitteln beider Seiten). Over 3.5 trat saisonal nur in 21 Prozent (Alaves) bzw. 7 Prozent (Espanyol) der Spiele auf, was die Vier-Tore-Grenze robust macht, auch wenn die Elo-Anpassung wegen geringer Wertabdeckung bei beiden Teams ausgesetzt ist (BASE_FALLBACK_BOTH) und echte Ausfaelle (siehe Befunde) nicht eingepreist sind. Mittlere statt hohe Konfidenz, weil die XI-Lage auf beiden Seiten unsicher ist.",
+    "differs_from_computational": true,
+    "difference_explanation": "Der rechnerische KI TOP lautet 'Match Total Under 4.5'. Phase Q wählte blind die engere, aber noch gut gestützte Linie 'Match Total Under 3.5', basierend auf einer eigenen Überschlagsrechnung von rund 2.5 bis 2.7 erwarteten Toren aus den xG-Mitteln beider Teams. Beide Stände teilen dieselbe Grundannahme eines torarmen Spiels; der rechnerische Markt ist mit der höheren Linie (4.5) breiter und damit sicherer gefasst als Phase Qs engere Wahl, bestätigt aber dieselbe Richtung.",
+    "difference_explanation_origin": "POST_DISCLOSURE_REVIEW",
+    "q_seal_sha256": "e37d620c3d405145e56781ddba0f428ef67984f0eacddeb34831f019880df995"
+   },
+   "phase_q": {
+    "sealed_utc": "2026-12-04T06:09:23Z",
+    "result_sha256": "291707e9c44c851f2878d0ccb897e8d915185fbd630ea57a414b1d59fad67140",
+    "xi_elo_check": {
+     "status": "CHECKED",
+     "summary": "Basis-Elo-Abstand 36.0 = 1731.0 (Alaves) - 1695.0 (Espanyol). Beide Seiten BASE_FALLBACK_BOTH / gate_status SKIPPED wegen LOW_PLAYER_VALUE_COVERAGE (Alaves 68.2%, Espanyol 79.2%); strength_ratio (1.051 Alaves, 1.11 Espanyol) wird deshalb NICHT via Steigung 351.1135 x ln(ratio) auf den Elo angewandt, final_elo = base_elo, adjusted_gap = base_gap = 36.0. Damit bleiben reale Ausfaelle auf beiden Seiten (siehe Befunde) ohne jede Elo-Wirkung: die Rechnung selbst ist nachvollzogen und korrekt, die Eingabedeckung aber zu luckenhaft fuer eine XI-Anpassung."
+    },
+    "research_log": [
+     {
+      "source": "https://www.sportsmole.co.uk/football/espanyol/preview/alaves-vs-espanyol-prediction-team-news-lineups_610324.html",
+      "retrieved_utc": "2026-12-04T06:01:12.949Z",
+      "claim": "Alaves ohne Garces und Mikel Rodriguez (verletzt); Novoa grosser Zweifel; Boye kehrt vermutlich in die Startelf zurueck. Espanyol ohne Kike Garcia und Calatrava; Urko Gonzalez Zweifel nach drei verpassten Spielen.",
+      "retrieved_utc_model_value": "2026-12-04T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_WEBFETCH",
+       "tool": "WebFetch",
+       "tool_use_id": "toolu_01R6FQmW3ZppYHgzFvocKNq5",
+       "session_id": "ad41e2f6-e5c8-47cd-92b3-c63a424438c3",
+       "tool_call_utc": "2026-12-04T06:01:12.638Z"
+      }
+     },
+     {
+      "source": "https://www.infobae.com/america/agencias/2026/12/03/previa-alaves-y-espanyol-miden-sus-reacciones-en-mendizorrotza/",
+      "retrieved_utc": "2026-12-04T06:01:15.444Z",
+      "claim": "Espanyol stellt vermutlich eine Fuenferkette mit Riedel, Cabrera und Hartman; Alaves-Trainer nennt Guevara und Benavidez als Zweifelsfaelle.",
+      "retrieved_utc_model_value": "2026-12-04T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_WEBFETCH",
+       "tool": "WebFetch",
+       "tool_use_id": "toolu_01K5JwCijLRGmUK6PgvicsVJ",
+       "session_id": "ad41e2f6-e5c8-47cd-92b3-c63a424438c3",
+       "tool_call_utc": "2026-12-04T06:01:14.912Z"
+      }
+     }
+    ]
+   },
+   "ecobet_agreement": {
+    "FAVOURITE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "PARTIAL",
+     "assumption_comment": "Phase Q analysierte vor allem die Gesamttorzahl (Under 3.5), nicht direkt die Frage, ob Alaves nicht verliert; ein enges, torarmes Spiel ist mit beiden Lesarten vereinbar, aber nicht deckungsgleich."
+    },
+    "SAFE": {
+     "market_agreement": "EXACT",
+     "assumption_agreement": "EXACT",
+     "assumption_comment": "SAFE (Match Total Under 3.5) ist wortgleich mit dem qualitativen KI TOP aus Phase Q."
+    },
+    "BALANCED": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "PARTIAL",
+     "assumption_comment": "Identischer Markt wie FAVOURITE (Deportivo Alavés Draw No Bet)."
+    },
+    "AGGRESSIVE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "PARTIAL",
+     "assumption_comment": "Phase Qs Kernthese (beide Teams torarm, Alaves nur 1.43 Tore/Spiel) steht in Spannung zu einem Markt, der zwei Alaves-Tore allein verlangt; nicht ausgeschlossen, aber schwächer gestützt."
+    }
+   },
+   "findings": [
+    {
+     "finding_id": "Q1",
+     "finding": {
+      "text": "Von den fuenf im Paket als OUT gefuehrten Alaves-Spielern (Garces, Novoa, Guevara, Mikel Rodriguez, Benavidez) stufen die Vorberichte nur Garces und Mikel Rodriguez als sicher verletzt ein; Novoa, Guevara und Benavidez werden als Zweifelsfaelle beschrieben, Boye wird sogar als Rueckkehrer in die Startelf erwartet.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S1",
+       "S2"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Alaves ist vermutlich weniger geschwaecht als die reine OUT-Zahl im Paket suggeriert; die reale XI-Staerke liegt eher naeher an der Referenzstaerke als am Fallback-Bild.",
+     "affected_markets_neutral": [
+      {
+       "market": "Deportivo Alavés to win",
+       "effect": "leicht gestuetzt"
+      },
+      {
+       "market": "Deportivo Alavés Draw No Bet",
+       "effect": "leicht gestuetzt"
+      },
+      {
+       "market": "Match Total Under 3.5",
+       "effect": "kaum betroffen"
+      }
+     ],
+     "materiality": {
+      "area": "SPIELER_XI",
+      "level": "M2"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "effect": "leicht gestützt",
+       "why": "Alaves ist vermutlich weniger geschwächt als die Paket-OUT-Zahl zeigt: Novoa, Guevara und Benavidez sind laut Quelle nur Zweifelsfälle, Boyé kehrt vermutlich zurück."
+      },
+      {
+       "path": "BALANCED",
+       "effect": "leicht gestützt",
+       "why": "identischer Markt wie FAVOURITE."
+      },
+      {
+       "path": "SAFE",
+       "effect": "kaum betroffen",
+       "why": "Gesamttor-Markt reagiert kaum auf diese Personalkorrektur."
+      }
+     ],
+     "decision_effect": "Stützt tendenziell die DNB-These, ändert aber nichts an den strukturellen Bedenken aus Historie und Form."
+    },
+    {
+     "finding_id": "Q2",
+     "finding": {
+      "text": "Mehrere Vorberichte fuehren Kike Garcia als verletzt und fehlend fuer Espanyol; im Paket ist er nicht als Ausfall markiert (SQUAD_OTHER statt OUT).",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S1"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Geringe Auswirkung, da Kike Garcia ein Rotationsspieler mit niedrigem Wert ist; stuetzt aber zusaetzlich die ohnehin schwache Espanyol-Offensive-Erwartung.",
+     "affected_markets_neutral": [
+      {
+       "market": "RCD Espanyol de Barcelona Team Goals Over 0.5",
+       "effect": "leicht geschwaecht"
+      },
+      {
+       "market": "Match Total Under 3.5",
+       "effect": "leicht gestuetzt"
+      }
+     ],
+     "materiality": {
+      "area": "SPIELER_XI",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "effect": "leicht gestützt",
+       "why": "Kike García ist laut mehreren Quellen verletzt und fehlt tatsächlich; schwächere Espanyol-Offensive reduziert das Niederlagenrisiko für Alaves."
+      },
+      {
+       "path": "SAFE",
+       "effect": "leicht gestützt",
+       "why": "schwächere Espanyol-Offensive stützt auch die Under-3.5-These."
+      }
+     ],
+     "decision_effect": "Stützt vor allem die empfohlene Alternative (SAFE)."
+    },
+    {
+     "finding_id": "Q3",
+     "finding": {
+      "text": "Reproduktion des angepassten Elo: BASE_FALLBACK_BOTH wegen Wertabdeckung 68.2 Prozent (Alaves) und 79.2 Prozent (Espanyol); beide Gates SKIPPED, daher final_elo = base_elo und adjusted_gap = base_gap = 36.0 trotz realer, wenn auch ungleich gewichteter Ausfaelle auf beiden Seiten.",
+      "origin": "REPRODUCED",
+      "source_ids": [
+       "S1",
+       "S2"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Der unveraenderte Basis-Elo-Abstand ist durch die Datenluecke nicht validiert; da die Espanyol-Ausfaelle (Calatrava, Kike Garcia) eher Rotationsspieler betreffen und die Alaves-Zweifelsfaelle laut Q1 wohl milder ausfallen als die OUT-Zahl zeigt, wirkt der kleine Alaves-Vorteil (36 Punkte) eher moderat plausibel, bleibt aber unbelegt.",
+     "affected_markets_neutral": [
+      {
+       "market": "Deportivo Alavés to win",
+       "effect": "nicht belegt, aber plausibel"
+      },
+      {
+       "market": "RCD Espanyol de Barcelona Draw No Bet",
+       "effect": "nicht belegt"
+      }
+     ],
+     "materiality": {
+      "area": "ELO_ADJUSTMENT",
+      "level": "M2"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "effect": "nicht belegt, aber plausibel",
+       "why": "Elo-Anpassung ist wegen BASE_FALLBACK_BOTH auf beiden Seiten ausgesetzt; der 36-Punkte-Vorsprung wirkt angesichts Q1 plausibel, bleibt aber unbelegt."
+      }
+     ],
+     "decision_effect": "Trägt allein kein zählbares Risiko, da symmetrisch auf beiden Seiten ungeprüft; verstärkt aber die allgemeine Vorsicht."
+    },
+    {
+     "finding_id": "Q4",
+     "finding": {
+      "text": "Formbild: Alaves season_to_date 1.43 Tore/Spiel (xG 1.49) bei PPG 1.36; Espanyol nur 1.0 Tore/Spiel (xG 1.08), aber solide Defensive (clean_sheet 0.43, scoreless 0.21, over_3.5 nur 0.07).",
+      "origin": "REPRODUCED",
+      "source_ids": []
+     },
+     "material": true,
+     "sporting_effect": "Kombiniertes Tor-Erwartungsniveau liegt bei rund 2.5 bis 2.7 Toren; eine hohe Gesamttor-Obergrenze (4 Tore) ist in beiden Profilen sehr selten erreicht worden.",
+     "affected_markets_neutral": [
+      {
+       "market": "Match Total Under 3.5",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "Match Total Over 2.5",
+       "effect": "leicht geschwaecht"
+      }
+     ],
+     "materiality": {
+      "area": "FORM_STATISTIK",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "SAFE",
+       "effect": "gestützt",
+       "why": "Kombiniertes Tor-Erwartungsniveau rund 2.5-2.7; Over 3.5 saisonal selten (Alaves 21%, Espanyol 7%)."
+      },
+      {
+       "path": "FAVOURITE",
+       "effect": "neutral",
+       "why": "Formdaten betreffen primär die Gesamttorzahl, nicht direkt das DNB-Ergebnis."
+      }
+     ],
+     "decision_effect": "Stützt die empfohlene Alternative (SAFE Under 3.5) deutlich stärker als den FAVOURITE."
+    },
+    {
+     "finding_id": "PD1",
+     "finding": {
+      "text": "Laut AVAILABILITY_CHECK ist Urko González (Espanyol) laut Quelle nur Zweifelsfall, wird im Eingabestand aber als OUT geführt (WIDERSPRUCH_ZUM_EINGABESTAND).",
+      "origin": "AVAILABILITY_CHECK",
+      "source_ids": [
+       "S1"
+      ]
+     },
+     "material": true,
+     "materiality": {
+      "area": "PERSONAL",
+      "level": "M1"
+     },
+     "sporting_effect": "Espanyol könnte in der Abwehr geringfügig robuster sein als modelliert, leicht gegen die Alaves-DNB-These.",
+     "affected_markets_neutral": [
+      {
+       "market": "RCD Espanyol de Barcelona to win",
+       "effect": "leicht gestützt"
+      }
+     ],
+     "phase": "POST_DISCLOSURE",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "effect": "leicht geschwächt",
+       "why": "Espanyol ist in der Abwehr möglicherweise robuster als im Eingabestand angenommen (Urko González nur Zweifelsfall statt OUT), leicht gegen die Alaves-DNB-These."
+      }
+     ],
+     "decision_effect": "Kleines Gegengewicht zu Q1/Q2, ändert die Gesamteinschätzung nicht wesentlich; gleiche Ursachengruppe (Personallage) wie G1/G2."
+    }
+   ],
+   "decision": {
+    "value": "OTHER_ECOBET_PATH",
+    "preferred_market": {
+     "source": "SAFE",
+     "market_text": "Match Total Under 3.5"
+    },
+    "reasoning": "Der FAVOURITE (Alaves Draw No Bet) trägt die niedrigste Stability des Blocks (NIEDRIG 31.7), ein ausgelöstes Linienpuffer-Risiko (A2: Torbilanz -0.25 trotz xG +0.08) und eine historisch schwache, überpreiste Marktgruppe (DNB 58% Trefferquote vs. 75% Schnitt, 62% tatsächlich vs. 77% quotenimplizit). Der SAFE-Pfad (Match Total Under 3.5) ist dagegen wortgleich mit Phase Qs eigenem, unabhängig erarbeiteten KI TOP und durch konsistente Saisonform beider Teams (Alaves 1.43, Espanyol 1.0 Tore/Spiel) breit gestützt."
+   },
+   "favourite_market_confirmed": false,
+   "machine_checks": {
+    "availability": [
+     {
+      "player": "Facundo Garcés",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Facundo Garcés",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Hugo Novoa",
+      "team": "home",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Hugo Novoa",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Mikel Rodriguez",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Mikel Rodriguez",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Ander Guevara",
+      "team": "home",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S2"
+      ],
+      "pack_name": "Ander Guevara",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Carlos Benavídez",
+      "team": "home",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S2"
+      ],
+      "pack_name": "Carlos Benavídez",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Lucas Boyé",
+      "team": "home",
+      "analyst_status": "AVAILABLE",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Lucas Boyé",
+      "pack_status": "DOUBTFUL",
+      "pack_role": "PREDICTED_BENCH",
+      "relation": "KEIN_UNTERSCHIED",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Kike García",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Kike García",
+      "pack_status": "UNKNOWN",
+      "pack_role": "SQUAD_OTHER",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Álex Calatrava",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Álex Calatrava",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Urko González",
+      "team": "away",
+      "analyst_status": "DOUBTFUL",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Urko González",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+      "xi_adjustment_active": false
+     },
+     {
+      "player": "Clemens Riedel",
+      "team": "away",
+      "analyst_status": "AVAILABLE",
+      "source_ids": [
+       "S2"
+      ],
+      "pack_name": "Clemens Riedel",
+      "pack_status": "UNKNOWN",
+      "pack_role": "PREDICTED_STARTER",
+      "relation": "KEIN_UNTERSCHIED",
+      "xi_adjustment_active": false
+     }
+    ],
+    "availability_claims_missing": false,
+    "xi_adjustment_active": {
+     "home": false,
+     "away": false
+    },
+    "pack_claim_conflicts": []
+   },
+   "preferred_market_fragility_assessment": {
+    "text": "Der tatsächlich empfohlene Markt (SAFE: Match Total Under 3.5, Quote 1.26) ist nicht risikofrei: Das Pilot-05-Modell selbst stuft 'frühes Tor öffnet das Spiel, mehr als 3 Tore fallen' als MEDIUM wahrscheinlich ein, und Boyés vermutete Rückkehr in die Alaves-Startelf könnte die Offensive beider Teams geringfügig beleben. Dennoch ist dieser Markt durch die konsistente Saisonform beider Teams (Alaves 1.43, Espanyol 1.0 Tore/Spiel; Over 3.5 nur in 21% bzw. 7% der Spiele) deutlich breiter abgesichert als der fragile FAVOURITE."
+   },
+   "detail_md": "## Alaves – Espanyol (ESP2627_806c08315ec6)\n\n**FAVOURITE:** Deportivo Alavés Draw No Bet (Quote 1.403, Stability NIEDRIG 31.7 – die niedrigste des Blocks).\n\nDer Verfügbarkeitsabgleich zeigt, dass Alaves vermutlich weniger geschwächt ist als die Paket-OUT-Zahl suggeriert (Novoa, Guevara, Benavidez laut Quelle nur Zweifelsfälle, Boyé kehrt zurück; G1, M2, STUETZT), während Espanyols Kike García tatsächlich fehlt (G2, STUETZT) und Urko González umgekehrt nur Zweifelsfall statt OUT ist (PD1, leicht GEGEN). Die Elo-Anpassung ist auf beiden Seiten ausgesetzt (BASE_FALLBACK_BOTH, G3, NEUTRAL). Entscheidend für die Fragilität sind drei strukturelle Signale: ein ausgelöster Linienpuffer-Code (A2, Torbilanz -0.25 trotz xG +0.08, G4, M2, GEGEN), eine historisch schwache DNB-Marktgruppe (58% Trefferquote vs. 75% Schnitt, zudem überpreist: 62% tatsächlich vs. 77% quotenimplizit, G5) und ein zuletzt schwer lesbares Alaves (2/7, G6). In Summe ist der FAVOURITE der fragilste des Blocks. Phase Qs eigener, unabhängig erarbeiteter KI TOP (Match Total Under 3.5) deckt sich exakt mit dem SAFE-Pfad und ist durch konsistente Saisonform beider Teams breit gestützt. Entscheidung: OTHER_ECOBET_PATH (SAFE: Match Total Under 3.5), Status VORSICHT.",
+   "_pos": null,
+   "gegencheck": {
+    "status": "VORSICHT",
+    "status_model": "VORSICHT",
+    "allowed_status": [
+     "VORSICHT"
+    ],
+    "skip_basis": [],
+    "blockers_confirmation": [
+     "Robustheit eingeschränkt",
+     "wesentliches aktuelles Risiko (G4)"
+    ],
+    "robustness": "EINGESCHRAENKT",
+    "evidence_grade": "B",
+    "evidence_reasons": [
+     "nur 2 belegte Quelle(n)"
+    ],
+    "normalization": [],
+    "rule_trace": [
+     "Wiederholung G5: kein zählbares aktuelles Modellrisiko (G4)"
+    ],
+    "material_risks": [
+     "G4"
+    ],
+    "independent_risks": [
+     {
+      "ids": [
+       "G4"
+      ],
+      "level": "M2"
+     }
+    ],
+    "unanswered_codes": [],
+    "history_recurrence_used": null,
+    "assumption": "Deportivo Alavés bleibt im eigenen Stadion gegen Espanyol zumindest ungeschlagen (Draw No Bet).",
+    "break_scenario": {
+     "text": "Espanyol gewinnt trotz eigener Offensivschwäche, etwa durch einen Fehler der zuletzt unter ihrem xG-Niveau liegenden Alaves-Defensive oder einen Standardtreffer, während die historisch schwache Trefferquote der DNB-Marktgruppe sich fortsetzt.",
+     "beleg": "A2"
+    },
+    "findings": [
+     {
+      "id": "G1",
+      "bereich": "PERSONAL",
+      "ursache": "alaves_zweifelsfaelle_milder_als_eingabestand",
+      "text": "Von fünf im Paket als OUT geführten Alaves-Spielern (Garcés, Novoa, Guevara, Mikel Rodriguez, Benavidez) stufen Vorberichte nur Garcés und Rodriguez als sicher verletzt ein; Novoa, Guevara und Benavidez sind Zweifelsfälle, Boyé wird als Rückkehrer erwartet.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M2",
+      "kategorie": "NEU",
+      "belege": [
+       "S1",
+       "S2",
+       "Q1",
+       "A3"
+      ]
+     },
+     {
+      "id": "G2",
+      "bereich": "PERSONAL",
+      "ursache": "kike_garcia_tatsaechlich_fehlend",
+      "text": "Mehrere Vorberichte führen Kike García als verletzt und fehlend für Espanyol, im Paket ist er nicht als Ausfall markiert (SQUAD_OTHER statt OUT).",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M1",
+      "kategorie": "NEU",
+      "belege": [
+       "S1",
+       "Q2",
+       "A3"
+      ]
+     },
+     {
+      "id": "G3",
+      "bereich": "ELO_XI",
+      "ursache": "beidseitige_ausfaelle_ohne_elo_wirkung",
+      "text": "Reale Ausfälle auf beiden Seiten bleiben wegen BASE_FALLBACK_BOTH (LOW_PLAYER_VALUE_COVERAGE: Alaves 68.2%, Espanyol 79.2%) ohne Elo-Wirkung; der Basis-Abstand von 36 Punkten ist unbelegt.",
+      "wirkung": "NEUTRAL",
+      "wesentlichkeit": "M1",
+      "kategorie": "MODELLANOMALIE",
+      "belege": [
+       "Q3"
+      ]
+     },
+     {
+      "id": "G4",
+      "bereich": "LEISTUNG",
+      "ursache": "alaves_formdip_unter_xg_erwartung",
+      "text": "Alaves' Torbilanz liegt zuletzt unter dem xG-Niveau (Torpuffer aller Spiele -0.25, in xG-Spielen Tore -0.25 vs. xG +0.08); ein reales, wenn auch moderates Form-Risiko für die DNB-These, das die Stability-Zahl nicht gesondert ausweist.",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M2",
+      "kategorie": "UNTERSCHAETZT",
+      "belege": [
+       "A2"
+      ]
+     },
+     {
+      "id": "G5",
+      "bereich": "HISTORIE",
+      "ursache": "dnb_marktgruppe_schwache_historie",
+      "text": "Die Draw-No-Bet-Marktgruppe trifft historisch nur in 58% (34/59) gegenüber 75% im Schnitt aller FAVOURITES; beim Preis zudem überpreist (62% tatsächliche Trefferquote vs. 77% quotenimplizit bei 24 Fällen mit Quote).",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M2",
+      "kategorie": "HISTORISCHES_SIGNAL",
+      "belege": [
+       "A5",
+       "PAKET:MARKT_GRUPPE"
+      ]
+     },
+     {
+      "id": "G6",
+      "bereich": "HISTORIE",
+      "ursache": "alaves_zuletzt_schwer_lesbar",
+      "text": "Deportivo Alavés gilt in ECOBET zuletzt als schwer lesbar (2/7 korrekt), was auf erhöhte Varianz und geringere Modellzuverlässigkeit bei diesem Team hindeutet.",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M1",
+      "kategorie": "HISTORISCHES_SIGNAL",
+      "belege": [
+       "A6"
+      ]
+     },
+     {
+      "id": "G7",
+      "bereich": "MARKTPREIS",
+      "ursache": "quote_vs_stability_niedrig",
+      "text": "Die Quote (1.403, implizit 71%) liegt deutlich über der ECOBET-eigenen Stability (NIEDRIG, 31.7); eine Differenz zwischen Stability und Quote ist laut Regelwerk ein Prüfauftrag, keine automatische Fehlbewertung, aber bei diesem FAVOURITE besonders ausgeprägt.",
+      "wirkung": "NEUTRAL",
+      "wesentlichkeit": "M1",
+      "kategorie": "HYPOTHESE",
+      "belege": [
+       "Q3"
+      ]
+     },
+     {
+      "id": "G8",
+      "bereich": "LEISTUNG",
+      "ursache": "espanyol_schwache_offensive",
+      "text": "Espanyol erzielt saisonal nur 1.0 Tore/Spiel (xG 1.08) bei solider Defensivbilanz (clean_sheet 0.43, scoreless 0.21); kombiniert mit Alaves 1.43 Tore/Spiel ergibt sich eine Tor-Erwartung von rund 2.5-2.7.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M1",
+      "kategorie": "HYPOTHESE",
+      "belege": [
+       "Q4"
+      ]
+     },
+     {
+      "id": "G9",
+      "bereich": "PERSONAL",
+      "ursache": "alaves_zweifelsfaelle_milder_als_eingabestand",
+      "text": "Urko González (Espanyol) ist laut Quelle nur Zweifelsfall, wird im Eingabestand aber als OUT geführt; Espanyol könnte in der Abwehr geringfügig robuster sein als modelliert.",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M1",
+      "kategorie": "NEU",
+      "belege": [
+       "PD1"
+      ]
+     }
+    ],
+    "code_answers": {
+     "A2": {
+      "antwort": "RISIKO_BESTAETIGT",
+      "begruendung": "Alaves' Torbilanz liegt zuletzt real unter dem xG-Niveau (-0.25 vs. +0.08); ein moderates, aber bestätigtes Risiko für die DNB-These.",
+      "befund": "G4"
+     },
+     "A3": {
+      "antwort": "ENTKRAEFTET",
+      "begruendung": "Die Abweichungen (Novoa/Guevara/Benavidez milder, Kike García zusätzlich fehlend, Urko González milder) wirken in Summe nicht gegen, sondern überwiegend für die Alaves-DNB-These.",
+      "befund": "G1"
+     },
+     "A5": {
+      "antwort": "RISIKO_BESTAETIGT",
+      "begruendung": "Die DNB-Marktgruppe ist historisch schwach (58% vs. 75% Schnitt) und beim Preis überpreist (62% vs. 77% implizit); stützt die Vorsicht, zählt laut Regelwerk aber nicht als eigenständiges Risiko (Bereich HISTORIE).",
+      "befund": "G5"
+     },
+     "A6": {
+      "antwort": "RISIKO_BESTAETIGT",
+      "begruendung": "Alaves zuletzt schwer lesbar (2/7); unterstützt zusätzliche Vorsicht, zählt laut Regelwerk aber nicht als eigenständiges Risiko (Bereich HISTORIE).",
+      "befund": "G6"
+     }
+    },
+    "history_recurrence": [
+     {
+      "historie_befund": "G5",
+      "aktueller_befund": "G4",
+      "begruendung": "Die schwache historische DNB-Trefferquote (58% gegenüber 75% im Schnitt, n=59) fällt zeitlich mit einer aktuellen Form-Delle Alaves' (Torbilanz unter dem xG-Niveau) zusammen; beide Signale deuten unabhängig voneinander auf ein Risiko hin, das die Stability-Einordnung (NIEDRIG) zwar andeutet, der kurzfristige Quotenpreis (1.403) aber nicht ausreichend widerspiegelt."
+     }
+    ],
+    "fazit": "FAVOURITE (Alaves DNB) ist am fragilsten; SAFE (Match Total Under 3.5) deckt sich mit Phase Qs eigenem KI TOP.",
+    "main_risk": "Schwache DNB-Historie trifft auf Alaves' Form-Delle unter dem xG-Niveau.",
+    "sort_values": {
+     "status": 1,
+     "robustness": 1,
+     "independent_risks": 1,
+     "max_level": 2,
+     "extra_confirmed_codes": 0,
+     "evidence": 1,
+     "odds_missing": 0,
+     "odds": 1.403
+    },
+    "favourite": {
+     "market": "Deportivo Alavés Draw No Bet",
+     "odds": 1.403,
+     "odds_source": "PUBLIZIERTE_QUOTE",
+     "implied_probability_raw": 0.713,
+     "stability": {
+      "score": 31.7,
+      "tier": "NIEDRIG",
+      "favourite": "Deportivo Alavés Draw No Bet",
+      "publication_id": "2026-12-04_0219",
+      "rank": 4,
+      "light": "YELLOW",
+      "file": "2026-12-04_0219.json"
+     }
+    },
+    "triggered_codes": [
+     "A2",
+     "A3",
+     "A5",
+     "A6"
+    ],
+    "codes": [
+     {
+      "code": "A1",
+      "name": "Elo/XI-Anpassung in Bezug auf den FAVOURITE",
+      "kind": "AKTUELL",
+      "domain": "ELO_XI",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "base_gap_home_minus_away": 36.0,
+       "adjusted_gap_home_minus_away": 36.0,
+       "xi_shift": 0.0,
+       "direction_reversal": false,
+       "shift_in_favour_of": null,
+       "team_adjustments": {
+        "home": 0.0,
+        "away": 0.0
+       },
+       "adjustment_status": "BASE_FALLBACK",
+       "support_shift": 0.0,
+       "effect": "GERING"
+      },
+      "text": "XI-Anpassung verschiebt das Verhältnis um 0 Punkte zugunsten Deportivo Alavés. Wirkung auf den FAVOURITE gering."
+     },
+     {
+      "code": "A2",
+      "name": "Linienpuffer aus Toren oder xG negativ",
+      "kind": "AKTUELL",
+      "domain": "LEISTUNG",
+      "status": "AUSGELOEST",
+      "values": {
+       "buffer_goals_all": -0.25,
+       "buffer_goals_same_matches": -0.25,
+       "buffer_xg_same_matches": 0.083,
+       "matches": {
+        "home": 10,
+        "away": 10
+       },
+       "xg_coverage": {
+        "home": "10/10",
+        "away": "10/10"
+       },
+       "xg_comparable": true
+      },
+      "text": "Torpuffer aller Spiele -0.25; in denselben Spielen (xG-Abdeckung 10/10 und 10/10): Tore -0.25, xG +0.08. Negativ: Tore aller Spiele, Tore der xG-Spiele."
+     },
+     {
+      "code": "A3",
+      "name": "Verfügbarkeitsangabe weicht vom Eingabestand ab",
+      "kind": "AKTUELL",
+      "domain": "PERSONAL",
+      "status": "AUSGELOEST",
+      "values": {
+       "claims": 10,
+       "deviations": [
+        {
+         "player": "Hugo Novoa",
+         "team": "home",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "OUT",
+         "pack_role": "UNAVAILABLE",
+         "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+         "xi_adjustment_active": false
+        },
+        {
+         "player": "Ander Guevara",
+         "team": "home",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "OUT",
+         "pack_role": "UNAVAILABLE",
+         "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+         "xi_adjustment_active": false
+        },
+        {
+         "player": "Carlos Benavídez",
+         "team": "home",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "OUT",
+         "pack_role": "UNAVAILABLE",
+         "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+         "xi_adjustment_active": false
+        },
+        {
+         "player": "Kike García",
+         "team": "away",
+         "analyst_status": "OUT",
+         "pack_status": "UNKNOWN",
+         "pack_role": "SQUAD_OTHER",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": false
+        },
+        {
+         "player": "Urko González",
+         "team": "away",
+         "analyst_status": "DOUBTFUL",
+         "pack_status": "OUT",
+         "pack_role": "UNAVAILABLE",
+         "relation": "WIDERSPRUCH_ZUM_EINGABESTAND",
+         "xi_adjustment_active": false
+        }
+       ]
+      },
+      "text": "5 Angabe(n) neu oder widersprüchlich: Hugo Novoa, Ander Guevara, Carlos Benavídez, Kike García, Urko González"
+     },
+     {
+      "code": "A4",
+      "name": "Stability HOCH bei skeptischer Quote (Prüfauftrag)",
+      "kind": "AKTUELL",
+      "domain": "MARKTPREIS",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "stability_tier": "NIEDRIG",
+       "stability_score": 31.7,
+       "odds": 1.403,
+       "implied_probability_raw": 0.713,
+       "stability_is_probability": false
+      },
+      "text": "Stability NIEDRIG (Index, keine Wahrscheinlichkeit); Quote 1.4 entspricht roh 71 %."
+     },
+     {
+      "code": "A5",
+      "name": "Marktgruppe mit anhaltend schwacher ECOBET-Historie",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "AUSGELOEST",
+      "values": {
+       "market_group": "Draw No Bet",
+       "group": {
+        "hit": 34,
+        "n": 59,
+        "rate": 0.576
+       },
+       "recent": {
+        "hit": 15,
+        "n": 25,
+        "rate": 0.6
+       },
+       "all_favourites_rate": 0.75,
+       "price_comparison": {
+        "hit": 15,
+        "n": 24,
+        "rate": 0.625,
+        "ci95": [
+         0.427,
+         0.788
+        ],
+        "grade": "B",
+        "mean_implied": 0.768
+       },
+       "today_implied_probability_raw": 0.713
+      },
+      "text": "Draw No Bet historisch 34/59 (58 %), letzte 25: 15/25; alle FAVOURITES 75 %. Getrennt davon der Preis (24 Fälle mit Quote): Treffer 62 % bei roh implizit 77 %."
+     },
+     {
+      "code": "A6",
+      "name": "Mannschaft in ECOBET zuletzt schwer lesbar",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "AUSGELOEST",
+      "values": {
+       "home": {
+        "name": "Deportivo Alavés",
+        "hit": 2,
+        "n": 7,
+        "rate": 0.286
+       },
+       "away": {
+        "name": "RCD Espanyol de Barcelona",
+        "hit": 7,
+        "n": 10,
+        "rate": 0.7
+       }
+      },
+      "text": "Schwer lesbar: Deportivo Alavés 2/7"
+     },
+     {
+      "code": "A7",
+      "name": "Daten veraltet, fehlend oder widersprüchlich",
+      "kind": "DATENLAGE",
+      "domain": "DATENLAGE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "home": {
+        "sealed_rows": 40,
+        "sealed_last": "2026-11-28",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-28",
+        "days_since_latest": 6,
+        "name": "Deportivo Alavés"
+       },
+       "away": {
+        "sealed_rows": 40,
+        "sealed_last": "2026-11-30",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-30",
+        "days_since_latest": 4,
+        "name": "RCD Espanyol de Barcelona"
+       }
+      },
+      "text": "Spielverlauf vollständig gegen die bekannten Resultate."
+     },
+     {
+      "code": "A8",
+      "name": "Master-Anomalie oder Trust LOW",
+      "kind": "AKTUELL",
+      "domain": "MASTERMODELL",
+      "status": "NICHT_PRUEFBAR",
+      "values": {
+       "anomaly_present": null,
+       "anomaly_status": "NOT_TESTABLE",
+       "favourite_affected": null,
+       "trust": "UNKNOWN"
+      },
+      "text": "Nicht prüfbar (Anomalie: NOT_TESTABLE, Trust: UNKNOWN). Keine Aussage über Risikofreiheit; die eigene Anomalieprüfung bleibt nötig."
+     }
+    ],
+    "history": {
+     "momentum": {
+      "home": {
+       "name": "Deportivo Alavés",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "UNUSS",
+         "w": 2,
+         "d": 2,
+         "l": 1,
+         "gf_avg": 1.4,
+         "ga_avg": 1.8,
+         "xgf_avg": 1.61,
+         "xga_avg": 1.76,
+         "xg_n": 5,
+         "opp_ppg10_avg": 1.71,
+         "opp_n": 5,
+         "btts_share": 0.8,
+         "over_2_5_share": 0.6,
+         "same_matches": {
+          "n": 5,
+          "of": 5,
+          "gf_avg": 1.4,
+          "ga_avg": 1.8,
+          "xgf_avg": 1.61,
+          "xga_avg": 1.76
+         },
+         "supplemented": 0,
+         "from": "2026-10-23",
+         "to": "2026-11-28"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "NNUNNUNUSS",
+         "w": 2,
+         "d": 3,
+         "l": 5,
+         "gf_avg": 1.0,
+         "ga_avg": 1.6,
+         "xgf_avg": 1.39,
+         "xga_avg": 1.52,
+         "xg_n": 10,
+         "opp_ppg10_avg": 1.44,
+         "opp_n": 10,
+         "btts_share": 0.7,
+         "over_2_5_share": 0.6,
+         "same_matches": {
+          "n": 10,
+          "of": 10,
+          "gf_avg": 1.0,
+          "ga_avg": 1.6,
+          "xgf_avg": 1.39,
+          "xga_avg": 1.52
+         },
+         "supplemented": 0,
+         "from": "2026-09-12",
+         "to": "2026-11-28"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-28",
+        "input_last": "2026-11-28"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 2,
+         "n": 5,
+         "rate": 0.4,
+         "ci95": [
+          0.118,
+          0.769
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 2,
+         "n": 7,
+         "rate": 0.286,
+         "ci95": [
+          0.082,
+          0.641
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 2,
+         "n": 7,
+         "rate": 0.286,
+         "ci95": [
+          0.082,
+          0.641
+         ],
+         "grade": "C"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+           0.0,
+           0.793
+          ],
+          "grade": "C"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 1,
+          "n": 2,
+          "rate": 0.5,
+          "ci95": [
+           0.095,
+           0.905
+          ],
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 1,
+          "n": 4,
+          "rate": 0.25,
+          "ci95": [
+           0.046,
+           0.699
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 1,
+         "ZU_VIELE": 2
+        },
+        "misses": [
+         {
+          "d": "2026-09-06",
+          "match": "Deportivo Alavés - CA Osasuna",
+          "market": "Under 2.5 goals",
+          "score": "5:2"
+         },
+         {
+          "d": "2026-09-12",
+          "match": "R. Racing Club - Deportivo Alavés",
+          "market": "X2",
+          "score": "2:1"
+         },
+         {
+          "d": "2026-11-21",
+          "match": "Alaves - Deportivo La Coruna",
+          "market": "Match Total Under 3.5",
+          "score": "3:1"
+         },
+         {
+          "d": "2026-11-28",
+          "match": "Real Madrid - Deportivo Alavés",
+          "market": "Real Madrid Draw No Bet",
+          "score": "1:2"
+         }
+        ]
+       }
+      },
+      "away": {
+       "name": "RCD Espanyol de Barcelona",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "NSUSU",
+         "w": 2,
+         "d": 2,
+         "l": 1,
+         "gf_avg": 0.6,
+         "ga_avg": 0.4,
+         "xgf_avg": 0.77,
+         "xga_avg": 1.15,
+         "xg_n": 5,
+         "opp_ppg10_avg": 1.12,
+         "opp_n": 5,
+         "btts_share": 0.2,
+         "over_2_5_share": 0.2,
+         "same_matches": {
+          "n": 5,
+          "of": 5,
+          "gf_avg": 0.6,
+          "ga_avg": 0.4,
+          "xgf_avg": 0.77,
+          "xga_avg": 1.15
+         },
+         "supplemented": 0,
+         "from": "2026-10-24",
+         "to": "2026-11-30"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "SNNUNNSUSU",
+         "w": 3,
+         "d": 3,
+         "l": 4,
+         "gf_avg": 0.8,
+         "ga_avg": 0.9,
+         "xgf_avg": 0.94,
+         "xga_avg": 1.24,
+         "xg_n": 10,
+         "opp_ppg10_avg": 1.11,
+         "opp_n": 10,
+         "btts_share": 0.4,
+         "over_2_5_share": 0.3,
+         "same_matches": {
+          "n": 10,
+          "of": 10,
+          "gf_avg": 0.8,
+          "ga_avg": 0.9,
+          "xgf_avg": 0.94,
+          "xga_avg": 1.24
+         },
+         "supplemented": 0,
+         "from": "2026-09-12",
+         "to": "2026-11-30"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-30",
+        "input_last": "2026-11-30"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 3,
+         "n": 5,
+         "rate": 0.6,
+         "ci95": [
+          0.231,
+          0.882
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 7,
+         "n": 10,
+         "rate": 0.7,
+         "ci95": [
+          0.397,
+          0.892
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 7,
+         "n": 10,
+         "rate": 0.7,
+         "ci95": [
+          0.397,
+          0.892
+         ],
+         "grade": "C"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 0,
+          "n": 1,
+          "rate": 0.0,
+          "ci95": [
+           0.0,
+           0.793
+          ],
+          "grade": "C"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 1,
+          "n": 3,
+          "rate": 0.333,
+          "ci95": [
+           0.061,
+           0.792
+          ],
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 6,
+          "n": 6,
+          "rate": 1.0,
+          "ci95": [
+           0.61,
+           1.0
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 0,
+         "ZU_VIELE": 0
+        },
+        "misses": [
+         {
+          "d": "2026-09-12",
+          "match": "CA Osasuna - RCD Espanyol de Barcelona",
+          "market": "1X",
+          "score": "0:2"
+         },
+         {
+          "d": "2026-09-18",
+          "match": "RCD Espanyol de Barcelona - Elche CF",
+          "market": "Espanyol or Draw",
+          "score": "1:3"
+         },
+         {
+          "d": "2026-10-30",
+          "match": "Villarreal - Espanyol",
+          "market": "Villarreal Draw No Bet",
+          "score": "0:1"
+         }
+        ]
+       }
+      }
+     },
+     "competition": {
+      "code": "ESP",
+      "in_scope": true,
+      "sport": {
+       "name": "La Liga",
+       "data_until": "2026-12-02",
+       "status": "LUECKEN",
+       "metrics": {
+        "goals_per_match": {
+         "blended": 2.823,
+         "current": 2.943,
+         "history": 2.653
+        },
+        "over_2_5": {
+         "blended": 0.532,
+         "current": 0.567,
+         "history": 0.482
+        },
+        "btts": {
+         "blended": 0.558,
+         "current": 0.574,
+         "history": 0.534
+        }
+       }
+      },
+      "all_competitions_sport": {
+       "goals_per_match": 2.887,
+       "over_2_5": 0.551,
+       "btts": 0.549,
+       "home_win": 0.447,
+       "draw": 0.239,
+       "away_win": 0.314,
+       "n": 7588
+      },
+      "ecobet_favourite": {
+       "hit": 77,
+       "n": 104,
+       "rate": 0.74,
+       "ci95": [
+        0.649,
+        0.815
+       ],
+       "grade": "A"
+      },
+      "ecobet_trend": {
+       "last_25": {
+        "hit": 17,
+        "n": 25,
+        "rate": 0.68,
+        "ci95": [
+         0.484,
+         0.828
+        ],
+        "grade": "B"
+       },
+       "earlier": {
+        "hit": 60,
+        "n": 79,
+        "rate": 0.759,
+        "ci95": [
+         0.655,
+         0.84
+        ],
+        "grade": "A"
+       }
+      },
+      "market_cell": {
+       "hit": 5,
+       "n": 14,
+       "rate": 0.357,
+       "ci95": [
+        0.163,
+        0.612
+       ],
+       "grade": "B",
+       "last_10": {
+        "hit": 3,
+        "n": 10,
+        "rate": 0.3,
+        "ci95": [
+         0.108,
+         0.603
+        ],
+        "grade": "C"
+       },
+       "earlier": {
+        "hit": 2,
+        "n": 4,
+        "rate": 0.5,
+        "ci95": [
+         0.15,
+         0.85
+        ],
+        "grade": "C"
+       }
+      },
+      "market_group": "Draw No Bet",
+      "market_group_all": {
+       "hit": 34,
+       "n": 59,
+       "rate": 0.576,
+       "ci95": [
+        0.449,
+        0.694
+       ],
+       "grade": "A"
+      },
+      "all_favourites": {
+       "hit": 531,
+       "n": 708,
+       "rate": 0.75,
+       "ci95": [
+        0.717,
+        0.78
+       ],
+       "grade": "A"
+      }
+     },
+     "comparable_cases": {
+      "criteria": {
+       "market_group": "Draw No Bet",
+       "market_side": "HEIM",
+       "same_line": true,
+       "odds_within": 0.2,
+       "goal_buffer_within": 0.6
+      },
+      "pool": 33,
+      "matching": 7,
+      "cases": [
+       {
+        "d": "2026-11-08",
+        "match": "Brighton & Hove Albion - Brentford",
+        "comp": "ENG",
+        "market": "Brighton & Hove Albion Draw No Bet",
+        "odds": 1.397,
+        "buffer_goals": 0.35,
+        "result": "HIT",
+        "score": "2:0",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-10-26",
+        "match": "Sevilla - Osasuna",
+        "comp": "ESP",
+        "market": "Sevilla Draw No Bet",
+        "odds": 1.375,
+        "buffer_goals": 0.3,
+        "result": "HIT",
+        "score": "2:0",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-06",
+        "match": "Toulouse - Strasbourg",
+        "comp": "FRA",
+        "market": "Toulouse Draw No Bet",
+        "odds": 1.517,
+        "buffer_goals": 0.3,
+        "result": "HIT",
+        "score": "3:1",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-29",
+        "match": "Real Sociedad - Sevilla",
+        "comp": "ESP",
+        "market": "Real Sociedad Draw No Bet",
+        "odds": 1.541,
+        "buffer_goals": 0.3,
+        "result": "MISS",
+        "score": "2:4",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-28",
+        "match": "Real Betis - Rayo Vallecano",
+        "comp": "ESP",
+        "market": "Real Betis Draw No Bet",
+        "odds": 1.239,
+        "buffer_goals": 0.35,
+        "result": "MISS",
+        "score": "0:1",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       }
+      ],
+      "note": "Einzelfaelle zur Veranschaulichung, keine Trefferquote."
+     },
+     "data_notes": []
+    },
+    "history_pack_sha256": "bc2ad73dd65d826b876a5ba2a07eef79dc42e0d75001bb2f4da3c7341ec1cecd",
+    "market_choice": {
+     "relation_to_favourite": "ANDERE_AUSSAGE",
+     "preferred": "Match Total Under 3.5",
+     "label": "ABWEICHEND"
+    },
+    "ki_top_relation": {
+     "qualitative": "ANDERE_AUSSAGE",
+     "computational": "ANDERE_AUSSAGE"
+    },
+    "rank": 3,
+    "rank_of": 4,
+    "comparison_ranks": {
+     "code_only": 4,
+     "price": 3,
+     "stability": 4,
+     "ecobet_order": 1,
+     "pilot05": 1
+    },
+    "publication_position": 1
+   },
+   "rank": {
+    "original": 1,
+    "reviewed": 3,
+    "original_relative": 1,
+    "change": -2,
+    "reason": "FAVOURITE (Alaves DNB) ist am fragilsten; SAFE (Match Total Under 3.5) deckt sich mit Phase Qs eigenem KI TOP.",
+    "basis": "KIGEGENCHECK_V2_FAVOURITE"
+   },
+   "playable_top": true
+  },
+  {
+   "fixture_id": "ITA2627_af9da1e6b2af",
+   "match": "Bologna – AS Roma",
+   "competition": "ITA_SERIE_A",
+   "kickoff_utc": "2026-12-04T19:45:00Z",
+   "eligibility": {
+    "status": "ELIGIBLE",
+    "reason": "Anstoss in 855 min (>= 30)"
+   },
+   "original": {
+    "rank": 3,
+    "score": 0.46,
+    "best_path": "BALANCED",
+    "best_market": "AS Roma Team Goals Over 1.5",
+    "fixture_category": "PARTIAL_AGREEMENT",
+    "published_odds": null
+   },
+   "ecobet": {
+    "FAVOURITE": {
+     "market": "AS Roma Team Goals Over 1.5",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": null,
+     "supplement_odds": {
+      "decimal_odds": 1.65,
+      "supplement_id": "ODDS_SUPPLEMENT_2026-12-04_0219_20261204T022151Z",
+      "artifact_utc": "2026-12-04T02:21:51Z",
+      "bookmaker": "BetVictor",
+      "bookmaker_count": 7
+     }
+    },
+    "SAFE": {
+     "market": "AS Roma Draw No Bet",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.271
+    },
+    "BALANCED": {
+     "market": "AS Roma Team Goals Over 1.5",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": null,
+     "supplement_odds": {
+      "decimal_odds": 1.65,
+      "supplement_id": "ODDS_SUPPLEMENT_2026-12-04_0219_20261204T022151Z",
+      "artifact_utc": "2026-12-04T02:21:51Z",
+      "bookmaker": "BetVictor",
+      "bookmaker_count": 7
+     }
+    },
+    "AGGRESSIVE": {
+     "market": "AS Roma to win",
+     "pilot05_category": "PARTIAL_AGREEMENT",
+     "published_odds": 1.666
+    }
+   },
+   "ki_top_computational": {
+    "market": "AS Roma Team Goals Over 0.5",
+    "p_low": 0.8,
+    "p_high": 0.9,
+    "worst_case_p": 0.8,
+    "origin": "PILOT05_UNCHANGED"
+   },
+   "home": "Bologna",
+   "away": "AS Roma",
+   "ki_top_qualitative": {
+    "market": "AS Roma Draw No Bet",
+    "confidence": "MEDIUM",
+    "reasoning": "Roma ist Tabellenzweiter mit einer sehr starken Offensive (3.08 Tore/Spiel, xG 2.88, Over 2.5 in 77 Prozent der Saisonspiele) und einer verbesserten Defensive (xGA 1.4, clean_sheet 0.54), waehrend Bologna im Mittelfeld der Tabelle steht (eigene Angabe aus Recherche: Platz 9) mit durchlaessigerer Abwehr (xGA 1.48). Die angepasste Elo-Differenz von 91.1 Punkten zugunsten Roma ist bereits EMPIRICAL_BOTH ACTIVE und beruecksichtigt die bestaetigten Ausfaelle (Pellegrini, Rensch bei Roma; Holm, De Silvestri, Happonen, El Azzouzi bei Bologna). Draw No Bet statt reinem Sieg, weil Roma ohne seinen Haupt-Spielmacher Pellegrini antritt und Bologna zuhause spielt.",
+    "differs_from_computational": true,
+    "difference_explanation": "Der rechnerische KI TOP lautet 'AS Roma Team Goals Over 0.5'. Phase Q wählte blind die breitere Absicherung 'AS Roma Draw No Bet', weil Roma ohne Pellegrini als Hauptkreateur antritt und Bologna zuhause spielt. Beide Stände teilen dieselbe Grundannahme einer Roma-Überlegenheit; der rechnerische Markt verlangt nur ein Roma-Tor und ist damit angesichts einer Saison-Trefferquote von 3.08 Toren/Spiel enger und tendenziell sicherer gefasst als Phase Qs DNB-Wahl, bleibt aber von demselben, hier in G6 benannten Pellegrini-Risiko betroffen.",
+    "difference_explanation_origin": "POST_DISCLOSURE_REVIEW",
+    "q_seal_sha256": "e37d620c3d405145e56781ddba0f428ef67984f0eacddeb34831f019880df995"
+   },
+   "phase_q": {
+    "sealed_utc": "2026-12-04T06:09:23Z",
+    "result_sha256": "9131ebdfb6d72d9170f92630d7700e1b73b3fcfbdc3d1b44603eaf06e7138f53",
+    "xi_elo_check": {
+     "status": "CHECKED",
+     "summary": "Basis-Elo-Abstand -105.0 (1772 Bologna minus 1877 Roma). Modus EMPIRICAL_BOTH ACTIVE: Bologna strength_ratio 0.917 -> 351.1135 x ln(0.917) = rund -30.4 (Paket: -30.551, Rundungsdifferenz); Roma strength_ratio 0.881 -> 351.1135 x ln(0.881) = rund -44.5 (Paket: -44.49). Final_elo Bologna 1741.449, Roma 1832.51, adjusted_gap -91.1 bestaetigt. Die bestaetigten Ausfaelle auf beiden Seiten (siehe Befunde) sind damit bereits in der XI-Wertabdeckung eingepreist; die Rechnung ist korrekt nachvollzogen."
+    },
+    "research_log": [
+     {
+      "source": "https://sports.yahoo.com/soccer/articles/preview-bologna-vs-roma-team-185000397.html",
+      "retrieved_utc": "2026-12-04T06:01:27.530Z",
+      "claim": "Bologna ohne El Azzouzi, Holm, De Silvestri, Happonen und Enem; Roma ohne Rensch und Pellegrini. Vorbericht fuer das Spiel vom 04.12., ohne Ergebnis.",
+      "retrieved_utc_model_value": "2026-12-04T06:00:01Z",
+      "retrieval_evidence": {
+       "status": "BELEGT_WEBFETCH",
+       "tool": "WebFetch",
+       "tool_use_id": "toolu_01932CzDVyhqSNY95mYZpGgY",
+       "session_id": "ad41e2f6-e5c8-47cd-92b3-c63a424438c3",
+       "tool_call_utc": "2026-12-04T06:01:26.672Z"
+      }
+     }
+    ]
+   },
+   "ecobet_agreement": {
+    "FAVOURITE": {
+     "market_agreement": "COMPATIBLE",
+     "assumption_agreement": "COMPATIBLE",
+     "assumption_comment": "Phase Q sah Roma vorn (Draw No Bet, MEDIUM) gestützt auf starke Offensivform; das stützt die Grundrichtung von 'AS Roma Team Goals Over 1.5', ohne denselben Markt exakt zu treffen."
+    },
+    "SAFE": {
+     "market_agreement": "EXACT",
+     "assumption_agreement": "EXACT",
+     "assumption_comment": "SAFE (AS Roma Draw No Bet) ist wortgleich mit dem qualitativen KI TOP aus Phase Q."
+    },
+    "BALANCED": {
+     "market_agreement": "COMPATIBLE",
+     "assumption_agreement": "COMPATIBLE",
+     "assumption_comment": "Identischer Markt wie FAVOURITE (AS Roma Team Goals Over 1.5)."
+    },
+    "AGGRESSIVE": {
+     "market_agreement": "PARTIAL",
+     "assumption_agreement": "PARTIAL",
+     "assumption_comment": "Phase Q wählte Draw No Bet statt reinem Sieg, weil Roma ohne Pellegrini als Hauptkreateur antritt und Bologna zuhause spielt."
+    }
+   },
+   "findings": [
+    {
+     "finding_id": "Q1",
+     "finding": {
+      "text": "Jay Enem wird im Vorbericht als Ausfall (Achillessehnen-Reizung) gefuehrt; im Paket ist er ohne Verfuegbarkeits-Flag (PREDICTED_BENCH) erfasst.",
+      "origin": "EXTERNAL",
+      "source_ids": [
+       "S1"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Geringe sportliche Auswirkung, da Enem ein Rotationsspieler mit wenig Saisoneinsatzzeit ist; stuetzt aber zusaetzlich eine leicht reduzierte Bologna-Offensivtiefe.",
+     "affected_markets_neutral": [
+      {
+       "market": "Bologna Team Goals Over 1.5",
+       "effect": "leicht geschwaecht"
+      }
+     ],
+     "materiality": {
+      "area": "SPIELER_XI",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "effect": "neutral, bereits eingepreist",
+       "why": "Die aktive Elo-Anpassung (EMPIRICAL_BOTH) hat die bestätigten Ausfälle beider Teams (Bologna: Holm, De Silvestri, Happonen, El Azzouzi; Roma: Pellegrini, Rensch) bereits verarbeitet."
+      }
+     ],
+     "decision_effect": "BERUECKSICHTIGT: kein zusätzliches Risiko, da die Ausfälle beider Teams bereits in der aktiven XI-Anpassung abgebildet sind."
+    },
+    {
+     "finding_id": "Q2",
+     "finding": {
+      "text": "Fuer Donyell Malen und Manu Kone (im Paket beide DOUBTFUL) wurde keine verlaesslich auf das Spiel vom 04.12.2026 datierte Quelle gefunden; verfuegbare Suchtreffer dazu stammten aus April 2026 und sind nicht aktuell.",
+      "origin": "EXTERNAL",
+      "source_ids": []
+     },
+     "material": false,
+     "sporting_effect": "Keine neue Information; der Paket-Status (DOUBTFUL) bleibt unangefochten.",
+     "affected_markets_neutral": [],
+     "not_material_reason": "Keine Quelle mit Datum vor dem Spiel gefunden, die den Paket-Status bestaetigt oder widerlegt.",
+     "phase": "Q"
+    },
+    {
+     "finding_id": "Q3",
+     "finding": {
+      "text": "Reproduktion: die aktive Elo-Anpassung (EMPIRICAL_BOTH) verkleinert den Roma-Vorsprung von 105 auf 91.1 Punkte; beide bestaetigten Ausfallgruppen (Bologna: Holm, De Silvestri, Happonen, El Azzouzi; Roma: Pellegrini, Rensch) sind damit bereits in der XI-Wertabdeckung (100 Prozent Bologna, 90.1 Prozent Roma) abgebildet.",
+      "origin": "REPRODUCED",
+      "source_ids": [
+       "S1"
+      ]
+     },
+     "material": true,
+     "sporting_effect": "Die Anpassung wirkt sportlich plausibel; ohne Pellegrini als Hauptkreateur bleibt Roma zwar favorisiert, aber mit geringerer Fragilitaet im Angriffsspiel als mit vollem Kader.",
+     "affected_markets_neutral": [
+      {
+       "market": "AS Roma Draw No Bet",
+       "effect": "nicht zusaetzlich beeinflusst, bereits eingepreist"
+      },
+      {
+       "market": "AS Roma to win",
+       "effect": "nicht zusaetzlich beeinflusst, bereits eingepreist"
+      }
+     ],
+     "materiality": {
+      "area": "ELO_ADJUSTMENT",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "effect": "gestützt",
+       "why": "Reproduktion bestätigt den korrekten Elo-Gap von 91.1 Punkten nach Berücksichtigung aller bestätigten Ausfälle (XI-Wertabdeckung Bologna 100%, Roma 90.1%)."
+      },
+      {
+       "path": "SAFE",
+       "effect": "gestützt",
+       "why": "gleiche Grundlage stützt auch Roma Draw No Bet."
+      }
+     ],
+     "decision_effect": "Stützt die Robustheit der Grundannahme; kein zusätzliches Risiko."
+    },
+    {
+     "finding_id": "Q4",
+     "finding": {
+      "text": "Saisonform: Roma 3.08 Tore/Spiel (xG 2.88), Over 2.5 in 77 Prozent, Over 1.5 in 92 Prozent der Spiele; Bologna 1.31 Tore/Spiel (xG 1.83) bei xGA 1.48.",
+      "origin": "REPRODUCED",
+      "source_ids": []
+     },
+     "material": true,
+     "sporting_effect": "Romas Offensivform spricht fuer ein torreiches, Roma-dominiertes Spiel; Bolognas eigene Offensivwerte (xG 1.83) relativ zur eigenen Abwehrschwaeche halten gleichzeitig ein Gegentor-Risiko fuer Roma aufrecht.",
+     "affected_markets_neutral": [
+      {
+       "market": "AS Roma Draw No Bet",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "Match Total Over 2.5",
+       "effect": "gestuetzt"
+      },
+      {
+       "market": "Beide Teams treffen: Ja",
+       "effect": "leicht gestuetzt"
+      }
+     ],
+     "materiality": {
+      "area": "FORM_STATISTIK",
+      "level": "M1"
+     },
+     "phase": "Q",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "effect": "gestützt",
+       "why": "Roma erzielt saisonal 3.08 Tore/Spiel (xG 2.88), Over 1.5 in 92% der Spiele; Bologna xGA 1.48."
+      },
+      {
+       "path": "AGGRESSIVE",
+       "effect": "leicht gestützt",
+       "why": "starke Offensivform stützt auch den Siegmarkt."
+      }
+     ],
+     "decision_effect": "Stützt CONFIRM_FAVOURITE deutlich, unabhängig von G1/G3."
+    },
+    {
+     "finding_id": "PD1",
+     "finding": {
+      "text": "Das Pilot-05-Modell stuft in RANKING_16_GAMES.json für den mit dem FAVOURITE identischen Pfad BALANCED (AS Roma Team Goals Over 1.5) das Szenario 'AS Roma bleibt torlos bzw. unter der Linie' als HOCH wahrscheinlich ein (failure_paths_best_market); ohne Pellegrini als Hauptkreateur ist dieses Risiko real und wird von der reinen Saisonform-Betrachtung nicht abgebildet.",
+      "origin": "POST_DISCLOSURE_RANKING",
+      "source_ids": []
+     },
+     "material": true,
+     "materiality": {
+      "area": "LEISTUNG",
+      "level": "M2"
+     },
+     "sporting_effect": "Reale Gefahr, dass Roma trotz grundsätzlicher Überlegenheit und starker Saisonstatistik offensiv harmlos bleibt, insbesondere ohne Pellegrini als Spielmacher.",
+     "affected_markets_neutral": [
+      {
+       "market": "AS Roma Team Goals Over 1.5",
+       "effect": "geschwächt"
+      }
+     ],
+     "phase": "POST_DISCLOSURE",
+     "affected_markets": [
+      {
+       "path": "FAVOURITE",
+       "effect": "geschwächt",
+       "why": "Das Pilot-05-Modell stuft für den mit dem FAVOURITE identischen Pfad (BALANCED) das Szenario 'Roma bleibt torlos bzw. unter der Linie' selbst als HOCH wahrscheinlich ein."
+      },
+      {
+       "path": "BALANCED",
+       "effect": "geschwächt",
+       "why": "identischer Markt wie FAVOURITE."
+      }
+     ],
+     "decision_effect": "Trägt wesentlich zur VORSICHT-Einstufung bei (G6); ohne Pellegrini als Kreativspieler ist das vom Modell selbst benannte Risiko real."
+    }
+   ],
+   "decision": {
+    "value": "CONFIRM_FAVOURITE",
+    "preferred_market": {
+     "source": "FAVOURITE",
+     "market_text": "AS Roma Team Goals Over 1.5"
+    },
+    "reasoning": "Romas starke Saisonoffensive (3.08 Tore/Spiel, Over 1.5 in 92%) und eine bereits korrekt verarbeitete Elo-Anpassung stützen den FAVOURITE; das vom Pilot-05-Modell selbst als HOCH eingestufte Risiko eines torlosen bzw. unter-der-Linie-Spiels ohne Pellegrini (G6) ist real und rechtfertigt VORSICHT, aber keinen Marktwechsel, da keine der Alternativen (DNB, Sieg) dieses Risiko besser abdeckt."
+   },
+   "favourite_market_confirmed": true,
+   "machine_checks": {
+    "availability": [
+     {
+      "player": "Emil Holm",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Emil Holm",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Lorenzo De Silvestri",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Lorenzo De Silvestri",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Ukko Happonen",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Ukko Happonen",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Oussama El Azzouzi",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Oussama El Azzouzi",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Jay Enem",
+      "team": "home",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Jay Enem",
+      "pack_status": "UNKNOWN",
+      "pack_role": "PREDICTED_BENCH",
+      "relation": "NICHT_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Lorenzo Pellegrini",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Lorenzo Pellegrini",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     },
+     {
+      "player": "Devyne Rensch",
+      "team": "away",
+      "analyst_status": "OUT",
+      "source_ids": [
+       "S1"
+      ],
+      "pack_name": "Devyne Rensch",
+      "pack_status": "OUT",
+      "pack_role": "UNAVAILABLE",
+      "relation": "BEREITS_ALS_AUSFALL_ERFASST",
+      "xi_adjustment_active": true
+     }
+    ],
+    "availability_claims_missing": false,
+    "xi_adjustment_active": {
+     "home": true,
+     "away": true
+    },
+    "pack_claim_conflicts": []
+   },
+   "preferred_market_fragility_assessment": {
+    "text": "Der FAVOURITE (AS Roma Team Goals Over 1.5, Quote 1.65, Stability HOCH 59) ist die am wenigsten kurzfristig abgesicherte Quote unter den vier Spielen dieses Blocks (A4 Prüfauftrag ausgelöst: 59 vs. quotenimplizit 61%). Entscheidend ist, dass Pilot-05 selbst für den identischen Markt (BALANCED) das Szenario 'Roma bleibt torlos bzw. unter der Linie' als HOCH wahrscheinlich einstuft (G6) – ohne Pellegrini als Hauptkreateur ist dieses Risiko konkret, auch wenn Romas Saisonform (92% Over 1.5) insgesamt klar dafür spricht. Dies ist die zentrale Fragilität, auch wenn die DNB-Übereinstimmung (SAFE) gut ist."
+   },
+   "detail_md": "## Bologna – AS Roma (ITA2627_af9da1e6b2af)\n\n**FAVOURITE:** AS Roma Team Goals Over 1.5 (Quote 1.65, Stability HOCH 59).\n\nDie Elo-Reproduktion bestätigt, dass beide Ausfallgruppen (Bologna: Holm, De Silvestri, Happonen, El Azzouzi; Roma: Pellegrini, Rensch) bereits korrekt in der aktiven XI-Anpassung (EMPIRICAL_BOTH) verarbeitet sind und den Roma-Vorsprung von 105 auf 91.1 Punkte reduzieren (G1, BERUECKSICHTIGT; G3, STUETZT). Romas starke Saisonoffensive (3.08 Tore/Spiel, Over 1.5 in 92%) stützt den Markt zusätzlich (G4). Der entscheidende Fragilitätspunkt stammt jedoch aus dem Pilot-05-Modell selbst: Für den mit dem FAVOURITE identischen Pfad BALANCED wird das Szenario 'Roma bleibt torlos/unter der Linie' als HOCH wahrscheinlich eingestuft (PD1/G6) – ohne Pellegrini als Kreativspieler ein reales, bislang unterschätztes Risiko (M2, GEGEN, LEISTUNG). A4 (Stability HOCH bei Quote 1.65, implizit 61%) ist ausgelöst, aber die Lücke ist gering und nicht allein tragend. Belegstärke B. Entscheidung: CONFIRM_FAVOURITE, Status VORSICHT.",
+   "_pos": null,
+   "gegencheck": {
+    "status": "VORSICHT",
+    "status_model": "VORSICHT",
+    "allowed_status": [
+     "VORSICHT"
+    ],
+    "skip_basis": [],
+    "blockers_confirmation": [
+     "Robustheit eingeschränkt",
+     "wesentliches aktuelles Risiko (G6)"
+    ],
+    "robustness": "EINGESCHRAENKT",
+    "evidence_grade": "B",
+    "evidence_reasons": [
+     "nur 1 belegte Quelle(n)"
+    ],
+    "normalization": [],
+    "rule_trace": [],
+    "material_risks": [
+     "G6"
+    ],
+    "independent_risks": [
+     {
+      "ids": [
+       "G6"
+      ],
+      "level": "M2"
+     }
+    ],
+    "unanswered_codes": [],
+    "history_recurrence_used": null,
+    "assumption": "AS Roma erzielt trotz der Pellegrini-Abwesenheit mindestens zwei Tore gegen Bologna.",
+    "break_scenario": {
+     "text": "Ohne Pellegrini als Hauptkreateur findet Roma gegen eine kompakt verteidigende Bologna-Elf keine klaren Torchancen und bleibt torlos oder bei höchstens einem Tor, wie es das Pilot-05-Modell für denselben Markt selbst als hoch wahrscheinlich einstuft.",
+     "beleg": "PD1"
+    },
+    "findings": [
+     {
+      "id": "G1",
+      "bereich": "ELO_XI",
+      "ursache": "ausfaelle_bereits_eingepreist",
+      "text": "Alle bestätigten Ausfälle (Bologna: Holm, De Silvestri, Happonen, El Azzouzi; Roma: Pellegrini, Rensch) sind bereits über die aktive XI-Anpassung (EMPIRICAL_BOTH) im Elo-Abstand (91.1 Punkte) verarbeitet.",
+      "wirkung": "NEUTRAL",
+      "wesentlichkeit": "M1",
+      "kategorie": "BERUECKSICHTIGT",
+      "belege": [
+       "Q1",
+       "Q3"
+      ]
+     },
+     {
+      "id": "G2",
+      "bereich": "PERSONAL",
+      "ursache": "enem_ausfall_neu",
+      "text": "Jay Enem wird im Vorbericht als Ausfall (Achillessehnen-Reizung) geführt, im Paket aber als PREDICTED_BENCH ohne Flag erfasst (NICHT_ALS_AUSFALL_ERFASST).",
+      "wirkung": "NEUTRAL",
+      "wesentlichkeit": "M1",
+      "kategorie": "NEU",
+      "belege": [
+       "S1",
+       "Q1",
+       "A3"
+      ]
+     },
+     {
+      "id": "G3",
+      "bereich": "LEISTUNG",
+      "ursache": "roma_offensivform_stark",
+      "text": "Roma erzielt saisonal 3.08 Tore/Spiel (xG 2.88), Over 1.5 in 92% der Spiele; Bologna konzediert xGA 1.48 und erzielt selbst nur 1.31 Tore/Spiel.",
+      "wirkung": "STUETZT",
+      "wesentlichkeit": "M2",
+      "kategorie": "HYPOTHESE",
+      "belege": [
+       "Q4"
+      ]
+     },
+     {
+      "id": "G4",
+      "bereich": "MARKTPREIS",
+      "ursache": "stability_vs_quote_abstand",
+      "text": "Stability HOCH (59) liegt nahe an der quotenimpliziten Wahrscheinlichkeit (61% bei Quote 1.65); keine auffällige Diskrepanz, aber geringster Quoten-Puffer der vier Spiele dieses Blocks.",
+      "wirkung": "NEUTRAL",
+      "wesentlichkeit": "M1",
+      "kategorie": "HYPOTHESE",
+      "belege": [
+       "A4"
+      ]
+     },
+     {
+      "id": "G5",
+      "bereich": "PERSONAL",
+      "ursache": "malen_kone_status_unbestaetigt",
+      "text": "Für Malen und Kone (im Paket DOUBTFUL) wurde keine verlässlich auf den 04.12. datierte Quelle gefunden; verfügbare Treffer stammen aus April 2026.",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M1",
+      "kategorie": "HYPOTHESE",
+      "belege": [
+       "Q2"
+      ]
+     },
+     {
+      "id": "G6",
+      "bereich": "LEISTUNG",
+      "ursache": "pellegrini_fehlt_roma_kreativitaet_risiko",
+      "text": "Das Pilot-05-Modell stuft für den mit dem FAVOURITE identischen Pfad BALANCED das Szenario 'Roma bleibt torlos bzw. unter der Linie' als HOCH wahrscheinlich ein; ohne Pellegrini als Hauptkreateur ist dieses von der reinen Saisonform-Betrachtung nicht abgedeckte Risiko real.",
+      "wirkung": "GEGEN",
+      "wesentlichkeit": "M2",
+      "kategorie": "UNTERSCHAETZT",
+      "belege": [
+       "PD1"
+      ]
+     }
+    ],
+    "code_answers": {
+     "A3": {
+      "antwort": "ENTKRAEFTET",
+      "begruendung": "Einziger Unterschied betrifft Jay Enem, einen Rotationsspieler mit geringer Einsatzzeit; keine Auswirkung auf Romas eigene Torwahrscheinlichkeit.",
+      "befund": "G2"
+     },
+     "A4": {
+      "antwort": "ENTKRAEFTET",
+      "begruendung": "Stability (59, HOCH) und quotenimplizite Wahrscheinlichkeit (61%) liegen nahe beieinander; keine auffällige Diskrepanz, die auf eine Überbewertung hindeutet.",
+      "befund": "G4"
+     }
+    },
+    "history_recurrence": [],
+    "fazit": "FAVOURITE bestätigt; Pilot-05 stuft ein torloses Szenario ohne Pellegrini selbst als HOCH wahrscheinlich ein.",
+    "main_risk": "Roma ohne Pellegrini offensiv ungenügend (HOCH laut Pilot-05).",
+    "sort_values": {
+     "status": 1,
+     "robustness": 1,
+     "independent_risks": 1,
+     "max_level": 2,
+     "extra_confirmed_codes": 0,
+     "evidence": 1,
+     "odds_missing": 0,
+     "odds": 1.65
+    },
+    "favourite": {
+     "market": "AS Roma Team Goals Over 1.5",
+     "odds": 1.65,
+     "odds_source": "ODDS_SUPPLEMENT_2026-12-04_0219_20261204T022151Z",
+     "implied_probability_raw": 0.606,
+     "stability": {
+      "score": 59.0,
+      "tier": "HOCH",
+      "favourite": "AS Roma Team Goals Over 1.5",
+      "publication_id": "2026-12-04_0219",
+      "rank": 1,
+      "light": "YELLOW",
+      "file": "2026-12-04_0219.json"
+     }
+    },
+    "triggered_codes": [
+     "A3",
+     "A4"
+    ],
+    "codes": [
+     {
+      "code": "A1",
+      "name": "Elo/XI-Anpassung in Bezug auf den FAVOURITE",
+      "kind": "AKTUELL",
+      "domain": "ELO_XI",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "base_gap_home_minus_away": -105.0,
+       "adjusted_gap_home_minus_away": -91.1,
+       "xi_shift": 13.9,
+       "direction_reversal": false,
+       "shift_in_favour_of": "Bologna",
+       "team_adjustments": {
+        "home": -30.551141861187254,
+        "away": -44.48980921609513
+       },
+       "adjustment_status": "ACTIVE",
+       "support_shift": -13.9,
+       "effect": "GERING"
+      },
+      "text": "XI-Anpassung verschiebt das Verhältnis um 14 Punkte zugunsten Bologna. Wirkung auf den FAVOURITE gering."
+     },
+     {
+      "code": "A2",
+      "name": "Linienpuffer aus Toren oder xG negativ",
+      "kind": "AKTUELL",
+      "domain": "LEISTUNG",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "buffer_goals_all": 0.75,
+       "buffer_goals_same_matches": 0.907,
+       "buffer_xg_same_matches": 0.768,
+       "matches": {
+        "home": 10,
+        "away": 10
+       },
+       "xg_coverage": {
+        "home": "10/10",
+        "away": "7/10"
+       },
+       "xg_comparable": true
+      },
+      "text": "Torpuffer aller Spiele +0.75; in denselben Spielen (xG-Abdeckung 10/10 und 7/10): Tore +0.91, xG +0.77."
+     },
+     {
+      "code": "A3",
+      "name": "Verfügbarkeitsangabe weicht vom Eingabestand ab",
+      "kind": "AKTUELL",
+      "domain": "PERSONAL",
+      "status": "AUSGELOEST",
+      "values": {
+       "claims": 7,
+       "deviations": [
+        {
+         "player": "Jay Enem",
+         "team": "home",
+         "analyst_status": "OUT",
+         "pack_status": "UNKNOWN",
+         "pack_role": "PREDICTED_BENCH",
+         "relation": "NICHT_ALS_AUSFALL_ERFASST",
+         "xi_adjustment_active": true
+        }
+       ]
+      },
+      "text": "1 Angabe(n) neu oder widersprüchlich: Jay Enem"
+     },
+     {
+      "code": "A4",
+      "name": "Stability HOCH bei skeptischer Quote (Prüfauftrag)",
+      "kind": "AKTUELL",
+      "domain": "MARKTPREIS",
+      "status": "AUSGELOEST",
+      "values": {
+       "stability_tier": "HOCH",
+       "stability_score": 59.0,
+       "odds": 1.65,
+       "implied_probability_raw": 0.606,
+       "stability_is_probability": false
+      },
+      "text": "Stability HOCH (Index, keine Wahrscheinlichkeit); Quote 1.65 entspricht roh 61 %. Prüfen, was den Preis skeptisch macht; das allein ist keine Fehlbewertung."
+     },
+     {
+      "code": "A5",
+      "name": "Marktgruppe mit anhaltend schwacher ECOBET-Historie",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "market_group": "Team-Tore Over",
+       "group": {
+        "hit": 114,
+        "n": 141,
+        "rate": 0.809
+       },
+       "recent": {
+        "hit": 22,
+        "n": 25,
+        "rate": 0.88
+       },
+       "all_favourites_rate": 0.75,
+       "price_comparison": {
+        "hit": 31,
+        "n": 37,
+        "rate": 0.838,
+        "ci95": [
+         0.689,
+         0.923
+        ],
+        "grade": "A",
+        "mean_implied": 0.792
+       },
+       "today_implied_probability_raw": 0.606
+      },
+      "text": "Team-Tore Over historisch 114/141 (81 %), letzte 25: 22/25; alle FAVOURITES 75 %. Getrennt davon der Preis (37 Fälle mit Quote): Treffer 84 % bei roh implizit 79 %."
+     },
+     {
+      "code": "A6",
+      "name": "Mannschaft in ECOBET zuletzt schwer lesbar",
+      "kind": "HISTORISCH",
+      "domain": "HISTORIE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "home": {
+        "name": "Bologna",
+        "hit": 5,
+        "n": 6,
+        "rate": 0.833
+       },
+       "away": {
+        "name": "AS Roma",
+        "hit": 13,
+        "n": 14,
+        "rate": 0.929
+       }
+      },
+      "text": "Kein Team unter der Schwelle."
+     },
+     {
+      "code": "A7",
+      "name": "Daten veraltet, fehlend oder widersprüchlich",
+      "kind": "DATENLAGE",
+      "domain": "DATENLAGE",
+      "status": "NICHT_AUSGELOEST",
+      "values": {
+       "home": {
+        "sealed_rows": 40,
+        "sealed_last": "2026-11-27",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-27",
+        "days_since_latest": 7,
+        "name": "Bologna"
+       },
+       "away": {
+        "sealed_rows": 40,
+        "sealed_last": "2026-11-29",
+        "missing_in_input": 0,
+        "missing_matches": [],
+        "result_conflicts": [],
+        "latest_known": "2026-11-29",
+        "days_since_latest": 5,
+        "name": "AS Roma"
+       }
+      },
+      "text": "Spielverlauf vollständig gegen die bekannten Resultate."
+     },
+     {
+      "code": "A8",
+      "name": "Master-Anomalie oder Trust LOW",
+      "kind": "AKTUELL",
+      "domain": "MASTERMODELL",
+      "status": "NICHT_PRUEFBAR",
+      "values": {
+       "anomaly_present": null,
+       "anomaly_status": "NOT_TESTABLE",
+       "favourite_affected": null,
+       "trust": "UNKNOWN"
+      },
+      "text": "Nicht prüfbar (Anomalie: NOT_TESTABLE, Trust: UNKNOWN). Keine Aussage über Risikofreiheit; die eigene Anomalieprüfung bleibt nötig."
+     }
+    ],
+    "history": {
+     "momentum": {
+      "home": {
+       "name": "Bologna",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "SSSUU",
+         "w": 3,
+         "d": 2,
+         "l": 0,
+         "gf_avg": 1.8,
+         "ga_avg": 1.0,
+         "xgf_avg": 2.23,
+         "xga_avg": 1.64,
+         "xg_n": 5,
+         "opp_ppg10_avg": 0.86,
+         "opp_n": 5,
+         "btts_share": 0.8,
+         "over_2_5_share": 0.6,
+         "same_matches": {
+          "n": 5,
+          "of": 5,
+          "gf_avg": 1.8,
+          "ga_avg": 1.0,
+          "xgf_avg": 2.23,
+          "xga_avg": 1.64
+         },
+         "supplemented": 0,
+         "from": "2026-10-28",
+         "to": "2026-11-27"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "NUSNSSSSUU",
+         "w": 5,
+         "d": 3,
+         "l": 2,
+         "gf_avg": 1.5,
+         "ga_avg": 1.1,
+         "xgf_avg": 1.76,
+         "xga_avg": 1.65,
+         "xg_n": 10,
+         "opp_ppg10_avg": 1.18,
+         "opp_n": 10,
+         "btts_share": 0.7,
+         "over_2_5_share": 0.5,
+         "same_matches": {
+          "n": 10,
+          "of": 10,
+          "gf_avg": 1.5,
+          "ga_avg": 1.1,
+          "xgf_avg": 1.76,
+          "xga_avg": 1.65
+         },
+         "supplemented": 0,
+         "from": "2026-09-13",
+         "to": "2026-11-27"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-27",
+        "input_last": "2026-11-27"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 4,
+         "n": 5,
+         "rate": 0.8,
+         "ci95": [
+          0.376,
+          0.964
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 5,
+         "n": 6,
+         "rate": 0.833,
+         "ci95": [
+          0.436,
+          0.97
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 5,
+         "n": 6,
+         "rate": 0.833,
+         "ci95": [
+          0.436,
+          0.97
+         ],
+         "grade": "C"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 1,
+          "n": 1,
+          "rate": 1.0,
+          "ci95": [
+           0.207,
+           1.0
+          ],
+          "grade": "C"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 1,
+          "n": 2,
+          "rate": 0.5,
+          "ci95": [
+           0.095,
+           0.905
+          ],
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 3,
+          "n": 3,
+          "rate": 1.0,
+          "ci95": [
+           0.438,
+           1.0
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 0,
+         "ZU_VIELE": 0
+        },
+        "misses": [
+         {
+          "d": "2026-10-28",
+          "match": "AC Milan - Bologna",
+          "market": "AC Milan or Draw",
+          "score": "2:4"
+         }
+        ]
+       }
+      },
+      "away": {
+       "name": "AS Roma",
+       "sport": {
+        "last_5": {
+         "n": 5,
+         "sequence": "NSSUS",
+         "w": 3,
+         "d": 1,
+         "l": 1,
+         "gf_avg": 3.2,
+         "ga_avg": 1.2,
+         "xgf_avg": 3.28,
+         "xga_avg": 1.1,
+         "xg_n": 3,
+         "opp_ppg10_avg": 1.26,
+         "opp_n": 5,
+         "btts_share": 0.6,
+         "over_2_5_share": 1.0,
+         "same_matches": {
+          "n": 3,
+          "of": 5,
+          "gf_avg": 4.0,
+          "ga_avg": 0.33,
+          "xgf_avg": 3.28,
+          "xga_avg": 1.1
+         },
+         "supplemented": 0,
+         "from": "2026-11-03",
+         "to": "2026-11-29"
+        },
+        "last_10": {
+         "n": 10,
+         "sequence": "SSUSSNSSUS",
+         "w": 7,
+         "d": 2,
+         "l": 1,
+         "gf_avg": 3.4,
+         "ga_avg": 1.3,
+         "xgf_avg": 2.89,
+         "xga_avg": 1.54,
+         "xg_n": 7,
+         "opp_ppg10_avg": 1.21,
+         "opp_n": 10,
+         "btts_share": 0.6,
+         "over_2_5_share": 0.9,
+         "same_matches": {
+          "n": 7,
+          "of": 10,
+          "gf_avg": 3.71,
+          "ga_avg": 1.14,
+          "xgf_avg": 2.89,
+          "xga_avg": 1.54
+         },
+         "supplemented": 0,
+         "from": "2026-10-17",
+         "to": "2026-11-29"
+        },
+        "missing_matches": [],
+        "latest_known": "2026-11-29",
+        "input_last": "2026-11-29"
+       },
+       "ecobet": {
+        "last_5": {
+         "hit": 4,
+         "n": 5,
+         "rate": 0.8,
+         "ci95": [
+          0.376,
+          0.964
+         ],
+         "grade": "C"
+        },
+        "last_10": {
+         "hit": 9,
+         "n": 10,
+         "rate": 0.9,
+         "ci95": [
+          0.596,
+          0.982
+         ],
+         "grade": "C"
+        },
+        "total": {
+         "hit": 13,
+         "n": 14,
+         "rate": 0.929,
+         "ci95": [
+          0.685,
+          0.987
+         ],
+         "grade": "B"
+        },
+        "by_relation": {
+         "AUF_DAS_TEAM": {
+          "hit": 11,
+          "n": 12,
+          "rate": 0.917,
+          "ci95": [
+           0.646,
+           0.985
+          ],
+          "grade": "B"
+         },
+         "GEGEN_DAS_TEAM": {
+          "hit": 0,
+          "n": 0,
+          "rate": null,
+          "ci95": null,
+          "grade": "C"
+         },
+         "NEUTRAL": {
+          "hit": 2,
+          "n": 2,
+          "rate": 1.0,
+          "ci95": [
+           0.342,
+           1.0
+          ],
+          "grade": "C"
+         }
+        },
+        "goal_miss_direction": {
+         "ZU_WENIGE": 0,
+         "ZU_VIELE": 1
+        },
+        "misses": [
+         {
+          "d": "2026-11-03",
+          "match": "Manchester Utd - Roma",
+          "market": "Manchester Utd Team Goals Under 1.5",
+          "score": "3:2"
+         }
+        ]
+       }
+      }
+     },
+     "competition": {
+      "code": "ITA",
+      "in_scope": true,
+      "sport": {
+       "name": "Serie A",
+       "data_until": "2026-11-30",
+       "status": "AKTUELL",
+       "metrics": {
+        "goals_per_match": {
+         "blended": 2.845,
+         "current": 3.085,
+         "history": 2.532
+        },
+        "over_2_5": {
+         "blended": 0.547,
+         "current": 0.6,
+         "history": 0.477
+        },
+        "btts": {
+         "blended": 0.521,
+         "current": 0.538,
+         "history": 0.497
+        }
+       }
+      },
+      "all_competitions_sport": {
+       "goals_per_match": 2.887,
+       "over_2_5": 0.551,
+       "btts": 0.549,
+       "home_win": 0.447,
+       "draw": 0.239,
+       "away_win": 0.314,
+       "n": 7588
+      },
+      "ecobet_favourite": {
+       "hit": 79,
+       "n": 100,
+       "rate": 0.79,
+       "ci95": [
+        0.7,
+        0.858
+       ],
+       "grade": "A"
+      },
+      "ecobet_trend": {
+       "last_25": {
+        "hit": 20,
+        "n": 25,
+        "rate": 0.8,
+        "ci95": [
+         0.609,
+         0.911
+        ],
+        "grade": "B"
+       },
+       "earlier": {
+        "hit": 59,
+        "n": 75,
+        "rate": 0.787,
+        "ci95": [
+         0.681,
+         0.864
+        ],
+        "grade": "A"
+       }
+      },
+      "market_cell": {
+       "hit": 7,
+       "n": 7,
+       "rate": 1.0,
+       "ci95": [
+        0.646,
+        1.0
+       ],
+       "grade": "C",
+       "last_10": {
+        "hit": 7,
+        "n": 7,
+        "rate": 1.0,
+        "ci95": [
+         0.646,
+         1.0
+        ],
+        "grade": "C"
+       },
+       "earlier": {
+        "hit": 0,
+        "n": 0,
+        "rate": null,
+        "ci95": null,
+        "grade": "C"
+       }
+      },
+      "market_group": "Team-Tore Over",
+      "market_group_all": {
+       "hit": 114,
+       "n": 141,
+       "rate": 0.809,
+       "ci95": [
+        0.736,
+        0.865
+       ],
+       "grade": "A"
+      },
+      "all_favourites": {
+       "hit": 531,
+       "n": 708,
+       "rate": 0.75,
+       "ci95": [
+        0.717,
+        0.78
+       ],
+       "grade": "A"
+      }
+     },
+     "comparable_cases": {
+      "criteria": {
+       "market_group": "Team-Tore Over",
+       "market_side": "AUSWAERTS",
+       "same_line": true,
+       "odds_within": 0.2,
+       "goal_buffer_within": 0.6
+      },
+      "pool": 46,
+      "matching": 7,
+      "cases": [
+       {
+        "d": "2026-11-25",
+        "match": "Lille - Bayern Munich",
+        "comp": "UCL",
+        "market": "Bayern Munich Team Goals Over 1.5",
+        "odds": 1.65,
+        "buffer_goals": 0.55,
+        "result": "MISS",
+        "score": "2:1",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-08",
+        "match": "Ipswich Town - Bournemouth",
+        "comp": "ENG",
+        "market": "Bournemouth Team Goals Over 1.5",
+        "odds": 1.78,
+        "buffer_goals": 0.3,
+        "result": "HIT",
+        "score": "1:2",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-08",
+        "match": "Crystal Palace - Liverpool",
+        "comp": "ENG",
+        "market": "Liverpool Team Goals Over 1.5",
+        "odds": 1.5,
+        "buffer_goals": 0.35,
+        "result": "HIT",
+        "score": "1:3",
+        "matched_on": [
+         "PREIS",
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-10-24",
+        "match": "Aston Villa - Manchester City",
+        "comp": "ENG",
+        "market": "Manchester City Team Goals Over 1.5",
+        "odds": null,
+        "buffer_goals": 0.5,
+        "result": "MISS",
+        "score": "2:1",
+        "matched_on": [
+         "PUFFER"
+        ]
+       },
+       {
+        "d": "2026-11-21",
+        "match": "Parma - Roma",
+        "comp": "ITA",
+        "market": "Roma Team Goals Over 1.5",
+        "odds": null,
+        "buffer_goals": 0.65,
+        "result": "HIT",
+        "score": "1:5",
+        "matched_on": [
+         "PUFFER"
+        ]
+       }
+      ],
+      "note": "Einzelfaelle zur Veranschaulichung, keine Trefferquote."
+     },
+     "data_notes": []
+    },
+    "history_pack_sha256": "321f9a461a0c6b45bc198e246b70d0067916e0e840f6102bab60f89570331f4f",
+    "market_choice": {
+     "relation_to_favourite": "GLEICH",
+     "preferred": "AS Roma Team Goals Over 1.5",
+     "label": "GLEICH"
+    },
+    "ki_top_relation": {
+     "qualitative": "ANDERE_AUSSAGE",
+     "computational": "BREITER"
+    },
+    "rank": 4,
+    "rank_of": 4,
+    "comparison_ranks": {
+     "code_only": 3,
+     "price": 4,
+     "stability": 1,
+     "ecobet_order": 4,
+     "pilot05": 3
+    },
+    "publication_position": 4
+   },
+   "rank": {
+    "original": 3,
+    "reviewed": 4,
+    "original_relative": 3,
+    "change": -1,
+    "reason": "FAVOURITE bestätigt; Pilot-05 stuft ein torloses Szenario ohne Pellegrini selbst als HOCH wahrscheinlich ein.",
+    "basis": "KIGEGENCHECK_V2_FAVOURITE"
+   },
+   "playable_top": true
+  }
+ ],
+ "summary": {
+  "playable_count": 4,
+  "skip_count": 0,
+  "top5": [
+   {
+    "rank": 1,
+    "fixture_id": "FRA2627_163a77cb478f",
+    "match": "Toulouse – Paris Saint-Germain",
+    "decision": "BESTAETIGUNG",
+    "market": "Match Total Over 1.5"
+   },
+   {
+    "rank": 2,
+    "fixture_id": "GER2627_0e7405566548",
+    "match": "FC Bayern München – SC Paderborn 07",
+    "decision": "VORSICHT",
+    "market": "FC Bayern München Team Goals Over 1.5"
+   },
+   {
+    "rank": 3,
+    "fixture_id": "ESP2627_806c08315ec6",
+    "match": "Deportivo Alavés – RCD Espanyol de Barcelona",
+    "decision": "VORSICHT",
+    "market": "Deportivo Alavés Draw No Bet"
+   },
+   {
+    "rank": 4,
+    "fixture_id": "ITA2627_af9da1e6b2af",
+    "match": "Bologna – AS Roma",
+    "decision": "VORSICHT",
+    "market": "AS Roma Team Goals Over 1.5"
+   }
+  ],
+  "top8": [
+   {
+    "rank": 1,
+    "fixture_id": "FRA2627_163a77cb478f",
+    "match": "Toulouse – Paris Saint-Germain",
+    "decision": "BESTAETIGUNG",
+    "market": "Match Total Over 1.5"
+   },
+   {
+    "rank": 2,
+    "fixture_id": "GER2627_0e7405566548",
+    "match": "FC Bayern München – SC Paderborn 07",
+    "decision": "VORSICHT",
+    "market": "FC Bayern München Team Goals Over 1.5"
+   },
+   {
+    "rank": 3,
+    "fixture_id": "ESP2627_806c08315ec6",
+    "match": "Deportivo Alavés – RCD Espanyol de Barcelona",
+    "decision": "VORSICHT",
+    "market": "Deportivo Alavés Draw No Bet"
+   },
+   {
+    "rank": 4,
+    "fixture_id": "ITA2627_af9da1e6b2af",
+    "match": "Bologna – AS Roma",
+    "decision": "VORSICHT",
+    "market": "AS Roma Team Goals Over 1.5"
+   }
+  ],
+  "top10": [
+   {
+    "rank": 1,
+    "fixture_id": "FRA2627_163a77cb478f",
+    "match": "Toulouse – Paris Saint-Germain",
+    "decision": "BESTAETIGUNG",
+    "market": "Match Total Over 1.5"
+   },
+   {
+    "rank": 2,
+    "fixture_id": "GER2627_0e7405566548",
+    "match": "FC Bayern München – SC Paderborn 07",
+    "decision": "VORSICHT",
+    "market": "FC Bayern München Team Goals Over 1.5"
+   },
+   {
+    "rank": 3,
+    "fixture_id": "ESP2627_806c08315ec6",
+    "match": "Deportivo Alavés – RCD Espanyol de Barcelona",
+    "decision": "VORSICHT",
+    "market": "Deportivo Alavés Draw No Bet"
+   },
+   {
+    "rank": 4,
+    "fixture_id": "ITA2627_af9da1e6b2af",
+    "match": "Bologna – AS Roma",
+    "decision": "VORSICHT",
+    "market": "AS Roma Team Goals Over 1.5"
+   }
+  ]
+ },
+ "supplement_odds_notes": [],
+ "evaluation": {
+  "status": "NOT_EVALUATED",
+  "results": null
+ },
+ "compiled_utc": "2026-12-04T11:07:19Z",
+ "fixtures_review_failed": 0,
+ "fixtures_late": 0,
+ "fixtures_master_total": 4,
+ "fixtures_excluded": 0,
+ "excluded_fixtures": [],
+ "status_detail": "OK",
+ "gegencheck_version": "KIGEGENCHECK_V2",
+ "gegencheck": {
+  "version": "KIGEGENCHECK_V2",
+  "counts": {
+   "BESTAETIGUNG": 1,
+   "VORSICHT": 3,
+   "SKIP": 0,
+   "NICHT_GEPRUEFT": 0
+  },
+  "checked": 4,
+  "total": 4,
+  "notice": "Keine Trefferwahrscheinlichkeit. Ein Mehrwert der Selektion ist noch nicht nachgewiesen.",
+  "ranking_basis": "KI-Gegencheck V2: Rang nach Status, Robustheit, unabhängigen wesentlichen Risiken, Wesentlichkeit, weiteren bestätigten Prüfcodes, Belegstärke; Quote nur als letztes Gleichstandskriterium. Bewertet wird ausschliesslich der ECOBET FAVOURITE; Alternativmärkte zählen nicht.",
+  "rules": {
+   "version": "KIGEGENCHECK_RULES_V2",
+   "pattern_min_n": 12,
+   "pattern_gap": 0.1,
+   "evidence_a_min_sources": 3,
+   "evidence_a_min_paired_xg": 5,
+   "never_counted_areas": [
+    "MARKTPREIS",
+    "DATENLAGE",
+    "HISTORIE"
+   ],
+   "independence_groups": {
+    "ELO_XI": "MODELL",
+    "MASTERMODELL": "MODELL"
+   },
+   "counting_evidence": "mindestens ein Beleg ausserhalb von Datenlage, Marktpreis und Historie (Quelle, Befund mit Quelle, aktueller Code oder konkrete neue Resultate)",
+   "same_new_results_only_is_one_risk": true,
+   "ranking": [
+    "Status",
+    "Robustheit",
+    "Zahl unabhängiger wesentlicher Risiken",
+    "höchste Wesentlichkeit",
+    "weitere bestätigte Prüfcodes",
+    "Belegstaerke",
+    "Quote (nur letzter Gleichstand; ohne Quote hinten)",
+    "Reihenfolge der ECOBET-Publikation"
+   ]
+  },
+  "rules_sha256": "0fbb3b9b236c93ad75bd45d8585b15b251aeab05f74b9f1e51ff889643f6c43f",
+  "codes_version": "KIGEGENCHECK_CODES_V2",
+  "code_thresholds": {
+   "A1_xi_shift_relevant": 50.0,
+   "A1_direction_reversal": true,
+   "A2_btts_floor": 0.8,
+   "A2_window": 10,
+   "A2_min_paired_xg": 5,
+   "A4_stability_tier": "HOCH",
+   "A4_implied_below": 0.65,
+   "A5_min_n": 30,
+   "A5_gap_below_all": 0.1,
+   "A5_recent_window": 25,
+   "A6_team_min_n": 5,
+   "A6_team_max_rate": 0.6,
+   "A7_missing_played_matches_min": 1,
+   "A8_trust_values": [
+    "LOW"
+   ]
+  },
+  "codes_sha256": "7f15c0d607d5c3819e51719034973796cb585f746613ea3e085ac8d27cb48093",
+  "evidence_grades": {
+   "A": "Quellen und Spieldaten vollständig",
+   "B": "Einschränkungen: aktuelle Spiele ohne xG, wenige Quellen oder keine Historie",
+   "C": "Lückenhaft: Spielverlauf oder belegte Quellen fehlen"
+  },
+  "history_status": "OK",
+  "history_provenance": {
+   "mode": "TAGESLAUF",
+   "statement": "Quellen im Zustand zum Laufzeitpunkt (Datei-Hashes im Manifest).",
+   "sources_total": 253,
+   "sources_modified_after_run_day_deadline": 0,
+   "latest_audit_generated": "2026-12-03T22:30:07+00:00",
+   "audit_age_days": 1,
+   "audit_outdated": false
+  },
+  "history_manifest_sha256": "67835bcfa94ddcb7bb83eb7a0667ebbbcc15c5f89e7589d2874e5a0e07038e1d",
+  "numeric_index": null,
+  "numeric_index_reason": "Nicht ohne willkürliche Gewichtung aus der Rangfolge ableitbar; es gilt der ordinale Rang."
+ }
+}
