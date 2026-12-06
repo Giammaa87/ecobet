@@ -274,12 +274,30 @@ function g2excluded(doc){
   var ex=doc.excluded_fixtures||[];if(!ex.length)return "";
   return '<div class="g2-excl" role="status"><b>'+ex.length+(ex.length===1?" Spiel":" Spiele")+' ohne KI-Gegencheck</b><p>Diese Spiele gehören zum Masterlauf, wurden aber nicht analysiert. Sie haben keinen Rang, keinen Status und keine Ersatzprognose. '+((doc.games||[]).length?'Die übrigen '+esc((doc.games||[]).length)+' Spiele sind in der Liste unten.':'Es wurde kein Spiel analysiert.')+'</p><ul>'+ex.map(function(x){return '<li><b>'+esc(x.match)+'</b> <span class="g2-dim">'+esc(timeCH(x.kickoff_utc))+'</span><br>'+esc(G2_EXCL[x.category]||x.category)+(x.reason_codes&&x.reason_codes.length?' <span class="g2-dim">('+esc(x.reason_codes.join(", "))+')</span>':"")+(x.reason_text?'<br><small>'+esc(x.reason_text)+'</small>':"")+'</li>'}).join("")+'</ul></div>';
 }
+var CW_ST={BESTAETIGUNG:"Bestätigt",VORSICHT:"Vorsicht",SKIP:"Skip"},CW_EIN={ATTRAKTIV:"attraktiv",VERTRETBAR:"vertretbar",WENIG_ATTRAKTIV:"wenig attraktiv",KEIN_SINNVOLLER_MARKT:"kein sinnvoller Markt"};
+function coworkBlock(doc){
+  var c=doc.cowork;if(!c)return "";
+  var byId={};(doc.games||[]).forEach(function(g){byId[g.fixture_id]=g});
+  var doku=c.dokumentarisch||[];var h='<section class="cw" aria-label="Cowork-Analyse"><div class="an-intro"><div class="eyebrow">Cowork-Analyse · '+esc(doc.date||"–")+'</div><h3>Wirtschaftliches Verwertungsranking</h3><p>'+esc(c.rolle)+' '+esc(c.quoten_hinweis)+'</p><p>Veröffentlicht '+esc(c.publiziert_ch)+' CH. '+esc(c.herkunft)+'</p>'+(doku.length?'<p class="g2-alert"><b>Bereits begonnene Spiele ('+esc(doku.join(", "))+') sind nur dokumentarisch</b> und keine Empfehlung mehr; sie sind in den Tabellen mit «begonnen» markiert.</p>':'')+'</div>';
+  h+=g2table(["Rang","Spiel","Anpfiff","Empfohlener Markt","Quote","Einstufung","Begründung","Quote belegt?"],(c.ranking_verwertung||[]).map(function(x){
+    var skip=x.skip_art&&x.skip_art!=="KEIN_SKIP"?'<small>'+esc(x.skip_art==="SPORTLICH"?"sportlicher Skip":"wirtschaftlich nicht attraktiv")+'</small>':"";
+    var bg=byId[x.fixture_id]&&byId[x.fixture_id].cowork&&byId[x.fixture_id].cowork.dokumentarisch;
+    return ['<b>'+esc(x.rang)+'</b>',esc(x.match)+(bg?'<small><b>begonnen – nur dokumentarisch</b></small>':''),esc(x.anpfiff_ch),'<b>'+esc(x.markt)+'</b><small>Quelle: '+esc(x.quelle)+'</small>',x.quote==null?"keine Quote":esc(x.quote),esc(CW_EIN[x.einstufung]||x.einstufung)+skip,esc(x.kurz),'<small title="'+esc(x.quote_fundstelle)+'">'+esc(x.quote_beleg)+'</small>']}),"cw-t");
+  h+='<div class="an-intro"><h3>Fachliches Qualitätsranking (Cowork)</h3><p>Rangfolge der ursprünglichen ECOBET FAVOURITES nach sportlicher Belastbarkeit.</p></div>';
+  h+=g2table(["Rang","Spiel","ECOBET FAVOURITE","Bewertung","Kurzbegründung"],(c.ranking_qualitaet||[]).map(function(x){var bg=byId[x.fixture_id]&&byId[x.fixture_id].cowork&&byId[x.fixture_id].cowork.dokumentarisch;return ['<b>'+esc(x.rang)+'</b>',esc(x.match)+(bg?'<small><b>begonnen – nur dokumentarisch</b></small>':''),esc(x.favourite||"–"),esc(x.bewertung),esc(x.kurz)]}),"cw-t");
+  h+='<div class="an-intro"><h3>Cowork-Urteil und V2-Regelstatus je Spiel</h3><p><b>Cowork-Urteil</b> ist das ursprüngliche fachliche Urteil von Cowork. <b>V2-Regelstatus</b> entsteht allein aus den bisherigen V2-Regeln (u. a. Belegstärke, Prüfcodes) und ist keine zweite fachliche Meinung.</p></div>';
+  h+=g2table(["Nr","Spiel","Cowork-Urteil (fachlich)","V2-Regelstatus (technisch)","Robustheit (Cowork)","Hauptrisiko"],(doc.games||[]).slice().sort(function(a,b){return String(a.cowork&&a.cowork.nr).localeCompare(String(b.cowork&&b.cowork.nr))}).map(function(g){var k=g.cowork||{},v=k.v2_regelstatus||{};
+    return [esc(k.nr),esc(g.match)+(k.dokumentarisch?'<small><b>begonnen – nur dokumentarisch</b></small>':(k.weniger_als_30min?'<small>Anpfiff in weniger als 30 Minuten</small>':'')),'<b>'+esc(CW_ST[k.status_cowork]||k.status_cowork||"–")+'</b><small>'+esc(k.fazit||"")+'</small>',v.status?esc(CW_ST[v.status]||v.status):'<small>ausstehend: '+esc(v.grund||"")+'</small>',esc(k.robustheit_cowork||"–"),esc(k.hauptrisiko||"–")]}),"cw-t");
+  h+='<details class="an-nested"><summary>Bekannte Lücken und Grenzen ('+(c.luecken||[]).length+')</summary><ul>'+(c.luecken||[]).map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+'</ul>'+((c.hinweise||[]).length?'<p><b>Systematische Hinweise von Cowork:</b></p><ul>'+c.hinweise.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+'</ul>':"")+'</details></section>';
+  return h;
+}
 function renderV2(root,doc){
   var gg=doc.gegencheck||{},counts=gg.counts||{},games=(doc.games||[]).slice().sort(function(a,b){var x=a.gegencheck&&a.gegencheck.rank,y=b.gegencheck&&b.gegencheck.rank;return (x==null?9999:x)-(y==null?9999:y)});
   var box=el("div","g2");
   var h='<div class="an-intro"><div class="eyebrow">KI-Gegencheck · '+esc(doc.date||"–")+'</div><h3>Robustheit der ECOBET FAVOURITES</h3><p>Rang und Status bewerten ausschliesslich den ursprünglichen ECOBET FAVOURITE. '+esc(gg.notice||"Keine Trefferwahrscheinlichkeit.")+'</p></div>';
   if(doc.abbruch)h+=g2abort(doc.abbruch,false);
   h+=g2excluded(doc);
+  h+=coworkBlock(doc);
   var prov=gg.history_provenance||{};
   if(gg.history_status&&gg.history_status!=="OK")h+='<p class="g2-alert">Historie und Momentum sind für diesen Lauf '+(gg.history_status==="PARTIAL"?"nur teilweise":"nicht")+' verfügbar.</p>';
   if(prov.mode==="NACHLAUF")h+='<p class="g2-alert">Nachträglich erstellte Historie: Sie belegt nicht, was zum Entscheidzeitpunkt verfügbar war.</p>';
