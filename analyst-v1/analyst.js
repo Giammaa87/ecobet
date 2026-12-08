@@ -513,6 +513,7 @@ function boot(){
    n.appendChild(el("p",null,masterKnown(day)?
      "Die ECOBET-Spiele für diesen Tag sind vorhanden, aber der unabhängige Analystenlauf fehlt. Es werden ausdrücklich keine Analysen des Vortags als aktuelle Ergebnisse angezeigt.":
      "Für diesen Tag ist kein unabhängiger KI-Lauf verfügbar. Ältere Ergebnisse werden nur nach ausdrücklicher Auswahl gezeigt."));
+   get("analyst/COWORK_STATUS.json").then(function(st){var e=st&&st.entries&&st.entries[day];if(e&&e.text_public&&loadedId===null&&currentDay()===day){var p=el("p","an-status");p.innerHTML="<b>Status Cowork-Gegencheck ("+esc(e.level_text||e.level)+"):</b> "+esc(e.text_public)+" <small>Stand "+esc(e.updated_ch||"")+"</small>";n.insertBefore(p,n.children[1]||null)}}).catch(function(){});
    var previous=latestDay(analystIndex);
    if(previous){n.appendChild(el("p",null,"Letzter archivierter KI-Gegencheck: "+localDate(previous)+"."));
      n.appendChild(historyButton(previous,"KI-Analyse vom "+localDate(previous)+" öffnen"))}
