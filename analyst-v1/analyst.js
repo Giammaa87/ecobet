@@ -292,6 +292,50 @@ function coworkBlock(doc){
   h+='<details class="an-nested"><summary>Bekannte Lücken und Grenzen ('+(c.luecken||[]).length+')</summary><ul>'+(c.luecken||[]).map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+'</ul>'+((c.hinweise||[]).length?'<p><b>Systematische Hinweise von Cowork:</b></p><ul>'+c.hinweise.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+'</ul>':"")+'</details></section>';
   return h;
 }
+var CWV_URT={BESTAETIGT:"Bestätigt",VORSICHT:"Vorsicht",FRAGIL:"Fragil",SKIP:"Skip"},CWV_EIN={ATTRAKTIV:"attraktiv",VERTRETBAR:"vertretbar",WENIG_ATTRAKTIV:"wenig attraktiv",KEIN_SINNVOLLER_MARKT:"kein sinnvoller Markt"},CWV_TF={JA:"trägt",BEDINGT:"trägt bedingt",NEIN:"trägt nicht",UNKLAR:"unklar"};
+function cwvFlag(g){var z=g.zeit||{};return z.begonnen?'<small><b>begonnen – nur dokumentarisch</b></small>':(z.verspaetet?'<small><b>verspätet publiziert: weniger als 30 Minuten vor Anpfiff</b></small>':"")}
+function cwvList(a){return (a&&a.length)?'<ul>'+a.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+'</ul>':""}
+function cwvGame(g){
+  if(g.status!=="ANALYSIERT")return '<p>Nicht analysiert: '+esc(g.grund_nicht_analysiert||"kein Grund angegeben")+'</p>';
+  var h='<p><b>Cowork-Urteil: '+esc(CWV_URT[g.urteil]||g.urteil)+'</b> · ECOBET FAVOURITE: '+esc(g.favourite&&g.favourite.markt)+(g.favourite&&g.favourite.quote!=null?' ('+esc(g.favourite.quote)+')':'')+'</p>';
+  h+='<p>'+esc(g.begruendung)+'</p><p><b>Hauptrisiko:</b> '+esc(g.hauptrisiko)+'</p>';
+  h+='<p><b>Hauptwelt:</b> '+esc(g.hauptwelt)+'</p><p><b>Gegenwelt:</b> '+esc(g.gegenwelt)+'</p>';
+  if(g.bruchmechanismus)h+='<p><b>Bruchmechanismus ('+esc(g.bruchmechanismus.heute_relevant)+'):</b> '+esc(g.bruchmechanismus.beschreibung)+(g.bruchmechanismus.begruendung?' – '+esc(g.bruchmechanismus.begruendung):'')+'</p>';
+  if((g.tragende_annahmen||[]).length)h+='<p><b>Tragende Annahmen</b></p><ul>'+g.tragende_annahmen.map(function(a){return '<li>'+esc(a.annahme)+' – <b>'+esc(CWV_TF[a.tragfaehig]||a.tragfaehig)+'</b>: '+esc(a.begruendung)+'</li>'}).join("")+'</ul>';
+  if(g.master_daten)h+='<p><b>Master-Daten aktuell:</b> '+esc(g.master_daten.aktuell)+(g.master_daten.befund?' – '+esc(g.master_daten.befund):'')+'</p>';
+  if((g.verfuegbarkeit||[]).length)h+='<p><b>Verfügbarkeit</b></p><ul>'+g.verfuegbarkeit.map(function(v){return '<li>'+esc(v.spieler)+' ('+esc(v.team)+'): '+esc(v.status)+' – '+esc(v.wirkung)+'</li>'}).join("")+'</ul>';
+  ["momentum","stability_kritik","profil_hinweise"].forEach(function(k){if(g[k])h+='<p><b>'+({momentum:"Momentum",stability_kritik:"Stability",profil_hinweise:"Liga- und Marktprofil"})[k]+':</b> '+esc(g[k])+'</p>'});
+  if((g.anomalien||[]).length)h+='<p><b>Anomalien</b></p>'+cwvList(g.anomalien);
+  if((g.fehlermuster||[]).length)h+='<p><b>Bezug zu Fehlermustern:</b> '+esc(g.fehlermuster.join(", "))+'</p>';
+  var e=g.empfehlung||{};h+='<p><b>Empfehlung:</b> '+esc(e.markt)+' · Quote '+(e.quote!=null?esc(e.quote):'keine')+' ('+esc(e.quote_quelle)+') · '+esc(CWV_EIN[e.einstufung]||e.einstufung)+(e.skip_art&&e.skip_art!=="KEIN_SKIP"?' · '+esc(e.skip_art==="SPORTLICH"?"sportlicher Skip":"wirtschaftlich nicht attraktiv"):'')+(e.warum_nicht_favourite?'<br>Warum nicht der FAVOURITE: '+esc(e.warum_nicht_favourite):'')+'</p>';
+  if((g.alternativen||[]).length)h+='<p><b>Geprüfte Märkte</b></p><ul>'+g.alternativen.map(function(a){return '<li>'+esc(a.markt)+' ('+(a.quote!=null?esc(a.quote):'keine Quote')+'): '+esc(a.urteil)+'</li>'}).join("")+'</ul>';
+  if((g.quellen||[]).length)h+='<p><b>Quellen</b></p><ul>'+g.quellen.map(function(q){return '<li>'+esc(q.id)+' ['+esc(q.art)+(q.datum?', '+esc(q.datum):'')+'] '+esc(q.aussage)+' – '+esc(q.url)+'</li>'}).join("")+'</ul>';
+  if((g.luecken||[]).length)h+='<p><b>Lücken (nicht prüfbar)</b></p>'+cwvList(g.luecken);
+  return h;
+}
+function renderCowork(root,doc){
+  var V=doc.veroeffentlichung||{},S=doc.spiele||[],byId={};S.forEach(function(g){byId[g.fixture_id]=g});
+  var late=S.filter(function(g){return g.zeit&&g.zeit.verspaetet&&!g.zeit.begonnen}).length,begun=S.filter(function(g){return g.zeit&&g.zeit.begonnen}).length;
+  var h='<div class="an-intro"><div class="eyebrow">Cowork-Gegencheck · '+esc(doc.date||"–")+'</div><h3>Fachliche Analyse aller Spiele</h3><p>Ein fachliches Urteil je Spiel und zwei Ranglisten. Cowork ist die fachliche Instanz; ECOBET bleibt unverändert die Prognosequelle. Keine Trefferwahrscheinlichkeit.</p></div>';
+  h+='<p class="an-notice">Eingang der Cowork-Datei: '+esc(V.eingang_ch||"–")+' · veröffentlicht: '+esc(V.publiziert_ch||"–")+' (beide Zeiten von Python gemessen). Beginn und Ende laut Cowork-Selbstauskunft: '+esc((doc.sitzung&&doc.sitzung.start_ch)||"–")+' bis '+esc((doc.sitzung&&doc.sitzung.ende_ch)||"–")+'.</p>';
+  if(begun)h+='<p class="g2-alert"><b>'+begun+(begun===1?' bereits begonnenes Spiel ist':' bereits begonnene Spiele sind')+' nur dokumentarisch</b> und keine Empfehlung mehr.</p>';
+  if(late)h+='<p class="g2-alert"><b>'+late+(late===1?' Spiel wurde':' Spiele wurden')+' weniger als 30 Minuten vor Anpfiff publiziert</b> und sind als verspätet markiert; die Analyse ist unverändert.</p>';
+  if((V.warnungen||[]).length)h+='<details class="an-nested" open><summary>Prüfhinweise der Veröffentlichung ('+V.warnungen.length+')</summary>'+cwvList(V.warnungen)+'</details>';
+  h+='<div class="an-intro"><h3>Wirtschaftliches Verwertungsranking</h3><p>Sinnvollster Markt je Spiel bei den vorliegenden Quoten, attraktivste Verwertung zuerst. Keine erfundenen Quoten, keine Wahrscheinlichkeiten, keine Value-Berechnung. Quoten sind früh am Tag erhoben.</p></div>';
+  h+=g2table(["Rang","Spiel","Anpfiff","Empfohlener Markt","Quote","Einstufung","Begründung"],(doc.ranking_verwertung||[]).map(function(x){var g=byId[x.fixture_id]||{},z=g.zeit||{};
+    return ['<b>'+esc(x.rang)+'</b>',esc(z.match||x.fixture_id)+cwvFlag(g),esc(z.anpfiff_ch||"–"),'<b>'+esc(x.markt)+'</b>',x.quote!=null?esc(x.quote):"keine Quote",esc(CWV_EIN[x.einstufung]||x.einstufung),esc(x.kurz)]}),"cw-t");
+  h+='<div class="an-intro"><h3>Fachliches Qualitätsranking</h3><p>Belastbarkeit des ursprünglichen ECOBET FAVOURITE, die belastbarsten zuerst.</p></div>';
+  h+=g2table(["Rang","Spiel","ECOBET FAVOURITE","Cowork-Urteil","Begründung"],(doc.ranking_qualitaet||[]).map(function(x){var g=byId[x.fixture_id]||{},z=g.zeit||{};
+    return ['<b>'+esc(x.rang)+'</b>',esc(z.match||x.fixture_id)+cwvFlag(g),esc(g.favourite&&g.favourite.markt||"–"),'<b>'+esc(CWV_URT[x.urteil]||x.urteil)+'</b>',esc(x.kurz)]}),"cw-t");
+  h+='<div class="an-intro"><h3>Urteile und Begründungen je Spiel</h3></div>'+S.slice().sort(function(a,b){return String(a.zeit&&a.zeit.nr).localeCompare(String(b.zeit&&b.zeit.nr))}).map(function(g){var z=g.zeit||{};
+    return '<details class="an-nested"><summary>'+esc(z.nr||"")+' '+esc(z.match||g.fixture_id)+' · '+esc(z.anpfiff_ch||"")+' · '+esc(g.urteil?CWV_URT[g.urteil]:"nicht analysiert")+(z.begonnen?' · begonnen':(z.verspaetet?' · verspätet':''))+'</summary>'+cwvGame(g)+'</details>'}).join("");
+  if((doc.anomalien||[]).length)h+='<details class="an-nested"><summary>Systematische Anomalien ('+doc.anomalien.length+')</summary><ul>'+doc.anomalien.map(function(a){return '<li>'+esc(a.beschreibung)+' ['+esc(a.einordnung)+(a.muster_schluessel?', '+esc(a.muster_schluessel):'')+']</li>'}).join("")+'</ul></details>';
+  if((doc.rueckblick||[]).length)h+='<details class="an-nested"><summary>Rückblick auf frühere Urteile ('+doc.rueckblick.length+')</summary><ul>'+doc.rueckblick.map(function(r){var a=r.analyse||{};return '<li><b>'+esc(r.datum)+' '+esc(r.fixture_id)+' – '+esc(r.ursachenklasse)+(r.muster_schluessel?' ('+esc(r.muster_schluessel)+')':'')+'</b>: '+esc([a.warum_bestaetigt,a.uebersehene_warnsignale,a.richtig_erkannt,a.ueberbewertet,a.marktwechsel,a.rang_einordnung].filter(Boolean).join(" "))+'</li>'}).join("")+'</ul></details>';
+  if((doc.lernnotizen||[]).length)h+='<details class="an-nested"><summary>Lernnotizen ('+doc.lernnotizen.length+', Beobachtungen)</summary>'+cwvList(doc.lernnotizen.map(function(n){return n.text}))+'</details>';
+  if((doc.grenzen||[]).length)h+='<details class="an-nested"><summary>Grenzen dieser Analyse ('+doc.grenzen.length+')</summary>'+cwvList(doc.grenzen)+'</details>';
+  h+='<p class="an-footer-note">Auftrag '+esc(doc.auftrag_version||"–")+' · Prüfung: Form (Schema), Vollständigkeit, Quotenabgleich mit dem Eingabepaket.</p>';
+  root.innerHTML=h;
+}
 function renderV2(root,doc){
   var gg=doc.gegencheck||{},counts=gg.counts||{},games=(doc.games||[]).slice().sort(function(a,b){var x=a.gegencheck&&a.gegencheck.rank,y=b.gegencheck&&b.gegencheck.rank;return (x==null?9999:x)-(y==null?9999:y)});
   var box=el("div","g2");
@@ -486,8 +530,10 @@ function boot(){
    panel.innerHTML='<div class="an-availability an-current">KI-Analyse vom '+esc(localDate(day))+' · Lauf '+esc(chosen)+'</div><p class="muted">Lade heutige KI-Analyse …</p>';
    get(entry.file).then(function(doc){
      if(token!==requestSerial||currentDay()!==day)return;
-     if(doc.schema!==SCHEMA||doc.publication_id!==chosen||doc.date!==day)throw Error("Datum, Lauf-ID oder Schema stimmen nicht überein");
+     var cw=doc.schema==="ECOBET_COWORK_GEGENCHECK_V1";
+     if((doc.schema!==SCHEMA&&!cw)||doc.publication_id!==chosen||doc.date!==day)throw Error("Datum, Lauf-ID oder Schema stimmen nicht überein");
      panel.innerHTML="";
+     if(cw){renderCowork(panel,doc);return}
      render(panel,doc);
      markUnchecked(day,doc,token);
    }).catch(function(err){
