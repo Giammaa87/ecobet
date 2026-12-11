@@ -314,6 +314,7 @@ function cwvGame(g){
   return h;
 }
 function renderCowork(root,doc){
+  if(window.ECOKI&&window.ECOKI.renderGegencheck){try{window.ECOKI.renderGegencheck(root,doc);return}catch(e){if(window.console)console.error("KI-Ansicht, Rückfall auf bisherige Darstellung:",e)}}
   var V=doc.veroeffentlichung||{},S=doc.spiele||[],byId={};S.forEach(function(g){byId[g.fixture_id]=g});
   var late=S.filter(function(g){return g.zeit&&g.zeit.verspaetet&&!g.zeit.begonnen}).length,begun=S.filter(function(g){return g.zeit&&g.zeit.begonnen}).length;
   var h='<div class="an-intro"><div class="eyebrow">Cowork-Gegencheck · '+esc(doc.date||"–")+'</div><h3>Fachliche Analyse aller Spiele</h3><p>Ein fachliches Urteil je Spiel und zwei Ranglisten. Cowork ist die fachliche Instanz; ECOBET bleibt unverändert die Prognosequelle. Keine Trefferwahrscheinlichkeit.</p></div>';
