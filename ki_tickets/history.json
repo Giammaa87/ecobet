@@ -1,0 +1,90 @@
+{
+ "schema": "ECOBET_KI_TICKETS_HISTORY_V1",
+ "erzeugt_utc": "2026-12-12T07:40:02Z",
+ "einsatz_chf": 5.0,
+ "tage": {
+  "2026-12-12": {
+   "status": "OK",
+   "tickets": 1,
+   "kein_ticket_grund": null,
+   "abgelehnt": 0
+  }
+ },
+ "tickets": [
+  {
+   "ticket_id": "2026-12-12_T1",
+   "datum": "2026-12-12",
+   "ticket_nr": 1,
+   "typ": "KOMBI_SPIELUEBERGREIFEND",
+   "anzahl_spiele": 3,
+   "anzahl_maerkte": 3,
+   "gesamtquote": 1.97,
+   "einsatz_chf": 5.0,
+   "moegliche_auszahlung_chf": 9.86,
+   "enthaelt_spielintern": false,
+   "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+   "abrechnung": {
+    "status": "OFFEN",
+    "beine": [
+     {
+      "fixture_id": "ITA2627_8fc25793a753",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "FRA2627_91a815af9c11",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "FRA2627_bfc3fe1da80f",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     }
+    ],
+    "auszahlung_chf": null,
+    "netto_chf": null,
+    "effektive_quote": null
+   },
+   "beine": [
+    {
+     "fixture_id": "ITA2627_8fc25793a753",
+     "spiel": "Cagliari – Venezia",
+     "wettbewerb": "Serie A",
+     "anpfiff_utc": "2026-12-12T14:00:00Z",
+     "markt": "Match Total Under 3.5",
+     "typ": "EINZEL",
+     "quote": 1.262,
+     "quote_quelle": "ODDS",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "FRA2627_91a815af9c11",
+     "spiel": "Le Havre – Le Mans",
+     "wettbewerb": "Ligue 1",
+     "anpfiff_utc": "2026-12-12T19:45:00Z",
+     "markt": "Le Mans Team Goals Over 0.5",
+     "typ": "EINZEL",
+     "quote": 1.25,
+     "quote_quelle": "SUPPLEMENT",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "FRA2627_bfc3fe1da80f",
+     "spiel": "Angers – Strasbourg",
+     "wettbewerb": "Ligue 1",
+     "anpfiff_utc": "2026-12-12T19:45:00Z",
+     "markt": "Strasbourg or Draw",
+     "typ": "EINZEL",
+     "quote": 1.25,
+     "quote_quelle": "ODDS",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    }
+   ]
+  }
+ ],
+ "audit_stand_utc": "2026-12-11T22:30:03Z"
+}
