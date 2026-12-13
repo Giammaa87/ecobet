@@ -1,9 +1,15 @@
 {
  "schema": "ECOBET_KI_TICKETS_HISTORY_V1",
- "erzeugt_utc": "2026-12-13T06:30:02Z",
+ "erzeugt_utc": "2026-12-13T08:30:02Z",
  "einsatz_chf": 5.0,
  "tage": {
   "2026-12-12": {
+   "status": "OK",
+   "tickets": 1,
+   "kein_ticket_grund": null,
+   "abgelehnt": 0
+  },
+  "2026-12-13": {
    "status": "OK",
    "tickets": 1,
    "kein_ticket_grund": null,
@@ -82,6 +88,97 @@
      "quote_quelle": "ODDS",
      "ergebnis": "VERLOREN",
      "resultat": "1:0"
+    }
+   ]
+  },
+  {
+   "ticket_id": "2026-12-13_T1",
+   "datum": "2026-12-13",
+   "ticket_nr": 1,
+   "typ": "KOMBI_SPIELUEBERGREIFEND",
+   "anzahl_spiele": 4,
+   "anzahl_maerkte": 4,
+   "gesamtquote": 2.66,
+   "einsatz_chf": 5.0,
+   "moegliche_auszahlung_chf": 13.32,
+   "enthaelt_spielintern": false,
+   "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+   "abrechnung": {
+    "status": "OFFEN",
+    "beine": [
+     {
+      "fixture_id": "ESP2627_a03c59ca59a3",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "ITA2627_d8448a71ee3c",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "ENG2627_cfa4c74413ce",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "ITA2627_e439fc0fcea1",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     }
+    ],
+    "auszahlung_chf": null,
+    "netto_chf": null,
+    "effektive_quote": null
+   },
+   "beine": [
+    {
+     "fixture_id": "ESP2627_a03c59ca59a3",
+     "spiel": "Real Sociedad – Getafe",
+     "wettbewerb": "La Liga",
+     "anpfiff_utc": "2026-12-13T17:30:00Z",
+     "markt": "Getafe Team Goals Under 1.5",
+     "typ": "EINZEL",
+     "quote": 1.23,
+     "quote_quelle": "SUPPLEMENT",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "ITA2627_d8448a71ee3c",
+     "spiel": "Inter – Torino",
+     "wettbewerb": "Serie A",
+     "anpfiff_utc": "2026-12-13T14:00:00Z",
+     "markt": "Inter Team Goals Over 1.5",
+     "typ": "EINZEL",
+     "quote": 1.25,
+     "quote_quelle": "SUPPLEMENT",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "ENG2627_cfa4c74413ce",
+     "spiel": "Sunderland – Nottingham Forest",
+     "wettbewerb": "Premier League",
+     "anpfiff_utc": "2026-12-13T14:00:00Z",
+     "markt": "Sunderland Team Goals Under 1.5",
+     "typ": "EINZEL",
+     "quote": 1.25,
+     "quote_quelle": "SUPPLEMENT",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "ITA2627_e439fc0fcea1",
+     "spiel": "Napoli – AC Milan",
+     "wettbewerb": "Serie A",
+     "anpfiff_utc": "2026-12-13T19:45:00Z",
+     "markt": "Match Total Under 3.5",
+     "typ": "EINZEL",
+     "quote": 1.386,
+     "quote_quelle": "ODDS",
+     "ergebnis": "OFFEN",
+     "resultat": null
     }
    ]
   }
