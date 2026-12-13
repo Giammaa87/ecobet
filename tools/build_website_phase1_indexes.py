@@ -86,6 +86,14 @@ def project_match(record: dict, published_matches: list | None = None) -> dict:
         fixture.setdefault("fixture_id", published_match.get("fixture_id"))
         if not (fixture.get("competition") or fixture.get("competition_name")):
             fixture["competition"] = published_match.get("competition")
+    if not (fixture.get("home") and fixture.get("away")):
+        # KP1.5: Zeilen ohne Teamnamen aus dem veroeffentlichten Lauf derselben Lauf-ID ergaenzen (nur eindeutige fixture_id).
+        fid = record.get("fixture_id") or record.get("match_id") or fixture.get("fixture_id")
+        found = [m for m in published_matches or [] if isinstance(m, dict) and fid and m.get("fixture_id") == fid]
+        if len(found) == 1 and found[0].get("home") and found[0].get("away"):
+            fixture["home"], fixture["away"] = found[0]["home"], found[0]["away"]
+            if not (fixture.get("kickoff") or fixture.get("kickoff_utc")) and found[0].get("kickoff"):
+                fixture["kickoff"] = found[0]["kickoff"]
     return {
         **selected(record, [
             "match_id", "fixture_id", "snapshot_id", "data_snapshot_id", "data_snapshot_coverage",
@@ -123,7 +131,7 @@ def apply_overlay(audit: dict, overlay: dict | None) -> dict:
     copied = json.loads(json.dumps(audit))
     matches = copied.get("match_audit_records") or []
     for record in matches:
-        delta = (overlay.get("matches") or {}).get(record.get("match_id")) or {}
+        delta = (overlay.get("matches") or {}).get(record.get("match_id") or record.get("fixture_id")) or {}
         mapping = delta.get("canonical_market_mapping") or {}
         if mapping:
             model = record.setdefault("committed_model", {})

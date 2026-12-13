@@ -53,7 +53,7 @@ function rowOfAudit(a,r){
  const day=kickoffDay||auditDate;
  const home=f.home||"",away=f.away||"";
  const fixtureId=r.match_id||"";
- const stable=key(home)+"|"+key(away)+"|"+day+"|"+String(f.kickoff||"").slice(11,16);
+ const stable=key(home)+"|"+key(away)+"|"+day;
  return {key:stable,home,away,day,auditDate,kickoff:ts||0,competition:canonComp(f.competition||r.competition_metadata?.competition_name||""),
  model:r.committed_model||{},rs:r.result_settlement||{},raw:r,fixtureId,
  updated:Date.parse(a.audit_generated_at||"")||Date.parse(auditDate)||0};
@@ -62,7 +62,7 @@ function dedupe(raw){
  // One fixture and kickoff represents one actual prediction event. Prefer decided records over pending replays.
  const m=new Map();
  for(const r of raw){const old=m.get(r.key);if(!old){m.set(r.key,r);continue}
- const rank=x=>{const v=String(x.rs?.favourite_result||"").toUpperCase();return ["HIT","MISS","PUSH"].includes(v)?3:v==="PENDING"?1:0};
+ const rank=x=>{const v=String(x.rs?.favourite_result||"").toUpperCase();return ["HIT","MISS","PUSH"].includes(v)?3:["NSP","UNMAPPABLE","NOT_APPLICABLE"].includes(v)?2:v==="PENDING"?1:0};
  if(rank(r)>rank(old)||rank(r)===rank(old)&&r.updated>old.updated)m.set(r.key,r);
  }
  return [...m.values()].sort((a,b)=>a.day.localeCompare(b.day)||a.key.localeCompare(b.key));

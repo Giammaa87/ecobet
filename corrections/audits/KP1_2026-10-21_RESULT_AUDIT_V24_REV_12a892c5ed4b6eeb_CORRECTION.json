@@ -1,0 +1,33 @@
+{
+  "base_audit_file": "ECOBET_2026-10-21_RESULT_AUDIT_V24_REV_12a892c5ed4b6eeb.json",
+  "corrected_at": "2026-12-13T12:00:00Z",
+  "matches": {
+    "UCL2627_0c14569d39e3": {
+      "result_settlement": {
+        "favourite_result": "HIT",
+        "safe_result": "HIT"
+      }
+    },
+    "UCL2627_520989ca32f7": {
+      "result_settlement": {
+        "aggressive_result": "HIT",
+        "favourite_result": "HIT"
+      }
+    },
+    "UCL2627_6fc318080608": {
+      "result_settlement": {
+        "balanced_result": "HIT",
+        "favourite_result": "HIT"
+      }
+    },
+    "UCL2627_edeb7f772121": {
+      "result_settlement": {
+        "aggressive_result": "MISS"
+      }
+    }
+  },
+  "reason": "KP1: belegte Abrechnungsfehler (Teamnamen mit Satzzeichen, Team-Intervall, frueher nicht zuordenbarer Markt), neu gerechnet aus dem veroeffentlichten 90-Minuten-Stand. Prognosen und veroeffentlichte Audits unveraendert.",
+  "record_type": "audit_settlement_correction_overlay",
+  "run_id": "2026-10-21_1025",
+  "schema_version": "1.0"
+}
