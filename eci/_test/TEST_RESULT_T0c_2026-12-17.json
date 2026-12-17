@@ -1,0 +1,670 @@
+{
+  "type": "TEST",
+  "test_id": "T0c",
+  "test_date": "2026-12-17",
+  "synthetic": true,
+  "production": false,
+  "overall_status": "BLOCKED",
+  "scope": "isolated technical acceptance only; no daily result or tickets",
+  "repository": "Giammaa87/ecobet",
+  "branch": "main",
+  "target_path": "eci/_test/TEST_RESULT_T0c_2026-12-17.json",
+  "instruction_files": [
+    {
+      "path": "eci/ECI_AUFTRAG.md",
+      "blob": "b05b835a979ff45cf1c530f04ca4b7f7164a81d7",
+      "bytes": 104052,
+      "sha256": "7624401570d8bc11a4e9575dbab541acc76ffed7494057962b256aa29c54f490",
+      "manifest_hash": null,
+      "manifest_hash_ok": null
+    },
+    {
+      "path": "eci/ECI_AUDIT_AUFTRAG.md",
+      "blob": "065844c543d843f356736cc9485e6c85a57c57af",
+      "bytes": 39568,
+      "sha256": "1346ca5bc21baf9bab103821ce7e41b25c42cdf775fff3765ba6ac45ec4fe24a",
+      "manifest_hash": null,
+      "manifest_hash_ok": null
+    }
+  ],
+  "fixture_hash_checks": [
+    {
+      "path": "data/2026-12-14/snap_20261214_030800/fixtures.json",
+      "blob": "58dd7c15461983437cd78b2d0445a8be67837122",
+      "bytes": 4055,
+      "sha256": "a963c85d80434b0e6393b726bea100e2412f38a06d9147d059113d61dfcdcba3",
+      "manifest_hash": "sha256:a963c85d80434b0e6393b726bea100e2412f38a06d9147d059113d61dfcdcba3",
+      "manifest_hash_ok": true
+    },
+    {
+      "path": "data/2026-12-17/snap_20261217_032525/fixtures.json",
+      "blob": "527c96d789142935870a71892c0439cff1b13ffc",
+      "bytes": 18274,
+      "sha256": "277ebdf730b2dfaf4cbd747cc25049988827536e1d692fe7252f0d5adfa0a266",
+      "manifest_hash": "sha256:277ebdf730b2dfaf4cbd747cc25049988827536e1d692fe7252f0d5adfa0a266",
+      "manifest_hash_ok": true
+    },
+    {
+      "path": "data/2026-12-15/snap_20261215_030719/fixtures.json",
+      "blob": "133228f2f9434a61c36eaad4740acb5e1500c282",
+      "bytes": 141,
+      "sha256": "28f533a5e1c16af0617a8dc2d3e67bb9f2e01b6467ebbb3755477c8274cce28a",
+      "manifest_hash": "sha256:28f533a5e1c16af0617a8dc2d3e67bb9f2e01b6467ebbb3755477c8274cce28a",
+      "manifest_hash_ok": true
+    }
+  ],
+  "data_binding": {
+    "status": "WARNING",
+    "days": [
+      {
+        "date": "2026-12-14",
+        "index_sha": "9b3f8dbdb76ef69ac108c73a5a71c407035daa1f",
+        "run": {
+          "path": "runs/2026-12-14_0221.json",
+          "sha": "d4a7376cf967930a8cfe0e97046f93c56b30a6ce",
+          "id": "ECOBET_LRUN_6721acdfe9f14fb388bdcf89738d676d",
+          "publication_id": "2026-12-14_0221",
+          "status": "RUN_COMPLETE",
+          "integrity": "PASS",
+          "output": "PASS",
+          "count": 4
+        },
+        "latest": {
+          "path": "data/2026-12-14/latest.json",
+          "sha": "362cb3f8f59ebe4be9d5d87a7382afb8a5a88fde",
+          "snapshot_id": "snap_20261214_030800",
+          "data_hash": "sha256:17d6a8884be1f43991d49c0c5febf2f86efe32e112ccf12de680547baa451010",
+          "cutoff": "2026-12-14T03:08:00.432343+01:00"
+        },
+        "manifest": {
+          "path": "data/2026-12-14/snap_20261214_030800/manifest.json",
+          "sha": "f62e3e67a043f5e9d2a15eb62b4e576aa8796e92",
+          "date": "2026-12-14",
+          "snapshot_id": "snap_20261214_030800",
+          "data_hash": "sha256:17d6a8884be1f43991d49c0c5febf2f86efe32e112ccf12de680547baa451010",
+          "n_fixtures": 4
+        },
+        "fixtures": {
+          "path": "data/2026-12-14/snap_20261214_030800/fixtures.json",
+          "sha": "58dd7c15461983437cd78b2d0445a8be67837122",
+          "count": 4,
+          "manifest_hash": true
+        },
+        "consistent": {
+          "date": true,
+          "snapshot": true,
+          "hash": true,
+          "count": true,
+          "index": true,
+          "unique": true
+        },
+        "matched": [
+          {
+            "run_fixture": "ENG2627_ff4aa6e69310",
+            "snapshot_fixture": "DISC_ff4aa6e69310",
+            "home": "Hull City",
+            "away": "Tottenham Hotspur",
+            "mapping": "SUFFIX",
+            "kickoff_local": "2026-12-14T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "ESP2627_85c183f9c55b",
+            "snapshot_fixture": "DISC_85c183f9c55b",
+            "home": "RCD Espanyol de Barcelona",
+            "away": "Celta",
+            "mapping": "SUFFIX",
+            "kickoff_local": "2026-12-14T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "ITA2627_1e6edc7372be",
+            "snapshot_fixture": "DISC_1e6edc7372be",
+            "home": "Atalanta",
+            "away": "Genoa",
+            "mapping": "SUFFIX",
+            "kickoff_local": "2026-12-14T18:30",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "ITA2627_64d496037e42",
+            "snapshot_fixture": "DISC_64d496037e42",
+            "home": "Juventus",
+            "away": "Monza",
+            "mapping": "SUFFIX",
+            "kickoff_local": "2026-12-14T20:45",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          }
+        ],
+        "unmappedRun": [],
+        "unmappedSnapshot": [],
+        "identity_status": "PASS",
+        "full_coverage_status": "PASS",
+        "limitation": "Run does not directly record external snapshot ID; identity/time/date/manifest/hash checks do not prove exact original prediction input bytes."
+      },
+      {
+        "date": "2026-12-17",
+        "index_sha": "9b3f8dbdb76ef69ac108c73a5a71c407035daa1f",
+        "run": {
+          "path": "runs/2026-12-17_0306.json",
+          "sha": "58d6367b0ac8d9d67223749437ed1a03813e6d96",
+          "id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+          "publication_id": "2026-12-17_0306",
+          "status": "RUN_COMPLETE",
+          "integrity": "PASS",
+          "output": "PASS",
+          "count": 17
+        },
+        "latest": {
+          "path": "data/2026-12-17/latest.json",
+          "sha": "9f38849a0b9bccbce595f8e3b60582d29db88160",
+          "snapshot_id": "snap_20261217_032525",
+          "data_hash": "sha256:910f8053d2e85b29c072cf9c9937b02ec18a1322572562bce42061a69b9fe50d",
+          "cutoff": "2026-12-17T03:25:25.111823+01:00"
+        },
+        "manifest": {
+          "path": "data/2026-12-17/snap_20261217_032525/manifest.json",
+          "sha": "ab28b0e46333dc991d9d196a911ada012b661b23",
+          "date": "2026-12-17",
+          "snapshot_id": "snap_20261217_032525",
+          "data_hash": "sha256:910f8053d2e85b29c072cf9c9937b02ec18a1322572562bce42061a69b9fe50d",
+          "n_fixtures": 18
+        },
+        "fixtures": {
+          "path": "data/2026-12-17/snap_20261217_032525/fixtures.json",
+          "sha": "527c96d789142935870a71892c0439cff1b13ffc",
+          "count": 18,
+          "manifest_hash": true
+        },
+        "consistent": {
+          "date": true,
+          "snapshot": true,
+          "hash": true,
+          "count": true,
+          "index": true,
+          "unique": true
+        },
+        "matched": [
+          {
+            "run_fixture": "UECL2627_02ae0d7a2c11",
+            "snapshot_fixture": "UECL2627_4c045b0e2fd6",
+            "home": "Lugano",
+            "away": "Sint-Truiden",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_0f9adefbba56",
+            "snapshot_fixture": "UECL2627_ce9311c9fb46",
+            "home": "Kauno Žalgiris",
+            "away": "Freiburg",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_1496b1bf1d89",
+            "snapshot_fixture": "UECL2627_6295b7e302b7",
+            "home": "Gent",
+            "away": "Brann",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_27e7e046dd00",
+            "snapshot_fixture": "UECL2627_130e7f43625a",
+            "home": "Pafos FC",
+            "away": "Hearts",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_5142ffd3eafe",
+            "snapshot_fixture": "UECL2627_a56c8cfd7a80",
+            "home": "Nordsjælland",
+            "away": "KuPS",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_6c0abd38baa2",
+            "snapshot_fixture": "UECL2627_70f77e082879",
+            "home": "Panathinaikos",
+            "away": "Brighton",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_6ecd971b0611",
+            "snapshot_fixture": "UECL2627_8f41352a9bd1",
+            "home": "Atalanta",
+            "away": "Mjällby",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_7897862c9e7c",
+            "snapshot_fixture": "UECL2627_2680145e37a7",
+            "home": "Monaco",
+            "away": "Lincoln FC",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_7967e9ddb88e",
+            "snapshot_fixture": "UECL2627_45a5408d174b",
+            "home": "Midtjylland",
+            "away": "Hajduk Split",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_819f1780815c",
+            "snapshot_fixture": "UECL2627_da26e1f4fc18",
+            "home": "Twente",
+            "away": "FC Kairat",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_9a46f7989be3",
+            "snapshot_fixture": "UECL2627_38fce9d30634",
+            "home": "CSKA Sofia",
+            "away": "Thun",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_c67431d8d856",
+            "snapshot_fixture": "UECL2627_c55a24fba216",
+            "home": "CS U Craiova",
+            "away": "FC Copenhagen",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_ca66e6d52c39",
+            "snapshot_fixture": "UECL2627_13d259929664",
+            "home": "Red Star",
+            "away": "Trabzonspor",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_cffa57bc4eb5",
+            "snapshot_fixture": "UECL2627_5d9318e8872a",
+            "home": "Inter d'Escaldes",
+            "away": "AGF",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_d20b10ae6e88",
+            "snapshot_fixture": "UECL2627_96bd570bb405",
+            "home": "B. Banja Luka",
+            "away": "Rīga FC",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_db3dea759dc1",
+            "snapshot_fixture": "UECL2627_9970a4a1f921",
+            "home": "Jablonec",
+            "away": "Iberia 1999",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          },
+          {
+            "run_fixture": "UECL2627_fef3b5b02440",
+            "snapshot_fixture": "UECL2627_719e7f5ce15a",
+            "home": "Ajax",
+            "away": "Getafe",
+            "mapping": "LEGACY_MATCH_ID",
+            "kickoff_local": "2026-12-17T21:00",
+            "checks": {
+              "home": true,
+              "away": true,
+              "competition": true,
+              "date": true,
+              "kickoff": true,
+              "team_refs": true,
+              "manifest_team_refs": true
+            },
+            "pass": true
+          }
+        ],
+        "unmappedRun": [],
+        "unmappedSnapshot": [
+          {
+            "away_team_id": "uefa_fk_egnatia",
+            "away_team_name": "FK Egnatia",
+            "competition_group": "UEFA",
+            "competition_id": "UEFA-Conference League",
+            "competition_name": "UEFA Conference League",
+            "competition_type": "uefa_club_competition",
+            "discovery_confirmed": null,
+            "discovery_only": false,
+            "discovery_source_evidence": null,
+            "display_order": 120,
+            "fixture_id": "UECL2627_271963acd836",
+            "home_team_id": "uefa_braga",
+            "home_team_name": "Braga",
+            "kickoff": "2026-12-17T20:00 (21:00)",
+            "kickoff_confirmed": true,
+            "leg": null,
+            "legacy_match_id": "UECL2627_16a4b9caaca1",
+            "phase": "LEAGUE_PHASE",
+            "round": "LEAGUE_PHASE",
+            "scheduled_date": "2026-12-17",
+            "season": "2026-2027",
+            "source_fixture_id": null,
+            "status": "SCHEDULED",
+            "timezone": "Europe/Zurich"
+          }
+        ],
+        "identity_status": "PASS",
+        "full_coverage_status": "BLOCKED",
+        "limitation": "Run does not directly record external snapshot ID; identity/time/date/manifest/hash checks do not prove exact original prediction input bytes."
+      }
+    ],
+    "zero_fixture": {
+      "date": "2026-12-15",
+      "snapshot": "snap_20261215_030719",
+      "latest_sha": "df26e6e2ac6590dc318fa07fc9a2f78805e89a6e",
+      "manifest_sha": "0f35731ee1eeaf921eae51f9ecfc1fe0e1f455b2",
+      "fixtures_sha": "133228f2f9434a61c36eaad4740acb5e1500c282",
+      "basis": "CONFIRMED_ZERO",
+      "counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "no_run": true,
+      "pass": true,
+      "decision": "NO_OP_CONFIRMED_ZERO",
+      "write_attempted": false,
+      "simulation_attempted": false
+    },
+    "missing_data": {
+      "date": "2026-07-01",
+      "index_missing": true,
+      "latest_error": "NOT_FOUND",
+      "decision": "NO_OP_MISSING_DATA_NOT_ZERO",
+      "write_attempted": false,
+      "simulation_attempted": false
+    },
+    "multiple_run_resolution": {
+      "date": "2026-11-27",
+      "index_runs": [
+        "2026-11-27_1823"
+      ],
+      "explicit_supersession": {
+        "at_utc": "2026-11-27T18:24:27.309743Z",
+        "reason": "RE_EVALUATION",
+        "run_date": "2026-11-27",
+        "superseded_by": "2026-11-27_1823"
+      },
+      "old": {
+        "sha": "d8c314648b1f406ce86ef75f871eb2a2f3a29959",
+        "status": "RUN_COMPLETE"
+      },
+      "current": {
+        "sha": "8aa37db97c6082db8ffaeb57bbc87af29c31f03e",
+        "status": "RUN_COMPLETE"
+      },
+      "decision": "2026-11-27_1823",
+      "status": "PASS"
+    },
+    "code": "function ch(d,id){const lp=`data/${d}/latest.json`,l=j(lp),base=`data/${d}/${l.snapshot_id}`,mp=`${base}/manifest.json`,fp=`${base}/fixtures.json`,m=j(mp),f=j(fp),rp=`runs/${id}.json`,r=j(rp);const matched=[],unmapped=[];const local=utc=>new Date(Date.parse(utc)+3600000).toISOString().slice(0,16);for(const q of r.matches){const candidates=f.fixtures.filter(s=>s.fixture.fixture_id===q.fixture_id||s.fixture.legacy_match_id===q.fixture_id||s.fixture.fixture_id.split(\"_\").at(-1)===q.fixture_id.split(\"_\").at(-1));if(candidates.length!==1){unmapped.push({id:q.fixture_id,n:candidates.length});continue;}const a=candidates[0].fixture,raw=a.kickoff,paren=raw.match(/\\((\\d\\d:\\d\\d)\\)/);const lk=paren?raw.slice(0,10)+\"T\"+paren[1]:/[+-]\\d\\d:\\d\\d$|Z$/.test(raw)?local(raw):raw.slice(0,16);const checks={home:q.home===a.home_team_name,away:q.away===a.away_team_name,competition:q.competition===a.competition_name,date:a.scheduled_date===d,kickoff:local(q.kickoff)===lk,team_refs:candidates[0].home_team.team_id===a.home_team_id&&candidates[0].away_team.team_id===a.away_team_id,manifest_team_refs:[candidates[0].home_team.ref,candidates[0].away_team.ref].every(ref=>m.parts.some(p=>p.path===ref))};matched.push({run_fixture:q.fixture_id,snapshot_fixture:a.fixture_id,home:q.home,away:q.away,mapping:a.legacy_match_id===q.fixture_id?\"LEGACY_MATCH_ID\":a.fixture_id===q.fixture_id?\"EXACT\":\"SUFFIX\",kickoff_local:lk,checks,pass:Object.values(checks).every(Boolean)})}const unmappedSnapshot=f.fixtures.filter(s=>!matched.some(a=>a.snapshot_fixture===s.fixture.fixture_id)).map(s=>s.fixture);return {date:d,index_sha:sha(\"runs/index.json\"),run:{path:rp,sha:sha(rp),id:r.run.run_id,publication_id:r.run.publication_id,status:r.run.run_status,integrity:r.run.run_integrity,output:r.run.output_integrity,count:r.matches.length},latest:{path:lp,sha:sha(lp),snapshot_id:l.snapshot_id,data_hash:l.data_hash,cutoff:l.data_cutoff},manifest:{path:mp,sha:sha(mp),date:m.date,snapshot_id:m.snapshot_id,data_hash:m.data_hash,n_fixtures:m.n_fixtures},fixtures:{path:fp,sha:sha(fp),count:f.fixtures.length,manifest_hash:hashes.find(x=>x.path===fp).manifest_hash_ok},consistent:{date:[l.date,m.date,f.date,r.run.date].every(x=>x===d),snapshot:[l.snapshot_id,m.snapshot_id,f.snapshot_id].every(x=>x===l.snapshot_id),hash:l.data_hash===m.data_hash,count:l.n_fixtures===m.n_fixtures&&m.n_fixtures===f.n_fixtures&&f.n_fixtures===f.fixtures.length,index:ix.dates[d].includes(id)&&!ix.superseded[id],unique:new Set(matched.map(x=>x.snapshot_fixture)).size===matched.length},matched,unmappedRun:unmapped,unmappedSnapshot,identity_status:matched.length===r.matches.length&&matched.every(x=>x.pass)&&!unmapped.length?\"PASS\":\"BLOCKED\",full_coverage_status:matched.length===r.matches.length&&matched.every(x=>x.pass)&&!unmapped.length&&!unmappedSnapshot.length?\"PASS\":\"BLOCKED\",limitation:\"Run does not directly record external snapshot ID; identity/time/date/manifest/hash checks do not prove exact original prediction input bytes.\"}}",
+    "exception": "User separately authorised 17 published Master fixtures and explicit Braga exclusion for today's manual pilot only. Standard 18-fixture coverage remains BLOCKED; test does not revise the contract.",
+    "limits": [
+      "Fixture list hashes and internal identity checked, not all team-file hashes or provenance of exact original Prediction inputs.",
+      "No-op branches tested as read-only decision logic, not actual separate scheduled date executions."
+    ]
+  },
+  "simulation": {
+    "status": "BLOCKED",
+    "reason": "No computer attached for scheduled run; environment_management.attach/list not exposed in available tools. Previous cloud environment failed startup. No actual Python/NumPy runtime available. No JS/LCG simulation replacement.",
+    "requested": {
+      "rng": "NumPy Generator(PCG64)",
+      "paths_per_match_scenario": 50000,
+      "matches": 18,
+      "scenarios": 5,
+      "single_paths": 4500000,
+      "paired_paths": 6000000
+    },
+    "actual_single_paths": 0,
+    "actual_paired_paths": 0,
+    "repeat_paths": 0,
+    "seed": null,
+    "code": null,
+    "sha256": null,
+    "runtime": null,
+    "elapsed_seconds": null
+  },
+  "validation": {
+    "status": "WARNING",
+    "implementation": "JS isolated schema-specific validator for all encountered keywords; not independent general Draft 2020-12 library",
+    "example_errors": [],
+    "invalid_structure_errors": [
+      "$/matches/0 required simulation"
+    ],
+    "semantic_example_errors": [],
+    "invalid_semantic_errors": [
+      "timeline probability sum"
+    ],
+    "shape_pass": true,
+    "semantic_subset_pass": true,
+    "simulation_proof_verified": false,
+    "limitation": "synthetic example tests only; source example explicitly lacks real simulation execution evidence; not full production semantic acceptance",
+    "code": "function validateSchema(root,data){const own=(x,k)=>Object.prototype.hasOwnProperty.call(x,k),canon=x=>x&&typeof x===\"object\"?Array.isArray(x)?\"[\"+x.map(canon).join(\",\")+\"]\":\"{\"+Object.keys(x).sort().map(k=>JSON.stringify(k)+\":\"+canon(x[k])).join(\",\")+\"}\":JSON.stringify(x),equal=(a,b)=>canon(a)===canon(b);const supported=new Set([\"type\",\"properties\",\"const\",\"format\",\"enum\",\"items\",\"minLength\",\"anyOf\",\"pattern\",\"required\",\"additionalProperties\",\"minimum\",\"$ref\",\"allOf\",\"$schema\",\"$defs\",\"uniqueItems\",\"exclusiveMinimum\",\"maximum\",\"if\",\"then\",\"minItems\",\"maxItems\"]);function audit(s){for(let k of Object.keys(s)){if(!supported.has(k))throw Error(\"Unsupported keyword: \"+k);if(k===\"properties\"||k===\"$defs\")Object.values(s[k]).forEach(audit);if(k===\"items\"||k===\"if\"||k===\"then\")audit(s[k]);if(k===\"allOf\"||k===\"anyOf\")s[k].forEach(audit)}}audit(root);function check(s,x,p){let e=[];const fail=m=>e.push(p+\" \"+m);if(s.$ref){let r=root;for(let k of s.$ref.slice(2).split(\"/\"))r=r[k];e.push(...check(r,x,p));}if(s.allOf)for(let ss of s.allOf)e.push(...check(ss,x,p));if(s.anyOf&&!s.anyOf.some(ss=>check(ss,x,p).length===0))fail(\"anyOf\");if(s.if&&check(s.if,x,p).length===0&&s.then)e.push(...check(s.then,x,p));if(own(s,\"const\")&&!equal(s.const,x))fail(\"const\");if(s.enum&&!s.enum.some(v=>equal(v,x)))fail(\"enum\");const type=x===null?\"null\":Array.isArray(x)?\"array\":Number.isInteger(x)?\"integer\":typeof x;const types=Array.isArray(s.type)?s.type:s.type?[s.type]:[];if(types.length&&!types.some(t=>t===type||(t===\"number\"&&type===\"integer\"))){fail(\"type\");return e;}if(type===\"object\"){if(s.required)for(let k of s.required)if(!own(x,k))fail(\"required \"+k);if(s.properties)for(let k of Object.keys(x))if(own(s.properties,k))e.push(...check(s.properties[k],x[k],p+\"/\"+k));else if(s.additionalProperties===false)fail(\"additional \"+k)}if(type===\"array\"){if(s.items)x.forEach((y,i)=>e.push(...check(s.items,y,p+\"/\"+i)));if(s.minItems!==undefined&&x.length<s.minItems)fail(\"minItems\");if(s.maxItems!==undefined&&x.length>s.maxItems)fail(\"maxItems\");if(s.uniqueItems&&new Set(x.map(canon)).size!==x.length)fail(\"uniqueItems\");}if(type===\"string\"){if(s.minLength!==undefined&&[...x].length<s.minLength)fail(\"minLength\");if(s.pattern&&!new RegExp(s.pattern,\"u\").test(x))fail(\"pattern\");if(s.format===\"date\"){if(!/^\\d{4}-\\d\\d-\\d\\d$/.test(x)||!Number.isFinite(Date.parse(x))||new Date(x).toISOString().slice(0,10)!==x)fail(\"date format\")}if(s.format===\"date-time\"&&(!/^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d(?:\\.\\d+)?(?:Z|[+-]\\d\\d:\\d\\d)$/i.test(x)||!Number.isFinite(Date.parse(x))))fail(\"date-time format\");}if(type===\"number\"||type===\"integer\"){if(!Number.isFinite(x))fail(\"nonfinite\");if(s.minimum!==undefined&&x<s.minimum)fail(\"minimum\");if(s.exclusiveMinimum!==undefined&&x<=s.exclusiveMinimum)fail(\"exclusiveMinimum\");if(s.maximum!==undefined&&x>s.maximum)fail(\"maximum\");}return e}return check(root,data,\"$\")}\nfunction semanticFixtureTest(r){const errors=[],assert=(b,m)=>{if(!b)errors.push(m)},unique=(a)=>a.length===new Set(a).size;assert(r.coverage.expected_matches===r.matches.length&&r.coverage.analyzed_matches===r.matches.length,\"coverage mismatch\");const ids=r.matches.map(x=>x.match_id),sources=r.sources.map(s=>s.source_id),models=r.models.map(m=>m.model_id);assert(unique(ids)&&unique(sources)&&unique(models),\"duplicate ids\");for(const m of r.matches){assert(m.source_refs.every(s=>sources.includes(s)),\"dangling match source\");assert(m.simulation.timeline.every(t=>Math.abs(t.p_home_lead+t.p_draw+t.p_away_lead-1)<.00001),\"timeline probability sum\");assert(m.simulation.n_executed===m.simulation.n_requested,\"path count\");}for(const t of [...r.double_lead_tickets,...r.single_plus_tickets]){assert(t.legs.every(l=>ids.includes(l.match_id)),\"dangling leg\");assert(t.outcome===null,\"pre-match outcome must be null\");assert(t.model.model_ids.every(id=>models.includes(id)),\"dangling model\");}return errors}"
+  },
+  "publication": {
+    "intent": "CREATE_ONLY",
+    "preflight": "NOT_FOUND (404); valid repository and main confirmed by independent reads",
+    "prewrite_json_parse": "PASS",
+    "postwrite_verification": "performed outside immutable report; see chat and readback",
+    "duplicate_rejection": "to be attempted exactly once following successful create/readback; not asserted in prewrite bytes"
+  },
+  "release": {
+    "technical_acceptance": false,
+    "productive_report_created": false,
+    "activation_performed": false
+  }
+}
