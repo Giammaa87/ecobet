@@ -1,0 +1,2289 @@
+{
+ "content_sha256": "771fe2080f1dd3c518e7f61cfcd06f7b56384495bd7f9c932a1eda3ba94f9e1c",
+ "counts": {
+  "excluded": 0,
+  "fixtures": 17,
+  "not_evaluable": 0,
+  "ranked": 17,
+  "tiers": {
+   "HOCH": 7,
+   "MITTEL": 6,
+   "NIEDRIG": 4
+  }
+ },
+ "data_status": "AUTOMATIC_UNVALIDATED",
+ "data_status_note": null,
+ "disclaimer": "Modellinterne Stabilitaet der bestehenden FAVOURITE Prediction. Keine Trefferwahrscheinlichkeit, keine Quote, keine Erfolgsaussage. Punkte sind Ordnungspunkte, keine Prozent.",
+ "excluded": [],
+ "fixture_timing": {
+  "UECL2627_02ae0d7a2c11": "PRE_KICKOFF",
+  "UECL2627_0f9adefbba56": "PRE_KICKOFF",
+  "UECL2627_1496b1bf1d89": "PRE_KICKOFF",
+  "UECL2627_27e7e046dd00": "PRE_KICKOFF",
+  "UECL2627_5142ffd3eafe": "PRE_KICKOFF",
+  "UECL2627_6c0abd38baa2": "PRE_KICKOFF",
+  "UECL2627_6ecd971b0611": "PRE_KICKOFF",
+  "UECL2627_7897862c9e7c": "PRE_KICKOFF",
+  "UECL2627_7967e9ddb88e": "PRE_KICKOFF",
+  "UECL2627_819f1780815c": "PRE_KICKOFF",
+  "UECL2627_9a46f7989be3": "PRE_KICKOFF",
+  "UECL2627_c67431d8d856": "PRE_KICKOFF",
+  "UECL2627_ca66e6d52c39": "PRE_KICKOFF",
+  "UECL2627_cffa57bc4eb5": "PRE_KICKOFF",
+  "UECL2627_d20b10ae6e88": "PRE_KICKOFF",
+  "UECL2627_db3dea759dc1": "PRE_KICKOFF",
+  "UECL2627_fef3b5b02440": "PRE_KICKOFF"
+ },
+ "generated_at_utc": "2026-12-17T04:10:01.950940+00:00",
+ "module_sha256": "245175de4afabec36ccd3b948a181d8f0eb7ea6dba25ddae6f72c3f2571fc9eb",
+ "not_evaluable": [],
+ "publication": {
+  "derived_file_sha256": "bf91bd936d9e0f934ccec97e0340a177ed406df187f93e19b3953fb66d53ac0f",
+  "logical_run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+  "publication_id": "2026-12-17_0306",
+  "run_date": "2026-12-17"
+ },
+ "publication_id": "2026-12-17_0306",
+ "ranked": [
+  {
+   "away": "Getafe",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 7,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "3-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "fehlende Familien 6",
+      "points": -2
+     }
+    ],
+    "missing_families": 6,
+    "penalty": -9,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Getafe Team Goals Under 1.5",
+   "favourite_source": "SAFE",
+   "fixture_id": "UECL2627_fef3b5b02440",
+   "home": "Ajax",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Ajax to win",
+     "relation": "UEBERLAPPT",
+     "role": "BALANCED"
+    },
+    {
+     "expression": "Getafe Team Goals Under 0.5",
+     "relation": "STUETZT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 1,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 1/1; Tail 3/4; Tail-Widerspruch aufgezeichnet. Pfade: BALANCED ueberlappt, AGGRESSIVE stuetzt. Markt SPEZIFISCH. Datenlage 9 Abzug. Punkte 65.0 -> HOCH.",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 17.0,
+     "C_paths": 7,
+     "D_penalty": -9,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 65.0,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 1,
+     "of": 1
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 3,
+     "of": 4
+    }
+   }
+  },
+  {
+   "away": "Mjällby",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 7
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "fehlende Familien 8",
+      "points": -3
+     }
+    ],
+    "missing_families": 8,
+    "penalty": -8,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Mjällby Team Goals Under 1.5",
+   "favourite_source": "SAFE",
+   "fixture_id": "UECL2627_6ecd971b0611",
+   "home": "Atalanta",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Atalanta to win",
+     "relation": "UEBERLAPPT",
+     "role": "BALANCED"
+    },
+    {
+     "expression": "Atalanta Team Goals Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 2,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 1/2; Tail-Widerspruch aufgezeichnet. Pfade: BALANCED ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 8 Abzug. Punkte 60.0 -> HOCH.",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 16.0,
+     "C_paths": 2,
+     "D_penalty": -8,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 60.0,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s1",
+     "s2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "s2",
+    "primary_supports": true,
+    "primary_world": "s1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 1,
+     "of": 2
+    }
+   }
+  },
+  {
+   "away": "FC Kairat",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 8,
+     "of": 9
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "fehlende Familien 14",
+      "points": -3
+     }
+    ],
+    "missing_families": 14,
+    "penalty": -11,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "FC Kairat Team Goals Under 1.5",
+   "favourite_source": "SAFE",
+   "fixture_id": "UECL2627_819f1780815c",
+   "home": "Twente",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Twente to win",
+     "relation": "UEBERLAPPT",
+     "role": "BALANCED"
+    },
+    {
+     "expression": "Twente Team Goals Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 3,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 1/1; Tail 3/4; Tail-Widerspruch aufgezeichnet. Pfade: BALANCED ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 11 Abzug. Punkte 58.0 -> HOCH. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 17.0,
+     "C_paths": 2,
+     "D_penalty": -11,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 58.0,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 1,
+     "of": 1
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 3,
+     "of": 4
+    }
+   }
+  },
+  {
+   "away": "Lincoln FC",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 5,
+     "of": 6
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "fehlende Familien 8",
+      "points": -3
+     }
+    ],
+    "missing_families": 8,
+    "penalty": -10,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Lincoln FC Team Goals Under 1.5",
+   "favourite_source": "SAFE",
+   "fixture_id": "UECL2627_7897862c9e7c",
+   "home": "Monaco",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Match Total Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "BALANCED"
+    },
+    {
+     "expression": "Monaco Team Goals Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 4,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 1/2; Tail-Widerspruch aufgezeichnet. Pfade: BALANCED ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 10 Abzug. Punkte 58.0 -> HOCH. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 16.0,
+     "C_paths": 2,
+     "D_penalty": -10,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 58.0,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 1,
+     "of": 2
+    }
+   }
+  },
+  {
+   "away": "Hajduk Split",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 7,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "structural_strength PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "fehlende Familien 16",
+      "points": -3
+     }
+    ],
+    "missing_families": 16,
+    "penalty": -12,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Hajduk Split Team Goals Under 1.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "UECL2627_7967e9ddb88e",
+   "home": "Midtjylland",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Midtjylland or Draw",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Midtjylland to win",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 5,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 3/3; Tail 2/3; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 12 Abzug. Punkte 56.7 -> HOCH.",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 16.7,
+     "C_paths": 2,
+     "D_penalty": -12,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 56.7,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s1",
+     "s2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 3,
+     "of": 3
+    },
+    "competing_supports": true,
+    "competing_world": "s2",
+    "primary_supports": true,
+    "primary_world": "s1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 2,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Brighton",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 8,
+     "of": 9
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-0"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "fehlende Familien 6",
+      "points": -2
+     }
+    ],
+    "missing_families": 6,
+    "penalty": -7,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Brighton Team Goals Under 2.5",
+   "favourite_source": "SAFE",
+   "fixture_id": "UECL2627_6c0abd38baa2",
+   "home": "Panathinaikos",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Match Goals 1-4",
+     "relation": "UNBEKANNT",
+     "role": "BALANCED"
+    },
+    {
+     "expression": "Brighton Team Goals Under 1.5",
+     "relation": "STUETZT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 6,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 3/3; Tail 2/3; Tail-Widerspruch aufgezeichnet. Pfade: BALANCED unbekannt, AGGRESSIVE stuetzt. Markt MITTEL. Datenlage 7 Abzug. Punkte 55.7 -> HOCH.",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 16.7,
+     "C_paths": 6,
+     "D_penalty": -7,
+     "E_market": 10.0,
+     "contradictions_penalty": 0
+    },
+    "score": 55.7,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s1",
+     "s2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 3,
+     "of": 3
+    },
+    "competing_supports": true,
+    "competing_world": "s2",
+    "primary_supports": true,
+    "primary_world": "s1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 2,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Thun",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "fehlende Familien 16",
+      "points": -3
+     }
+    ],
+    "missing_families": 16,
+    "penalty": -13,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "CSKA Sofia Team Goals 1-3",
+   "favourite_source": "BALANCED",
+   "fixture_id": "UECL2627_9a46f7989be3",
+   "home": "CSKA Sofia",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "CSKA Sofia Team Goals Over 0.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Both Teams To Score: Yes",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 7,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 2/4; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 13 Abzug. Punkte 55.0 -> HOCH.",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 16.0,
+     "C_paths": 2,
+     "D_penalty": -13,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 55.0,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 2,
+     "of": 4
+    }
+   }
+  },
+  {
+   "away": "KuPS",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 8,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "3-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "structural_strength PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "fehlende Familien 16",
+      "points": -3
+     }
+    ],
+    "missing_families": 16,
+    "penalty": -14,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "KuPS Team Goals Under 2.5",
+   "favourite_source": "SAFE",
+   "fixture_id": "UECL2627_5142ffd3eafe",
+   "home": "Nordsjælland",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Nordsjælland to win",
+     "relation": "UEBERLAPPT",
+     "role": "BALANCED"
+    },
+    {
+     "expression": "Nordsjælland Team Goals Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 8,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 3/3. Pfade: BALANCED ueberlappt, AGGRESSIVE ueberlappt. Markt MITTEL. Datenlage 14 Abzug. Punkte 48.0 -> MITTEL.",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 20.0,
+     "C_paths": 2,
+     "D_penalty": -14,
+     "E_market": 10.0,
+     "contradictions_penalty": 0
+    },
+    "score": 48.0,
+    "tier": "MITTEL"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_draw",
+     "s_primary"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "s_draw",
+    "primary_supports": true,
+    "primary_world": "s_primary",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": false,
+    "tail_scenarios": {
+     "confirmed": 3,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Sint-Truiden",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 8,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "structural_strength PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "fehlende Familien 16",
+      "points": -3
+     }
+    ],
+    "missing_families": 16,
+    "penalty": -14,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Sint-Truiden Team Goals Under 2.5",
+   "favourite_source": "SAFE",
+   "fixture_id": "UECL2627_02ae0d7a2c11",
+   "home": "Lugano",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Match Total Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "BALANCED"
+    },
+    {
+     "expression": "Match Goals 1-3",
+     "relation": "UNBEKANNT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 9,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 3/3. Pfade: BALANCED ueberlappt, AGGRESSIVE unbekannt. Markt MITTEL. Datenlage 14 Abzug. Punkte 47.0 -> MITTEL.",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 20.0,
+     "C_paths": 1,
+     "D_penalty": -14,
+     "E_market": 10.0,
+     "contradictions_penalty": 0
+    },
+    "score": 47.0,
+    "tier": "MITTEL"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": false,
+    "tail_scenarios": {
+     "confirmed": 3,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Rīga FC",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 7
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-0"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "structural_strength PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "fehlende Familien 16",
+      "points": -3
+     }
+    ],
+    "missing_families": 16,
+    "penalty": -12,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Match Total Under 3.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "UECL2627_d20b10ae6e88",
+   "home": "B. Banja Luka",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "B. Banja Luka Team Goals Under 2.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "B. Banja Luka Team Goals 1-2",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 10,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 2/3; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt MITTEL. Datenlage 12 Abzug. Punkte 46.7 -> MITTEL. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 16.7,
+     "C_paths": 2,
+     "D_penalty": -12,
+     "E_market": 10.0,
+     "contradictions_penalty": 0
+    },
+    "score": 46.7,
+    "tier": "MITTEL"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 2,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Iberia 1999",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 7
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "structural_strength PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "fehlende Familien 16",
+      "points": -3
+     }
+    ],
+    "missing_families": 16,
+    "penalty": -12,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Match Total Under 3.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "UECL2627_db3dea759dc1",
+   "home": "Jablonec",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Iberia 1999 Team Goals Under 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Both Teams To Score: No",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 11,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 2/3; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt MITTEL. Datenlage 12 Abzug. Punkte 46.7 -> MITTEL. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 16.7,
+     "C_paths": 2,
+     "D_penalty": -12,
+     "E_market": 10.0,
+     "contradictions_penalty": 0
+    },
+    "score": 46.7,
+    "tier": "MITTEL"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 2,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Brann",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 7,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "fehlende Familien 14",
+      "points": -3
+     }
+    ],
+    "missing_families": 14,
+    "penalty": -13,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Brann Team Goals Under 2.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "UECL2627_1496b1bf1d89",
+   "home": "Gent",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Gent Team Goals Under 3.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Both Teams To Score: Yes",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 12,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 3/4; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt MITTEL. Datenlage 13 Abzug. Punkte 46.0 -> MITTEL. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 17.0,
+     "C_paths": 2,
+     "D_penalty": -13,
+     "E_market": 10.0,
+     "contradictions_penalty": 0
+    },
+    "score": 46.0,
+    "tier": "MITTEL"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 3,
+     "of": 4
+    }
+   }
+  },
+  {
+   "away": "AGF",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 7
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-0"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "structural_strength PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "fehlende Familien 16",
+      "points": -3
+     }
+    ],
+    "missing_families": 16,
+    "penalty": -12,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Inter d'Escaldes Team Goals Under 2.5",
+   "favourite_source": "SAFE",
+   "fixture_id": "UECL2627_cffa57bc4eb5",
+   "home": "Inter d'Escaldes",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Match Total Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "BALANCED"
+    },
+    {
+     "expression": "Both Teams To Score: Yes",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 13,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 1/2; Tail-Widerspruch aufgezeichnet. Pfade: BALANCED ueberlappt, AGGRESSIVE ueberlappt. Markt MITTEL. Datenlage 12 Abzug. Punkte 46.0 -> MITTEL. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 16.0,
+     "C_paths": 2,
+     "D_penalty": -12,
+     "E_market": 10.0,
+     "contradictions_penalty": 0
+    },
+    "score": 46.0,
+    "tier": "MITTEL"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 1,
+     "of": 2
+    }
+   }
+  },
+  {
+   "away": "Freiburg",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-3"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "structural_strength PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "fehlende Familien 8",
+      "points": -3
+     }
+    ],
+    "missing_families": 8,
+    "penalty": -11,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Match Total Over 1.5",
+   "favourite_source": "SAFE",
+   "fixture_id": "UECL2627_0f9adefbba56",
+   "home": "Kauno Žalgiris",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "BREIT",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Freiburg to win",
+     "relation": "UEBERLAPPT",
+     "role": "BALANCED"
+    },
+    {
+     "expression": "Freiburg Team Goals Over 1.5",
+     "relation": "STUETZT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 14,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/3; Tail 1/2; Tail-Widerspruch aufgezeichnet. Pfade: BALANCED ueberlappt, AGGRESSIVE stuetzt. Markt BREIT (kein Zusatz). Datenlage 11 Abzug. Punkte 39.3 -> NIEDRIG.",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 13.3,
+     "C_paths": 7,
+     "D_penalty": -11,
+     "E_market": 0.0,
+     "contradictions_penalty": 0
+    },
+    "score": 39.3,
+    "tier": "NIEDRIG"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_primary",
+     "s_resistance"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 3
+    },
+    "competing_supports": true,
+    "competing_world": "s_resistance",
+    "primary_supports": true,
+    "primary_world": "s_primary",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 1,
+     "of": 2
+    }
+   }
+  },
+  {
+   "away": "FC Copenhagen",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 9
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-2"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "structural_strength PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "fehlende Familien 16",
+      "points": -3
+     }
+    ],
+    "missing_families": 16,
+    "penalty": -14,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Match Total Over 1.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "UECL2627_c67431d8d856",
+   "home": "CS U Craiova",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "BREIT",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "FC Copenhagen Team Goals Under 2.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "CS U Craiova Team Goals Over 1.5",
+     "relation": "STUETZT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 15,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 2/5; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE stuetzt. Markt BREIT (kein Zusatz). Datenlage 14 Abzug. Punkte 38.6 -> NIEDRIG.",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 15.6,
+     "C_paths": 7,
+     "D_penalty": -14,
+     "E_market": 0.0,
+     "contradictions_penalty": 0
+    },
+    "score": 38.6,
+    "tier": "NIEDRIG"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 2,
+     "of": 5
+    }
+   }
+  },
+  {
+   "away": "Trabzonspor",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "structural_strength PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "fehlende Familien 14",
+      "points": -3
+     }
+    ],
+    "missing_families": 14,
+    "penalty": -12,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Trabzonspor Team Goals Over 0.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "UECL2627_ca66e6d52c39",
+   "home": "Red Star",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "BREIT",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Red Star Team Goals Under 2.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Both Teams To Score: Yes",
+     "relation": "STUETZT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 16,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt nicht als tragend genannt; Gegenwelt-Szenarien 1/2; Tail 2/3; Tail-Widerspruch aufgezeichnet; Gegenwelt als Bruchbedingung aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE stuetzt. Markt BREIT (kein Zusatz). Datenlage 12 Abzug. Punkte 31.7 -> NIEDRIG.",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 6.7,
+     "C_paths": 7,
+     "D_penalty": -12,
+     "E_market": 0.0,
+     "contradictions_penalty": 0
+    },
+    "score": 31.7,
+    "tier": "NIEDRIG"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1"
+    ],
+    "competing_scenarios": {
+     "confirmed": 1,
+     "of": 2
+    },
+    "competing_supports": false,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": true,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 2,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Hearts",
+   "competition": "UEFA Conference League",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 3,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-2"
+      },
+      {
+       "confirms": false,
+       "role": "ALTERNATIVE",
+       "score": "0-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-2"
+      }
+     ],
+     "text": "3/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model NOT_AVAILABLE",
+      "points": -3
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "fehlende Familien 14",
+      "points": -3
+     }
+    ],
+    "missing_families": 14,
+    "penalty": -11,
+    "stability_light": "YELLOW"
+   },
+   "date": "2026-12-17",
+   "favourite": "Match Total Over 1.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "UECL2627_27e7e046dd00",
+   "home": "Pafos FC",
+   "kickoff_utc": "2026-12-17T20:00:00+00:00",
+   "market_class": "BREIT",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Second Half Over 0.5",
+     "relation": "UNBEKANNT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Both Teams To Score: Yes",
+     "relation": "STUETZT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2026-12-17_0306",
+   "rank": 17,
+   "reason": "3/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 1/2; Tail 3/4; Tail-Widerspruch aufgezeichnet. Pfade: SAFE unbekannt, AGGRESSIVE stuetzt. Markt BREIT (kein Zusatz). Datenlage 11 Abzug. Punkte 30.5 -> NIEDRIG.",
+   "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+   "stability": {
+    "components": {
+     "A_scenarios": 22.5,
+     "B_worlds": 13.0,
+     "C_paths": 6,
+     "D_penalty": -11,
+     "E_market": 0.0,
+     "contradictions_penalty": 0
+    },
+    "score": 30.5,
+    "tier": "NIEDRIG"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 1,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 3,
+     "of": 4
+    }
+   }
+  }
+ ],
+ "rules_sha256": "dbe03a83d9ebc39ec708ccaa3735af832f8d7802035ff3b749af1bb335aff307",
+ "rules_version": "FAVOURITE_STABILITY_V1_2",
+ "run_date": "2026-12-17",
+ "run_id": "ECOBET_LRUN_d97aaf9f40fb4ef4a785c6bf14bea1ef",
+ "run_status": "RUN_COMPLETE",
+ "schema": "ECOBET_FAVOURITE_STABILITY_V1",
+ "source": {
+  "record_content_hash": "sha256:1a871c8865b55ca9e57f281eb4095ae4ed08e79887390a739116c8afb7b05acf",
+  "source_file_sha256": "240cea94fe399f20211425970462c0525e00eef539f2b559e1ae3bea422f1d3a",
+  "source_schema": "2.1"
+ },
+ "tier_thresholds": {
+  "HOCH": 55,
+  "MITTEL": 40
+ }
+}
