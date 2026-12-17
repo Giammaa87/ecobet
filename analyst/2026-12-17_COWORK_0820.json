@@ -1,0 +1,2044 @@
+{
+ "schema": "ECOBET_COWORK_GEGENCHECK_V1",
+ "datum": "2026-12-17",
+ "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+ "sitzung": {
+  "start_ch": "2026-12-17 08:09",
+  "ende_ch": "2026-12-17 08:16",
+  "reihenfolge_blind_dann_ecobet": true,
+  "anzahl_suchen": 3,
+  "hinweise": [
+   "14 Spiele analysiert, alle mit Kern-Tiefe; keine notwendige Vertiefung (6.4a, 7.2) durchgeführt, daher AUSWAHL: NEIN bei allen.",
+   "Recherche: nur drei Suchen; Abrufbudget war nicht der Engpass, sondern die gewählte Sitzungstiefe.",
+   "Offene Leitfragen: bestätigte Aufstellungen aller Spiele, Freiburg-Rotation (01), Gent-Abwehr (02), Twente-Abwehr (09), Ajax-Torwart (14).",
+   "Block 21:00: keine Markierung JA; ein Ticket war nicht begründbar."
+  ]
+ },
+ "rueckblick": [
+  {
+   "fixture_id": "UECL2627_16945d7b22d9",
+   "datum": "2026-12-10",
+   "ursachenklasse": "SYSTEMATISCHER_FEHLER_VERDACHT",
+   "analyse": {
+    "warum_bestaetigt": "Hajduk-Profil als torarm gelesen, vier Tore als unwahrscheinlich eingestuft; Begründung trug nur die Hajduk-Heimsicht.",
+    "uebersehene_warnsignale": "Frühes Gegentor als Hauptrisiko wurde benannt, aber nicht gegen die Gästestärke gewichtet; Hajduk-Defensivschwäche gegen Nordsjælland.",
+    "richtig_erkannt": "Hauptrisiko 'frühes Gegentor' richtig benannt.",
+    "ueberbewertet": "Hajduk-Torflaute überbewertet als Garant für ein torarmes Spiel.",
+    "marktwechsel": "Empfehlung blieb Under 3.5; Alternative Nordsjælland Over 0.5 gewann – kein Wechsel, Bilanz nach 7.1 fehlte.",
+    "rang_einordnung": "Rang 10/25 BESTAETIGT war zu hoch für einen Under-Markt bei einseitigem Spiel."
+   },
+   "muster_schluessel": "UNDER_LINIE_ONE_SIDED_BLOWOUT"
+  },
+  {
+   "fixture_id": "UECL2627_d2b0f5fa32ec",
+   "datum": "2026-12-10",
+   "ursachenklasse": "FACHLICHE_FEHLINTERPRETATION",
+   "analyse": {
+    "warum_bestaetigt": "Zwei Tore als 'sehr wahrscheinlich' bezeichnet, kurzer Preis als Sicherheit gelesen.",
+    "uebersehene_warnsignale": "Taktisch vorsichtiges K.-o.-Plätze-Spiel war als Hauptrisiko genannt, aber nicht als BESTAETIGT-Bremse behandelt.",
+    "richtig_erkannt": "Torarmes Spiel als Risiko benannt.",
+    "ueberbewertet": "Preis 1.159 als Sicherheit überbewertet.",
+    "marktwechsel": "Kein Wechsel; BTTS/Over 2.5 ebenfalls verloren.",
+    "rang_einordnung": "Rang 2 Qualität bei Verwertung 22: Konflikt war erkennbar, nicht erklärt."
+   },
+   "muster_schluessel": "OVER_1_5_KURZER_PREIS"
+  },
+  {
+   "fixture_id": "UECL2627_eb09c1ae8a8d",
+   "datum": "2026-12-10",
+   "ursachenklasse": "SYSTEMATISCHER_FEHLER_VERDACHT",
+   "analyse": {
+    "warum_bestaetigt": "Atalanta Team Goals Under 2.5 mit Rotation/Torarmut Rigas begründet.",
+    "uebersehene_warnsignale": "Atalanta hatte Rigas Sperren; Gästeüberlegenheit (1:6) war als Tail sichtbar.",
+    "richtig_erkannt": "VORSICHT und Rang 21 waren richtig vorsichtig; Hauptrisiko 'frühes 0:1' passt.",
+    "ueberbewertet": "Rigas torarme Ligaphase überbewertet.",
+    "marktwechsel": "Empfehlung blieb FAVOURITE; Atalanta to win (1.531) hätte gewonnen – Marktwechsel nicht geprüft.",
+    "rang_einordnung": "Rang 21/25 war angemessen, Verwertungsrang 13 zu hoch."
+   },
+   "muster_schluessel": "UNDER_LINIE_ONE_SIDED_BLOWOUT"
+  },
+  {
+   "fixture_id": "UEL2627_3d6be3af5229",
+   "datum": "2026-12-10",
+   "ursachenklasse": "SYSTEMATISCHER_FEHLER_VERDACHT",
+   "analyse": {
+    "warum_bestaetigt": "Hapoels Flaute als Under-3.5-Grund gewertet.",
+    "uebersehene_warnsignale": "1:3 und 0:4 als möglich erkannt, aber als Rand behandelt; Juventus-Überlegenheit.",
+    "richtig_erkannt": "VORSICHT, Hauptrisiko 'frühes Juventus-Tor' richtig.",
+    "ueberbewertet": "Hapoel-Defensive überschätzt.",
+    "marktwechsel": "Alternativen (Juventus to win, Over 1.5) gewannen; Marktwechsel hätte nach 7.1 Bilanz gebraucht.",
+    "rang_einordnung": "Rang 18/25 passend, Verwertung 14 zu hoch für einen Verlust-Pfad."
+   },
+   "muster_schluessel": "UNDER_LINIE_ONE_SIDED_BLOWOUT"
+  },
+  {
+   "fixture_id": "UEL2627_4b5b00d89dea",
+   "datum": "2026-12-10",
+   "ursachenklasse": "SYSTEMATISCHER_FEHLER_VERDACHT",
+   "analyse": {
+    "warum_bestaetigt": "Fünf Tore bräuchten Entgleisung beider Abwehrreihen.",
+    "uebersehene_warnsignale": "Beide Abwehrreihen hatten offene Defensivprofile; 'frühe Tore' als Risiko genannt.",
+    "richtig_erkannt": "Risiko 'offenes Pressing beider Teams' richtig benannt.",
+    "ueberbewertet": "Under-4.5-Linie als Sicherheit gelesen.",
+    "marktwechsel": "Over 1.5 und BTTS gewannen, kein Wechsel erwogen.",
+    "rang_einordnung": "Rang 4/25 zu hoch."
+   },
+   "muster_schluessel": "UNDER_LINIE_ONE_SIDED_BLOWOUT"
+  },
+  {
+   "fixture_id": "UEL2627_c023a707cd09",
+   "datum": "2026-12-10",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Nur VORSICHT vergeben, Hauptrisiko 'Offensivausfälle drücken Ertrag auf ein Tor' benannt.",
+    "uebersehene_warnsignale": "Kaum übersehen; Marktwechsel auf BTTS verlor ebenfalls.",
+    "richtig_erkannt": "Risiko Torarmut des Favoriten korrekt.",
+    "ueberbewertet": "Beide Abwehrreihen überschätzt.",
+    "marktwechsel": "Wechsel auf BTTS Yes verlor, 1:0 für Salzburg; Bilanz nach 7.1 nicht dokumentiert.",
+    "rang_einordnung": "Rang 22/25 passend."
+   }
+  },
+  {
+   "fixture_id": "UEL2627_d98ecf6020a2",
+   "datum": "2026-12-10",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "VORSICHT wegen Ausfällen und Trainereffekt bei Sturm.",
+    "uebersehene_warnsignale": "Sturm führt oder verteidigt tief – genau eingetreten (1:0).",
+    "richtig_erkannt": "Hauptrisiko 'Sturm verteidigt tief' erkannt.",
+    "ueberbewertet": "Nichts wesentlich.",
+    "marktwechsel": "Over 0.5 gewann; Wechsel nicht empfohlen.",
+    "rang_einordnung": "Rang 17/25 vertretbar."
+   }
+  },
+  {
+   "fixture_id": "ESP2627_3ce9d54db0ae",
+   "datum": "2026-12-11",
+   "ursachenklasse": "FACHLICHE_FEHLINTERPRETATION",
+   "analyse": {
+    "warum_bestaetigt": "Beide Annahmen als halten bewertet, Trainerwechsel als NEBENSAECHLICH.",
+    "uebersehene_warnsignale": "Neuer Trainer bei Elche war der eigentliche Bruch (0:0) und als Risiko genannt, aber als NEBENSAECHLICH klassifiziert.",
+    "richtig_erkannt": "Hinweis auf kompakte Elche richtig gesehen.",
+    "ueberbewertet": "Trainereffekt unterbewertet.",
+    "marktwechsel": "Kein Wechsel; Sevilla or Draw (1.241) gewann.",
+    "rang_einordnung": "Rang 1/4 zu hoch; Risikoklasse zu niedrig."
+   }
+  },
+  {
+   "fixture_id": "GER2627_d040e837e68a",
+   "datum": "2026-12-11",
+   "ursachenklasse": "FACHLICHE_FEHLINTERPRETATION",
+   "analyse": {
+    "warum_bestaetigt": "Under 1.5 für Schalke mit Heimserie des HSV begründet.",
+    "uebersehene_warnsignale": "HSV-Abwehrumbau (ohne Omari) und xG-Überhang Schalkes waren als RELEVANT genannt, aber bei BESTAETIGT nicht gewichtet.",
+    "richtig_erkannt": "Beide Risiken benannt (R1, R2).",
+    "ueberbewertet": "Heimserie des HSV überbewertet.",
+    "marktwechsel": "Kein Wechsel; HSV or Draw verlor ebenfalls.",
+    "rang_einordnung": "Rang 2/4 bei zwei RELEVANT-Risiken zu hoch."
+   },
+   "muster_schluessel": "UNDER_LINIE_ONE_SIDED_BLOWOUT"
+  },
+  {
+   "fixture_id": "ESP2627_87dfe3d1697d",
+   "datum": "2026-12-12",
+   "ursachenklasse": "SPORTLICHE_VARIANZ",
+   "analyse": {
+    "warum_bestaetigt": "VORSICHT wegen eines benannten Pfads (offene Abwehr).",
+    "uebersehene_warnsignale": "3:3 mit 6 Toren liegt weit ausserhalb des Korridors.",
+    "richtig_erkannt": "Offene Levante-Abwehr und Arsenal–Real-Fall richtig als Warnsignal genutzt.",
+    "ueberbewertet": "Nichts wesentlich.",
+    "marktwechsel": "Under 3.5 und Over 1.5-Alternativen: Over 1.5 gewann.",
+    "rang_einordnung": "Rang 9/21, Verwertung 19 – vorsichtig und angemessen."
+   }
+  }
+ ],
+ "ranking_qualitaet": [
+  {
+   "rang": 1,
+   "fixture_id": "UECL2627_fef3b5b02440",
+   "urteil": "BESTAETIGT",
+   "kurz": "B:hoch | F:niedrig (Annahmefragilität, Ajax-Heimabwehr) | E:mittel (eine Quelle) — vor 05, weil Getafe-Torflaute (L5 0.0, xG 0.85) belegt und Ajax-Ausfälle die Under-Linie kaum berühren."
+  },
+  {
+   "rang": 2,
+   "fixture_id": "UECL2627_6c0abd38baa2",
+   "urteil": "BESTAETIGT",
+   "kurz": "B:hoch | F:niedrig (Datenfragilität: xG-Rückkehr) | E:mittel — hinter 14, weil Brighton-Torflaute xG 1.72 gegen Tore 0.4 zurückfallen kann."
+  },
+  {
+   "rang": 3,
+   "fixture_id": "UECL2627_7897862c9e7c",
+   "urteil": "BESTAETIGT",
+   "kurz": "B:hoch | F:niedrig | E:niedrig (keine Recherche) — hinter 05 wegen fehlender eigener Belege, aber grosser Elo-Abstand."
+  },
+  {
+   "rang": 4,
+   "fixture_id": "UECL2627_7967e9ddb88e",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (kleine Stichprobe n=5) | E:niedrig — vor 09, weil weniger Ausfälle beim Gastgeber."
+  },
+  {
+   "rang": 5,
+   "fixture_id": "UECL2627_819f1780815c",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Abwehrausfälle, A6) | E:niedrig — hinter 08, da Twente schwer lesbar und Kairat-Elo veraltet."
+  },
+  {
+   "rang": 6,
+   "fixture_id": "UECL2627_6ecd971b0611",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Atalanta-Gegentore, Ersatzkeeper) | E:niedrig — hinter 09, weil Hauptrisiko durch xGA 1.79 belegt."
+  },
+  {
+   "rang": 7,
+   "fixture_id": "UECL2627_db3dea759dc1",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (hoher Heimsieg) | E:niedrig — Totalmarkt breiter als Teamtore, aber ohne Daten."
+  },
+  {
+   "rang": 8,
+   "fixture_id": "UECL2627_d20b10ae6e88",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Rīga-Gegentore) | E:niedrig — ausgeglichenes Duell, Under 3.5 breit."
+  },
+  {
+   "rang": 9,
+   "fixture_id": "UECL2627_0f9adefbba56",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Freiburg-Rotation) | E:niedrig — Stability NIEDRIG und Preis 1.144 drücken Rang."
+  },
+  {
+   "rang": 10,
+   "fixture_id": "UECL2627_1496b1bf1d89",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Genter Abwehrausfälle) | E:niedrig — Brann-Dreierpack plausibel, Quote 1.08."
+  },
+  {
+   "rang": 11,
+   "fixture_id": "UECL2627_9a46f7989be3",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (0:0/0:1) | E:niedrig — kein Preis für den FAVOURITE."
+  },
+  {
+   "rang": 12,
+   "fixture_id": "UECL2627_5142ffd3eafe",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Datenarmut, A6) | E:niedrig — kein Preis, keine Formdaten."
+  },
+  {
+   "rang": 13,
+   "fixture_id": "UECL2627_27e7e046dd00",
+   "urteil": "VORSICHT",
+   "kurz": "B:niedrig | F:mittel (1:0/0:1) | E:niedrig — Stability Rang 17/17, ausgeglichenes Duell."
+  },
+  {
+   "rang": 14,
+   "fixture_id": "UECL2627_c67431d8d856",
+   "urteil": "VORSICHT",
+   "kurz": "B:niedrig | F:mittel (torarme Konstellation) | E:niedrig — Stability NIEDRIG, A6, Copenhagen-Zu-null-Serie."
+  }
+ ],
+ "ranking_verwertung": [
+  {
+   "rang": 1,
+   "fixture_id": "UECL2627_fef3b5b02440",
+   "markt": "Getafe Team Goals Under 1.5",
+   "quote": 1.25,
+   "einstufung": "VERTRETBAR",
+   "kurz": "AUSWAHL: NEIN | Sportlich tragfähig, Quote 1.25 dokumentiert; aber tragende Aussagen nur einfach belegt, Vertiefung unvollständig, Restrisiko Getafe-Doppelpack."
+  },
+  {
+   "rang": 2,
+   "fixture_id": "UECL2627_6c0abd38baa2",
+   "markt": "Brighton Team Goals Under 2.5",
+   "quote": 1.28,
+   "einstufung": "VERTRETBAR",
+   "kurz": "AUSWAHL: NEIN | Sportlich tragfähig, Quote 1.28; Belege dünn (zwei abschreibende Previews), Restrisiko Brighton-Dreierpack."
+  },
+  {
+   "rang": 3,
+   "fixture_id": "UECL2627_d20b10ae6e88",
+   "markt": "Match Total Under 3.5",
+   "quote": 1.5,
+   "einstufung": "VERTRETBAR",
+   "kurz": "AUSWAHL: NEIN | Quote 1.5 vertretbar; keine Recherche, Datenlage dünn, Restrisiko Torfestival."
+  },
+  {
+   "rang": 4,
+   "fixture_id": "UECL2627_db3dea759dc1",
+   "markt": "Match Total Under 3.5",
+   "quote": 1.46,
+   "einstufung": "VERTRETBAR",
+   "kurz": "AUSWAHL: NEIN | Quote 1.46 vertretbar; keine Recherche, Restrisiko hoher Heimsieg."
+  },
+  {
+   "rang": 5,
+   "fixture_id": "UECL2627_7967e9ddb88e",
+   "markt": "Hajduk Split Team Goals Under 1.5",
+   "quote": 1.26,
+   "einstufung": "VERTRETBAR",
+   "kurz": "AUSWAHL: NEIN | Quote 1.26 vertretbar; kleine Stichprobe, keine Recherche, Restrisiko Hajduk-Doppelpack."
+  },
+  {
+   "rang": 6,
+   "fixture_id": "UECL2627_6ecd971b0611",
+   "markt": "Mjällby Team Goals Under 1.5",
+   "quote": 1.17,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Quote 1.17 deckt Atalanta-Gegentorrisiko nicht; Aufstellung offen."
+  },
+  {
+   "rang": 7,
+   "fixture_id": "UECL2627_c67431d8d856",
+   "markt": "Match Total Over 1.5",
+   "quote": 1.269,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Quote 1.269 bei Stability NIEDRIG; drei plausible Verlustresultate, Quote schwach vergütet."
+  },
+  {
+   "rang": 8,
+   "fixture_id": "UECL2627_1496b1bf1d89",
+   "markt": "Brann Team Goals Under 2.5",
+   "quote": 1.08,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Quote 1.08 praktisch ohne Ertrag; Genter Abwehr dezimiert."
+  },
+  {
+   "rang": 9,
+   "fixture_id": "UECL2627_0f9adefbba56",
+   "markt": "Match Total Over 1.5",
+   "quote": 1.144,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Quote 1.144 schwach, Rotation offen."
+  },
+  {
+   "rang": 10,
+   "fixture_id": "UECL2627_27e7e046dd00",
+   "markt": "Match Total Over 1.5",
+   "quote": 1.154,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Quote 1.154, Stability Rang 17/17, 1:0/0:1 plausibel."
+  },
+  {
+   "rang": 11,
+   "fixture_id": "UECL2627_819f1780815c",
+   "markt": "FC Kairat Team Goals Under 1.5",
+   "quote": 1.12,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Quote 1.12, Twente-Abwehr ausgedünnt, Kairat-Daten veraltet."
+  },
+  {
+   "rang": 12,
+   "fixture_id": "UECL2627_7897862c9e7c",
+   "markt": "Lincoln FC Team Goals Under 1.5",
+   "quote": 1.04,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Sportlich sehr plausibel, aber Quote 1.04 deckt kein Risiko; wirtschaftlich nicht attraktiv."
+  },
+  {
+   "rang": 13,
+   "fixture_id": "UECL2627_5142ffd3eafe",
+   "markt": "KuPS Team Goals Under 2.5",
+   "quote": null,
+   "einstufung": "KEIN_SINNVOLLER_MARKT",
+   "kurz": "AUSWAHL: NEIN | Kein dokumentierter Preis für den FAVOURITE; kein sinnvoller Markt."
+  },
+  {
+   "rang": 14,
+   "fixture_id": "UECL2627_9a46f7989be3",
+   "markt": "CSKA Sofia Team Goals 1-3",
+   "quote": null,
+   "einstufung": "KEIN_SINNVOLLER_MARKT",
+   "kurz": "AUSWAHL: NEIN | Kein dokumentierter Preis für den FAVOURITE; Alternative Over 0.5 (1.09) ungeprüft."
+  }
+ ],
+ "anomalien": [
+  {
+   "beschreibung": "Klumpenrisiko: 8 von 14 ECOBET-FAVOURITES sind Team-Tore-Under-Linien auf der Aussenseiterseite (02, 04, 05, 06, 07, 08, 09, 14). Gemeinsame Annahme: die schwächere Mannschaft bleibt unter der Linie. Rückblick zeigt Under-Linien, die an einseitigem Scheibenschiessen scheiterten.",
+   "fixtures": [
+    "UECL2627_1496b1bf1d89",
+    "UECL2627_5142ffd3eafe",
+    "UECL2627_6c0abd38baa2",
+    "UECL2627_6ecd971b0611",
+    "UECL2627_7897862c9e7c",
+    "UECL2627_7967e9ddb88e",
+    "UECL2627_819f1780815c",
+    "UECL2627_fef3b5b02440"
+   ],
+   "einordnung": "EINZELFALL",
+   "muster_schluessel": "UNDER_LINIE_ONE_SIDED_BLOWOUT"
+  },
+  {
+   "beschreibung": "Daten: Adjusted-Elo fehlt oder Fallback in allen 14 Spielen (BASE_FALLBACK_BOTH, LOW_PLAYER_VALUE_COVERAGE); die XI-Anpassung war überall ausgeschaltet. Die Master-Elo-Sicht ist damit reine Langzeitbasis.",
+   "fixtures": [
+    "UECL2627_0f9adefbba56",
+    "UECL2627_1496b1bf1d89",
+    "UECL2627_27e7e046dd00",
+    "UECL2627_5142ffd3eafe",
+    "UECL2627_6c0abd38baa2",
+    "UECL2627_6ecd971b0611",
+    "UECL2627_7897862c9e7c",
+    "UECL2627_7967e9ddb88e",
+    "UECL2627_819f1780815c",
+    "UECL2627_9a46f7989be3",
+    "UECL2627_c67431d8d856",
+    "UECL2627_d20b10ae6e88",
+    "UECL2627_db3dea759dc1",
+    "UECL2627_fef3b5b02440"
+   ],
+   "einordnung": "EINZELFALL"
+  },
+  {
+   "beschreibung": "Preise: in fünf Spielen (03, 04, 05, 10, 12) fehlt für mindestens einen Rollenmarkt die Quote; bei 04 und 10 fehlt sie für den FAVOURITE selbst. Bei vielen weiteren FAVOURITES liegt die Quote nur im SUPPLEMENT, nicht im ODDS-Konsens.",
+   "fixtures": [
+    "UECL2627_27e7e046dd00",
+    "UECL2627_5142ffd3eafe",
+    "UECL2627_6c0abd38baa2",
+    "UECL2627_9a46f7989be3",
+    "UECL2627_d20b10ae6e88"
+   ],
+   "einordnung": "EINZELFALL"
+  },
+  {
+   "beschreibung": "Veraltete Daten: ClubElo von FC Kairat vom 2026-11-04 (alle anderen vom 17.12.).",
+   "fixtures": [
+    "UECL2627_819f1780815c"
+   ],
+   "einordnung": "EINZELFALL"
+  },
+  {
+   "beschreibung": "Datenwiderspruch: Gent (van der Heyden) und Thun (Zoukit) als SUSPENDED, aber PREDICTED_STARTER geführt.",
+   "fixtures": [
+    "UECL2627_1496b1bf1d89",
+    "UECL2627_9a46f7989be3"
+   ],
+   "einordnung": "EINZELFALL"
+  }
+ ],
+ "lernnotizen": [
+  {
+   "text": "Under-Team-Tore-Linien auf der Aussenseiterseite sind kein Garant: Rückblick zeigt 1:6, 1:5, 0:4 bei Favoritenüberlegenheit. Heute 8 gleichartige FAVOURITES; gezielt Favoritentorpotential prüfen.",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "UNDER_LINIE_ONE_SIDED_BLOWOUT"
+  },
+  {
+   "text": "Kurzpreis-Over-1.5-Märkte bei ausgeglichenen Spielen (03, 11) können bei 1:0/0:1 verlieren (AGF–Twente 1:0).",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "OVER_1_5_KURZER_PREIS"
+  },
+  {
+   "text": "Risikoklassen bei Trainerwechsel/Abwehrumbau nicht als NEBENSAECHLICH einstufen, wenn sie die tragende Annahme direkt berühren (Elche–Sevilla, HSV–Schalke).",
+   "status": "BEOBACHTUNG"
+  },
+  {
+   "text": "Eine Recherchetiefe von nur drei Suchen genügt nicht für JA-Markierungen: ohne bestätigte Aufstellung bleiben alle Märkte NEIN.",
+   "status": "BEOBACHTUNG"
+  }
+ ],
+ "grenzen": [
+  "Recherche stark begrenzt: nur drei Suchläufe (Spiele 01, 05, 14); die übrigen elf Spiele ohne eigene Aufstellungs-, Verletzungs- und Trainerrecherche. Verfügbarkeit dort nur aus der Eingabe.",
+  "Keine Originalquelle geöffnet, nur Suchtreffer-Auszüge (als solche gekennzeichnet); abschreibende Vorschauen zählen nicht als unabhängige Belege.",
+  "Quotenlücken: Rollenmärkte ohne Quote in 03 (Second Half Over 0.5), 04 (KuPS Under 2.5), 05 (Match Goals 1-4), 10 (CSKA Team Goals 1-3 und Over 0.5), 12 (Banja Luka Team Goals 1-2).",
+  "Drei Spiele laut SPIELE.md nicht im Lauf (Sint-Truiden, Trabzonspor, Inter d'Escaldes; ClubElo fehlt) und nicht analysiert.",
+  "Fehlergedächtnis leer; Rückblick aus 10 nicht repräsentativen Fällen, nur Stufe-1-Beobachtungen.",
+  "Marktwechsel: keine Wechsel empfohlen, daher keine Marktwechsel-Bilanz; Alternativen nur zur Einordnung.",
+  "Stability-Rang 'von 17' enthält drei nicht analysierte Spiele."
+ ],
+ "spiele": [
+  {
+   "fixture_id": "UECL2627_0f9adefbba56",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Match Total Over 1.5",
+    "quote": 1.144
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 1.5",
+    "begruendung": "Freiburg klar stärker (Elo 1811 gegen 1386), Kauno kassierte in der Ligaphase 0:4, 1:4, 0:3. Total Over 1.5 bildet die Freiburg-Welt ab und bricht nur bei 0:0, 1:0, 0:1."
+   },
+   "hauptwelt": "Freiburg kontrolliert, trifft ein- bis zweimal (1:2, 0:2, 1:3); Kauno kann zuhause einmal treffen.",
+   "gegenwelt": "Kauno verteidigt tief, Freiburg (Rotation vor Bundesliga) bleibt bei einem Tor oder scheitert: 0:1, 0:0, 1:0.",
+   "bruchmechanismus": {
+    "beschreibung": "Freiburg rotiert und bleibt torarm; Kauno trifft nicht – Endstand 0:0, 1:0 oder 0:1.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Freiburg Ø 2.0 Tore (L5), Kauno kassierte in 4 der letzten 5 Spiele mindestens 2 (Ø 2.8 laut S1/S2); Rotationshinweise nicht belegt."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Freiburg erzielt gegen Kauno mindestens ein Tor.",
+     "tragfaehig": "JA",
+     "begruendung": "Freiburg L5: Ø 2.0 Tore, nie torlos (scoreless 0.0, n=5); Kauno Ø 2.8 Gegentore (S1,S2)",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "annahme": "Das Spiel bleibt nicht 0:0/1:0/0:1 – ein zweites Tor fällt.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Freiburg-Aufstellung unbestätigt; Over 1.5 ist breit, aber 1:0 ist ein typisches Resultat bei kontrollierter Auswärtsführung.",
+     "quellen": [
+      "S1"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] Adjusted-Elo nicht verfügbar (KICKOFF_NOT_ESTABLISHED), Basis-Elo trägt Richtung; Wirkung auf Annahme 1 gering, Markt ist richtungsneutral. [FORM] Kauno-Fenster leer (kein L5/L10), Heimprofil nur aus Resultaten (S2) → Lücke. [A2/A3/A8] NICHT_PRUEFBAR, Verfügbarkeit selbst nur teilweise geprüft."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Freiburg-Startelf",
+     "team": "Freiburg",
+     "status": "UNBESTAETIGT",
+     "wirkung": "Rotation vor Heimspielen möglich; Wirkung auf Torzahl offen.",
+     "quellen": []
+    }
+   ],
+   "momentum": "SPORT: Freiburg L5 2.0 Tore/0.8 Gegentore, xG 1.8 (n=5); Kauno ohne Formdaten, Resultate 0:4/1:4/0:3 (S2). | ECOBET: kein Team schwer lesbar (A6), Match Over 124/152 (82 %), letzte 25: 23/25. | MODELL: nur Momentaufnahme, Adjusted-Elo fehlt, keine Entwicklung beurteilbar. | MARKT: Over 1.5 gruppenweit 79 % Treffer bei roh implizit 84 % (58 Fälle).",
+   "stability_kritik": "Stability NIEDRIG (Rang 14, 39.3, Datenabzug -11) bei Cowork VORSICHT: KONFLIKT: Index niedrig, Markt breit und sportlich plausibel | GEGENBELEG: Freiburg-Torquote und Kauno-Gegentore (S1,S2); Abzug stammt aus fehlender Elo/Datenlage, nicht aus sportlicher Schwäche | TEILWEISE: AUFGELOEST; Restunsicherheit Rotation bleibt, daher kein BESTAETIGT.",
+   "profil_hinweise": "WETTBEWERB: keine Daten ausser Paket-Wert | GRUPPE: Match Over 82 % (n=152) | ZELLE: keine Daten | TEAM: keine Trefferbild-Daten, A6 nicht ausgelöst | TYP/KONSTELLATION: Favorit auswärts bei krassem Aussenseiter mit Gegentorserie; Vergleichsfälle nicht geöffnet | STABILITY: kein Trefferbild nach Stufe im Paket.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS).",
+    "OVER_1_5_KURZER_PREIS | Stufe 1 | trifft nicht zu | Rückblick AGF–Twente (1:0): dort Vorsichtsspiel um K.-o.-Plätze, hier hat Freiburg Torfluss; Rotation bleibt offen."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Freiburg rotiert/kontrolliert nur | Annahme 2 | Bruch: 1:0 oder 0:0 | Hinweis heute: kein belegter Rotationshinweis (S1)\nR2 [NEBENSAECHLICH] Kauno-Heimstärke | Annahme 1 | Bruch: Kauno hält zu null | Hinweis heute: kein Hinweis (S2: 0:4/1:4/0:3)\nURTEIL: VORSICHT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[RELEVANT] Freiburg-Rotation → Annahme 2 → Bruch: 1:0 oder 0:0",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://footballpredictions.com/footballpredictions/europa-conference-league-predictions/kauno-zalgiris-vs-freiburg-prediction-17-12-2026/",
+     "datum": "2026-12-17",
+     "art": "UNKLAR",
+     "aussage": "Suchtreffer-Auszug: Vorschau erwartet Freiburg-Sieg (3-0), Kauno mit vier Niederlagen in der Ligaphase; Freiburg kassiert auswärts im Schnitt 0.5 Tore."
+    },
+    {
+     "id": "S2",
+     "url": "https://foot-africa.com/en/match/fk-kauno-zalgiris-vs-freiburg/",
+     "datum": "2026-12-17",
+     "art": "UNKLAR",
+     "aussage": "Suchtreffer-Auszug: Kauno 0:4 Brighton, 1:4 Brann, 0:3 Lugano, 2:0 Riga; Freiburg 2:1 Twente, Siege in 7 der letzten 10."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Match Total Over 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.144,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "Freiburg to win",
+     "quote": 1.204,
+     "urteil": "Richtungsmarkt, braucht Sieg statt nur zwei Tore; Kauno-Treffer irrelevant."
+    },
+    {
+     "markt": "Freiburg Team Goals Over 1.5",
+     "quote": 1.29,
+     "urteil": "Strengere Teilmenge von Over 1.5 (SUPPLEMENT), braucht zwei Freiburg-Tore."
+    }
+   ],
+   "luecken": [
+    "Freiburg-Aufstellung unbestätigt",
+    "Kauno ohne Formblock",
+    "Adjusted-Elo fehlt",
+    "Quoten vom frühen Morgen"
+   ],
+   "zeit": {
+    "nr": "01",
+    "match": "Kauno Žalgiris – Freiburg",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:16Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "UECL2627_1496b1bf1d89",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Brann Team Goals Under 2.5",
+    "quote": 1.08
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 1.5",
+    "begruendung": "Elo 1641 gegen 1566, beide Abwehrreihen mit Ausfällen (Gent: Burgess, El Ngom, De Vlieger out, van der Heyden gesperrt; Brann: Torsvik, Tronstad, Opsahl out). Über 1.5 passt zur offenen Hauptwelt."
+   },
+   "hauptwelt": "Offener Schlagabtausch mit je einem Tor, knapper Heimsieg oder 1:1 (1:1, 2:1).",
+   "gegenwelt": "Brann nutzt Genter Abwehrlücken und trifft dreimal (1:3, 2:3).",
+   "bruchmechanismus": {
+    "beschreibung": "Genter Notabwehr bricht, Brann erzielt drei Tore.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Gent ohne zwei Innenverteidiger plus Sperre (Eingabe); Brann traf in der Ligaphase 4:1 bei Kauno (S-Kauno nicht eigen belegt)."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Brann bleibt bei höchstens zwei Toren.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Genter Abwehr stark dezimiert (3 Ausfälle/Sperre aus Eingabe); Mastersicht stützt sich auf historische Heimstärke.",
+     "quellen": []
+    },
+    {
+     "annahme": "Genter Angriff erzwingt Gegentreffer ohne Brann-Dreierpack.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Keine Form-Daten (Blockfenster leer), Brann-Offensive teilweise ohne xG-Abdeckung.",
+     "quellen": []
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] Fallback beide Seiten (LOW_PLAYER_VALUE_COVERAGE), Basis-Gap 75 → Elo trägt Richtung, nicht Torlinie. [A1] gering. [VERFÜGBARKEIT] Gents Abwehr: El Ngom, Burgess out, van der Heyden gesperrt, aber PREDICTED_STARTER – Master-Datenstand widersprüchlich → Lücke/Annahme 1."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Siebe Van der Heyden",
+     "team": "Gent",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Gesperrt laut Eingabe, trotzdem als PREDICTED_STARTER geführt; Abwehrschwäche erhöht Brann-Torchancen.",
+     "quellen": []
+    },
+    {
+     "spieler": "Mouhamed El Ngom / Christian Burgess",
+     "team": "Gent",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Zwei weitere Abwehrspieler out (Eingabe).",
+     "quellen": []
+    }
+   ],
+   "momentum": "SPORT: keine Formdaten im Paket (leere Blöcke), keine Recherche. | ECOBET: kein Team schwer lesbar; Team-Tore Under 50/63 (79 %), letzte 25: 21/25. | MODELL: Fallback, nur Momentaufnahme. | MARKT: Preis 84 % Treffer bei roh 79 % (43 Fälle).",
+   "stability_kritik": "Stability MITTEL (Rang 12, 46.0, Abzug -13): KONFLIKT: keiner wesentlich | GEGENBELEG: Index MITTEL deckt sich mit VORSICHT | AUFGELOEST. Ich traue der Stabilität nur begrenzt, da der Datenabzug die Gent-Abwehrlage nicht erfasst.",
+   "profil_hinweise": "WETTBEWERB: keine Daten | GRUPPE: Team-Tore Under 79 % (n=63) | ZELLE: keine Daten | TEAM: keine | TYP/KONSTELLATION: leicht stärkerer Gastgeber mit Notabwehr | STABILITY: kein Trefferbild nach Stufe im Paket.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS).",
+    "UNDER_LINIE_ONE_SIDED_BLOWOUT | Stufe 1 | nicht prüfbar | Rückblickfälle zeigen Under-Linien, die an Abwehr-Einbrüchen scheiterten; Gent hat heute dezimierte Abwehr."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Dezimierte Genter Abwehr | Annahme 1 | Bruch: Brann trifft dreimal | Hinweis heute: 3 Ausfälle/Sperre (Eingabe), Aufstellungsstatus widersprüchlich\nR2 [NEBENSAECHLICH] Quote 1.08 zahlt kaum | Annahme 1 | Bruch: keiner | Hinweis heute: Preisfrage, keine Sportwirkung\nURTEIL: VORSICHT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[RELEVANT] Genter Abwehrausfälle → Annahme 1 → Bruch: Brann erzielt drei Tore",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Brann Team Goals Under 2.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.08,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "Gent Team Goals Under 3.5",
+     "quote": 1.14,
+     "urteil": "SAFE, nur 4+ Gent-Tore verlieren; geringer Ertrag."
+    },
+    {
+     "markt": "Both Teams To Score: Yes",
+     "quote": 1.523,
+     "urteil": "AGGRESSIVE, braucht Tore beider Seiten."
+    }
+   ],
+   "luecken": [
+    "Keine eigene Aufstellungs- und Verletzungsrecherche für dieses Spiel durchgeführt (Recherchebudget der Sitzung begrenzt); Verfügbarkeit nur aus der Eingabe.",
+    "Quote nur über SUPPLEMENT (4 Anbieter), ODDS nicht gedeckt",
+    "Formblöcke leer"
+   ],
+   "zeit": {
+    "nr": "02",
+    "match": "Gent – Brann",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:16Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "UECL2627_27e7e046dd00",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Match Total Over 1.5",
+    "quote": 1.154
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Under 3.5",
+    "begruendung": "Elo 1573 gegen 1571, beide Seiten offen, Hearts mit fünf Ausfällen (Kingsley, Halkett, Milne, Miller, Ageu). Blind sah ich ein enges, torarmes Spiel; Under 3.5 deckt die Hauptwelt breit."
+   },
+   "hauptwelt": "Ausgeglichen, je ein Tor oder knapper Sieg (1:1, 1:2).",
+   "gegenwelt": "Hearts trifft, Pafos bleibt torlos (0:1, 0:2); Pafos-Tore zuletzt mager.",
+   "bruchmechanismus": {
+    "beschreibung": "Ein Team trifft nicht und das andere nur einmal: 0:0, 1:0 oder 0:1.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Master selbst nennt Hearts-Zu-Null und mageres Pafos-Scoring; Hearts-Ausfälle in Abwehr/Mittelfeld."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Mindestens zwei Tore fallen.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Beide Seiten ausgeglichen; 1:0/0:1 sind plausible Resultate bei geringem Elo-Abstand (2 Punkte).",
+     "quellen": []
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] Fallback beide, Basis-Gap 2 → Richtung nicht entscheidbar, Markt richtungsneutral (A1 nicht anwendbar). [FORM] Formblöcke leer; Master-Datenabzug -11. [A2/A3/A8] nicht prüfbar."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Hearts-Ausfälle (Kingsley, Halkett, Milne, Miller, Ageu)",
+     "team": "Hearts",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Dezimiert in Abwehr und Offensive; senkt Hearts-Torgefahr und erhöht Pafos-Chancen.",
+     "quellen": []
+    }
+   ],
+   "momentum": "SPORT: keine Formdaten, keine Recherche. | ECOBET: kein Team schwer lesbar; Match Over 82 % (n=152). | MODELL: Stability Rang 17 von 17, Szenarienabdeckung 3/4. | MARKT: Preis 79 % Treffer bei roh 84 %.",
+   "stability_kritik": "Stability NIEDRIG (Rang 17, 30.5, Datenabzug -11), schwächster Rang des Tages | KONFLIKT: Quote 1.154 verlangt Sicherheit, Index sagt Gegenteil | GEGENBELEG: keiner, Hauptwelt und Gegenwelt liegen eng | TEILWEISE: OFFEN bezüglich Torfluss; deshalb VORSICHT, nicht höher.",
+   "profil_hinweise": "WETTBEWERB: keine Daten | GRUPPE: Match Over 82 % | ZELLE: keine | TEAM: keine | TYP/KONSTELLATION: zwei gleich starke Mannschaften mit Torflaute-Anzeichen | STABILITY: kein Trefferbild nach Stufe im Paket.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS).",
+    "OVER_1_5_KURZER_PREIS | Stufe 1 | trifft zu | Rückblick AGF–Twente verlor 1:0 bei ähnlicher Konstellation (ausgeglichen, kurzer Preis); Ursache liegt heute vor, Hinweis."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Mageres Pafos-Scoring und Hearts-Defensivblock | Annahme 1 | Bruch: 1:0/0:1/0:0 | Hinweis heute: Master nennt Hearts-Zu-Null, Hearts-Ausfälle (Eingabe)\nR2 [NEBENSAECHLICH] Zweite-Halbzeit-Pfad ohne Quote | Annahme 1 | Bruch: keiner | Hinweis heute: Quotenlücke SAFE\nURTEIL: VORSICHT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[RELEVANT] Torarme Konstellation → Annahme 1 → Bruch: 1:0, 0:1 oder 0:0",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Match Total Over 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.154,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "Both Teams To Score: Yes",
+     "quote": 1.478,
+     "urteil": "AGGRESSIVE, braucht Tore beider Teams."
+    },
+    {
+     "markt": "Match Total Under 3.5",
+     "quote": 1.505,
+     "urteil": "Rohtabelle, deckt Hauptwelt, wirtschaftlich solide, aber nicht Master-FAVOURITE und ungeprüft."
+    }
+   ],
+   "luecken": [
+    "Keine eigene Aufstellungs- und Verletzungsrecherche für dieses Spiel durchgeführt (Recherchebudget der Sitzung begrenzt); Verfügbarkeit nur aus der Eingabe.",
+    "SAFE-Markt Second Half Over 0.5 ohne Quote",
+    "Formblöcke leer"
+   ],
+   "zeit": {
+    "nr": "03",
+    "match": "Pafos FC – Hearts",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:16Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "UECL2627_5142ffd3eafe",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "KuPS Team Goals Under 2.5",
+    "quote": null
+   },
+   "blind": {
+    "ki_top_markt": "Nordsjælland or Draw",
+    "begruendung": "Elo 1647 gegen 1449, keine Formdaten für beide. Heimvorteil für Nordsjælland, daher Doppelchance als robuste Hauptwelt-Abbildung."
+   },
+   "hauptwelt": "Nordsjælland trifft und gewinnt (2:0, 1:0, 3:0); KuPS tut sich schwer.",
+   "gegenwelt": "Nordsjælland scheitert an KuPS-Block (0:0, 1:1).",
+   "bruchmechanismus": {
+    "beschreibung": "KuPS erzielt drei Tore, etwa nach frühem Rückstandsbruch.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Kein Hinweis; KuPS Elo 1449, Master sieht KuPS-Scoring als Schwäche."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "KuPS erzielt höchstens zwei Tore.",
+     "tragfaehig": "JA",
+     "begruendung": "Aussenseiter mit Elo 1449 auswärts; drei Tore wären Ausreisser, Daten nur aus Elo (keine Form).",
+     "quellen": []
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[DATEN] Beide Formblöcke leer, kein Sport-Profil, Adjusted-Elo fehlt → Master stützt sich fast nur auf Basis-Elo und ältere Resultate (Lücke). [A6] Nordsjælland schwer lesbar 3/5 → ECOBET-Momentum unsicher. [QUOTE] Favourite-Markt ohne Quote (PROVIDER_MARKET_NOT_COVERED)."
+   },
+   "verfuegbarkeit": [],
+   "momentum": "SPORT: keine Daten, keine Recherche. | ECOBET: Nordsjælland schwer lesbar 3/5 (A6 ausgelöst); Team-Tore Under 79 %. | MODELL: nur Momentaufnahme. | MARKT: kein Preis für den Markt.",
+   "stability_kritik": "Stability MITTEL (Rang 8, 48.0, Abzug -14); KONFLIKT: keiner für die Richtung | GEGENBELEG: Under 2.5 für KuPS ist sehr breit | AUFGELOEST; Preisfrage bleibt offen (kein Quote).",
+   "profil_hinweise": "WETTBEWERB: keine Daten | GRUPPE: Team-Tore Under 79 % | ZELLE: keine | TEAM: Nordsjælland A6 (3/5) | TYP/KONSTELLATION: dänischer Favorit gegen finnischen Gast, Daten dünn | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS).",
+    "UNDER_LINIE_ONE_SIDED_BLOWOUT | Stufe 1 | trifft nicht zu | Hier liegt die Schwachstelle auf der Aussenseiterseite, KuPS-Dreierpack unwahrscheinlich; Nordsjælland-Lesbarkeit eingeschränkt."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Dünne Datenlage, Nordsjælland schwer lesbar | Annahme 1 | Bruch: unerwarteter KuPS-Dreierpack | Hinweis heute: keine Formdaten, A6\nR2 [NEBENSAECHLICH] Kein Preis | Annahme 1 | Bruch: keiner | Hinweis heute: Quotenlücke\nURTEIL: VORSICHT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[RELEVANT] Fehlende Form-/Preisdaten → Annahme 1 → Bruch: unerwartete KuPS-Torflut",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "KuPS Team Goals Under 2.5",
+    "quelle": "FAVOURITE",
+    "quote": null,
+    "quote_quelle": "nicht verfuegbar",
+    "einstufung": "KEIN_SINNVOLLER_MARKT",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "Nordsjælland to win",
+     "quote": 1.114,
+     "urteil": "BALANCED, Richtungsmarkt, kurzer Preis."
+    },
+    {
+     "markt": "Nordsjælland Team Goals Over 1.5",
+     "quote": 1.17,
+     "urteil": "AGGRESSIVE (SUPPLEMENT), braucht zwei Heimtore."
+    }
+   ],
+   "luecken": [
+    "Keine eigene Aufstellungs- und Verletzungsrecherche für dieses Spiel durchgeführt (Recherchebudget der Sitzung begrenzt); Verfügbarkeit nur aus der Eingabe.",
+    "Kein Preis für FAVOURITE",
+    "Formblöcke leer",
+    "Adjusted-Elo fehlt"
+   ],
+   "zeit": {
+    "nr": "04",
+    "match": "Nordsjælland – KuPS",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:16Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "UECL2627_6c0abd38baa2",
+   "status": "ANALYSIERT",
+   "urteil": "BESTAETIGT",
+   "favourite": {
+    "markt": "Brighton Team Goals Under 2.5",
+    "quote": 1.28
+   },
+   "blind": {
+    "ki_top_markt": "Brighton or Draw",
+    "begruendung": "Elo 1890 gegen 1684, aber Brighton L5 nur 0.4 Tore (xG 1.72, 80 % torlos). Brighton als Favorit mit Doppelchance, weil Ligaspiele zuletzt knapp waren."
+   },
+   "hauptwelt": "Brighton kontrolliert, Panathinaikos trifft ein Mal oder bleibt torlos; 0:1, 1:1, 1:2 möglich.",
+   "gegenwelt": "Offenes Heimspiel, Brighton trifft dreimal (1:3, 2:3).",
+   "bruchmechanismus": {
+    "beschreibung": "Brighton trifft dreimal in einem offenen Spiel.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Brighton L5 nur 0.4 Tore, 0.8 torlos; L10 1.2 Tore; Panathinaikos mit 2 Gegentoren in den letzten zwei Ligaphasenspielen (S1) und vier Ausfällen."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Brighton erzielt höchstens zwei Tore.",
+     "tragfaehig": "JA",
+     "begruendung": "Brighton L5 0.4, L10 1.2, Saison 1.87 Tore/Spiel; drei Tore bräuchten Ausreisser; Brighton L5 80 % torlos (Eingabe).",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "annahme": "Panathinaikos bleibt kein überrollter Gastgeber.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Gastgeber zuhause 'awkward' (S2), zuletzt aber zwei Niederlagen mit je 2+ Gegentoren (S1); Ausfälle Ounahi, Ingason, Andino, Pantelidis.",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "JA",
+    "befund": "[ELO] Fallback, Gap -206 (Brighton) – A1 gering. [XG] Brighton xG 1.72 L5 vs Tore 0.4 → Unterperformance, kann zurückkippen (Wirkung Annahme 1). [XI] Panathinaikos Ausfälle (Eingabe + S1) stimmen mit Master-Datenstand überein."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Azzedine Ounahi",
+     "team": "Panathinaikos",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Kreativ-Mittelfeld fehlt; schwächt Heimangriff, beeinflusst Brighton-Under kaum.",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "spieler": "Lewis Dunk / Kaoru Mitoma / Matt O'Riley",
+     "team": "Brighton",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Dunk Abwehrchef, Mitoma/O'Riley Offensive: reduziert Brighton-Torgefahr und Tempo (Eingabe).",
+     "quellen": []
+    }
+   ],
+   "momentum": "SPORT: Brighton L5 xG 1.72/Tore 0.4 (n=5), L10 1.2 Tore (n=10); Panathinaikos ohne Formblock; | ECOBET: kein Team schwer lesbar; Team-Tore Under 50/63 (79 %), letzte 25: 21/25. | MODELL: Stability HOCH 55.7 (Rang 6), nur Momentaufnahme. | MARKT: Under-Team-Tore Preis 84 % Treffer bei roh 79 % (43 Fälle).",
+   "stability_kritik": "Stability HOCH (Rang 6, 55.7, Abzug -7) | KONFLIKT: keiner wesentlich | GEGENBELEG: Brighton-Torflaute (L5 0.4), Ausfälle Mitoma/O'Riley, zwei Previews mit 1-0 bzw. 0-1 (S1,S2, abschreibend nicht unabhängig) | AUFGELOEST. Ich traue der Stabilität hier, mit der Einschränkung dünner Belegquellen.",
+   "profil_hinweise": "WETTBEWERB: keine Daten | GRUPPE: Team-Tore Under 79 % (n=63) | ZELLE: keine Zellendaten | TEAM: A6 nicht ausgelöst | TYP/KONSTELLATION: Premier-League-Gast mit Torflaute bei schwachem Gastgeber, ein Offenheits-Tail bleibt | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS).",
+    "UNDER_LINIE_ONE_SIDED_BLOWOUT | Stufe 1 | trifft nicht zu | Rückblickfälle (Riga–Atalanta 1:6, Be'er Sheva–Juventus 1:5) hatten klar überlegene, trefferstarke Favoriten; Brighton L5 nur 0.4 Tore."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Brighton-Unterperformance (xG 1.72, Tore 0.4) kippt zurück | Annahme 1 | Bruch: 0:3 | Hinweis heute: Prognosen 0-1/1-0 (S1,S2)\nR2 [NEBENSAECHLICH] Panathinaikos-Ausfälle | Annahme 2 | Bruch: keiner für diese Linie | Hinweis heute: S1\nURTEIL: BESTAETIGT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[RELEVANT] Brighton-xG-Rückkehr → Annahme 1 → Bruch: drei Brighton-Tore",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://footballpredictions.com/footballpredictions/europa-conference-league-predictions/panathinaikos-vs-brighton-prediction-17-12-2026/",
+     "datum": "2026-12-17",
+     "art": "UNKLAR",
+     "aussage": "Suchtreffer-Auszug: Panathinaikos unterlag zuletzt Nordsjaelland 2:3 und Freiburg 1:2; Andino, Ingason, Ounahi und Pantelidis fehlen; Tipp 1-0 Brighton."
+    },
+    {
+     "id": "S2",
+     "url": "https://www.squawka.com/en/news/previews/panathinaikos-vs-brighton-predictions-betting-tips-17-12-26/",
+     "datum": "2026-12-16",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Vorschau sieht Brighton mit Kontrolle und ohne Gegentor; Tipp 0-1; Brighton will Top-8 sichern."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Brighton Team Goals Under 2.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.28,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "VERTRETBAR",
+    "skip_art": "KEIN_SKIP",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "Brighton Team Goals Under 1.5",
+     "quote": 1.97,
+     "urteil": "AGGRESSIVE, Teilmenge, höhere Quote, braucht ≤1 Brighton-Tor."
+    },
+    {
+     "markt": "Match Goals 1-4",
+     "quote": null,
+     "urteil": "BALANCED ohne Quote, keine Bewertung."
+    }
+   ],
+   "luecken": [
+    "Aufstellungen unbestätigt",
+    "Nur zwei abschreibende Previews, keine Originalquelle geöffnet",
+    "Panathinaikos-Formblock leer",
+    "SAFE/FAVOURITE nur über SUPPLEMENT (5 Anbieter)"
+   ],
+   "zeit": {
+    "nr": "05",
+    "match": "Panathinaikos – Brighton",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:16Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "UECL2627_6ecd971b0611",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Mjällby Team Goals Under 1.5",
+    "quote": 1.17
+   },
+   "blind": {
+    "ki_top_markt": "Atalanta Team Goals Over 0.5",
+    "begruendung": "Elo 1796 gegen 1500, Atalanta mit Ø 2.3 Toren (L10), aber Torwart Carnesecchi, Kessié, Raspadori out. Blind der niedrigste Atalanta-Torpfad."
+   },
+   "hauptwelt": "Atalanta gewinnt (2:0, 2:1, 1:0), Mjällby höchstens ein Tor.",
+   "gegenwelt": "Mjällby trifft zweimal gegen eine Abwehr mit 2.0 Gegentoren L10 (xGA 1.79): 2:2, 1:2.",
+   "bruchmechanismus": {
+    "beschreibung": "Mjällby erzielt zwei Tore gegen die löchrige Atalanta-Abwehr.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Atalanta L10 Ø 2.0 Gegentore, xGA 1.79, Stammkeeper Carnesecchi out (Eingabe); Mjällby xG unbekannt (Master selbst nennt fehlende xG)."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Mjällby erzielt höchstens ein Tor.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Atalanta kassiert im Schnitt 1.8–2.0, Ersatzkeeper; Mjällbys Angriff datenlos.",
+     "quellen": []
+    },
+    {
+     "annahme": "Atalanta kontrolliert und rotiert nicht stark.",
+     "tragfaehig": "UNKLAR",
+     "begruendung": "Aufstellung unbestätigt, Rotationsrisiko nicht recherchiert.",
+     "quellen": []
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] Fallback, Gap 296 – Richtung klar, Linie nicht. [XG] Mjällby ohne xG und Formblock → Lücke, Master nennt es selbst. [VERFÜGBARKEIT] Carnesecchi out stimmt mit Eingabe; Wirkung auf Gegentore nicht im Master-Bild gewichtet."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Marco Carnesecchi",
+     "team": "Atalanta",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Stammkeeper fehlt, mehr Mjällby-Chancen möglich (Eingabe).",
+     "quellen": []
+    },
+    {
+     "spieler": "Franck Kessié / Giacomo Raspadori",
+     "team": "Atalanta",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Mittelfeld/Angriff geschwächt, Atalanta-Tore etwas weniger sicher (Eingabe).",
+     "quellen": []
+    }
+   ],
+   "momentum": "SPORT: Atalanta L5 2.4 Tore/1.4 Gegentore, xG 2.26/xGA 1.75 (n=5), L10 2.3/2.0 (n=10); Mjällby ohne Daten. | ECOBET: kein Team schwer lesbar. | MODELL: Stability HOCH 60.0 (Rang 2), Marktklasse SPEZIFISCH. | MARKT: Team-Tore Under 79 % (n=63), letzte 25: 21/25.",
+   "stability_kritik": "Stability HOCH (Rang 2, 60.0, Abzug -8) bei Cowork VORSICHT | KONFLIKT: Index hoch, aber Atalantas Defensive und Ersatzkeeper | GEGENBELEG: xGA 1.79 (L10), 2.0 Gegentore, Mjällby trifft in Europa unbekannt | TEILWEISE: AUFGELOEST nur bei bestätigter Aufstellung; OFFEN, daher VORSICHT.",
+   "profil_hinweise": "WETTBEWERB: keine Daten | GRUPPE: Team-Tore Under 79 % | ZELLE: keine | TEAM: A6 nicht ausgelöst | TYP/KONSTELLATION: leckeres Favoritenteam gegen schwedischen Aussenseiter | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS).",
+    "UNDER_LINIE_ONE_SIDED_BLOWOUT | Stufe 1 | trifft teilweise zu | Rückblick Riga–Atalanta (1:6): Atalanta stark offensiv; hier ist die Gegenseite (Mjällby) die Under-Seite, Risiko liegt in Atalantas Gegentoren."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Atalanta-Abwehr plus Ersatzkeeper | Annahme 1 | Bruch: Mjällby trifft zweimal | Hinweis heute: xGA 1.79, Carnesecchi out (Eingabe)\nR2 [RELEVANT] Aufstellung/Rotation unbekannt | Annahme 2 | Bruch: schwächere Atalanta, mehr Zufallstore | Hinweis heute: kein Beleg\nURTEIL: VORSICHT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[RELEVANT] Atalanta-Gegentorneigung → Annahme 1 → Bruch: Mjällby 2 Tore",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Mjällby Team Goals Under 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.17,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "Atalanta to win",
+     "quote": 1.176,
+     "urteil": "BALANCED, Richtungsmarkt ähnlich bepreist."
+    },
+    {
+     "markt": "Atalanta Team Goals Over 1.5",
+     "quote": 1.18,
+     "urteil": "AGGRESSIVE, braucht zwei Atalanta-Tore."
+    }
+   ],
+   "luecken": [
+    "Keine eigene Aufstellungs- und Verletzungsrecherche für dieses Spiel durchgeführt (Recherchebudget der Sitzung begrenzt); Verfügbarkeit nur aus der Eingabe.",
+    "Mjällby ohne Formblock/xG",
+    "Quoten nur SUPPLEMENT"
+   ],
+   "zeit": {
+    "nr": "06",
+    "match": "Atalanta – Mjällby",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:16Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "UECL2627_7897862c9e7c",
+   "status": "ANALYSIERT",
+   "urteil": "BESTAETIGT",
+   "favourite": {
+    "markt": "Lincoln FC Team Goals Under 1.5",
+    "quote": 1.04
+   },
+   "blind": {
+    "ki_top_markt": "Monaco Team Goals Over 1.5",
+    "begruendung": "Elo 1797 gegen 1341 (Gibraltar), Monaco Ø 1.5 Tore. Hauptwelt Monaco mindestens zwei Tore."
+   },
+   "hauptwelt": "Monaco dominiert (2:0, 2:1, 4:1), Lincoln höchstens ein Tor.",
+   "gegenwelt": "Monaco bleibt bei einem Tor, Lincoln trifft einmal (1:1, 1:0).",
+   "bruchmechanismus": {
+    "beschreibung": "Lincoln erzielt zwei Tore.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Elo-Abstand 456; Lincoln-Gegentorserie unbekannt; Monaco-Abwehr ohne Vanderson, Salisu (Eingabe)."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Lincoln erzielt höchstens ein Tor.",
+     "tragfaehig": "JA",
+     "begruendung": "Elo 1341 gegen 1797, Monaco-Ausfälle in der Abwehr (Vanderson, Salisu) heben das Risiko nur leicht; zwei Lincoln-Tore wären ein grosser Ausreisser.",
+     "quellen": []
+    }
+   ],
+   "master_daten": {
+    "aktuell": "JA",
+    "befund": "[ELO] Fallback, Gap 456, Richtung eindeutig. [VERFÜGBARKEIT] Vanderson und Salisu out stimmt mit Eingabe; Wirkung klein für Lincolns Torzahl."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Vanderson / Mohammed Salisu",
+     "team": "Monaco",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Abwehr schwächer, Lincoln könnte einmal treffen; zwei Tore bleiben unwahrscheinlich (Eingabe).",
+     "quellen": []
+    },
+    {
+     "spieler": "Paris Brunner",
+     "team": "Monaco",
+     "status": "AUSGEFALLEN",
+     "wirkung": "4 Tore in 6 Einsätzen: Angriff etwas dünner, ohne Wirkung auf Lincoln-Under.",
+     "quellen": []
+    }
+   ],
+   "momentum": "SPORT: Monaco L5 1.8 Tore/1.6 Gegentore, BTTS 100 % (n=5); Lincoln ohne Daten. | ECOBET: kein Team schwer lesbar. | MODELL: Stability HOCH 58.0 (Rang 4). | MARKT: Team-Tore Under 79 % (n=63).",
+   "stability_kritik": "Stability HOCH (Rang 4, 58.0, Abzug -10) | KONFLIKT: keiner | GEGENBELEG: Elo-Abstand 456 und Monacos Heimstärke | AUFGELOEST. Ich traue der Stabilität, weil die Annahme nur auf klarer Stärkedifferenz ruht; der Preis ist das Problem.",
+   "profil_hinweise": "WETTBEWERB: keine Daten | GRUPPE: Team-Tore Under 79 % | ZELLE: keine | TEAM: A6 nicht ausgelöst | TYP/KONSTELLATION: Spitzenklub gegen Amateur/Semi-Aussenseiter | STABILITY: kein Trefferbild.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS).",
+    "UNDER_LINIE_ONE_SIDED_BLOWOUT | Stufe 1 | trifft nicht zu | Die Under-Linie liegt auf der Aussenseiterseite, nicht auf der Favoritenseite."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [NEBENSAECHLICH] Monaco-Abwehrausfälle | Annahme 1 | Bruch: Lincoln trifft zweimal | Hinweis heute: Eingabe, keine Hinweise auf Lincolns Torkraft\nR2 [NEBENSAECHLICH] Preis 1.04 | Annahme 1 | Bruch: keiner | Hinweis heute: nur Preisfrage\nURTEIL: BESTAETIGT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[NEBENSAECHLICH] Lincoln-Doppelpack nach Monaco-Abwehrausfällen → Annahme 1 → Bruch: Lincoln trifft zweimal",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Lincoln FC Team Goals Under 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.04,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "Monaco Team Goals Over 1.5",
+     "quote": 1.07,
+     "urteil": "AGGRESSIVE, wirtschaftlich ebenfalls nahe 1."
+    },
+    {
+     "markt": "Match Total Over 1.5",
+     "quote": 1.031,
+     "urteil": "BALANCED, praktisch ohne Ertrag."
+    }
+   ],
+   "luecken": [
+    "Aufstellungen unbestätigt, keine eigene Recherche",
+    "Lincoln ohne Formblock"
+   ],
+   "zeit": {
+    "nr": "07",
+    "match": "Monaco – Lincoln FC",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:16Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "UECL2627_7967e9ddb88e",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Hajduk Split Team Goals Under 1.5",
+    "quote": 1.26
+   },
+   "blind": {
+    "ki_top_markt": "Midtjylland or Draw",
+    "begruendung": "Elo 1715 gegen 1569 mit Heimvorteil, keine Formdaten. Doppelchance bildet die Heim-Hauptwelt ab."
+   },
+   "hauptwelt": "Midtjylland trifft ein- bis zweimal, Hajduk höchstens einmal (2:0, 1:0).",
+   "gegenwelt": "Hajduk trifft zweimal (2:1, 1:2) gegen ein Heimteam mit Venue-Gegentoren.",
+   "bruchmechanismus": {
+    "beschreibung": "Hajduk erzielt zwei Tore; Master verweist auf einen solchen Fall in fünf Spielen.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Hajduk traf in 1 von 5 beobachteten Spielen zweimal; Midtjylland kassiert zuhause häufiger (Master)."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Hajduk erzielt höchstens ein Tor.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Nur fünf Hajduk-Spiele beobachtet (Master), davon zwei auswärts; kleine Stichprobe.",
+     "quellen": []
+    },
+    {
+     "annahme": "Midtjylland spielt in Bestbesetzung zuhause.",
+     "tragfaehig": "UNKLAR",
+     "begruendung": "Keine Aufstellung recherchiert.",
+     "quellen": []
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] Fallback, A1 NICHT_PRUEFBAR (Elo-Abstände fehlen). [FORM] beide Formblöcke leer, Master nennt fehlende aligned process evidence selbst; Beleg dünn."
+   },
+   "verfuegbarkeit": [],
+   "momentum": "SPORT: keine Formdaten, keine Recherche. | ECOBET: kein Team schwer lesbar. | MODELL: Stability HOCH 56.7 (Rang 5), Abdeckung 4/4. | MARKT: Preis 84 % Treffer bei roh 79 %.",
+   "stability_kritik": "Stability HOCH (Rang 5, 56.7, Abzug -12) | KONFLIKT: Index hoch, aber nur fünf Hajduk-Spiele als Basis | GEGENBELEG: Rückblick Hajduk–Nordsjælland 0:4 zeigt Abwehrschwäche, nicht Angriffsstärke | TEILWEISE: Under-Linie plausibel, Datenbasis dünn.",
+   "profil_hinweise": "WETTBEWERB: keine Daten | GRUPPE: Team-Tore Under 79 % | ZELLE: keine | TEAM: keine | TYP/KONSTELLATION: kroatischer Gast mit Angriffsschwäche | STABILITY: kein Trefferbild.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS).",
+    "UNDER_LINIE_ONE_SIDED_BLOWOUT | Stufe 1 | trifft nicht zu | Rückblick Hajduk–Nordsjælland (0:4): Hajduk dort Verlierer, hier ist die Under-Seite Hajduk selbst."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Dünne Hajduk-Datenbasis (n=5) | Annahme 1 | Bruch: zwei Hajduk-Tore | Hinweis heute: keine Daten\nURTEIL: VORSICHT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[RELEVANT] Kleine Stichprobe → Annahme 1 → Bruch: Hajduk trifft zweimal",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Hajduk Split Team Goals Under 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.26,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "VERTRETBAR",
+    "skip_art": "KEIN_SKIP",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "Midtjylland or Draw",
+     "quote": 1.13,
+     "urteil": "SAFE, ODDS, nur Auswärtssieg verliert."
+    },
+    {
+     "markt": "Midtjylland to win",
+     "quote": 1.535,
+     "urteil": "AGGRESSIVE, braucht Heimsieg."
+    }
+   ],
+   "luecken": [
+    "Keine eigene Aufstellungs- und Verletzungsrecherche für dieses Spiel durchgeführt (Recherchebudget der Sitzung begrenzt); Verfügbarkeit nur aus der Eingabe.",
+    "Beide Formblöcke leer"
+   ],
+   "zeit": {
+    "nr": "08",
+    "match": "Midtjylland – Hajduk Split",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:16Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "UECL2627_819f1780815c",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "FC Kairat Team Goals Under 1.5",
+    "quote": 1.12
+   },
+   "blind": {
+    "ki_top_markt": "Twente or Draw",
+    "begruendung": "Elo 1673 gegen 1444 (Kairat-Elo Stand 04.11.2026, veraltet), Weghorst und drei Abwehrspieler out. Twente knapp favorisiert."
+   },
+   "hauptwelt": "Twente kontrolliert und gewinnt (2:0, 2:1, 1:0).",
+   "gegenwelt": "Kairat trifft einmal und hält Twente zu einem 1:1.",
+   "bruchmechanismus": {
+    "beschreibung": "Kairat erzielt zwei Tore.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Twente-Abwehr mit drei Ausfällen (Nijstad, van Rooij, Adelgaard); Kairat-Elo veraltet."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Kairat erzielt höchstens ein Tor.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Twente mit drei Abwehrausfällen; ECOBET findet Twente schwer lesbar (3/6).",
+     "quellen": []
+    },
+    {
+     "annahme": "Kairat-Stärke ist richtig eingeschätzt.",
+     "tragfaehig": "UNKLAR",
+     "begruendung": "Kairat-ClubElo vom 04.11. (6 Wochen alt), Winterpause im Heimatland denkbar, nicht belegt.",
+     "quellen": []
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] Fallback, Gap 229; Kairat-Wert vom 2026-11-04 (veraltet). [A6] Twente schwer lesbar 3/6. [VERFÜGBARKEIT] Weghorst, Nijstad, van Rooij, Adelgaard, Van den Belt out (Eingabe)."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Wout Weghorst",
+     "team": "Twente",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Hauptstürmer fehlt – belastet Twente-Tore, nicht die Kairat-Linie direkt (Eingabe).",
+     "quellen": []
+    },
+    {
+     "spieler": "Nijstad / van Rooij / Adelgaard",
+     "team": "Twente",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Drei Abwehrspieler out → Kairat-Chancen erhöht.",
+     "quellen": []
+    }
+   ],
+   "momentum": "SPORT: keine Formdaten, keine Recherche. | ECOBET: Twente schwer lesbar 3/6 (A6 ausgelöst). | MODELL: Stability HOCH 58.0 (Rang 3). | MARKT: Preis 84 % Treffer bei roh 79 %.",
+   "stability_kritik": "Stability HOCH (Rang 3, 58.0, Abzug -11) | KONFLIKT: Index hoch, A6 ausgelöst und drei Abwehrausfälle | GEGENBELEG: Kairat-Stärke nicht belegt, Elo veraltet | OFFEN.",
+   "profil_hinweise": "WETTBEWERB: keine Daten | GRUPPE: Team-Tore Under 79 % | ZELLE: keine | TEAM: Twente A6 3/6 | TYP/KONSTELLATION: Eredivisie-Team mit Ausfällen gegen kasachischen Meister | STABILITY: kein Trefferbild.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS).",
+    "UNDER_LINIE_ONE_SIDED_BLOWOUT | Stufe 1 | nicht prüfbar | Kein vergleichbarer Rückblickfall; Twente schon im Rückblick (AGF–Twente 1:0 verloren) mit Offensivschwäche."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Twente-Abwehrausfälle | Annahme 1 | Bruch: zwei Kairat-Tore | Hinweis heute: Eingabe (drei Ausfälle)\nR2 [RELEVANT] Veraltete Kairat-Daten | Annahme 2 | Bruch: stärkerer Gast | Hinweis heute: Elo vom 04.11.\nURTEIL: VORSICHT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[RELEVANT] Twente-Abwehr ausgedünnt → Annahme 1 → Bruch: Kairat trifft zweimal",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "FC Kairat Team Goals Under 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.12,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "Twente to win",
+     "quote": 1.148,
+     "urteil": "BALANCED, Richtungsmarkt."
+    },
+    {
+     "markt": "Twente Team Goals Over 1.5",
+     "quote": 1.17,
+     "urteil": "AGGRESSIVE, braucht zwei Twente-Tore ohne Weghorst."
+    }
+   ],
+   "luecken": [
+    "Keine eigene Aufstellungs- und Verletzungsrecherche für dieses Spiel durchgeführt (Recherchebudget der Sitzung begrenzt); Verfügbarkeit nur aus der Eingabe.",
+    "Kairat-Elo veraltet",
+    "Formblöcke leer"
+   ],
+   "zeit": {
+    "nr": "09",
+    "match": "Twente – FC Kairat",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:16Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "UECL2627_9a46f7989be3",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "CSKA Sofia Team Goals 1-3",
+    "quote": null
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Under 3.5",
+    "begruendung": "Elo 1529 gegen 1540, völlig offen. Thun mit fünf Ausfällen (Montolio, Bamert, Dähler, Christoffersson, Saiz) und Zoukit gesperrt. Under 3.5 deckt das offene Bild."
+   },
+   "hauptwelt": "CSKA trifft ein- bis zweimal, Thun kann antworten (2:1, 1:1).",
+   "gegenwelt": "CSKA bleibt torlos oder trifft viermal; Thun gewinnt knapp.",
+   "bruchmechanismus": {
+    "beschreibung": "CSKA scheitert zu null oder erzielt vier Tore.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Thun-Ausfälle schwächen Thun, bringen aber keinen CSKA-Torgarant; Master nennt beide Enden."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "CSKA erzielt mindestens ein Tor.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Thun dezimiert (5 Ausfälle + Sperre), CSKA ohne Formdaten; 0:0/0:1 bleiben plausibel.",
+     "quellen": []
+    },
+    {
+     "annahme": "CSKA trifft höchstens dreimal.",
+     "tragfaehig": "JA",
+     "begruendung": "Vier CSKA-Tore wären Ausreisser bei offenem Kräfteverhältnis.",
+     "quellen": []
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[DATEN] Beide Formblöcke leer; Master-Datenabzug -13; FAVOURITE-Markt ohne Quote (PROVIDER_MARKET_NOT_COVERED). [A4] NICHT_PRUEFBAR, Stability/Quote fehlt."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Nassim Zoukit",
+     "team": "Thun",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Gesperrt, als PREDICTED_STARTER geführt – Datenwiderspruch; schwächt Thun-Aufbau (Eingabe).",
+     "quellen": []
+    },
+    {
+     "spieler": "Montolio / Bamert / Dähler / Christoffersson / Saiz",
+     "team": "Thun",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Defensive Substanz fehlt, CSKA-Torchancen steigen (Eingabe).",
+     "quellen": []
+    }
+   ],
+   "momentum": "SPORT: keine Daten, keine Recherche. | ECOBET: kein Team schwer lesbar. | MODELL: Stability HOCH 55.0 (Rang 7), Datenabzug -13. | MARKT: kein Preis für den FAVOURITE.",
+   "stability_kritik": "Stability HOCH (Rang 7, 55.0, Abzug -13) bei Cowork VORSICHT | KONFLIKT: Index hoch ohne Preis und ohne Formdaten | GEGENBELEG: Thun-Ausfälle stützen CSKA-Tore | TEILWEISE: AUFGELOEST für Richtung, OFFEN für 0:0/0:1.",
+   "profil_hinweise": "WETTBEWERB: keine Daten | GRUPPE: Team-Tore Intervall: keine Daten | ZELLE: keine | TEAM: keine | TYP/KONSTELLATION: gleich starke Mannschaften, Gast mit Ausfällen | STABILITY: kein Trefferbild.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS)."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] CSKA bleibt torlos | Annahme 1 | Bruch: 0:0, 0:1 | Hinweis heute: keine Formdaten\nR2 [NEBENSAECHLICH] Kein Preis für FAVOURITE | Annahme 1 | Bruch: keiner | Hinweis heute: Quotenlücke\nURTEIL: VORSICHT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[RELEVANT] CSKA-Torlosigkeit → Annahme 1 → Bruch: 0:0 oder 0:1",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "CSKA Sofia Team Goals 1-3",
+    "quelle": "FAVOURITE",
+    "quote": null,
+    "quote_quelle": "nicht verfuegbar",
+    "einstufung": "KEIN_SINNVOLLER_MARKT",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "CSKA Sofia Team Goals Over 0.5",
+     "quote": 1.09,
+     "urteil": "SAFE, breiter als 1-3, geringer Ertrag."
+    },
+    {
+     "markt": "Both Teams To Score: Yes",
+     "quote": 1.552,
+     "urteil": "AGGRESSIVE."
+    }
+   ],
+   "luecken": [
+    "Keine eigene Aufstellungs- und Verletzungsrecherche für dieses Spiel durchgeführt (Recherchebudget der Sitzung begrenzt); Verfügbarkeit nur aus der Eingabe.",
+    "FAVOURITE ohne Quote",
+    "Formblöcke leer"
+   ],
+   "zeit": {
+    "nr": "10",
+    "match": "CSKA Sofia – Thun",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:17Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "UECL2627_c67431d8d856",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Match Total Over 1.5",
+    "quote": 1.269
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Under 3.5",
+    "begruendung": "Elo 1616 gegen 1671, offen, Auswärtsteam leicht stärker. Under 3.5 deckt breite Hauptwelt."
+   },
+   "hauptwelt": "Craiova trifft zuhause, ein bis zwei Tore (2:0, 2:1).",
+   "gegenwelt": "Copenhagen trifft und hält Craiova zu einem Remis; letzte fünf Copenhagen-Spiele mit drei torlosen (Master).",
+   "bruchmechanismus": {
+    "beschreibung": "Torarmes Spiel: 0:0, 1:0 oder 0:1.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Copenhagen vier Zu-null-Spiele in zehn Auswärtsspielen, drei torlos in den letzten fünf (Master); Craiova A6 schwer lesbar."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Craiova erzielt mindestens ein Tor.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Heimstärke laut Master, aber Craiova schwer lesbar (3/6) und Copenhagen auswärts oft zu null.",
+     "quellen": []
+    },
+    {
+     "annahme": "Copenhagen trifft oder Craiova trifft zweimal.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Kopenhagen zuletzt torlos, Craiova-Torquote unbelegt.",
+     "quellen": []
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[A6] Craiova schwer lesbar 3/6 → ECOBET-Momentum belastet. [ELO] A1 NICHT_PRUEFBAR, Elo-Abstände fehlen. [STABILITY] Rang 15 von 17, Datenabzug -14."
+   },
+   "verfuegbarkeit": [],
+   "momentum": "SPORT: keine Daten, keine Recherche. | ECOBET: Craiova schwer lesbar 3/6 (A6). | MODELL: Stability NIEDRIG 38.6. | MARKT: Match Over 82 %, Preis 79 % Treffer bei roh 84 %.",
+   "stability_kritik": "Stability NIEDRIG (Rang 15, 38.6, Abzug -14) | KONFLIKT: Quote 1.269 gegen Index | GEGENBELEG: Master nennt 0:0/1:0/0:1 als Bruchstände, drei torlose Copenhagen-Spiele zuletzt | OFFEN.",
+   "profil_hinweise": "WETTBEWERB: keine Daten | GRUPPE: Match Over 82 % (n=152) | ZELLE: keine | TEAM: Craiova A6 | TYP/KONSTELLATION: ausgeglichenes Spiel, Gast torschwach | STABILITY: kein Trefferbild.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS).",
+    "OVER_1_5_KURZER_PREIS | Stufe 1 | trifft zu | AGF–Twente 1:0: ausgeglichenes Spiel mit torschwacher Seite; Ursache liegt heute vor, Hinweis."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Copenhagen-Torflaute und Zu-null-Serie | Annahme 2 | Bruch: 1:0/0:0 | Hinweis heute: Master nennt 3 torlose von 5\nR2 [RELEVANT] Craiova schwer lesbar | Annahme 1 | Bruch: Craiova trifft nicht | Hinweis heute: A6 ausgelöst\nURTEIL: VORSICHT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[RELEVANT] Torarmes Spiel → Annahme 1/2 → Bruch: 0:0, 1:0 oder 0:1",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Match Total Over 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.269,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "FC Copenhagen Team Goals Under 2.5",
+     "quote": 1.09,
+     "urteil": "SAFE, breit, kaum Ertrag."
+    },
+    {
+     "markt": "Match Total Under 3.5",
+     "quote": 1.29,
+     "urteil": "Rohtabelle, deckt blinde Hauptwelt, aber nicht Master-FAVOURITE."
+    }
+   ],
+   "luecken": [
+    "Keine eigene Aufstellungs- und Verletzungsrecherche für dieses Spiel durchgeführt (Recherchebudget der Sitzung begrenzt); Verfügbarkeit nur aus der Eingabe.",
+    "Formblöcke leer"
+   ],
+   "zeit": {
+    "nr": "11",
+    "match": "CS U Craiova – FC Copenhagen",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:17Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "UECL2627_d20b10ae6e88",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Match Total Under 3.5",
+    "quote": 1.5
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Under 3.5",
+    "begruendung": "Elo 1489 gegen 1477, völlig ausgeglichen; Riga 1:6 gegen Atalanta, aber 0:2 in Kauno. Under 3.5 deckt die Hauptwelt."
+   },
+   "hauptwelt": "Ein bis zwei Tore für Banja Luka, Riga antwortet einmal (1:1, 2:1).",
+   "gegenwelt": "Rīga bleibt torlos oder offener Schlagabtausch mit vier Toren.",
+   "bruchmechanismus": {
+    "beschreibung": "Früher Torwechsel, vier oder mehr Tore.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Master: jüngste Rīga-Gegentorspitzen (Rückblick Riga–Atalanta 1:6)."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Insgesamt höchstens drei Tore.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Rīga mit Gegentorausreissern; Heimstärke Banja Lukas alt und klein (Master).",
+     "quellen": []
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] A1 NICHT_PRUEFBAR (Elo-Abstände fehlen), Basis-Elo gleichauf. [FORM] beide Blöcke leer; Master nennt Heimevidenz 'old and small'."
+   },
+   "verfuegbarkeit": [],
+   "momentum": "SPORT: keine Daten, keine Recherche. | ECOBET: kein Team schwer lesbar. | MODELL: Stability MITTEL 46.7. | MARKT: Preis implizit roh 67 %.",
+   "stability_kritik": "Stability MITTEL (Rang 10, 46.7, Abzug -12) | KONFLIKT: keiner | GEGENBELEG: Rīga-Gegentoranfälligkeit (Atalanta 1:6) als Schwanzrisiko | AUFGELOEST.",
+   "profil_hinweise": "WETTBEWERB: keine Daten | GRUPPE: Match Total Under: keine Daten | ZELLE: keine | TEAM: keine | TYP/KONSTELLATION: ausgeglichenes Duell mit schwächerer Rīga-Abwehr | STABILITY: kein Trefferbild.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS).",
+    "UNDER_LINIE_ONE_SIDED_BLOWOUT | Stufe 1 | trifft nicht zu | Kein klarer Favorit, daher kein Blowout-Muster erwartet."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Rīga-Gegentoranfälligkeit | Annahme 1 | Bruch: vier Tore | Hinweis heute: Rückblick 1:6 (nur Einzelfall)\nURTEIL: VORSICHT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[RELEVANT] Offenes Spiel → Annahme 1 → Bruch: vier oder mehr Tore",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Match Total Under 3.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.5,
+    "quote_quelle": "ODDS",
+    "einstufung": "VERTRETBAR",
+    "skip_art": "KEIN_SKIP",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "B. Banja Luka Team Goals Under 2.5",
+     "quote": 1.33,
+     "urteil": "SAFE (SUPPLEMENT), enger gebunden an Heimteam."
+    },
+    {
+     "markt": "Both Teams To Score: Yes",
+     "quote": 1.527,
+     "urteil": "Rohtabelle."
+    }
+   ],
+   "luecken": [
+    "Keine eigene Aufstellungs- und Verletzungsrecherche für dieses Spiel durchgeführt (Recherchebudget der Sitzung begrenzt); Verfügbarkeit nur aus der Eingabe.",
+    "AGGRESSIVE-Markt ohne Quote",
+    "Beide Formblöcke leer"
+   ],
+   "zeit": {
+    "nr": "12",
+    "match": "B. Banja Luka – Rīga FC",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:17Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "UECL2627_db3dea759dc1",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Match Total Under 3.5",
+    "quote": 1.46
+   },
+   "blind": {
+    "ki_top_markt": "Jablonec or Draw",
+    "begruendung": "Elo 1551 gegen 1388, Heimvorteil. Doppelchance bildet Hauptwelt ab."
+   },
+   "hauptwelt": "Jablonec gewinnt knapp, Iberia trifft kaum (1:0, 2:0).",
+   "gegenwelt": "Iberia trifft und Jablonec antwortet (1:1, 2:1).",
+   "bruchmechanismus": {
+    "beschreibung": "Offenes Spiel mit vier oder mehr Toren.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Master: Iberia in 4 von 8 Auswärtsspielen mit eigenem Tor; kein Offenheitshinweis."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Insgesamt höchstens drei Tore.",
+     "tragfaehig": "JA",
+     "begruendung": "Iberia Elo 1388, offenes Torfest unwahrscheinlich; aber ohne Formdaten.",
+     "quellen": []
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] A1 NICHT_PRUEFBAR. [FORM] beide Blöcke leer; Quote-Stand 02:38Z."
+   },
+   "verfuegbarkeit": [],
+   "momentum": "SPORT: keine Daten, keine Recherche. | ECOBET: kein Team schwer lesbar. | MODELL: Stability MITTEL 46.7 (Rang 11). | MARKT: Preis roh 68 %.",
+   "stability_kritik": "Stability MITTEL (Rang 11, 46.7, Abzug -12) | KONFLIKT: keiner | GEGENBELEG: Iberia-Auswärtsprofil | AUFGELOEST.",
+   "profil_hinweise": "WETTBEWERB: keine Daten | GRUPPE: keine Daten | ZELLE: keine | TEAM: keine | TYP/KONSTELLATION: Heimfavorit gegen georgischen Aussenseiter | STABILITY: kein Trefferbild.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS).",
+    "UNDER_LINIE_ONE_SIDED_BLOWOUT | Stufe 1 | trifft zu (schwach) | Heimfavorit gegen schwachen Gast kann hoch gewinnen (4+ Tore); Hinweis."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Heimfavorit gewinnt hoch | Annahme 1 | Bruch: 4:0, 4:1 | Hinweis heute: Elo-Abstand 163, keine Daten\nURTEIL: VORSICHT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[RELEVANT] Hoher Heimsieg → Annahme 1 → Bruch: vier Jablonec-Tore",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Match Total Under 3.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.46,
+    "quote_quelle": "ODDS",
+    "einstufung": "VERTRETBAR",
+    "skip_art": "KEIN_SKIP",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "Iberia 1999 Team Goals Under 1.5",
+     "quote": 1.2,
+     "urteil": "SAFE (SUPPLEMENT), Aussenseiterseite."
+    },
+    {
+     "markt": "Both Teams To Score: No",
+     "quote": 1.869,
+     "urteil": "AGGRESSIVE (ODDS)."
+    }
+   ],
+   "luecken": [
+    "Keine eigene Aufstellungs- und Verletzungsrecherche für dieses Spiel durchgeführt (Recherchebudget der Sitzung begrenzt); Verfügbarkeit nur aus der Eingabe.",
+    "Beide Formblöcke leer"
+   ],
+   "zeit": {
+    "nr": "13",
+    "match": "Jablonec – Iberia 1999",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:17Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "UECL2627_fef3b5b02440",
+   "status": "ANALYSIERT",
+   "urteil": "BESTAETIGT",
+   "favourite": {
+    "markt": "Getafe Team Goals Under 1.5",
+    "quote": 1.25
+   },
+   "blind": {
+    "ki_top_markt": "Getafe Team Goals Under 1.5",
+    "begruendung": "Getafe Ø 0.5 Tore, L5 fünfmal torlos (scoreless 1.0), xG 0.85; Ajax zuhause mit vielen Ausfällen, aber Getafes Angriff dürftig."
+   },
+   "hauptwelt": "Ajax gewinnt (2:0, 1:0, 3:0), Getafe bleibt torlos.",
+   "gegenwelt": "Getafe nutzt Ajax-Lücken und trifft zweimal (1:2, 2:2).",
+   "bruchmechanismus": {
+    "beschreibung": "Getafe erzielt zwei Tore.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Getafe L5 0.0 Tore, season 0.5 Tore/Spiel, xG 0.85, 2.4 Schüsse aufs Tor; Ajax 0:2 bei St. Truiden zuletzt (S1) – Heimabwehr kein Bollwerk."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Getafe erzielt höchstens ein Tor.",
+     "tragfaehig": "JA",
+     "begruendung": "Getafe Saison Ø 0.5 Tore, L5 komplett torlos, xG 0.85 (Eingabe); Ajax-Ausfälle sind vorwiegend Offensive (ter Stegen im Tor aber out).",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "annahme": "Ajax-Abwehr/Tor stabil genug.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Ter Stegen out, Wijndal out, Ajax zuletzt 0:2 bei St. Truiden (S1); Getafe aber mit eigenen Ausfällen (Djené, Carvajal, Femenía, Uche, Mangala).",
+     "quellen": [
+      "S1"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "JA",
+    "befund": "[XG] Getafe xG 0.85 deckt sich mit Toren 0.5 – keine Unterperformance. [VERFÜGBARKEIT] Eingabe stimmt mit Mastersicht überein (Getafe Ausfälle in Abwehr und Angriff). [A1] gering."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Marc-André ter Stegen",
+     "team": "Ajax",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Torwart out; Getafe-Under-Linie kaum betroffen (Getafe-Torgefahr gering) (Eingabe).",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "spieler": "Kasper Dolberg / Marcos Leonardo",
+     "team": "Ajax",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Offensive Ausfälle: Ajax-Tore weniger sicher, aber irrelevant für Getafe-Linie (Eingabe).",
+     "quellen": []
+    },
+    {
+     "spieler": "Djené / Dani Carvajal / Kiko Femenía / Orel Mangala / Christantus Uche",
+     "team": "Getafe",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Getafe weiter geschwächt, Torgefahr sinkt (Eingabe).",
+     "quellen": []
+    }
+   ],
+   "momentum": "SPORT: Getafe L5 0.0 Tore, 2.0 Gegentore, xG 0.85/xGA 2.44 (n=5); Saison 0.5 Tore (n=16); Ajax ohne Daten. | ECOBET: kein Team schwer lesbar. | MODELL: Stability HOCH 65.0 (Rang 1). | MARKT: Team-Tore Under 84 % Treffer bei roh 79 % (43 Fälle).",
+   "stability_kritik": "Stability HOCH (Rang 1, 65.0, Abzug -9) | KONFLIKT: keiner | GEGENBELEG: Getafe-Torflaute wird durch xG und Schüsse gedeckt, Ajax-Heim aber verwundbar (0:2 bei St. Truiden, S1) | AUFGELOEST. Ich traue der Stabilität hier.",
+   "profil_hinweise": "WETTBEWERB: keine Daten | GRUPPE: Team-Tore Under 79 % (n=63) | ZELLE: keine | TEAM: A6 nicht ausgelöst | TYP/KONSTELLATION: torschwacher Gast ohne Stammkräfte, Gastgeber mit Torwartproblem | STABILITY: kein Trefferbild.",
+   "anomalien": [],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (nur Stufe-1-Rückblickfälle: UNDER_LINIE_ONE_SIDED_BLOWOUT, OVER_1_5_KURZER_PREIS).",
+    "UNDER_LINIE_ONE_SIDED_BLOWOUT | Stufe 1 | trifft nicht zu | Under-Seite ist hier der Aussenseiter mit nachgewiesener Torflaute."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Ajax-Torwartwechsel und Heimabwehr | Annahme 2 | Bruch: Getafe trifft zweimal | Hinweis heute: 0:2 bei St. Truiden (S1), ter Stegen out\nR2 [NEBENSAECHLICH] Getafe-Ausfälle | Annahme 1 | Bruch: keiner | Hinweis heute: Eingabe\nURTEIL: BESTAETIGT. Reihenfolge: blind-Datei zuerst gelesen, blinde Einschätzung in ARBEIT.md notiert, erst danach ecobet-Datei geöffnet. Blindvotum nur aus Eingabe (Elo, Form, Ausfälle) und allgemeinem Wissen; keine unabhängige Recherche in der Blindphase. Stärkster Einwand gegen mein Urteil: Das Hauptrisiko könnte stärker wiegen, als die Datenlage zeigt; Antwort: die Verlustresultate sind benannt, aber keine Aufstellung bestätigt. Recherchetiefe: begrenzt (siehe luecken); Kerngegenprobe aus Eingabe, Master-Logik und Quotentabelle.",
+   "hauptrisiko": "[RELEVANT] Ajax-Torwart/Abwehr → Annahme 2 → Bruch: Getafe trifft zweimal",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://www.sportsmole.co.uk/football/getafe/europa-conference-league/preview/ajax-vs-getafe-prediction-team-news-lineups_611241.html",
+     "datum": "2026-12-17",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Ajax verlor zuletzt 0:2 bei St. Truiden, gewann zuvor 4:0 gegen Thun; Ajax jagt Top-8, Getafe steht ausserhalb der Top 24."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Getafe Team Goals Under 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.25,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "VERTRETBAR",
+    "skip_art": "KEIN_SKIP",
+    "warum_nicht_favourite": "Kein Marktwechsel: Empfehlung bleibt der ECOBET-FAVOURITE; Alternativen nur zur Einordnung, keine eigene vollständige Prüfung."
+   },
+   "alternativen": [
+    {
+     "markt": "Getafe Team Goals Under 0.5",
+     "quote": 2.38,
+     "urteil": "AGGRESSIVE, strengere Teilmenge, braucht Zu-null."
+    },
+    {
+     "markt": "Ajax to win",
+     "quote": 1.424,
+     "urteil": "BALANCED, ohne Ajax-Dolberg/Leonardo riskanter."
+    }
+   ],
+   "luecken": [
+    "Aufstellungen unbestätigt",
+    "Ajax ohne Formblock",
+    "Nur eine Quelle (S1)",
+    "FAVOURITE nur über SUPPLEMENT (5 Anbieter)"
+   ],
+   "zeit": {
+    "nr": "14",
+    "match": "Ajax – Getafe",
+    "anpfiff_utc": "2026-12-17T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-17T07:15:17Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  }
+ ],
+ "publication_id": "2026-12-17_COWORK_0820",
+ "status": "OK",
+ "date": "2026-12-17",
+ "veroeffentlichung": {
+  "eingang_utc": "2026-12-17T07:15:20Z",
+  "eingang_ch": "17.12.2026 08:15:20",
+  "publiziert_utc": "2026-12-17T07:20:03Z",
+  "publiziert_ch": "17.12.2026 08:20:03",
+  "gegencheck_sha256": "b269a3d31c6db316f71079d19e13e332632eebea6780edd6164356fd1f876e82",
+  "auftrag_sha256": "24aaf13a518c7426508351be16a4b4053f0e41f9ed51198e3159674f502d6e3d",
+  "paket_sha256": "81c45e74093cf5ade9eaa0525cd44b6ac0e4e2b2c8d7c142dbd144075fc37d58",
+  "warnungen": []
+ },
+ "master_kontext": {
+  "quelle": "2026-12-17_0306.json",
+  "master_spiele": 17,
+  "ausgeschlossen": [
+   {
+    "fixture_id": "UECL2627_02ae0d7a2c11",
+    "grund": "Status NICHT_ANALYSIERBAR_OHNE_CLUBELO: ClubElo fehlt fuer Sint-Truiden: blinde Elo-Basis (Phase A) nicht berechenbar, nichts geschaetzt",
+    "match": "Lugano – Sint-Truiden"
+   },
+   {
+    "fixture_id": "UECL2627_ca66e6d52c39",
+    "grund": "Status NICHT_ANALYSIERBAR_OHNE_CLUBELO: ClubElo fehlt fuer Trabzonspor: blinde Elo-Basis (Phase A) nicht berechenbar, nichts geschaetzt",
+    "match": "Red Star – Trabzonspor"
+   },
+   {
+    "fixture_id": "UECL2627_cffa57bc4eb5",
+    "grund": "Status NICHT_ANALYSIERBAR_OHNE_CLUBELO: ClubElo fehlt fuer Inter d'Escaldes: blinde Elo-Basis (Phase A) nicht berechenbar, nichts geschaetzt",
+    "match": "Inter d'Escaldes – AGF"
+   }
+  ],
+  "spiele": {
+   "UECL2627_fef3b5b02440": {
+    "home": "Ajax",
+    "away": "Getafe",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Getafe Team Goals Under 1.5",
+    "stab_rang": 1,
+    "stab_stufe": "HOCH",
+    "stab_score": 65.0,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_6ecd971b0611": {
+    "home": "Atalanta",
+    "away": "Mjällby",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Mjällby Team Goals Under 1.5",
+    "stab_rang": 2,
+    "stab_stufe": "HOCH",
+    "stab_score": 60.0,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_819f1780815c": {
+    "home": "Twente",
+    "away": "FC Kairat",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "FC Kairat Team Goals Under 1.5",
+    "stab_rang": 3,
+    "stab_stufe": "HOCH",
+    "stab_score": 58.0,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_7897862c9e7c": {
+    "home": "Monaco",
+    "away": "Lincoln FC",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Lincoln FC Team Goals Under 1.5",
+    "stab_rang": 4,
+    "stab_stufe": "HOCH",
+    "stab_score": 58.0,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_7967e9ddb88e": {
+    "home": "Midtjylland",
+    "away": "Hajduk Split",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Hajduk Split Team Goals Under 1.5",
+    "stab_rang": 5,
+    "stab_stufe": "HOCH",
+    "stab_score": 56.7,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_6c0abd38baa2": {
+    "home": "Panathinaikos",
+    "away": "Brighton",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Brighton Team Goals Under 2.5",
+    "stab_rang": 6,
+    "stab_stufe": "HOCH",
+    "stab_score": 55.7,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_9a46f7989be3": {
+    "home": "CSKA Sofia",
+    "away": "Thun",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "CSKA Sofia Team Goals 1-3",
+    "stab_rang": 7,
+    "stab_stufe": "HOCH",
+    "stab_score": 55.0,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_5142ffd3eafe": {
+    "home": "Nordsjælland",
+    "away": "KuPS",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "KuPS Team Goals Under 2.5",
+    "stab_rang": 8,
+    "stab_stufe": "MITTEL",
+    "stab_score": 48.0,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_02ae0d7a2c11": {
+    "home": "Lugano",
+    "away": "Sint-Truiden",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Sint-Truiden Team Goals Under 2.5",
+    "stab_rang": 9,
+    "stab_stufe": "MITTEL",
+    "stab_score": 47.0,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_d20b10ae6e88": {
+    "home": "B. Banja Luka",
+    "away": "Rīga FC",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Match Total Under 3.5",
+    "stab_rang": 10,
+    "stab_stufe": "MITTEL",
+    "stab_score": 46.7,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_db3dea759dc1": {
+    "home": "Jablonec",
+    "away": "Iberia 1999",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Match Total Under 3.5",
+    "stab_rang": 11,
+    "stab_stufe": "MITTEL",
+    "stab_score": 46.7,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_1496b1bf1d89": {
+    "home": "Gent",
+    "away": "Brann",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Brann Team Goals Under 2.5",
+    "stab_rang": 12,
+    "stab_stufe": "MITTEL",
+    "stab_score": 46.0,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_cffa57bc4eb5": {
+    "home": "Inter d'Escaldes",
+    "away": "AGF",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Inter d'Escaldes Team Goals Under 2.5",
+    "stab_rang": 13,
+    "stab_stufe": "MITTEL",
+    "stab_score": 46.0,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_0f9adefbba56": {
+    "home": "Kauno Žalgiris",
+    "away": "Freiburg",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Match Total Over 1.5",
+    "stab_rang": 14,
+    "stab_stufe": "NIEDRIG",
+    "stab_score": 39.3,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_c67431d8d856": {
+    "home": "CS U Craiova",
+    "away": "FC Copenhagen",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Match Total Over 1.5",
+    "stab_rang": 15,
+    "stab_stufe": "NIEDRIG",
+    "stab_score": 38.6,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_ca66e6d52c39": {
+    "home": "Red Star",
+    "away": "Trabzonspor",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Trabzonspor Team Goals Over 0.5",
+    "stab_rang": 16,
+    "stab_stufe": "NIEDRIG",
+    "stab_score": 31.7,
+    "stab_ampel": "YELLOW"
+   },
+   "UECL2627_27e7e046dd00": {
+    "home": "Pafos FC",
+    "away": "Hearts",
+    "wettbewerb": "UEFA Conference League",
+    "anpfiff_utc": "2026-12-17T20:00:00+00:00",
+    "favourite": "Match Total Over 1.5",
+    "stab_rang": 17,
+    "stab_stufe": "NIEDRIG",
+    "stab_score": 30.5,
+    "stab_ampel": "YELLOW"
+   }
+  }
+ }
+}
