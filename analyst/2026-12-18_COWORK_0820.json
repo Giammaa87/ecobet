@@ -1,0 +1,949 @@
+{
+ "schema": "ECOBET_COWORK_GEGENCHECK_V1",
+ "datum": "2026-12-18",
+ "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+ "sitzung": {
+  "start_ch": "2026-12-18 08:10",
+  "ende_ch": "2026-12-18 08:15",
+  "reihenfolge_blind_dann_ecobet": true,
+  "anzahl_suchen": 14,
+  "hinweise": [
+   "Kern für alle 3 Spiele; Vertiefung nur bei Auslöser (Bayern 6.4a, Inter Verfügbarkeitswiderspruch) in knapper Form.",
+   "Ungeklärte Leitfragen: Bayern: Olise/Urbig-Einsatz; Inter: Thuram/Bastoni/Diouf-Status; Lazio: Zaccagni.",
+   "Abrufbudget: begrenzt, Suchauszüge teils nicht geöffnet (siehe grenzen). Zahl der Suchen und Abrufe aus dem Verlauf gezählt aus dem Verlauf (7 Suchen, 7 Seitenabrufe), kein Systemzähler.",
+   "Auswahlmarkierung: alle drei NEIN; keine KI-Tickets.",
+   "Rückblick: 10 Einträge geschrieben, Ticket-Rückblick nicht möglich (keine TICKETS.md)."
+  ]
+ },
+ "rueckblick": [
+  {
+   "fixture_id": "ESP2627_3ce9d54db0ae",
+   "datum": "2026-12-11",
+   "ursachenklasse": "SYSTEMATISCHER_FEHLER_VERDACHT",
+   "muster_schluessel": "TEAMTORE_OVER_0_5_NUR_ALS_SICHER_GEWERTET",
+   "analyse": {
+    "warum_bestaetigt": "Ich bestätigte Sevilla Team Goals Over 0.5 (1.19), weil 'Sevilla fast immer trifft'; getragen von Ligatoren/xG 1.41, aber ohne Belege zur Elche-Defensive unter neuem Trainer.",
+    "uebersehene_warnsignale": "Trainerwechsel mit Elche-Kompaktheit stand als R1 NEBENSAECHLICH im Register; er hätte als Bruchpfad 0:0 gelten müssen. Quote 1.19 verlangte fast sechs Gewinne je Verlust.",
+    "richtig_erkannt": "Der Bruch '0:0 oder 1:0' war richtig benannt, nur zu niedrig klassifiziert.",
+    "ueberbewertet": "Der Elo-Konflikt, der nur Richtungsmärkte betrifft.",
+    "marktwechsel": "Kein Wechsel; geprüfte Alternativen: Sevilla or Draw 1.241 hätte gewonnen, Over 1.5 verlor.",
+    "rang_einordnung": "Rang 1 von 4 war zu hoch: Hauptrisiko NEBENSAECHLICH eingestuft, obwohl es den Markt allein kippen konnte."
+   }
+  },
+  {
+   "fixture_id": "GER2627_d040e837e68a",
+   "datum": "2026-12-11",
+   "ursachenklasse": "FACHLICHE_FEHLINTERPRETATION",
+   "analyse": {
+    "warum_bestaetigt": "Schalke Team Goals Under 1.5 (1.52) bestätigt, weil Angriff schwach (0.5 Tore) und Verlust nur bei zwei Gegentoren.",
+    "uebersehene_warnsignale": "R2 (xG über Ausbeute) und R1 (umgebaute HSV-Abwehr ohne Omari) waren beide RELEVANT und trotzdem BESTAETIGT; die Mindestkonsistenz (zwei relevante Risiken an zwei Annahmen) hätte VORSICHT verlangt.",
+    "richtig_erkannt": "Beide Risiken (Omari-Ausfall, Schalke-xG) wurden im Register genannt und der Bruch (zwei Tore nach Ballverlusten) war richtig beschrieben.",
+    "ueberbewertet": "Heimserie des HSV als Gegenargument.",
+    "marktwechsel": "Kein Wechsel; Hamburger SV or Draw 1.368 und andere Märkte verloren ebenfalls.",
+    "rang_einordnung": "Rang 2 von 4 / Verwertung 1 war zu hoch; ein Spitzenplatz hätte beide Risiken ausdrücklich entkräften müssen."
+   }
+  },
+  {
+   "fixture_id": "ESP2627_87dfe3d1697d",
+   "datum": "2026-12-12",
+   "ursachenklasse": "SPORTLICHE_VARIANZ",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: VORSICHT für Under 4.5 (1.1), weil Levante (xGA 2.12) und Alavés wacklig.",
+    "uebersehene_warnsignale": "Das Gleichartige 2:4 Arsenal–Real vom 9.12. war als Einwand genannt, die Antwort (Levante trifft selten) trug.",
+    "richtig_erkannt": "Bruchpfad 'früher Treffer, Schlagabtausch bis 3:2' wurde richtig als RELEVANT benannt, das Ergebnis 3:3 (sechs Tore) liegt im Varianzbereich.",
+    "ueberbewertet": "Nichts erkennbar.",
+    "marktwechsel": "Kein Wechsel; die Quote 1.1 zahlte das Risiko von fünf plus Toren kaum (Preisarithmetik).",
+    "rang_einordnung": "Rang 9 von 21 / Verwertung 19 passte: sportlich vertretbar, wirtschaftlich dünn."
+   }
+  },
+  {
+   "fixture_id": "ESP2627_9466ef3b5b3a",
+   "datum": "2026-12-12",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: VORSICHT; Betis Team Goals Over 1.5 verlangt zwei Tore trotz Ausfällen.",
+    "uebersehene_warnsignale": "Keine zusätzlichen; zwei von vier Master-Spielständen hatten nur ein Betis-Tor.",
+    "richtig_erkannt": "Ausfälle und Europapokal als Bruch (nur ein Betis-Tor) eingestuft; 1:1 trat ein.",
+    "ueberbewertet": "Nichts.",
+    "marktwechsel": "Kein Wechsel; Real Betis or Draw 1.132 hätte gewonnen, wurde aber nicht empfohlen.",
+    "rang_einordnung": "Rang 16 von 21 / Verwertung 10: Urteil und Rang stimmten."
+   }
+  },
+  {
+   "fixture_id": "FRA2627_571ec9336d4b",
+   "datum": "2026-12-12",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: VORSICHT für Brest to win (1.75), wegen Remis durch ungenutzte Chancen.",
+    "uebersehene_warnsignale": "Keine.",
+    "richtig_erkannt": "R1 'Remis durch xGA 1.65 gegen GA 0.8' benannte genau den Verlustpfad (0:1 Auswärtssieg Troyes liegt ebenfalls im Rahmen).",
+    "ueberbewertet": "Nichts.",
+    "marktwechsel": "Kein Wechsel; Brest or Draw 1.196 verlor ebenfalls.",
+    "rang_einordnung": "Rang 19 von 21 passte."
+   }
+  },
+  {
+   "fixture_id": "FRA2627_91a815af9c11",
+   "datum": "2026-12-12",
+   "ursachenklasse": "SYSTEMATISCHER_FEHLER_VERDACHT",
+   "muster_schluessel": "TEAMTORE_OVER_0_5_NUR_ALS_SICHER_GEWERTET",
+   "analyse": {
+    "warum_bestaetigt": "Le Mans Team Goals Over 0.5 (1.25) BESTAETIGT, weil Gegner Le Havre 'fast immer Tore zulässt'.",
+    "uebersehene_warnsignale": "Bourabaa-Ausfall und Le Mans' geringe Torerwartung standen als NEBENSAECHLICH im Register; Le Mans trifft nicht besonders viel (Einwand selbst genannt).",
+    "richtig_erkannt": "Bruch 'Le Mans torlos' korrekt benannt.",
+    "ueberbewertet": "Gegnerische Abwehrschwäche als Garantie für ein eigenes Tor.",
+    "marktwechsel": "Kein Wechsel; Alternativen verloren ebenfalls.",
+    "rang_einordnung": "Rang 6 / Verwertung 1 war zu hoch; hier kein Konflikt-Check zwischen Ausfall und Annahme."
+   }
+  },
+  {
+   "fixture_id": "FRA2627_bfc3fe1da80f",
+   "datum": "2026-12-12",
+   "ursachenklasse": "FACHLICHE_FEHLINTERPRETATION",
+   "analyse": {
+    "warum_bestaetigt": "Strasbourg or Draw (1.25) BESTAETIGT, weil 'Angers trifft kaum'.",
+    "uebersehene_warnsignale": "R1 RELEVANT (Elo ohne Anpassung, Antwi/Doukouré out, wackelige Abwehr) wurde bei BESTAETIGT nicht ausreichend gegen die Mindestkonsistenz gewogen.",
+    "richtig_erkannt": "Bruch 'Angers gewinnt 2:1' beschrieben, Resultat 1:0 lag im Korridor.",
+    "ueberbewertet": "Angers' Torflaute als Garantie.",
+    "marktwechsel": "Kein Wechsel; Strasbourg to win und Team-Goals-Over-0.5 verloren ebenfalls.",
+    "rang_einordnung": "Rang 5 von 21 / Verwertung 3 zu hoch bei einem RELEVANT-Risiko an der Hauptannahme."
+   }
+  },
+  {
+   "fixture_id": "GER2627_338ff73adb99",
+   "datum": "2026-12-12",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: VORSICHT für Paderborn or Draw (1.431), schwache Zelle 3/8.",
+    "uebersehene_warnsignale": "Keine zusätzlichen.",
+    "richtig_erkannt": "Richtung bei Elo +9 offen, Paderborn xGA 2.05 (n=12); Elversberg-Sieg als Bruch benannt; Resultat 1:4 war extrem, aber der Pfad war genannt.",
+    "ueberbewertet": "Nichts.",
+    "marktwechsel": "Kein Wechsel; Match Total Over 1.5 1.134 hätte gewonnen, wurde nicht empfohlen.",
+    "rang_einordnung": "Rang 15 von 21 passte."
+   }
+  },
+  {
+   "fixture_id": "GER2627_8f237708fde9",
+   "datum": "2026-12-12",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: VORSICHT; Leipzig or Draw (1.265) trotz Qualitätsvorsprung.",
+    "uebersehene_warnsignale": "Keine.",
+    "richtig_erkannt": "R1 'Köln gewinnt 2:1/3:2' (Belastung, Innenverteidiger out) trat ein, 4:1.",
+    "ueberbewertet": "Leipzigs H2H 4-0 als Sicherheit; Antwort war schon im Urteil relativiert.",
+    "marktwechsel": "Kein Wechsel; Over 2.5 1.366 gewann, hatte ich aber nur als Alternative geprüft.",
+    "rang_einordnung": "Rang 10 von 21 passte."
+   }
+  },
+  {
+   "fixture_id": "ITA2627_d8f9e1c776fa",
+   "datum": "2026-12-12",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: VORSICHT für Lecce Draw No Bet (1.868), Überlegenheit knapp (Elo leicht für Sassuolo).",
+    "uebersehene_warnsignale": "Keine zusätzlichen.",
+    "richtig_erkannt": "R1 'Sassuolo führt früh, Lecce findet nicht zurück' trat ein (0:1); Under 3.5 gewann, aber nicht empfohlen.",
+    "ueberbewertet": "R3 (Abwehrchaos) nebensächlich.",
+    "marktwechsel": "Kein Wechsel; DNB blieb trotz Risiko die Empfehlung, Rang 20 / Verwertung 14 war ehrlich niedrig.",
+    "rang_einordnung": "Rang 20 von 21 passte; relevant für heute: Lecce ist daheim torschwach."
+   }
+  }
+ ],
+ "ranking_qualitaet": [
+  {
+   "rang": 1,
+   "fixture_id": "ITA2627_07094fd46f48",
+   "urteil": "BESTAETIGT",
+   "kurz": "B:hoch | F:niedrig (Markt-Fragilität: ein 0:0/1:0/0:1 bricht ihn) | E:mittel (Verfügbarkeit nur voraussichtliche Elf, Kernannahmen mit Quelle) — vor Inter, weil zwei unabhängige Wege zu zwei Toren und kein BEDINGT-Kern; Inter hängt an Rotation/Verfügbarkeit."
+  },
+  {
+   "rang": 2,
+   "fixture_id": "ITA2627_3fce76e7505f",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Annahme-/Daten-Fragilität: Rotation und Elo-Fallback) | E:mittel (Widerspruch Paket vs. Quellen) — vor Bayern, weil Lecce zuhause torschwach und H2H klar; Bayern hat drei BEDINGT-Annahmen und Olise offen."
+  },
+  {
+   "rang": 3,
+   "fixture_id": "GER2627_8d13c9861179",
+   "urteil": "VORSICHT",
+   "kurz": "B:niedrig | F:hoch (Daten-/Annahme-Fragilität: Stärke ohne Kane/Musiala/Kimmich/Neuer nur Basis-Elo) | E:niedrig (Olise/Urbig offen, Tipp-Seite UNKLAR, Master Bayern 1/5) — hinter Inter, weil der Siegmarkt an drei BEDINGT-Annahmen hängt und ECOBET Bayern-Tore zuletzt viermal überschätzt hat."
+  }
+ ],
+ "ranking_verwertung": [
+  {
+   "rang": 1,
+   "fixture_id": "ITA2627_3fce76e7505f",
+   "markt": "Inter to win",
+   "quote": 1.283,
+   "einstufung": "VERTRETBAR",
+   "kurz": "AUSWAHL: NEIN | Sportlich tragfähig (Lecce 1S-0U-6N zuhause, Inter 13/13 Zelle), aber Verfügbarkeitswiderspruch (Thuram/Bastoni/Diouf) und Rotation vor Supercoppa offen; Restrisiko 1:1/0:0; Quote 1.283 (ODDS), ein Verlust braucht rund 3.5 Gewinne."
+  },
+  {
+   "rang": 2,
+   "fixture_id": "ITA2627_07094fd46f48",
+   "markt": "Match Total Over 1.5",
+   "quote": 1.079,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Sportlich belastbar (BESTAETIGT), aber Preis zu niedrig (ein Verlust braucht rund 13 Gewinne), Restrisiko 0:0/1:0/0:1; Quote 1.079 (ODDS); kein Wechsel auf strengere Alternativen. Rang 2 ohne Markierung, weil Rangvorteil der höheren Belastbarkeit durch Preis aufgehoben wird."
+  },
+  {
+   "rang": 3,
+   "fixture_id": "GER2627_8d13c9861179",
+   "markt": "FC Bayern München to win",
+   "quote": 1.342,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | VORSICHT, drei BEDINGT-Annahmen (Ausfälle, Remisweg, Tor-Ineffizienz), Olise/Urbig offen; Verlustpfade 0:0/1:1/1:2; Quote 1.342 (ODDS), ein Verlust braucht rund drei Gewinne."
+  }
+ ],
+ "anomalien": [
+  {
+   "beschreibung": "Alle drei FAVOURITES tragen Stability-Ampel YELLOW mit den gleichen Gründen (formale Fragilität, enge Pfadkonkurrenz) und niedrige Welten-/Pfadstützung bei den Richtungsmärkten (B_worlds 5.3/5.0): Die Ampel trennt die Spiele nicht.",
+   "fixtures": [
+    "ITA2627_07094fd46f48",
+    "GER2627_8d13c9861179",
+    "ITA2627_3fce76e7505f"
+   ],
+   "einordnung": "EINZELFALL"
+  },
+  {
+   "beschreibung": "Klumpenrisiko Datenlücke: A3 (keine strukturierten Verfügbarkeitsangaben der Phase Q) ist in allen drei Spielen NICHT_PRUEFBAR; bei Bayern und Inter wirken Ausfälle (Kane/Musiala/Kimmich/Neuer; Çalhanoğlu/Zielinski/Augusto, Thuram/Bastoni Minuten) direkt auf die Elo-Basis, die in beiden Spielen im BASE_FALLBACK läuft (LOW_PLAYER_VALUE_COVERAGE).",
+   "fixtures": [
+    "GER2627_8d13c9861179",
+    "ITA2627_3fce76e7505f"
+   ],
+   "einordnung": "EINZELFALL"
+  },
+  {
+   "beschreibung": "Klumpenrisiko Marktfamilie: Master-FAVOURITES in Spiel 02 und 03 sind Richtungsmärkte (Heim-/Auswärtssieg) zu Quoten 1.34/1.28 mit Favorit im Formtief oder Terminstress; beide hängen an der Annahme, dass die Basis-Stärke trotz Ausfällen trägt. Keine statistische Abhängigkeit zwischen den Spielen belegt.",
+   "fixtures": [
+    "GER2627_8d13c9861179",
+    "ITA2627_3fce76e7505f"
+   ],
+   "einordnung": "EINZELFALL"
+  },
+  {
+   "beschreibung": "Quellenwidersprüche zum Paket: Thuram/Bastoni/Diouf (Inter) und Zaccagni (Lazio) sind im Paket anders gemeldet als in den Vorberichten (Paket OUT/DOUBTFUL, Quellen Kurzeinsatz/Elf).",
+   "fixtures": [
+    "ITA2627_07094fd46f48",
+    "ITA2627_3fce76e7505f"
+   ],
+   "einordnung": "EINZELFALL"
+  }
+ ],
+ "lernnotizen": [
+  {
+   "text": "Team-Tore-Over-0.5-Märkte mit kurzer Quote (Sevilla 1.19, Le Mans 1.25) verloren am 11./12.12., beide mit nebensächlich eingestuftem Risiko; Fallzahl 2, nur Beobachtung.",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "TEAMTORE_OVER_0_5_NUR_ALS_SICHER_GEWERTET"
+  },
+  {
+   "text": "Bayern Team Goals Over 1.5: vier Fehlschläge in Folge (ZU_WENIGE 5): ECOBET überschätzt Bayern-Tore; heute Kane/Musiala fehlen, Beobachtung für Bayern-Märkte (Spiel 02).",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "BAYERN_TORE_UEBERSCHAETZT"
+  },
+  {
+   "text": "Bei BASE_FALLBACK trägt die Elo-Basis weder Ausfälle noch Sperren (Bayern, Inter); die Richtungsmärkte brauchen eigene Verfügbarkeitsbelege, sonst nur BEDINGT (Spiele 02, 03).",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "ELO_FALLBACK_BEI_AUSFAELLEN"
+  },
+  {
+   "text": "Kurze Quote (unter 1.1) bei sportlich robustem Totalmarkt ist wirtschaftlich selten attraktiv; Over 1.5 Frosinone-Lazio zu 1.079 = WENIG_ATTRAKTIV trotz BESTAETIGT (Spiel 01).",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "KURZE_QUOTE_HOHE_BESTAETIGUNG"
+  },
+  {
+   "text": "Rückblick-Auswahl ist nicht repräsentativ (nur Fehlschläge bevorzugt); aus den 10 Fällen keine Häufigkeiten ableiten.",
+   "status": "BEOBACHTUNG"
+  }
+ ],
+ "grenzen": [
+  "Keine bestätigten Aufstellungen für alle drei Spiele (Anpfiff 18:30/20:30/20:45 CH); nur voraussichtliche Elf und Vorberichte.",
+  "Verfügbarkeitsangaben meist einfach belegt, mehrere Quellen nur als Suchtreffer-Auszüge, nicht geöffnet (S3 Spiel 01, S4 Spiel 02, S2–S4 Spiel 03).",
+  "Elo-Fallback bei Bayern und Inter (LOW_PLAYER_VALUE_COVERAGE): Basis ohne Ausfälle.",
+  "Paketangaben 'eingeschraenkt', 'quoten_luecken' leer; Quotenstand früh am Tag (02:05–02:18 UTC), keine Quotenbewegung geprüft.",
+  "Keine eigenen Wahrscheinlichkeiten oder Value-Berechnungen; Preisarithmetik nur beschreibend.",
+  "Tiefe: Kern für alle drei Spiele; Vertiefung nur bei Auslöser (Bayern: Master-Konflikt Totalmarkt/Siegmarkt; Inter: Verfügbarkeitswiderspruch), Open Leitfrage Bayern: Olise/Urbig, Inter: Thuram/Bastoni/Diouf."
+ ],
+ "spiele": [
+  {
+   "fixture_id": "ITA2627_07094fd46f48",
+   "status": "ANALYSIERT",
+   "urteil": "BESTAETIGT",
+   "favourite": {
+    "markt": "Match Total Over 1.5",
+    "quote": 1.079
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 1.5",
+    "begruendung": "Blind aus Eingabe (Over 1.5 L10: Frosinone 0.9, Lazio 1.0; Tore L10 2.6/2.2 und 2.6/1.0) und Recherche (beide Teams offensiv, Frosinone zuhause 23 Tore in 8 Spielen laut Auszug S2). Verliert nur bei 0:0, 1:0, 0:1. Reihenfolge: blind zuerst, ECOBET danach. Übereinstimmung mit dem Master ist keine unabhängige Doppelbestätigung (gleiche Eingabedaten)."
+   },
+   "hauptwelt": "Offenes Spiel: Frosinone (4-2-3-1, hohe Schussvolumen 21 je Spiel L10) kreiert zuhause, lässt aber viel zu (GA 2.2 L10). Lazio (Tabellenführer, 39 P laut S2) mit leichtem Vorteil. Resultate 1:2, 2:2, 1:1, 0:2, 2:1.",
+   "gegenwelt": "Lazios Auswärtsabwehr (Ø 0.8 GA auswärts laut Master-Teambuch) hält Frosinone torlos und Lazio vergibt seine Chancen (xG-Ausbeute: Tore L10 2.6 gegen xG 1.74): 1:0, 0:1 oder 0:0. Zusätzlich möglich: Lazio mit Rotation/Zaccagni-Ausfall schwächer im Abschluss.",
+   "bruchmechanismus": {
+    "beschreibung": "Torarmes Spiel (0:0, 1:0, 0:1): Lazio-Finishing fällt auf xG-Niveau zurück und Frosinone trifft gegen eine Auswärtsabwehr mit nur 1.0 GA (L10) nicht oder nur einmal.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Kein belegter Hinweis auf Abschlussschwäche beider Seiten. Frosinone-Schüsse 21.2/Spiel L10, Lazio erzielte in allen 15 Saisonspielen (Master-Teambuch) mindestens ein Tor; Over 1.5 L10 0.9/1.0 (n=10). Fallzahl klein, Häufigkeit ist keine Wahrscheinlichkeit."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Lazio erzielt mindestens ein Tor (Auswärts-Torserie bleibt).",
+     "tragfaehig": "JA",
+     "begruendung": "Lazio scored in allen 15 Saisonspielen laut Master-Teambuch; L10 2.6 GF bei xG 1.74 – Ausbeute über xG, aber Mindestanforderung (1 Tor) niedrig. Zaccagni angeschlagen, Pedraza fraglich: Angriffsrolle ersetzbar (Noslin, Isaksen, Pinamonti, Cancellieri).",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "annahme": "Mindestens ein weiteres Tor fällt (Frosinone trifft oder Lazio trifft zweimal).",
+     "tragfaehig": "JA",
+     "begruendung": "Frosinone GF 2.6/2.2 (L10/L5), 8 Heimspiele mit 23 Toren (S2, Auszug); Lazio GA L5 1.0. Zwei Wege zum Over 1.5 (Frosinone-Tor oder Lazio-Doppelpack). Monterisi (F, Kapitän/IV-Rolle) gesperrt schwächt Frosinones Abwehr zusätzlich.",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "annahme": "Das Spiel ist ein reguläres Serie-A-Spiel ohne Sonderrahmen.",
+     "tragfaehig": "JA",
+     "begruendung": "Freitag 18:30, Stadio Stirpe, 16. Spieltag (S2). Kein Hinweis auf Besonderheiten; Lazio-Derby und Supercoppa-Fenster liegen davor/danach, nicht im Spiel."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "JA",
+    "befund": "[A6] Frosinone in ECOBET schwer lesbar (7/12; Torfehler ZU_VIELE 2) → betrifft Richtungs- und Totalmärkte mit Obergrenze, nicht die niedrige Untergrenze Over 1.5 (Annahme 2: Lücke, keine Verletzung). [A3] keine strukturierten Verfügbarkeitsdaten (NICHT_PRUEFBAR) → selbst recherchiert: Monterisi gesperrt (S2), Pedraza/Zaccagni fraglich (S2,S3); Master-Eingabe ohne diese Info → Wirkung auf Annahme 1 gering. [ELO] Match ACTIVE, Lazio-Seite PARTIAL (Wertdeckung 0.886), Anpassung +8.6 nur Richtung, für Over 1.5 ohne Bedeutung. [A2/A7] nicht ausgelöst."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Mattia Zaccagni",
+     "team": "Lazio",
+     "status": "FRAGLICH",
+     "wirkung": "Torgefahr/Standards links; Ersatz Cancellieri/Pinamonti. Wirkt auf Lazios Tor-Mindestanforderung kaum.",
+     "quellen": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Alfonso Pedraza",
+     "team": "Lazio",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Linksverteidiger, Ersatz Tavares/Pellegrini; kaum Marktbezug.",
+     "quellen": [
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Josip Šutalo",
+     "team": "Lazio",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Innenverteidiger; schwächt Lazios Abwehr leicht → eher pro Over.",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Ilario Monterisi",
+     "team": "Frosinone",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Gesperrt (Gelb-Summe, S2); Abwehr dünner → eher pro Over.",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Daniel Bîrligea",
+     "team": "Frosinone",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Ersatzstürmer, geringe Minuten (27); kaum Marktbezug.",
+     "quellen": []
+    }
+   ],
+   "momentum": "SPORT: Frosinone L5 NNSUS (n=5) Tore 2.2/2.4, xG 1.98/1.57; Lazio L5 USSUS Tore 2.0/1.0, xG 1.47/1.67 (n=5): Lazio über xG, Frosinone leicht über xG; Einordnung: Hinweis, kein Befund | ECOBET: Frosinone 7/12 (Beleg B), L5 4/5; Lazio 12/13, L5 5/5 – Frosinone schwer lesbar (A6), Lazio gut lesbar | MODELL: nur Momentaufnahme, Match ACTIVE, Basis -107 vs. angepasst -115.6, keine Entwicklung beurteilbar | MARKT: Match Over 127/155 (82%), letzte 25: 23/25; Preisbild 80% bei roh impliziert 84% (61 Fälle); Serie A 2.85 Tore/Spiel, Over 2.5 55% (Beleg A).",
+   "stability_kritik": "Stability HOCH, Rang 1 von 3, 56.2 Punkte (BREIT, Datenabzug -3): Traue ich für Over 1.5 weitgehend, weil die Untergrenze niedrig ist und zwei Wege führen (Frosinone-Tor / Lazio-Doppelpack). Kein materieller Master-KI-Konflikt (gleicher Markt wie mein blinder KI-Top). KONFLIKT: keiner | GEGENBELEG: nicht nötig | AUFGELOEST: Übereinstimmung entsteht aus gleichen Eingabedaten, keine unabhängige Bestätigung.",
+   "profil_hinweise": "WETTBEWERB: Serie A 2.85 Tore/Spiel, Over 2.5 55%, BTTS 52% (Beleg A, ECOBET 94/120) | GRUPPE: Match Over 127/155 (Beleg A), letzte 25: 23/25 | ZELLE: Match Total Over 1.5: 8/10 (Beleg C, klein) | TEAM: Frosinone 7/12 schwer lesbar, Lazio 12/13 | TYP/KONSTELLATION: offensiver Aufsteiger-Typ mit hoher Schussmenge und offener Abwehr zuhause gegen ergebnisstarken, ineffizienten-xG-Tabellenführer (eigene Beschreibung); Vergleichsfälle Over 1.5 zu Quoten 1.05–1.17: 4 von 5 HIT, 1 MISS (Leverkusen–Marseille 0:1) | STABILITY: kein Trefferbild nach Stufe im Paket.",
+   "anomalien": [
+    "Quote 1.079 bezahlt Verlust (1 Einheit) erst nach rund 13 Gewinnen (Preisarithmetik, kein Value-Urteil): wirtschaftlich dünn, sportlich robust.",
+    "A3 NICHT_PRUEFBAR: keine strukturierten Verfügbarkeitsdaten; selbst recherchiert, aber nur voraussichtliche Elf (EINZELFALL)."
+   ],
+   "fehlermuster": [
+    "Gedächtnis: nur Rückblick-Fälle, gedaechtnis.md leer. KURZE_QUOTE_HOHE_BESTAETIGUNG | Stufe 1 | trifft nicht zu | Rückblick-Fälle mit kurzer Quote verloren wegen übersehener Risiken; hier trägt der Markt zwei Wege und kein relevantes Risiko ist offen, Hinweis nur als Prüfauftrag erfüllt.",
+    "Rückblick Paderborn-Elversberg/Lecce-Sassuolo: Richtungsmärkte bei knappem Kräfteverhältnis scheiterten | Stufe 1 | trifft nicht zu | heute kein Richtungsmarkt."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Lazio-Finishing fällt auf xG-Niveau (Tore 2.6 vs xG 1.74 L10) und Frosinone bleibt harmlos | Annahme 2 | Bruch: 0:1 oder 1:0 | Hinweis heute: Frosinone xG 2.13 L10 gegen Lazio xGA 1.34 (Auszug), also kein Hinweis auf Torflaute (Quelle S1)\nR2 [NEBENSAECHLICH] Zaccagni fraglich, Pedraza out | Annahme 1 | Bruch: Lazio ohne Tor | Hinweis heute: Elf mit Zaccagni erwartet (S2, S3), Ersatz vorhanden\nR3 [NEBENSAECHLICH] Frosinone ECOBET schwer lesbar (A6) | Annahme 2 | Bruch: Modell überschätzt Frosinone | Hinweis heute: Fehler ZU_VIELE betrafen Obergrenzen, nicht Untergrenzen\nUrteil: Beide Kernannahmen halten; zwei unabhängige Wege zu mindestens zwei Toren; Hauptrisiko R1 wiegt nicht stärker, weil 0:1/1:0 bei einer Offensivbilanz von 2.6 GF/2.2 GA (L10, n=10) und mit gesperrtem Monterisi unter dem typischen Resultatbild liegen. Verlustpfade (6.7a): 0:0, 1:0, 0:1; keine PUSH-Linie. Stärkster Einwand: Lazio auswärts historisch zu null möglich (19 lange Auswärtsspiele, fünf torlos laut Master-Teambuch); Antwort: dann bräuchte Frosinone ebenfalls Tor-Flaute bei 21 Schüssen/Spiel. Wirtschaftlich: Quote 1.079, Nettogewinn 0.079 je Einheit, ein Verlust braucht rund 13 Gewinne: Preis zahlt Restrisiko kaum, daher WENIG_ATTRAKTIV. Quoten früh am Tag (02:05 UTC), Beinbruch Lazio-Aufstellung möglich. Reihenfolge: blind, dann ECOBET.",
+   "hauptrisiko": "[RELEVANT] Lazio-Finishing fällt zurück und Frosinone bleibt torlos → Annahme 2 → Bruch: 0:1/1:0 (0:0).",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://www.sisal.it/scommesse-matchpoint/blog/voci-di-spogliatoio/frosinone-lazio-pronostico-serie-a-2026-27",
+     "datum": "2026-12-16",
+     "art": "UNKLAR",
+     "aussage": "Wett-Blog: probabili formazioni (Zaccagni in Elf), Lazio Tabellenführer 39 P, Frosinone zuletzt Sieg in Udine; redaktioneller Tipp, kein Beleg für Ausfälle."
+    },
+    {
+     "id": "S2",
+     "url": "https://calciodangolo.com/frosinone-lazio-anteprima-probabili-formazioni-consigli-fantacalcio/",
+     "datum": "2026-12-16",
+     "art": "FACHMEDIUM",
+     "aussage": "Monterisi gesperrt, Pedraza fraglich, Zaccagni Training mit Ruhe aber im Elf-Tipp, Šutalo out; Frosinone 6. mit 27 P (3:2 in Udine), Lazio 1. mit 39 P; Heim/Auswärts-Bilanzen."
+    },
+    {
+     "id": "S3",
+     "url": "https://www.corrieredellosport.it/news/calcio/serie-a/lazio/2026/12/16-153344841/lazio_nuno_tavares_e_zaccagni_da_valutare",
+     "datum": "2026-12-16",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug (nicht geöffnet): Pedraza out wegen Muskelproblem, Pellegrini vertritt, Tavares und Zaccagni zu bewerten."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Match Total Over 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.079,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Marktwechsel: Der FAVOURITE ist zugleich mein blinder KI-Top und bleibt der sportlich belastbarste Markt; wirtschaftlich nicht attraktiv, weil Quote 1.079 das Restrisiko (0:0, 1:0, 0:1) kaum vergütet. Strengere Alternativen (Over 2.5 1.317, BTTS Ja 1.307) sind Teilmengen mit zusätzlicher Bedingung und werden nicht empfohlen."
+   },
+   "alternativen": [
+    {
+     "markt": "Match Total Over 2.5",
+     "quote": 1.317,
+     "urteil": "Teilmenge von Over 1.5, strengere Wette (verliert zusätzlich 1:1, 0:2, 2:0); nicht belastbarer, nur höhere Quote, nicht empfohlen."
+    },
+    {
+     "markt": "Beide Teams treffen: Ja",
+     "quote": 1.307,
+     "urteil": "Hängt an Frosinone-Tor und Lazio-Tor; Lazio-Clean-Sheet-Risiko, nicht empfohlen."
+    },
+    {
+     "markt": "Lazio Team Goals Over 1.5",
+     "quote": 1.56,
+     "urteil": "Hängt an Lazio-Doppelpack; Zaccagni fraglich, Master AGGRESSIVE, nicht empfohlen."
+    },
+    {
+     "markt": "Lazio or Draw",
+     "quote": 1.355,
+     "urteil": "Rohtabelle DC_X2; sportlich vertretbar, aber Richtungsmarkt mit Frosinone-Heimsieg als Verlustpfad (2:1, 3:2), nicht geprüft in voller Tiefe."
+    }
+   ],
+   "luecken": [
+    "Keine bestätigte Aufstellung (nur voraussichtliche Elf, Anpfiff 18:30, Frist 18:00).",
+    "Zaccagni und Pedraza je nur mit einer Quelle belegt (einfach belegt); S3 nur Suchauszug.",
+    "Keine Einzelresultate früherer Spiele per Recherche geprüft; Formblock-Anteile nur als Anteile mit n.",
+    "Schiedsrichter/Wetter nicht recherchiert (für Over 1.5 nachrangig).",
+    "Keine Quotenbewegung seit der frühen Tageserhebung geprüft."
+   ],
+   "zeit": {
+    "nr": "01",
+    "match": "Frosinone – Lazio",
+    "anpfiff_utc": "2026-12-18T17:30:00Z",
+    "anpfiff_ch": "18:30",
+    "frist_ch": "18:00",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-18T07:14:04Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "GER2627_8d13c9861179",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "FC Bayern München to win",
+    "quote": 1.342
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 1.5",
+    "begruendung": "Blind: Elo +296 für Bayern (BASE_FALLBACK, XI-Anpassung aus), aber Bayern ohne Kane, Musiala, Neuer, Kimmich (gesperrt), 2 Pflichtspielniederlagen in Folge (S2, Auszug); Bremen ohne Friedl, Stage, Regeer u.a. Richtungsmarkt erschien mir zu fragil, Over 1.5 verliert nur bei 0:0, 1:0, 0:1 (Bremen Over 1.5 L10 0.9, Bayern xG 3.08 L10). Reihenfolge: blind zuerst, dann ECOBET. Eingabe, nicht unabhängig hergeleitet: Elo, Form."
+   },
+   "hauptwelt": "Bayern dominiert Ballbesitz und Chancen (xG 3.08 L10, 20.7 Schüsse), Bremen ohne Stamm-IV Friedl; Heimsieg 2:1 oder 3:1, Bremen trifft per Standard/Füllkrug (acht Standardtore, Ligabestwert laut S1).",
+   "gegenwelt": "Bayern ohne Kane ineffizient (Tore L5 1.0 bei xG 1.82): 1:1 oder 1:0; Bremen-Konter/Standards bringen 1:2. Torarmes 0:0 als Randwelt.",
+   "bruchmechanismus": {
+    "beschreibung": "Bayern-Offensive bleibt ohne Kane und Musiala ineffizient, Bremen trifft per Standard (Füllkrug) und das Spiel endet 1:1 oder 1:2.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Bayern erzielte in den letzten vier Spielen nur drei Tore (S2, Auszug), verlor 1:3 in Hoffenheim und 3:5 gegen Slavia (S3, UNKLAR); Defensive ebenfalls anfällig. Dem gegenüber: Heimserie ungeschlagen, 27 Siege in 29 Duellen mit Bremen (S1), Bremen mit großen Ausfällen."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Bayern ist trotz der Ausfälle (Kane, Musiala, Neuer, Kimmich) stärker als Bremen in dieser Paarung und überträgt Kontrolle in ein positives Torverhältnis.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Kader-Ausfälle von vier Stammkräften sind mehrfach belegt (S1, S2, S3), das reale Kräfteverhältnis ist kleiner als der Elo-Abstand von 296 (Basis-Elo, keine XI-Anpassung). Bremen schwächer (Friedl, Regeer, Stage out), aber Torverwertung zweitbeste Liga (S2). Ob Olise spielt, ist offen.",
+     "quellen": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "annahme": "Bremen gleicht nicht aus bzw. gewinnt nicht (kein Remis, keine Niederlage).",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Bremen mit 3 Spielen ohne Sieg, aber 5 Comebacks (S2), Füllkrug 11 Ligatore. Bayern 5 Remis + 1 Niederlage in 13 Ligaspielen (S2). Remis-Pfad realistisch (1:1, 0:0).",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "annahme": "Bayerns Heim-Torproduktion (xG 3.08, 20.9 Schüsse) setzt sich auch ohne Kane in Tore um.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Tore L5 1.0 gegen xG 1.82; ECOBET-Team-Tor-Over-1.5-Zellen für Bayern 4 Fehlschläge in Folge (ZU_WENIGE 5). Ersatz im Sturm (Codjo-Evora, Díaz, Olise falls fit) unbelegt.",
+     "quellen": [
+      "S2"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] BASE_FALLBACK (LOW_PLAYER_VALUE_COVERAGE, beide Seiten SKIPPED): Elo-Gap 296 ist Langfristbasis und berücksichtigt weder Kane-Ausfall noch Kimmich-Sperre → Annahme 1 BEDINGT, Daten-Fragilität. [A2] Torpuffer negativ (-0.10 aller Spiele, xG +0.64): Bayern-Ausbeute unter Chancenqualität; Hinweis auf Pech oder Ersatz-Stürmer-Problem → Annahme 3. [A6] Bremen schwer lesbar (5/10), Torfehler ZU_WENIGE 4 → betrifft Bremen-Tore-Märkte, Annahme 2: Bremen trifft öfter als Modell erwartet. [A3] keine strukturierten Verfügbarkeitsdaten; Paket führt Kane, Musiala, Neuer, Laimer, Saibari OUT, Kimmich SUSPENDED, Olise DOUBTFUL (stimmt mit S2/S3 überein). [Torfehler Bayern] ZU_WENIGE 5 → Master überschätzt Bayern-Tore."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Harry Kane",
+     "team": "FC Bayern München",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Zentrumsstürmer, Elfmeter/Strafraumpräsenz; Ausbeute-Rückgang (3 Tore in 4 Spielen laut S2) belegt Bedeutung.",
+     "quellen": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Jamal Musiala",
+     "team": "FC Bayern München",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Kreativ-Zehner; weniger Durchbrüche im Zentrum.",
+     "quellen": [
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Joshua Kimmich",
+     "team": "FC Bayern München",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Gesperrt (Rote Karte); Aufbau und Standards, Ersatz Bischof/Pavlović.",
+     "quellen": [
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Manuel Neuer",
+     "team": "FC Bayern München",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Torhüter; Ersatz Urbig (selbst fraglich, Schädelprellung) bzw. Ulreich: Unsicherheit im Tor erhöht Bremen-Chance.",
+     "quellen": [
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Michael Olise",
+     "team": "FC Bayern München",
+     "status": "FRAGLICH",
+     "wirkung": "Wichtigster Kreativspieler (19.7 Wert, 6 Tore); Fußprobleme, Einsatz offen.",
+     "quellen": [
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Marco Friedl",
+     "team": "SV Werder Bremen",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Kapitän und Innenverteidiger gesperrt (Gelb-Rot); Wójcik/Schmetgens vertreten, Abwehr unerfahrener.",
+     "quellen": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "spieler": "Youri Regeer",
+     "team": "SV Werder Bremen",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Gehirnerschütterung; Mittelfeldbreite sinkt.",
+     "quellen": [
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "spieler": "Niclas Füllkrug",
+     "team": "SV Werder Bremen",
+     "status": "VERFUEGBAR",
+     "wirkung": "11 Ligatore, Standard-Gefahr; Hauptweg zum Bremen-Tor.",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    }
+   ],
+   "momentum": "SPORT: Bayern L5 NUSNN Tore 1.2/2.0 (xG nur in 2 Spielen: 1.73/1.54), L10 Tore 1.6/1.5; Paket-Blind: L5 xG 1.82, Tore 1.0 → Bayern unter xG, Hinweis auf Pech/Ersatzproblem, kein Befund; Bremen L5 NSUNN Tore 1.6/1.8, xG 1.29/1.96 (n=5) → Bremen über xG, Rückschlag möglich | ECOBET: Bayern L5 1/5, L10 5/10, gesamt 10/15 (Beleg B), Team-Tor-Over-1.5 viermal verfehlt; Bremen 5/10 schwer lesbar (A6) → Master liest beide Teams zuletzt schlecht (Prüfauftrag, kein Abzug) | MODELL: nur Momentaufnahme, BASE_FALLBACK; Master-Richtung Bayern stützt sich auf Rolle/Prozess, nicht auf XI-Anpassung | MARKT: Sieg 41/47 (87%), letzte 25: 21/25, Preisbild 85% bei roh impliziert 73% (13 Fälle); Bundesliga 3.36 Tore/Spiel, Over 2.5 67%, BTTS 61% (Beleg A).",
+   "stability_kritik": "Stability MITTEL, Rang 3 von 3, 53.3 Punkte (SPEZIFISCH, B_worlds nur 5.3, C_paths 2, Datenabzug -4): Traue ich teilweise: Die niedrige Welten-/Pfadstützung passt zu meiner Sicht, dass der Heimsieg an der Torproduktion ohne Kane und an Bremen-Remisweg hängt; die Pfade SAFE/AGGRESSIVE überlappen nur. KONFLIKT: Master wählt Richtungsmarkt Bayern-Sieg, ich blind Over 1.5 (Totalmarkt, andere Familie) | GEGENBELEG: Bayern-Heimsieg ist durch Resultate 27/29 gegen Bremen und Heimserie gestützt; gegen Heimsieg: Kane/Musiala/Kimmich/Neuer weg, Remis/Niederlage-Resultate 1:1, 1:2 | TEILWEISE (Markt bleibt spielbar mit benanntem Risiko; kein Konflikt zwischen Cowork und Master beim gleichen Markt, da Cowork den Bayern-Sieg mit VORSICHT trägt).",
+   "profil_hinweise": "WETTBEWERB: Bundesliga 3.36 Tore/Spiel, Over 2.5 67%, BTTS 61% (Beleg A; ECOBET 62/94) | GRUPPE: Sieg 41/47 (87%, Beleg A), letzte 25: 21/25 | ZELLE: Sieg 7/7 (Beleg C, sehr klein) | TEAM: Bayern 10/15, auf das Team 4/9, Torfehler ZU_WENIGE 5; Bremen 5/10 | TYP/KONSTELLATION: Rekordmeister-Heimteam im Formtief mit gekürztem Stamm gegen aufstrebenden, standardstarken Mittelfeldklub mit Abwehrausfällen (eigene Beschreibung); Vergleichsfälle Sieg-Favorit Quote 1.27–1.48: 4 HIT, 1 MISS (Man City–Fulham 1:1) | STABILITY: kein Trefferbild nach Stufe im Paket.",
+   "anomalien": [
+    "Paket führt Bayern Neuer, Kane, Musiala OUT, Kimmich SUSPENDED, aber XI-Anpassung 0 (BASE_FALLBACK) → Elo-Abstand ignoriert Ausfälle (WIEDERKEHREND-Kandidat: Fallback bei Ausfällen, in 2 von 3 Spielen heute).",
+    "Bayern-Team-Goals-Over-1.5-Zelle: 4 aufeinanderfolgende Fehlschläge (ZU_WENIGE 5) – ECOBET überschätzt Bayern-Tore (Beobachtung Stufe 1)."
+   ],
+   "fehlermuster": [
+    "Gedächtnis: gedaechtnis.md leer, nur Rückblick-Fälle. KURZE_QUOTE_HOHE_BESTAETIGUNG | Stufe 1 | trifft teilweise zu | kurze Quote 1.342 und ECOBET-Zellentreffer 7/7, aber ich urteile bewusst VORSICHT und nenne das Hauptrisiko.",
+    "TEAMTORE_OVER_0_5_NUR_ALS_SICHER_GEWERTET | Stufe 1 | trifft nicht zu | heute kein Team-Tore-Over-0.5-Markt.",
+    "Rückblick Köln-Leipzig (Favorit 2026-12-12 verloren trotz hoher Qualität bei Belastung): ähnlich: Favorit mit Ausfällen und dünner Abwehr | Stufe 1 | trifft zu | Bayern: Torwart- und Kimmich-Ausfälle, Hinweis wurde ins Register aufgenommen."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Bayern ohne Kane, Musiala, Kimmich, Neuer und mit unklarem Olise: Torproduktion/Chancenverwertung sinkt | Annahme 3 | Bruch: 1:1 oder 1:0 | Hinweis heute: 3 Tore in den letzten 4 Spielen (S2), Torfehler ZU_WENIGE 5\nR2 [RELEVANT] Bremen gleicht über Standards aus (Füllkrug, acht Standardtore) | Annahme 2 | Bruch: 1:1/1:2 | Hinweis heute: Standardbilanz S1, Friedl-Sperre schwächt Abwehr aber nicht den Angriff\nR3 [RELEVANT] Torwart-/Mittelfeldrotation (Neuer out, Urbig fraglich, Kimmich gesperrt) erhöht Gegentorrisiko | Annahme 1 | Bruch: Bremen trifft zweimal | Hinweis heute: 3:5 gegen Slavia (S3)\nR4 [NEBENSAECHLICH] Aufstellung unbestätigt | Annahme 1 | Bruch: unbekannt | Hinweis heute: keine\nUrteil: VORSICHT. Zwei BEDINGT-Annahmen (1, 3) und ein BEDINGT-Remisweg (2) stehen im Register. Das eine Risiko, das den Unterschied zu BESTAETIGT macht: Die Kräfteüberlegenheit stützt sich auf Basis-Elo ohne Berücksichtigung der Ausfälle. Verlustpfade (6.7a) des Sieg-Marktes: 0:0, 1:1, 2:2, 0:1, 1:2 (kein PUSH). Stärkster Einwand: Bayern 27/29 Siege gegen Bremen und zu Hause ungeschlagen; Antwort: das war mit Kane/Musiala/Kimmich, heute fehlen vier Stammkräfte und die Form ist negativ (2 Niederlagen in Folge). Wirtschaftlich: Quote 1.342, Nettogewinn 0.342 je Einheit, ein Verlust braucht rund drei Gewinne; wegen drei BEDINGT-Annahmen und unbestätigter Aufstellung nur WENIG_ATTRAKTIV. Alternativen mit Preis: Bayern or Draw 1.089 (Rohtabelle), Bayern Team Goals Over 1.5 1.25 (SUPPLEMENT; ECOBET 4 Fehlschläge), Match Total Over 1.5 1.061. Keiner überzeugt klar besser. Reihenfolge: blind, dann ECOBET.",
+   "hauptrisiko": "[RELEVANT] Bayern ohne Kane/Musiala/Kimmich/Neuer bleibt ineffizient und Bremen gleicht per Standard aus → Annahme 3 → Bruch: 1:1, 1:0 oder 1:2.",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://fcbayern.com/de/news/2026/12/gegnercheck-das-macht-werder-bremen-gefaehrlich",
+     "datum": "2026-12-15",
+     "art": "OFFIZIELL",
+     "aussage": "Vereinsprofil: Kane fehlt; Bremen 19 P, drei Spiele ohne Sieg, Friedl gesperrt, Stage/Weiser/Deman fehlen, Füllkrug 14 Tore in 15 Pflichtspielen (11 Liga), acht Standardtore Ligabestwert; Bayern 27 Siege in 29 Duellen."
+    },
+    {
+     "id": "S2",
+     "url": "https://www.bundesliga.com/de/bundesliga/news/sv-werder-bremen-funf-grunde-sieg-fc-bayern-munchen-fullkrug-kane-40443",
+     "datum": "2026-12-16",
+     "art": "OFFIZIELL",
+     "aussage": "Kane-Ausfall dauert länger; Bayern nur 3 Tore in 4 Spielen, 1:3 in Hoffenheim, Platz 4; Bremen drei Spiele ohne Sieg, Platz 7, fünf Comebacks."
+    },
+    {
+     "id": "S3",
+     "url": "https://www.buli-tipphilfe.de/sportwetten-tipps/bayern-bremen-wett-tipp-prognose-bundesliga-2026-27",
+     "datum": "2026-12-17",
+     "art": "UNKLAR",
+     "aussage": "Tippseite: Bayern ohne Kane, Musiala, Neuer, Laimer, Saibari, Kimmich gesperrt, Olise und Urbig fraglich; 1:3 Hoffenheim und 3:5 Slavia; Bremen ohne Friedl, Regeer, Weiser, Deman u.a.; Quoten Stand 15.12. (Bayern 1.38)."
+    },
+    {
+     "id": "S4",
+     "url": "https://www.90min.de/thioune-bestatigt-bitteren-werder-ausfall",
+     "datum": "2026-12-16",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug (nicht geöffnet): Friedl gesperrt (Gelb-Rot gegen Leverkusen), Regeer ebenfalls nicht dabei."
+    }
+   ],
+   "empfehlung": {
+    "markt": "FC Bayern München to win",
+    "quelle": "FAVOURITE",
+    "quote": 1.342,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Marktwechsel; der FAVOURITE wird mit VORSICHT getragen, aber wegen drei BEDINGT-Annahmen, offener Aufstellung (Olise, Urbig) und schlechter Bayern-Form für die Verwertung nur WENIG_ATTRAKTIV; nicht zum Einsatz vorgesehen."
+   },
+   "alternativen": [
+    {
+     "markt": "Match Total Over 1.5",
+     "quote": 1.061,
+     "urteil": "Rohtabelle; sportlich tragfähig (beide Teams treffen oft), aber Preis minimal; nur sportlich geprüft, nicht in voller Tiefe, nicht empfohlen."
+    },
+    {
+     "markt": "FC Bayern München Team Goals Over 1.5",
+     "quote": 1.25,
+     "urteil": "SUPPLEMENT; hängt an Bayern ohne Kane; ECOBET 4 Fehlschläge, nicht empfohlen."
+    },
+    {
+     "markt": "SV Werder Bremen Team Goals Under 2.5",
+     "quote": 1.07,
+     "urteil": "SAFE-Pfad des Masters; Preis minimal, Fallzahl Bremen-Tore 2.0 L10 mit 3 Toren selten; nicht empfohlen."
+    },
+    {
+     "markt": "FC Bayern München or Draw",
+     "quote": 1.089,
+     "urteil": "Rohtabelle DC_1X; Preis minimal, Verlustpfad 0:1/1:2; nicht empfohlen."
+    }
+   ],
+   "luecken": [
+    "Keine bestätigte Aufstellung; Olise (Fußprobleme) und Urbig (Schädelprellung) fraglich, Quelle S3 UNKLAR und nur eine Quelle.",
+    "Keine strukturierten Verfügbarkeitsdaten im Paket (A3).",
+    "Bayern-Torwart (Urbig/Ulreich) nicht belegt.",
+    "Schiedsrichter nicht geprüft; Bremens Standardstärke nur aus Vereinsprofil S1.",
+    "Keine xG-Daten für 8 der letzten 10 Bayern-Spiele im Paket (xG-Abdeckung 6/10) → Pech/Glück nur eingeschränkt beurteilbar."
+   ],
+   "zeit": {
+    "nr": "02",
+    "match": "FC Bayern München – SV Werder Bremen",
+    "anpfiff_utc": "2026-12-18T19:30:00Z",
+    "anpfiff_ch": "20:30",
+    "frist_ch": "20:00",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-18T07:14:04Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "ITA2627_3fce76e7505f",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Inter to win",
+    "quote": 1.283
+   },
+   "blind": {
+    "ki_top_markt": "Inter Team Goals Over 0.5",
+    "begruendung": "Blind: Elo-Gap 330 für Inter, Inter scoreless 0.0 in 15 Saisonspielen (Eingabe), H2H letzte 5 Inter 5 Siege, Lecce 0 Tore. Lecce 15. mit 13 P (S1). Inter-Tore Over 0.5 verliert nur bei Inter-Nullnummer (0:0, 1:0). Quote für diesen Markt fehlt im Paket (nicht verfügbar). Reihenfolge: blind zuerst, dann ECOBET."
+   },
+   "hauptwelt": "Inter kontrolliert, Lecce (4-3-3) mit nur 0.93 Toren/Spiel trifft kaum; Inter gewinnt 0:2, 1:2, 0:3 (Master-Hauptwelt ähnlich). Thuram und Bastoni nur Kurzeinsätze, Barella/Sučić/Mkhitaryan im Mittelfeld.",
+   "gegenwelt": "Inter vor Supercoppa gegen Lazio (22.12.) rotiert/schont (Thuram nur Minuten, Bastoni angeschlagen, Mittelfeld-Notstand): 0:0, 1:1 oder 0:1 durch einen Lecce-Konter.",
+   "bruchmechanismus": {
+    "beschreibung": "Inter-Rotation und Mittelfeld-Notstand lassen die Angriffsstruktur zerfallen; Lecce trifft einmal (Konter/Standard) und Inter erzielt nur ein Tor: 1:1 oder 1:0/0:1.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Inter mit zuletzt zwei Remis und Niederlage in der Form (Paket L5 SSUNU, Tore 2.8/1.8), Çalhanoğlu, Zielinski, Augusto out (S2, S3), Thuram/Bastoni nur Kurzeinsatz (S3). Dem gegenüber: Lecce 1S-0U-6N zuhause, 6 Tore/15 Gegentore (S2)."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Inter ist trotz Ausfällen und Supercoppa-Terminlage spielerisch klar stärker und spielt nicht mit stark rotierter Elf.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Elo +330 (Basis, keine XI-Anpassung), aber Mittelfeld-Notstand (Çalhanoğlu, Zielinski out; Diouf laut Paket OUT, laut S2 in der wahrscheinlichen Elf: Widerspruch), Thuram/Bastoni nur Minuten. Chivu will Spieler für Supercoppa schonen (S3, Auszug).",
+     "quellen": [
+      "S2",
+      "S3",
+      "S4"
+     ]
+    },
+    {
+     "annahme": "Lecce erzielt kein oder nur ein Tor und gewinnt nicht.",
+     "tragfaehig": "JA",
+     "begruendung": "Lecce GF 0.93/Spiel, L5 0.6, scoreless 0.4 (n=5, Eingabe), Heimbilanz 1S-0U-6N, 6 Tore in 7 (S2). Inter hat 5/5 H2H-Siege ohne Lecce-Tor. Ilić, Pierotti out.",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "annahme": "Inter erzielt mindestens einen Treffer mehr als Lecce.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Inter xG 2.48 (7 Spiele), Tore 2.86 L10; aber nur 2 Siege in letzten 5 laut Paket (SSUNU). Remis-Pfad realistisch bei schwacher Verwertung.",
+     "quellen": [
+      "S2"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] BASE_FALLBACK beide Seiten (LOW_PLAYER_VALUE_COVERAGE; Lecce-Wertdeckung 0.714): Elo-Gap 330 ist Langfristwert; Ausfälle (Çalhanoğlu, Augusto, Zielinski, Thuram nur Minuten) nicht eingerechnet → Annahme 1 Daten-Fragilität. [VERFÜGBARKEIT] Paket führt Bastoni OUT, Thuram OUT, Diouf OUT; Quellen S3/S4: Thuram und Bastoni recovered/Kurzeinsatz, Diouf im Elf-Tipp (S2) → Widerspruch Paket vs. Quellen (Phase-Q-Daten fehlen, A3 NICHT_PRUEFBAR); Wirkung: Inter-Offensive/Verteidigung stärker als im Paket, aber unbestätigt. [A6] kein Team unter Schwelle; Lecce 'gegen das Team' 8/9. [Formfolge] Quelle S2 meldet Inter-Form VNVNN, Paket SSUNU → Ergebnisfolge uneindeutig, Annahme 3 Lücke."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Marcus Thuram",
+     "team": "Inter",
+     "status": "FRAGLICH",
+     "wirkung": "Nur Kurzeinsatz erwartet (S2, S3); fehlende Zielspieler-Rolle neben Lautaro/Pio Esposito, Ersatz vorhanden.",
+     "quellen": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Alessandro Bastoni",
+     "team": "Inter",
+     "status": "FRAGLICH",
+     "wirkung": "Linker Innenverteidiger/Aufbau; Einsatz nach Mittwochstraining offen (S3, Auszug); Ersatz Stones/Bisseck.",
+     "quellen": [
+      "S2",
+      "S4"
+     ]
+    },
+    {
+     "spieler": "Hakan Çalhanoğlu",
+     "team": "Inter",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Spielaufbau/Standards, Ersatz Sučić/Mkhitaryan; schwächt Chancenqualität.",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Piotr Zieliński",
+     "team": "Inter",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Mittelfeld, Mkhitaryan als Ersatz; Tiefe dünn.",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Carlos Augusto",
+     "team": "Inter",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Linksverteidiger/Wing; Dimarco ersetzt, daher gering.",
+     "quellen": [
+      "S2",
+      "S4"
+     ]
+    },
+    {
+     "spieler": "Andy Diouf",
+     "team": "Inter",
+     "status": "UNBESTAETIGT",
+     "wirkung": "Paket OUT, Quelle S2 in Elf; Rechtsaußen-Rolle, Widerspruch ungeklärt.",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Ivan Ilić",
+     "team": "Lecce",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Mittelfeld, Lecce ohnehin schwach in der Offensive.",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Santiago Pierotti",
+     "team": "Lecce",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Flügel (Knöchelbruch); weniger Umschaltspiel.",
+     "quellen": [
+      "S2"
+     ]
+    }
+   ],
+   "momentum": "SPORT: Lecce L5 UNNSN Tore 0.6/1.4 xG 1.04/1.64 (n=5), L10 Tore 0.9/1.8; Inter L5 SSUNU Tore 2.8/1.8, in 3 xG-Spielen xG 2.56/1.5 (n=3 klein); Lecce unter xG (Pech möglich), Inter leichtes Plus | ECOBET: Inter 15/18 (Beleg B), auf das Team 13/14 (Beleg B), L5 5/5; Lecce 10/13, gegen das Team 8/9; ECOBET liest beide Teams gut | MODELL: nur Momentaufnahme, BASE_FALLBACK beide Seiten; Master-Zusammensetzung mit Hauptwelt s_primary dominiert; keine Entwicklung beurteilbar | MARKT: Sieg 41/47 (87%), letzte 25: 21/25; Preisbild 85% bei roh impliziert 73% (13 Fälle, Zelle 13/13 Beleg B); Serie A 2.85 Tore, Over 2.5 55%.",
+   "stability_kritik": "Stability MITTEL, Rang 2 von 3, 54.0 Punkte (SPEZIFISCH, B_worlds 5.0, C_paths 2, Datenabzug -3): Traue ich mit Vorbehalt; Welten- und Pfadstützung sind niedrig, obwohl das Kräfteverhältnis groß ist, weil der Siegmarkt Remis und Lecce-Tor nicht abdeckt. KONFLIKT: kein Konflikt beim gleichen Markt (Cowork trägt den Siegmarkt mit VORSICHT, Master MITTEL); mein blinder KI-Top ist Inter Team Goals Over 0.5 (andere Familie, Quote fehlt) | GEGENBELEG: Inter-Siegmarkt hat gute ECOBET-Historie (13/13) und Lecce schwach zuhause | AUFGELOEST für den Siegmarkt; Auswahl bleibt wegen offener Verfügbarkeitsfragen NEIN.",
+   "profil_hinweise": "WETTBEWERB: Serie A 2.85 Tore/Spiel, Over 2.5 55%, BTTS 52% (Beleg A; ECOBET 94/120) | GRUPPE: Sieg 41/47 (87%, Beleg A), letzte 25: 21/25 | ZELLE: Inter-Sieg-Zelle 13/13 (Beleg B) | TEAM: Inter 15/18, Lecce 10/13; Lecce Fehlschläge Venezia–Lecce 1X 0:2, Frosinone–Lecce Under 4.5 5:1, Lecce–Sassuolo DNB 0:1 | TYP/KONSTELLATION: Spitzenteam im Terminstress (Supercoppa vier Tage später) mit verschmälertem Mittelfeld gegen Abstiegskandidat mit Torflaute zuhause (eigene Beschreibung); keine Vergleichsfälle im Paket | STABILITY: kein Trefferbild nach Stufe im Paket.",
+   "anomalien": [
+    "Paket vs. Quellen: Thuram/Bastoni/Diouf Status widersprüchlich (EINZELFALL, Phase-Q fehlt).",
+    "Inter-Formfolge uneinheitlich zwischen Paket (SSUNU) und Quelle S2 (VNVNN); nur eine Quelle, Ergebnisfolge nicht geprüft."
+   ],
+   "fehlermuster": [
+    "Gedächtnis: gedaechtnis.md leer, nur Rückblick-Fälle. KURZE_QUOTE_HOHE_BESTAETIGUNG | Stufe 1 | trifft teilweise zu | Siegmarkt 1.283 kurz; daher VORSICHT statt BESTAETIGT wegen BEDINGT-Annahmen.",
+    "Rückblick Lecce-Sassuolo (12.12., DNB 0:1 verloren, Lecce-Überlegenheit unterschätzt: damals Lecce Favorit): trifft nicht zu | heute ist Lecce Außenseiter; Lehre: Lecce kann einmal treffen und 1:0 gewinnen; wird als Verlustpfad 1:0 aufgenommen.",
+    "Rückblick Köln-Leipzig/Angers-Strasbourg (Favorit/Doppelte-Chance-Märkte verloren bei Ausfällen): Stufe 1 | trifft teilweise zu | Inter hat Ausfälle, Bremsklotz-Risiko berücksichtigt."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Inter-Rotation und Mittelfeld-Notstand vor der Supercoppa gegen Lazio | Annahme 1 | Bruch: Inter erzielt nur ein Tor und Lecce gleicht aus (1:1) | Hinweis heute: Çalhanoğlu, Zielinski, Augusto out; Thuram nur Minuten (S2, S3)\nR2 [RELEVANT] Verfügbarkeitswiderspruch Paket gegen Quellen (Thuram, Bastoni, Diouf) | Annahme 1 | Bruch: Stärke der Elf unklar | Hinweis heute: S2 meldet Diouf in der Elf, Paket meldet OUT\nR3 [RELEVANT] Verwertungsschwäche (Inter Formfolge SSUNU, nur 2 Siege aus 5) | Annahme 3 | Bruch: 0:0 oder 1:1 | Hinweis heute: xG 2.48 (n=7) bei Tore 2.86, aber kleine Fallzahl\nR4 [NEBENSAECHLICH] Lecce Heimsiege | Annahme 2 | Bruch: 1:0 Lecce | Hinweis heute: Lecce 6 Tore in 7 Heimspielen, 1S-0U-6N\nUrteil: VORSICHT; das Risiko, das den Unterschied zu BESTAETIGT macht: R1/R2 (Rotation und ungeklärte Verfügbarkeit), weil Annahme 1 BEDINGT bleibt. Verlustpfade des Siegmarkts (6.7a): 0:0, 1:1, 2:2, 1:0/0:1 Lecce; kein PUSH. Stärkster Einwand: Inter muss mit dem Mittelfeld-Rumpf gegen einen Gegner spielen, den er 5/5 geschlagen hat; Antwort: Lecce trifft kaum und Inter-Offensive hat Lautaro/Pio, aber ein einziges Lecce-Tor genügt bei Inter-Ineffizienz. Wirtschaftlich: Quote 1.283, Nettogewinn 0.283 je Einheit, ein Verlust braucht rund 3.5 Gewinne; für diese Restrisiken VERTRETBAR, aber nicht überzeugend genug für eine Auswahlmarkierung. Alternativen: Inter or Draw 1.059 (Preis minimal), Inter Team Goals Over 1.5 1.28 (SUPPLEMENT, verlangt zwei Inter-Tore, nur gleiche Quote wie Sieg, mehr Risiko), Match Total Over 1.5 1.103. Reihenfolge: blind, dann ECOBET.",
+   "hauptrisiko": "[RELEVANT] Inter-Rotation/Mittelfeld-Notstand vor der Supercoppa → Annahme 1 → Bruch: nur ein Inter-Tor, Lecce gleicht aus (1:1).",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://calciodangolo.com/lecce-inter-anteprima-probabili-formazioni-consigli-fantacalcio/",
+     "datum": "2026-12-16",
+     "art": "FACHMEDIUM",
+     "aussage": "Probable Elf Lecce/Inter; Lecce 15. mit 13 P, Inter 2. mit 34 P; Ilić, Pierotti out; Çalhanoğlu, Augusto, Zielinski out; Thuram nur Minuten; Bastoni zweifelhaft."
+    },
+    {
+     "id": "S2",
+     "url": "https://tuttomercatoweb.com/serie-a/inter-recupera-lecce-supercoppa-bastoni-rientro-2304035",
+     "datum": "2026-12-15",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Thuram recovered, mit Lecce im Kader, vielleicht von Anfang oder später; Bastoni könnte zurückkehren; Supercoppa gegen Lazio am 22.12. im Blick."
+    },
+    {
+     "id": "S3",
+     "url": "https://www.sosfanta.com/news/inter-thuram-bastoni-infortunio-tempi-di-recupero-fantacalcio-lazio-lecce/",
+     "datum": "2026-12-16",
+     "art": "UNKLAR",
+     "aussage": "Suchtreffer-Auszug: Thuram und Bastoni sollen gegen Lecce einige Minuten bekommen und für die Supercoppa steigern."
+    },
+    {
+     "id": "S4",
+     "url": "https://www.livescore.com/en/news/football/serie-a/bastoni-nears-return-for-lecce-as-inters-stretched-defense-waits-on-wednesdays-verdict-sempreinter/",
+     "datum": "2026-12-16",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Bastoni nahe Rückkehr nach Oberschenkelzerrung, Bisseck verfügbar, Carlos Augusto reist nicht mit."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Inter to win",
+    "quelle": "FAVOURITE",
+    "quote": 1.283,
+    "quote_quelle": "ODDS",
+    "einstufung": "VERTRETBAR",
+    "skip_art": "KEIN_SKIP",
+    "warum_nicht_favourite": "Kein Marktwechsel: FAVOURITE bleibt; keine alternative Marktempfehlung (Inter or Draw 1.059 zahlt zu wenig, Inter Team Goals Over 1.5 1.28 verlangt zwei Tore). Siegmarkt VERTRETBAR, Auswahl wegen ungeklärter Verfügbarkeit NEIN."
+   },
+   "alternativen": [
+    {
+     "markt": "Inter or Draw",
+     "quote": 1.059,
+     "urteil": "SAFE-Pfad, deckt Remis; Preis minimal (Verlust braucht 17 Gewinne), nicht empfohlen."
+    },
+    {
+     "markt": "Inter Team Goals Over 1.5",
+     "quote": 1.28,
+     "urteil": "SUPPLEMENT; verlangt zwei Inter-Tore, bei Rotation riskanter als der Sieg bei fast gleicher Quote, nicht empfohlen."
+    },
+    {
+     "markt": "Match Total Over 1.5",
+     "quote": 1.103,
+     "urteil": "Rohtabelle; Lecce-Torflaute plus Rotation macht 1:0 plausibel, Preis niedrig, nicht empfohlen."
+    },
+    {
+     "markt": "Inter Team Goals Over 0.5",
+     "quote": null,
+     "urteil": "Mein blinder KI-Top; Quote nicht verfügbar (fehlt in A, B, C)."
+    }
+   ],
+   "luecken": [
+    "Keine bestätigte Aufstellung; Anpfiff 20:45, Frist 20:15.",
+    "Thuram/Bastoni/Diouf: Quellenlage widersprüchlich zum Paket, nur Suchauszüge (S2–S4 nicht geöffnet).",
+    "Inter-Formfolge uneindeutig (SSUNU Paket vs. VNVNN in S1).",
+    "Keine Einzelresultate Lecces der letzten Spiele recherchiert.",
+    "Quote des blinden KI-Top fehlt."
+   ],
+   "zeit": {
+    "nr": "03",
+    "match": "Lecce – Inter",
+    "anpfiff_utc": "2026-12-18T19:45:00Z",
+    "anpfiff_ch": "20:45",
+    "frist_ch": "20:15",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-18T07:14:04Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  }
+ ],
+ "publication_id": "2026-12-18_COWORK_0820",
+ "status": "OK",
+ "date": "2026-12-18",
+ "veroeffentlichung": {
+  "eingang_utc": "2026-12-18T07:15:09Z",
+  "eingang_ch": "18.12.2026 08:15:09",
+  "publiziert_utc": "2026-12-18T07:20:03Z",
+  "publiziert_ch": "18.12.2026 08:20:03",
+  "gegencheck_sha256": "8259535681deb798ebc258c1b8b9deeaf691c74f3bcfa19cf35b59466d577287",
+  "auftrag_sha256": "24aaf13a518c7426508351be16a4b4053f0e41f9ed51198e3159674f502d6e3d",
+  "paket_sha256": "bbe770445ae688815019dc1506bd22c28aea282bd532ca086ff12dac050cdcc1",
+  "warnungen": []
+ },
+ "master_kontext": {
+  "quelle": "2026-12-18_0218.json",
+  "master_spiele": 3,
+  "ausgeschlossen": [],
+  "spiele": {
+   "ITA2627_07094fd46f48": {
+    "home": "Frosinone",
+    "away": "Lazio",
+    "wettbewerb": "Serie A",
+    "anpfiff_utc": "2026-12-18T17:30:00+00:00",
+    "favourite": "Match Total Over 1.5",
+    "stab_rang": 1,
+    "stab_stufe": "HOCH",
+    "stab_score": 56.2,
+    "stab_ampel": "YELLOW"
+   },
+   "ITA2627_3fce76e7505f": {
+    "home": "Lecce",
+    "away": "Inter",
+    "wettbewerb": "Serie A",
+    "anpfiff_utc": "2026-12-18T19:45:00+00:00",
+    "favourite": "Inter to win",
+    "stab_rang": 2,
+    "stab_stufe": "MITTEL",
+    "stab_score": 54.0,
+    "stab_ampel": "YELLOW"
+   },
+   "GER2627_8d13c9861179": {
+    "home": "FC Bayern München",
+    "away": "SV Werder Bremen",
+    "wettbewerb": "Bundesliga",
+    "anpfiff_utc": "2026-12-18T19:30:00+00:00",
+    "favourite": "FC Bayern München to win",
+    "stab_rang": 3,
+    "stab_stufe": "MITTEL",
+    "stab_score": 53.3,
+    "stab_ampel": "YELLOW"
+   }
+  }
+ }
+}
