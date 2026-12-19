@@ -1,0 +1,2512 @@
+{
+ "schema": "ECOBET_COWORK_GEGENCHECK_V1",
+ "datum": "2026-12-19",
+ "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+ "sitzung": {
+  "start_ch": "08:08",
+  "ende_ch": "08:25",
+  "reihenfolge_blind_dann_ecobet": true,
+  "anzahl_suchen": 5,
+  "hinweise": [
+   "17 Spiele analysiert, davon Spiel 01 bis 03 mit Websuche, Spiele 04 bis 17 nur Paket (Kern ohne Vertiefung).",
+   "Offene Leitfragen: Aufstellungen und Ausfälle (alle Spiele), Romero (Sevilla), McBurnie (Hull), Yamal/Pedri (Barcelona), Kobel (Dortmund), Rabiot (Milan).",
+   "Das Abrufbudget war nicht der Auslöser, sondern der Kontextumfang der Sitzung; Blindreihenfolge wurde bei allen 17 Spielen eingehalten (ECOBET-Dateien erst nach Notiz in ARBEIT.md gelesen)."
+  ]
+ },
+ "rueckblick": [
+  {
+   "fixture_id": "ESP2627_87dfe3d1697d",
+   "datum": "2026-12-12",
+   "ursachenklasse": "SPORTLICHE_VARIANZ",
+   "analyse": {
+    "warum_bestaetigt": "Under 4.5 stützte sich auf den Korridor beider schwachen Angriffe (Levante 0.6 Tore L5); das 3:3 nach 2:0 zur Pause war ein ungewöhnlich torreicher Verlauf.",
+    "uebersehene_warnsignale": "Warnsignal war der Verlust eines gleichartigen Under 4.5 (Arsenal–Real 2:4) drei Tage zuvor und Levantes xGA 2.12; beides stand im Register und wurde mit VORSICHT beantwortet.",
+    "richtig_erkannt": "Das offene Levante-Defensivprofil (R1) wurde richtig als relevant eingestuft.",
+    "ueberbewertet": "Nichts überbewertet.",
+    "marktwechsel": "Keine Marktwechsel-Bilanz damals; Under 3.5 (1.325) ebenfalls verloren, Over 1.5 gewonnen, der Wechsel hätte also nicht geholfen.",
+    "rang_einordnung": "Rang 9/21 und Verwertung 19 waren für einen sehr kurzen Markt ehrlich; VORSICHT war angemessen."
+   }
+  },
+  {
+   "fixture_id": "ESP2627_9466ef3b5b3a",
+   "datum": "2026-12-12",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Betis' Teamtore Over 1.5 wurde wegen Racings Abwehr bestätigt, aber mit Vorbehalt wegen Ausfällen.",
+    "uebersehene_warnsignale": "Keine übersehenen Signale; der Einwand (zwei von vier Master-Spielständen mit nur einem Betis-Tor) trat ein (1:1).",
+    "richtig_erkannt": "Das Risiko Ausfälle und Europapokalbelastung wurde richtig erkannt und führte zu VORSICHT.",
+    "ueberbewertet": "Nichts überbewertet.",
+    "marktwechsel": "Or Draw (1.132) gewann; ein Wechsel auf die breitere Absicherung wäre besser gewesen, wurde aber nicht empfohlen. Dies ist eine Beobachtung, keine Regel.",
+    "rang_einordnung": "Rang 16/21 war korrekt niedrig; Verwertung 10 etwas zu hoch."
+   }
+  },
+  {
+   "fixture_id": "FRA2627_571ec9336d4b",
+   "datum": "2026-12-12",
+   "ursachenklasse": "SPORTLICHE_VARIANZ",
+   "analyse": {
+    "warum_bestaetigt": "Brest-Sieg auf Basis klarer Stärkedifferenz; Troyes gewann 1:0 gegen den Spielverlauf (xGA 1.65 gegen GA 0.8).",
+    "uebersehene_warnsignale": "Kein Signal übersehen, Remis-Risiko war als R1 benannt.",
+    "richtig_erkannt": "VORSICHT wegen Remis-Pfad war richtig; ein Auswärtssieg des Aussenseiters war nicht der benannte Pfad.",
+    "ueberbewertet": "Nichts überbewertet.",
+    "marktwechsel": "Brest or Draw (1.196) verlor ebenfalls; kein Wechsel hätte geholfen.",
+    "rang_einordnung": "Rang 19/21 war konsistent mit der Unsicherheit."
+   }
+  },
+  {
+   "fixture_id": "FRA2627_91a815af9c11",
+   "datum": "2026-12-12",
+   "ursachenklasse": "FACHLICHE_FEHLINTERPRETATION",
+   "muster_schluessel": "TEAMTORE_OVER_0.5_SCHWACHER_ANGRIFF",
+   "analyse": {
+    "warum_bestaetigt": "Le Mans Teamtore Over 0.5 wurde wegen Le Havres anfälliger Abwehr bestätigt.",
+    "uebersehene_warnsignale": "Le Mans traf nicht besonders viel (eigener Einwand) und Bourabaa fehlte; beides wurde als nebensächlich abgetan, obwohl es direkt die Annahme 3 berührt.",
+    "richtig_erkannt": "Einwand 'Le Mans trifft nicht viel' wurde gesehen.",
+    "ueberbewertet": "Risiko R1 wurde zu niedrig als NEBENSAECHLICH klassiert; BESTAETIGT mit Rang 6/21 und Verwertung 1 war zu hoch.",
+    "marktwechsel": "Over 1.5 (2.3) verlor ebenfalls.",
+    "rang_einordnung": "Verwertung 1 für eine Quote 1.25 war zu optimistisch; ein genannter Einwand ohne Hinweis darf BESTAETIGT nicht tragen."
+   }
+  },
+  {
+   "fixture_id": "FRA2627_bfc3fe1da80f",
+   "datum": "2026-12-12",
+   "ursachenklasse": "FACHLICHE_FEHLINTERPRETATION",
+   "analyse": {
+    "warum_bestaetigt": "Strasbourg or Draw wurde bestätigt, weil Angers kaum trifft.",
+    "uebersehene_warnsignale": "Elo ohne Anpassung, Strasbourgs wackelige Abwehr und Ausfälle (Antwi, Doukouré) standen als RELEVANT im Register, wurden aber nicht in VORSICHT übersetzt.",
+    "richtig_erkannt": "Das Angers-Sieg-Risiko war benannt.",
+    "ueberbewertet": "BESTAETIGT trotz relevantem Risiko widersprach der Mindestkonsistenz aus 6.10.",
+    "marktwechsel": "Nicht untersucht.",
+    "rang_einordnung": "Rang 5/21 war zu hoch für einen Markt mit einem benannten Gegenszenario."
+   }
+  },
+  {
+   "fixture_id": "GER2627_338ff73adb99",
+   "datum": "2026-12-12",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Paderborn or Draw wurde nur mit VORSICHT geführt, weil die Kräfte gleich sind und Elversberg stark umschaltet.",
+    "uebersehene_warnsignale": "Keine übersehenen Signale: Elo +9, Elversberg 5:2 zuletzt, Paderborn xGA 2.05 wurden benannt (R1, R2).",
+    "richtig_erkannt": "Auswärtssieg als Bruchpfad war benannt.",
+    "ueberbewertet": "Nichts überbewertet.",
+    "marktwechsel": "Match Total Over 1.5 (1.134) gewann; ein Wechsel hätte sich bewährt, wurde aber wegen der Quote nicht empfohlen.",
+    "rang_einordnung": "Rang 15/21 war ehrlich niedrig. Hinweis für heute: Paderborn (Spiel 06) ist weiter schwer lesbar."
+   }
+  },
+  {
+   "fixture_id": "GER2627_8f237708fde9",
+   "datum": "2026-12-12",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Leipzig or Draw wurde wegen Form und H2H bestätigt, aber das Remis- und Köln-Siegrisiko war benannt.",
+    "uebersehene_warnsignale": "Kurze Pause nach Champions League und Innenverteidigerausfälle (Lukeba, Estève) waren als R1 benannt.",
+    "richtig_erkannt": "VORSICHT wegen Belastung war richtig; Köln gewann 4:1.",
+    "ueberbewertet": "Nichts überbewertet.",
+    "marktwechsel": "Over 2.5 (1.366) gewann; Team-Goals-Alternative verlor.",
+    "rang_einordnung": "Rang 10/21 und Verwertung 4: Verwertung zu hoch für einen Markt mit benanntem Verlustpfad. Lukeba ist heute (Spiel 15) wieder fraglich."
+   }
+  },
+  {
+   "fixture_id": "ITA2627_d8f9e1c776fa",
+   "datum": "2026-12-12",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Lecce DNB wurde nur wegen leichter Form- und Punktevorteile geführt, mit VORSICHT.",
+    "uebersehene_warnsignale": "Elo sprach leicht für Sassuolo und wurde als Gegenargument benannt.",
+    "richtig_erkannt": "Lecces Torschwäche (1.0 Tore) als Bruchrisiko war richtig benannt.",
+    "ueberbewertet": "Nichts überbewertet.",
+    "marktwechsel": "Under 3.5 (1.377) gewann; der Markt war besser, wurde aber wegen der Blindwahl nicht gewählt.",
+    "rang_einordnung": "Rang 20/21 war die richtige Einschätzung der Unsicherheit."
+   }
+  },
+  {
+   "fixture_id": "ENG2627_697fdea91c88",
+   "datum": "2026-12-13",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "BTTS Ja wurde wegen Coventrys schwächerer Torseite nur mit VORSICHT geführt.",
+    "uebersehene_warnsignale": "Coventry-Stürmerausfälle und 0.43-Saisonquote waren benannt (R1).",
+    "richtig_erkannt": "Coventry ohne Tor war der benannte Bruch und trat ein (0:6).",
+    "ueberbewertet": "Nichts überbewertet.",
+    "marktwechsel": "Over 1.5 und Over 2.5 gewannen; ein Wechsel hätte sich bewährt, hätte aber die BTTS-Schwäche aus Annahme 1 schon vor dem Spiel zum Grund gebraucht. Heute ist Coventry in Spiel 09 wieder Gast mit ausgefallenen Stürmern.",
+    "rang_einordnung": "Rang 18/19 war korrekt niedrig."
+   }
+  },
+  {
+   "fixture_id": "ENG2627_99740728a27e",
+   "datum": "2026-12-13",
+   "ursachenklasse": "SYSTEMATISCHER_FEHLER_VERDACHT",
+   "muster_schluessel": "TEAMTORE_BAND_1-3_OBERGRENZE",
+   "analyse": {
+    "warum_bestaetigt": "Arsenal Teamtore 1-3 wurde bestätigt, weil Null oder vier Tore am Rand liegen; Arsenals Chancenproduktion trug 1 bis 3.",
+    "uebersehene_warnsignale": "Die Obergrenze 3 wurde als Randrisiko behandelt, obwohl Arsenal in Form mit Chancenvolumen ein Vier-Tore-Spiel (4:1) erzeugen konnte; das Register nannte nur die Null-Seite als relevant.",
+    "richtig_erkannt": "Ohne Quote war der Markt nicht verwertbar, das wurde richtig gesagt.",
+    "ueberbewertet": "Rang 2/19 war zu hoch für einen Doppelband-Markt mit zwei Bruchseiten; nur eine Bruchseite wurde bewertet. Fallzahl: ein Fall, nur Beobachtung.",
+    "marktwechsel": "Arsenal Over 1.5 (1.68) und Match Over 1.5 gewannen; Under 4.5 verlor ebenfalls.",
+    "rang_einordnung": "Verwertung 18/19 war konsistent; Qualität 2/19 nicht. Heute gleiche Marktfamilie bei Manchester City Team Goals 1-3 (Spiel 10)."
+   }
+  }
+ ],
+ "ranking_qualitaet": [
+  {
+   "rang": 1,
+   "fixture_id": "GER2627_227e13f8b0bf",
+   "urteil": "BESTAETIGT",
+   "kurz": "B:hoch | F:niedrig (Markt-Fragilität) | E:mittel — vor allen anderen, weil Leipzig in 13 von 13 Spielen über 1.5 Tore im Spiel liegt und beide Teams selten torlos sind; Belege nur aus dem Paket, deshalb nicht höher."
+  },
+  {
+   "rang": 2,
+   "fixture_id": "ENG2627_d20ad7b43a8c",
+   "urteil": "BESTAETIGT",
+   "kurz": "B:hoch | F:niedrig (Annahme-Fragilität Liverpool-Abwehr) | E:mittel — Tottenham trifft 1.07 und mit vier Offensivausfällen; hinter Leipzig, weil Elo-Anpassung A1 gegen den Markt wirkt."
+  },
+  {
+   "rang": 3,
+   "fixture_id": "ESP2627_b92e0100aae5",
+   "urteil": "BESTAETIGT",
+   "kurz": "B:hoch | F:niedrig (Markt-Fragilität Osasuna-Dreier) | E:mittel — Osasuna 1.0 Tore Saison; hinter Tottenham, weil Villarreal formstark und die Quelle nur das Paket ist."
+  },
+  {
+   "rang": 4,
+   "fixture_id": "GER2627_ea0db93fd0d4",
+   "urteil": "BESTAETIGT",
+   "kurz": "B:hoch | F:niedrig (Markt-Fragilität torarmes 1:0) | E:mittel — Over 1.5 mit Köln-Torwart out; unter den bestätigten Spielen der niedrigste Stabilitätsrang (14/17), daher Platz vier."
+  },
+  {
+   "rang": 5,
+   "fixture_id": "ESP2627_43fd4df56988",
+   "urteil": "BESTAETIGT",
+   "kurz": "B:hoch | F:mittel (Annahme-Fragilität Yamal/Pedri) | E:niedrig — Barcelona 4.0 Tore pro Spiel, aber die Ausfälle sind nur einfach belegt und unklar, ob die Form sie schon spiegelt; deshalb Platz fünf."
+  },
+  {
+   "rang": 6,
+   "fixture_id": "ENG2627_81e411de6b9a",
+   "urteil": "VORSICHT",
+   "kurz": "B:hoch | F:mittel (Markt-Fragilität beidseitiges Band) | E:niedrig — sportlich robust, aber keine Quote und McBurnie-Widerspruch; Stabilität 2/17."
+  },
+  {
+   "rang": 7,
+   "fixture_id": "ENG2627_7971c4e80c1d",
+   "urteil": "VORSICHT",
+   "kurz": "B:hoch | F:mittel (Annahme-Fragilität Bournemouth-Abwehr) | E:mittel — Coventry-Dreier selten, aber A1 wirkt gegen den Markt; Preis 1.03 ohne Wert."
+  },
+  {
+   "rang": 8,
+   "fixture_id": "ENG2627_725be92df53c",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Markt-Fragilität Vier-Tore-Spiel) | E:mittel — Under 3.5 mit Over-3.5-Anteilen 13 %/20 %; vor Valencia, weil Leeds' Abwehr 0.8 Gegentore."
+  },
+  {
+   "rang": 9,
+   "fixture_id": "ESP2627_4c95a2e12508",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Markt-Fragilität Vier-Tore-Spiel) | E:mittel — Valencia Over 3.5 31 %, schwächer als Leeds."
+  },
+  {
+   "rang": 10,
+   "fixture_id": "GER2627_064635bc9962",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Annahme-Fragilität Verwertung) | E:niedrig — Leverkusen stark, aber Stabilität 16/17 und Frankfurt schwer lesbar."
+  },
+  {
+   "rang": 11,
+   "fixture_id": "ENG2627_3d5fafe21b9f",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Annahme-Fragilität Brentford-Abwehr) | E:niedrig — Newcastle-Obergrenze plausibel, Brentford-Ausfälle einfach belegt."
+  },
+  {
+   "rang": 12,
+   "fixture_id": "ITA2627_65571157d181",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Markt-Fragilität 1:0 im Topspiel) | E:niedrig — Clean Sheets 47 % beider Teams."
+  },
+  {
+   "rang": 13,
+   "fixture_id": "ITA2627_54d63210f19a",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Annahme-Fragilität Parma-Tor) | E:niedrig — Stabilität 1/17, aber negativer Torpuffer und Sassuolo-xGA 2.6; Konflikt TEILWEISE."
+  },
+  {
+   "rang": 14,
+   "fixture_id": "ESP2627_b96dfd1c7020",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:hoch (Annahme-Fragilität Angriffsausfälle) | E:niedrig — Sevilla-Sieg nötig oder Remis, Romero-Widerspruch."
+  },
+  {
+   "rang": 15,
+   "fixture_id": "GER2627_0d6c0d4d8570",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Markt-Fragilität Torflaute) | E:niedrig — beide Teams schwer lesbar, Torlos-Anteile 38 %/46 %."
+  },
+  {
+   "rang": 16,
+   "fixture_id": "ITA2627_f34073930e84",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:hoch (Annahme-Fragilität Offensivausfälle) | E:niedrig — niedrigster Stabilitätsrang des Tages (17/17), Milan ohne Rabiot."
+  },
+  {
+   "rang": 17,
+   "fixture_id": "GER2627_be444d58cf54",
+   "urteil": "FRAGIL",
+   "kurz": "B:niedrig | F:hoch (Annahme-Fragilität Paderborn-Limit) | E:niedrig — Paderborn L5 2.2 Tore widerspricht dem Master-Limit, Konflikt zur Stabilität 3/17 nur TEILWEISE aufgelöst; deshalb Platz 17."
+  }
+ ],
+ "ranking_verwertung": [
+  {
+   "rang": 1,
+   "fixture_id": "GER2627_064635bc9962",
+   "markt": "Bayer Leverkusen Team Goals Over 1.5",
+   "quote": 1.22,
+   "einstufung": "VERTRETBAR",
+   "kurz": "AUSWAHL: NEIN | Leverkusen trifft im Schnitt 2.46 Tore, Quote 1.22 vertretbar; ausgeschlossen, weil keine aktuelle Aufstellungsquelle, Stabilität 16/17 und Konflikt nur TEILWEISE aufgelöst. Restrisiko 1:0/1:1."
+  },
+  {
+   "rang": 2,
+   "fixture_id": "ENG2627_725be92df53c",
+   "markt": "Match Total Under 3.5",
+   "quote": 1.29,
+   "einstufung": "VERTRETBAR",
+   "kurz": "AUSWAHL: NEIN | Quote 1.29 vertretbar für Vier-Tore-Risiko (Over 3.5 13 %/20 %); ausgeschlossen wegen fehlender aktueller Verfügbarkeitsquellen und nicht durchgeführter Vertiefung. Restrisiko 3:1/2:2."
+  },
+  {
+   "rang": 3,
+   "fixture_id": "ESP2627_4c95a2e12508",
+   "markt": "Match Total Under 3.5",
+   "quote": 1.256,
+   "einstufung": "VERTRETBAR",
+   "kurz": "AUSWAHL: NEIN | Quote 1.256 vertretbar; ausgeschlossen wegen fehlender aktueller Quellen. Restrisiko 2:2/3:1, Valencia Over 3.5 31 %."
+  },
+  {
+   "rang": 4,
+   "fixture_id": "GER2627_be444d58cf54",
+   "markt": "Augsburg Team Goals Over 1.5",
+   "quote": 1.39,
+   "einstufung": "VERTRETBAR",
+   "kurz": "AUSWAHL: NEIN | Marktwechsel vom FRAGILEN Paderborn-Limit; Augsburg nie torlos, aber nur Paketdaten, Konflikt zur Master-Stabilität offen. Restrisiko 1:0/1:1. Quote 1.39."
+  },
+  {
+   "rang": 5,
+   "fixture_id": "ITA2627_54d63210f19a",
+   "markt": "Parma Team Goals Under 1.5",
+   "quote": 1.33,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Quote 1.33 vergütet das Sassuolo-xGA-Risiko nicht klar, Quelle fehlt; Restrisiko Parma-Doppelpack."
+  },
+  {
+   "rang": 6,
+   "fixture_id": "ENG2627_3d5fafe21b9f",
+   "markt": "Newcastle United Team Goals Under 2.5",
+   "quote": 1.1,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Quote 1.1 bei zwei relevanten Risiken; Restrisiko Newcastle-Dreier."
+  },
+  {
+   "rang": 7,
+   "fixture_id": "ESP2627_b96dfd1c7020",
+   "markt": "Sevilla FC or Draw",
+   "quote": 1.137,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Quote 1.137 und Romero-Widerspruch; Restrisiko Racing-Sieg."
+  },
+  {
+   "rang": 8,
+   "fixture_id": "GER2627_0d6c0d4d8570",
+   "markt": "Match Total Over 1.5",
+   "quote": 1.138,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Torlos-Anteile 38 %/46 % bei Quote 1.138; Restrisiko 1:0/0:0."
+  },
+  {
+   "rang": 9,
+   "fixture_id": "ITA2627_f34073930e84",
+   "markt": "Match Total Over 1.5",
+   "quote": 1.222,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Niedrigste Stabilität, Offensivausfälle Milan; Restrisiko 1:0."
+  },
+  {
+   "rang": 10,
+   "fixture_id": "ITA2627_65571157d181",
+   "markt": "Match Total Over 1.5",
+   "quote": 1.196,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Clean Sheets 47 %/47 %; Restrisiko 1:0 im Topspiel."
+  },
+  {
+   "rang": 11,
+   "fixture_id": "GER2627_ea0db93fd0d4",
+   "markt": "Match Total Over 1.5",
+   "quote": 1.155,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Sportlich bestätigt, Quote 1.155 ohne ausreichenden Ertrag, Aufstellungsquellen fehlen; Restrisiko 1:0."
+  },
+  {
+   "rang": 12,
+   "fixture_id": "ENG2627_d20ad7b43a8c",
+   "markt": "Tottenham Hotspur Team Goals Under 2.5",
+   "quote": 1.1,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Sportlich bestätigt, Quote 1.1 zu knapp, A1 gegen Markt; Restrisiko Tottenham-Dreier."
+  },
+  {
+   "rang": 13,
+   "fixture_id": "ESP2627_b92e0100aae5",
+   "markt": "CA Osasuna Team Goals Under 2.5",
+   "quote": 1.1,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Sportlich bestätigt, Quote 1.1 zu knapp, keine Aufstellungsquelle; Restrisiko Osasuna-Dreier."
+  },
+  {
+   "rang": 14,
+   "fixture_id": "ESP2627_43fd4df56988",
+   "markt": "FC Barcelona Team Goals Over 1.5",
+   "quote": 1.1,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Sportlich bestätigt, aber Quote 1.1 mit nur zwei Anbietern und unbestätigte Yamal-/Pedri-Ausfälle; Restrisiko 1:0/1:1."
+  },
+  {
+   "rang": 15,
+   "fixture_id": "ENG2627_7971c4e80c1d",
+   "markt": "Coventry City Team Goals Under 2.5",
+   "quote": 1.03,
+   "einstufung": "KEIN_SINNVOLLER_MARKT",
+   "kurz": "AUSWAHL: NEIN | Quote 1.03 ohne sinnvolle Vergütung; Restrisiko Coventry-Dreier."
+  },
+  {
+   "rang": 16,
+   "fixture_id": "GER2627_227e13f8b0bf",
+   "markt": "Match Total Over 1.5",
+   "quote": 1.073,
+   "einstufung": "KEIN_SINNVOLLER_MARKT",
+   "kurz": "AUSWAHL: NEIN | Sportlich BESTAETIGT, aber Quote 1.073 ohne Ertrag; Restrisiko 1:0."
+  },
+  {
+   "rang": 17,
+   "fixture_id": "ENG2627_81e411de6b9a",
+   "markt": "Manchester City Team Goals 1-3",
+   "quote": null,
+   "einstufung": "KEIN_SINNVOLLER_MARKT",
+   "kurz": "AUSWAHL: NEIN | Keine Quote in ODDS, SUPPLEMENT und Rohtabelle; Restrisiko City torlos oder Vierer."
+  }
+ ],
+ "anomalien": [
+  {
+   "beschreibung": "Klumpenrisiko Team-Tore-Obergrenze: Sechs Favourites (Newcastle, Parma, Paderborn, Coventry, Tottenham, Osasuna) hängen an derselben Annahme, dass die Gegenseite nicht dreimal bzw. zweimal trifft; Quoten 1.03 bis 1.5. Gleiche Marktfamilie beweist keine statistische Abhängigkeit, aber ein gemeinsamer Modellfehler in Team-Tore-Grenzen würde mehrere Urteile verzerren.",
+   "fixtures": [
+    "ENG2627_3d5fafe21b9f",
+    "ITA2627_54d63210f19a",
+    "GER2627_be444d58cf54",
+    "ENG2627_7971c4e80c1d",
+    "ENG2627_d20ad7b43a8c",
+    "ESP2627_b92e0100aae5"
+   ],
+   "einordnung": "EINZELFALL"
+  },
+  {
+   "beschreibung": "Klumpenrisiko Match Total Over 1.5: Fünf Favourites (Elversberg-HSV, Mainz-Köln, Milan-Como, Leipzig-Dortmund, Roma-Juventus) tragen dieselbe Annahme 'mindestens zwei Tore'; ein torarmer Spieltag würde mehrere gleichzeitig treffen.",
+   "fixtures": [
+    "GER2627_0d6c0d4d8570",
+    "GER2627_ea0db93fd0d4",
+    "ITA2627_f34073930e84",
+    "GER2627_227e13f8b0bf",
+    "ITA2627_65571157d181"
+   ],
+   "einordnung": "EINZELFALL"
+  },
+  {
+   "beschreibung": "Quoten-Lücken PROVIDER_MARKET_NOT_COVERED bei Rollenmärkten Match Goals 2-4 und Team Goals 1-3/1-2 in fünf Spielen; bei Manchester City fehlt der FAVOURITE selbst ohne Quote (wirtschaftliche Prüfung unmöglich). Systematisch betroffen sind Band-Märkte.",
+   "fixtures": [
+    "ENG2627_3d5fafe21b9f",
+    "GER2627_ea0db93fd0d4",
+    "ENG2627_725be92df53c",
+    "ENG2627_81e411de6b9a",
+    "ESP2627_4c95a2e12508"
+   ],
+   "einordnung": "EINZELFALL"
+  },
+  {
+   "beschreibung": "Verfügbarkeitswidersprüche: Isaac Romero (Sevilla, Paket aus, Sportytrader nicht gelistet) und Oliver McBurnie (Hull, Paket OUT und PREDICTED_STARTER); A3/A8 sind in allen 17 Spielen NICHT_PRUEFBAR, d. h. das Paket enthält keine geprüfte Verfügbarkeitsphase Q.",
+   "fixtures": [
+    "ESP2627_b96dfd1c7020",
+    "ENG2627_81e411de6b9a"
+   ],
+   "einordnung": "EINZELFALL"
+  },
+  {
+   "beschreibung": "Gleichförmigkeit: Von 17 Favourites tragen 13 eine Quote von höchstens 1.3, davon sechs höchstens 1.1; die Stabilitätsränge sind auffällig unabhängig vom Preis (Rang 1 Parma 1.33, Rang 17 Milan 1.222). Der Index trennt Preisniveaus nicht.",
+   "fixtures": [],
+   "einordnung": "EINZELFALL"
+  }
+ ],
+ "lernnotizen": [
+  {
+   "text": "TICKET-Lage: Kein Spiel erfüllt heute alle Voraussetzungen für AUSWAHL: JA, weil für alle 17 Spiele keine aktuelle Aufstellungs- oder Verfügbarkeitsquelle zustande kam; die Websuche lieferte nur veraltete oder fremde Treffer.",
+   "status": "BEOBACHTUNG"
+  },
+  {
+   "text": "Team-Tore-Obergrenzen mit Quote 1.03 bis 1.1 (Spiele 09, 13, 14) sind sportlich plausibel, bieten aber keinen Ertrag; ein Verlust kostet das Zehn- bis Dreissigfache des Gewinns. Beobachtung, keine Regel.",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "TEAMTORE_UNDER_KURZER_PREIS"
+  },
+  {
+   "text": "Rückblick Arsenal–Bournemouth (Team Goals 1-3, 4:1 verloren) und heute Manchester City Team Goals 1-3 ohne Quote: Doppelband-Märkte haben zwei Bruchseiten, die ich beide im Register führe. Nur ein Fall.",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "TEAMTORE_BAND_1-3_OBERGRENZE"
+  },
+  {
+   "text": "Rückblick Coventry–Aston Villa (0:6) und Paderborn–Elversberg (1:4): beide Teams treten heute wieder auf (Spiele 09 und 06); Paderborn bleibt schwer lesbar (4/9), Coventry 7/12.",
+   "status": "BEOBACHTUNG"
+  },
+  {
+   "text": "Over-1.5-Totals bei Teams mit Clean-Sheet-Anteil um 47 % (Roma–Juventus, Spiel 16) sind im Topspiel durch 1:0 gefährdet; die Häufigkeit Over 1.5 allein (87 % bis 93 %) deckt das nicht ab.",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "TOTAL_OVER_1.5_DEFENSIVSTARKES_TOPSPIEL"
+  }
+ ],
+ "grenzen": [
+  "Websuche im Rahmen dieser automatisierten Sitzung: Es wurden fünf Suchanfragen und ein Seitenabruf gestellt (Spiele 01 bis 03). Nur für Brentford–Newcastle (Klubvorschau, Squawka) und Sevilla–Racing (Sportytrader, Comuniate) kamen verwertbare aktuelle Treffer; für Sassuolo–Parma lieferte die Suche nur veraltete Vorschauen. Für Spiele 04 bis 17 wurde aus Kontext- und Budgetgründen keine Recherche gemacht; Verfügbarkeiten stammen allein aus dem Paket.",
+  "Alle 17 Spiele: keine bestätigte Aufstellung, keine zweite unabhängige Quelle für Verfügbarkeiten; A3 und A8 sind in jeder ECOBET-Datei NICHT_PRUEFBAR und wurden nur aus dem Paket gespiegelt.",
+  "Quotenlücken laut PAKET_FERTIG.json: ENG2627_3d5fafe21b9f (Match Goals 2-4), GER2627_ea0db93fd0d4 (Mainz 05 Team Goals 1-3), ENG2627_725be92df53c (Match Goals 1-3), ENG2627_81e411de6b9a (Manchester City Team Goals 1-3, auch der FAVOURITE), ESP2627_4c95a2e12508 (Espanyol Team Goals 1-2); nichts geschätzt.",
+  "Die Gedächtnisdatei ist leer (alle Einträge Stufe 1); der Abgleich im Spiel ist 'Gedächtnis leer'.",
+  "Vertiefungen nach Abschnitt 3a (Originalquellen, Gegenproben aus Fallzahlen) wurden nur teilweise durchgeführt; deshalb steht bei allen Spielen AUSWAHL: NEIN.",
+  "Frühe Quoten (Stand 02:50 bis 02:56 UTC) sind eine Momentaufnahme; Gruppen- und Zellen-Trefferbilder für Marktgruppen ausser Team-Tore Under wurden nicht einzeln ausgewertet.",
+  "Spiel 01 (Frist 13:00) wurde als erstes bearbeitet; alle Spieldateien wurden vor 10:00 CH geschrieben, sofern nicht anders im Protokoll vermerkt."
+ ],
+ "spiele": [
+  {
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Newcastle United Team Goals Under 2.5",
+    "quote": 1.1
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 1.5",
+    "begruendung": "Reihenfolge: erst blinde Datei, Recherche (Brentford-Vorschau, Squawka), Notiz in ARBEIT.md, dann ECOBET-Datei. Elo praktisch gleich (angepasst -6.8), beide Formwerte tragen ein Spiel mit zwei bis drei Toren; Brentford Over 1.5 in 15/15-Saisonschnitt 1.0, Newcastle 0.73. Over 1.5 bildet die Hauptwelt (1:1, 2:1, 1:2) ab und bricht nur bei 0:0 oder 1:0 / 0:1."
+   },
+   "hauptwelt": "Ausgeglichenes Spiel, Brentford mit leichter Feld- und Chancenüberlegenheit zu Hause, Newcastle gefährlich im Umschaltspiel; Resultate 1:1, 2:1, 1:2, 2:0. Newcastle erzielt null bis zwei Tore.",
+   "gegenwelt": "Brentfords geschwächte Abwehr (Collins, Hickey, Henry, Schuster laut Paket nicht verfügbar, Ajer fraglich) wird durch Konter überlaufen und Newcastle trifft dreimal (z. B. 1:3, 2:3).",
+   "bruchmechanismus": {
+    "beschreibung": "Newcastle verwertet seine Umschaltchancen effizient und erzielt drei oder mehr Tore.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Newcastle L10 im Schnitt 1.2 Tore (xG 1.41), Saison 1.4; Brentford lässt zwar 2.1 xGA in L5 zu, kassierte aber nur 0.4 Tore. Auswärts drei Tore sind ein Randereignis, aber nicht ausgeschlossen bei Abwehrausfällen."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Newcastles Torausbeute bleibt auswärts bei höchstens zwei Toren.",
+     "tragfaehig": "JA",
+     "begruendung": "Saison 1.4, L10 1.2 Tore je Spiel (Paket, n=15/10); Over-2.5-Anteil Spiele insgesamt 0.53, davon aber ein Teil durch Gegentore bedingt."
+    },
+    {
+     "annahme": "Brentfords Abwehrausfälle öffnen die Defensive nicht grundlegend.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Paket führt vier Verteidiger als UNAVAILABLE (Hickey, Henry, Collins, Schuster), Ajer fraglich; aktuelle Bestätigung nur aus Paketdaten, die Brentford-Vorschau enthält keine Verletzungsliste.",
+     "quellen": [
+      "S1"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] Richtungswechsel Basis +15 gegen angepasst -7, XI-Anpassung 22 Punkte zugunsten Newcastle → Wirkung auf Annahme 2 (Abwehr); Favourite hängt aber nur an der Obergrenze, nicht an der Richtung. [VERFUEGBARKEIT] A3 NICHT_PRUEFBAR → Lücke, nur Paketstatus und Squawka-Prognose verfügbar. [A7] Spielverlauf vollständig, Eingabestand bis 12.12."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Nathan Collins",
+     "team": "Brentford",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Abwehrchef fehlt laut Paket; schwächt Luftduelle und Absicherung, erhöht Tor-Risiko für Newcastle-Marktgrenze 3+ leicht.",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "spieler": "Kristoffer Ajer",
+     "team": "Brentford",
+     "status": "FRAGLICH",
+     "wirkung": "Paketstatus DOUBTFUL; bei Ausfall weiterer Abwehrverlust.",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Joe Willock",
+     "team": "Newcastle United",
+     "status": "FRAGLICH",
+     "wirkung": "Paketstatus DOUBTFUL; als Reservist vorgesehen, geringe Wirkung auf Newcastles Torgrenze.",
+     "quellen": [
+      "S2"
+     ]
+    }
+   ],
+   "momentum": "SPORT: Brentford unbeaten 5 Spiele, L5 2.4/0.4 Tore bei xG 2.07/2.11 (n=5) → Resultate besser als Leistung; Newcastle L5 1.6/0.8, xG 1.43/1.30 (n=5), 3 Siege in 4. | ECOBET: Brentford 10/12, Newcastle 8/10, je Beleg B/C, Torfehler ZU_WENIGE 2 bei beiden. | MODELL: nur Momentaufnahme, Top-Down-Flip (Basis +15, angepasst -7), keine Entwicklung beurteilbar. | MARKT: Team-Tore Under historisch 59/73 (81 %), letzte 25 21/25; Preisbild Treffer 84 % bei roh implizit 80 % (n=51); PL Tore/Spiel 2.87, BTTS 54 %.",
+   "stability_kritik": "Rang 9/17, Stufe MITTEL, Punkte 54, Datenabzug -3. Die Stabilität hängt am Szenario 'Newcastle höchstens zwei Tore', das beide Welten S1/S2 trägt; ich traue ihr mittelmässig, weil die Gegenwelt S4 nur ein Randszenario ist und die Pfadstützung zur Aggressive-Linie unbekannt bleibt. Kein wesentlicher Konflikt mit meinem Urteil.",
+   "profil_hinweise": "WETTBEWERB: PL 2.87 Tore/Spiel, Over 2.5 53.5 %, BTTS 54 % | GRUPPE: Team-Tore Under 59/73, Beleg A | ZELLE: 8/12, Beleg B | TEAM: Brentford auf das Team 2/2, gegen das Team 4/4; Newcastle auf 2/2, gegen 1/1 (Beleg C, kleine Fallzahl) | TYP/KONSTELLATION: ausgeglichene Paarung, Heim mit Abwehrausfällen, Gast mit Umschaltstärke; Vergleichsfälle (Under 2.5 bei Quote 1.02-1.07) nur teilweise vergleichbar | STABILITY: kein Trefferbild nach Stufe im Paket.",
+   "anomalien": [
+    "A1 Richtungswechsel Elo: XI-Anpassung dreht Basis +15 auf -7 → berührt nur Annahme 2 indirekt, Einzelfall."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Der Master wählt nicht die Richtung, sondern die Newcastle-Obergrenze, und das ist für ein ausgeglichenes Spiel die robusteste Achse. Verlustpfade (6.7a): Newcastle trifft dreimal, etwa 1:3, 2:3, 3:3. Nicht verloren wird bei 0:0, 1:0, 2:1, 1:2, 2:2. Gewinnbedingung: Newcastle höchstens zwei Tore, kein PUSH.\nStärkster Einwand: Brentford steht mit vier fehlenden Verteidigern und xGA 2.11 in L5 anfällig da, Newcastle spielt über Tempo. Antwort: Newcastles Torschnitt ist 1.2 bis 1.4, drei Auswärtstore sind selten und die Gegentore von Brentford (0.4 in L5) sprechen nicht für ein Offenbleiben. Eine Quelle (Brentford-Vorschau) enthält keine Verletzungsliste, daher Verfügbarkeit nur Paketstand.\nRISIKOREGISTER:\nR1 [RELEVANT] Brentfords Abwehr geschwächt (Collins, Hickey, Henry, Schuster aus, Ajer fraglich) | Annahme 2 | Bruch: Newcastle-Konter erzielen drei Tore | Hinweis heute: Paketstatus UNAVAILABLE, keine zweite Quelle (S1/S2)\nR2 [RELEVANT] Brentford-xGA 2.11 gegen 0.4 Gegentore (L5, n=5) deutet auf Glück | Annahme 1 | Bruch: Rückfall zur Mitte, Newcastle trifft häufiger | Hinweis heute: Saison xGA 1.77 gegen 0.87 Gegentore (n=15)\nR3 [NEBENSAECHLICH] Willock fraglich | Annahme 1 | Bruch: keiner | Hinweis heute: Reservist\nWarum nicht stärker: Die Quote 1.1 zahlt die Grenze, aber nur bei beschränkter Absicherung; ein Modellrisiko in der Spielrichtung ist für die Obergrenze irrelevant. VORSICHT statt BESTAETIGT wegen R1/R2, zwei relevante Risiken mit benanntem Bruch und nur einfacher Belegung der Abwehrlage.",
+   "hauptrisiko": "[RELEVANT] Brentfords Abwehrausfälle → Annahme 2 → Bruch: Newcastle erzielt drei oder mehr Tore",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://www.brentfordfc.com/en/news/match-previews-brentford-v-newcastle-united-premier-league-19-12-2026",
+     "datum": "2026-12-18",
+     "art": "OFFIZIELL",
+     "aussage": "Klubvorschau: Brentford seit fünf Ligaspielen ungeschlagen, Newcastle gewann drei von vier; Spielweise Newcastles lebt vom schnellen Umschalten (Seitenabruf ohne Verletzungsliste)."
+    },
+    {
+     "id": "S2",
+     "url": "https://www.squawka.com/us/news/premier-league/match-preview-brentford-vs-newcastle-19-12-26-premier-league/",
+     "datum": "2026-12-19",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Vorhergesagte Startelfen, Thiago bei Brentford, Hall, Burn, Thiaw bei Newcastle; Prognose, keine Bestätigung."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Newcastle United Team Goals Under 2.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.1,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Wechsel: Der FAVOURITE bleibt sportlich der sinnvollste Markt. Verzicht, weil Quote 1.1 (4 Anbieter, 1.1 bis 1.13) bei zwei relevanten Risiken und nur einfach belegter Abwehrlage das Verlustrisiko knapp vergütet; ein Verlust kostet 1 Einheit, ein Gewinn 0.10."
+   },
+   "alternativen": [
+    {
+     "markt": "Match Total Over 1.5",
+     "quote": 1.167,
+     "urteil": "Breiter, ähnlicher Preis; verliert bei 0:0, 1:0, 0:1; nicht besser als der FAVOURITE."
+    },
+    {
+     "markt": "Both Teams To Score: Yes",
+     "quote": 1.516,
+     "urteil": "Strenger (beide Tore nötig), verliert bei 1:0 und 2:0, nicht begründet."
+    }
+   ],
+   "luecken": [
+    "Keine bestätigte Aufstellung, Verfügbarkeit nur aus Paket und Prognosen.",
+    "Zweite unabhängige Quelle für Brentfords Abwehrausfälle fehlt.",
+    "Quote nur SUPPLEMENT (frühe Tageserhebung), Rollen-ODDS ohne Quote."
+   ],
+   "fixture_id": "ENG2627_3d5fafe21b9f",
+   "zeit": {
+    "nr": "01",
+    "match": "Brentford – Newcastle United",
+    "anpfiff_utc": "2026-12-19T12:30:00Z",
+    "anpfiff_ch": "13:30",
+    "frist_ch": "13:00",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:10:30Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Sevilla FC or Draw",
+    "quote": 1.137
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 1.5",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, Recherche, dann ECOBET-Datei. Sevilla angepasstes Elo +27; Racing mit 0 Zu-Null in 16 Spielen (Saison 2.25 Gegentore), Sevilla Over 2.5 56 %. Hauptwelt: offenes Spiel mit zwei bis drei Toren, Sevilla leicht vorn. Over 1.5 trägt 2:1, 1:1, 2:2, bricht nur bei 0:0, 1:0, 0:1."
+   },
+   "hauptwelt": "Offenes Heimspiel: Sevilla mit mehr Chancen gegen Racings anfällige Auswärtsabwehr, Racing trifft aber (Tor in 75 % der Saisonspiele). Korridor 2:1, 2:0, 1:1, 2:2.",
+   "gegenwelt": "Racing nutzt seine Chancen (L5 xG 2.14, Siege 3 aus 5) effizienter, Sevilla ohne Romero und Sierra verwertet schlecht: 1:2, 0:1 oder 1:3.",
+   "bruchmechanismus": {
+    "beschreibung": "Racing gewinnt die Partie, zum Beispiel durch effiziente Kontertore bei Sevillas Stürmerausfällen.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Racing L5 2.0 Tore, xG 2.14, drei Siege in fünf; Sevilla L5 nur 3/5 für ECOBET lesbar und fehlendes Angriffspersonal laut Paket. Elo-Abstand angepasst nur 27."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Sevilla verliert zu Hause nicht gegen den Aufsteiger-ähnlichen Gast, Racing bleibt Aussenseiter (Elo 1683 gegen 1709).",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Elo-Vorsprung klein, Sevilla hat in 16 Spielen 1.44 Gegentore und ECOBET traf bei Sevilla 'gegen das Team' nur 1/3.",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "annahme": "Sevillas Angriff bleibt trotz Ausfällen (Romero, Sierra) tragfähig.",
+     "tragfaehig": "UNKLAR",
+     "begruendung": "Paket führt Romero und Sierra als UNAVAILABLE, die Sportytrader-Liste nennt dagegen Marcao, Carmona, Gonzalez und Sierra, aber nicht Romero: Widerspruch ungeklärt.",
+     "quellen": [
+      "S1"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[VERFUEGBARKEIT] Paket nennt Romero (3 Tore in 8 Spielen) und Sierra als ausgefallen, Sportytrader nennt Sierra, aber nicht Romero → Wirkung auf Annahme 2, Quelle widersprüchlich. [ELO] XI-Anpassung Sevilla -29.8 (LOW_PLAYER_VALUE_COVERAGE) bei Racing -15.5, Basisabstand 41 auf 27 verkleinert, dadurch Abstand schmal. [A3/A8] NICHT_PRUEFBAR, eigene Prüfung nur teilweise möglich."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Isaac Romero",
+     "team": "Sevilla FC",
+     "status": "UNBESTAETIGT",
+     "wirkung": "Paket UNAVAILABLE, bester Torschütze (3 Tore); fehlt er, sinkt Sevillas Torgefahr, trifft Annahme 2.",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "spieler": "Miguel Sierra",
+     "team": "Sevilla FC",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Mittelfeldspieler mit 592 Minuten, in Paket und Sportytrader als fehlend geführt.",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "spieler": "Pablo Ramón",
+     "team": "R. Racing Club",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Innenverteidiger fehlt (Paket, Comuniate nennt anhaltende Verletzungssorgen), schwächt Racings schon durchlässige Abwehr.",
+     "quellen": [
+      "S2"
+     ]
+    }
+   ],
+   "momentum": "SPORT: Sevilla L5 2.2/0.8 Tore, xG 1.64/0.80 (n=5) → Leistung etwas unter Resultat; Racing L5 2.0/1.4, xG 2.14/2.22 (n=5), L10 1.4/2.0 | ECOBET: Sevilla 9/13 (Beleg B), Racing 8/11 (Beleg C), Torfehler je 1-2 | MODELL: nur Momentaufnahme, XI-Anpassung verkleinert den Abstand | MARKT: Gruppe 85/113, Zelle 12/17 (Beleg B), La Liga 2.91 Tore pro Spiel, BTTS 56 %.",
+   "stability_kritik": "Rang 8/17, Stufe MITTEL, 54.7 Punkte, Datenabzug -4 gelb. Der Index hängt an Sevillas Heimstärke bei kleinen Rollenstichproben, der Datenabzug wertet ihn mittelmässig ab. Ich traue ihr eingeschränkt. Kein wesentlicher Konflikt: auch mein Urteil ist VORSICHT.",
+   "profil_hinweise": "WETTBEWERB: La Liga 2.91 Tore, BTTS 56 %, Over 2.5 54 % | GRUPPE: 85/113 (Beleg A) | ZELLE: 12/17 (Beleg B) | TEAM: Sevilla gegen das Team 1/3, Racing auf das Team 0/1 (Beleg C, sehr klein) | TYP/KONSTELLATION: Heimteam mit Angriffsausfällen gegen offensives, defensiv schwaches Auswärtsteam; Vergleichsfälle in diesem Paket nur nach Markt, nicht nach Typ | STABILITY: kein Trefferbild nach Stufe im Paket.",
+   "anomalien": [
+    "Widerspruch Verfügbarkeit Romero (Paket aus, Sportytrader nicht gelistet) → Annahme 2, Einzelfall."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich.",
+    "Rückblick-Ähnlichkeit: Real Betis - Racing 1:1 (12.12., Betis Team Goals Over 1.5 verloren) zeigt, dass Racing als Auswärtsteam Gegner begrenzen kann; Lehre Einzelfall, trifft nur teilweise zu."
+   ],
+   "begruendung": "Gewinnbedingung: Sevilla gewinnt oder Remis; Verlust bei jedem Racing-Sieg (0:1, 1:2, 1:3, 2:3), kein PUSH. Der Master sieht 1:2 selbst als konkurrierenden Spielstand. Stärkster Einwand: Racing hat 8/11 ECOBET-lesbar und bis auf Ramón kaum Ausfälle im Angriff, spielt L5 mit xG 2.14. Antwort: Racings Abwehr (2.25 Gegentore, nie zu null in 16 Spielen) macht einen Auswärtssieg nur bei hoher Effizienz wahrscheinlich; die Marktquoten (Auswärtssieg 5.43) sehen Racing klar als Aussenseiter, das ist ein Preishinweis, kein Beleg.\nRISIKOREGISTER:\nR1 [RELEVANT] Sevilla ohne Romero/Sierra verliert Torgefahr | Annahme 2 | Bruch: Sevilla trifft nicht, Racing gewinnt 1:0 oder 2:1 | Hinweis heute: Paket UNAVAILABLE, Sportytrader widerspricht bei Romero (S1)\nR2 [RELEVANT] Elo-Vorsprung nur 27 nach XI-Anpassung | Annahme 1 | Bruch: Racing gleichwertig, Remis-Schutz greift nicht bei Sieg | Hinweis heute: angepasst 1709 gegen 1683\nR3 [NEBENSAECHLICH] Racing ohne Ramón, Mantilla, Gueye | Annahme 1 | Bruch: keiner direkt | Hinweis heute: stützt eher Sevilla\nVORSICHT statt BESTAETIGT: zwei relevante Risiken und ein ungeklärter Verfügbarkeitswiderspruch; die Quote 1.137 vergütet einen Racing-Sieg (rund 17 % laut Marktquote, keine eigene Wahrscheinlichkeit) nur knapp.",
+   "hauptrisiko": "[RELEVANT] Sevillas Angriffsausfälle → Annahme 2 → Bruch: Racing gewinnt 2:1 oder 1:0",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://www.sportytrader.com/en/results-live/sevilla-racing-santander-8586582/",
+     "datum": "2026-12-19",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Fehlende Spieler Sevilla Marcao, Carmona, Gonzalez, Sierra; Racing Mantilla, Gueye, Garcia."
+    },
+    {
+     "id": "S2",
+     "url": "https://www.comuniate.com/noticias/39756/ultima-hora-de-pablo-ramon-y-pablo-garcia",
+     "datum": "2026-12",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Die Krankenstation belastet Racings Vorbereitung auf das Spiel gegen Sevilla; Ramón und García betroffen."
+    },
+    {
+     "id": "S3",
+     "url": "https://gidstats.com/es/futbol/la-liga/2026-12-19-1570501-sevilla-racing-santander/",
+     "datum": "2026-12-19",
+     "art": "UNKLAR",
+     "aussage": "Suchtreffer-Auszug: Marktwahrscheinlichkeiten 1 62.4 %, X 20.8 %, 2 16.8 %; Aufstellungen noch nicht veröffentlicht."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Sevilla FC or Draw",
+    "quelle": "FAVOURITE",
+    "quote": 1.137,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Wechsel; Verzicht, weil der Preis (Nettogewinn 0.137, ein Verlust kostet 1) bei ungeklärter Angriffsverfügbarkeit und Sieg-Risiko für Racing das Risiko nicht überzeugend vergütet. Alternativen verlangen Zusatzbedingungen (siehe unten)."
+   },
+   "alternativen": [
+    {
+     "markt": "Match Total Over 1.5",
+     "quote": 1.116,
+     "urteil": "Breiter bei ähnlichem Preis, verliert nur bei 0:0, 1:0, 0:1; sportlich robuster als FAVOURITE, aber nicht tiefer geprüft."
+    },
+    {
+     "markt": "R. Racing Club Team Goals Under 2.5",
+     "quote": 1.06,
+     "urteil": "Quote zu kurz, Verlust bei Racing-Dreier."
+    }
+   ],
+   "luecken": [
+    "Verfügbarkeit Romero widersprüchlich.",
+    "Keine bestätigten Aufstellungen.",
+    "Quellen nur Suchtreffer-Auszüge, keine Originalseiten geöffnet."
+   ],
+   "fixture_id": "ESP2627_b96dfd1c7020",
+   "zeit": {
+    "nr": "02",
+    "match": "Sevilla FC – R. Racing Club",
+    "anpfiff_utc": "2026-12-19T13:00:00Z",
+    "anpfiff_ch": "14:00",
+    "frist_ch": "13:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:11:28Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Parma Team Goals Under 1.5",
+    "quote": 1.33
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Under 3.5",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, Suche (nur veraltete Treffer, keine aktuelle Quelle), dann ECOBET-Datei. Beide Angriffe schwach (L10 0.9 bzw. 0.7 Tore), beide Abwehren undicht (2.4/1.9 Gegentore L10). Hauptwelt Abstiegsduell mit zwei bis drei Toren; Under 3.5 trägt 1:1, 2:0, 2:1, bricht erst ab vier Toren."
+   },
+   "hauptwelt": "Sassuolo hat die etwas bessere Rolle zu Hause, aber beide Teams treffen kaum: 1:0, 2:0, 1:1 oder 2:1. Parma erzielt null bis ein Tor.",
+   "gegenwelt": "Beide Defensiven geben nach, Parma trifft zweimal (1:2, 2:2, 2:3), etwa über Konter gegen Sassuolos offene Abwehr (xGA 2.60 L10).",
+   "bruchmechanismus": {
+    "beschreibung": "Parma erzielt zwei oder mehr Tore.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Parma L5 nur 0.6 Tore (xG 1.12, n=5), aber Sassuolo kassiert 2.4 pro Spiel (L10, xGA 2.6); zwei Parma-Tore sind ein reales Randszenario."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Parma bleibt auswärts bei höchstens einem Tor.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Parma Saison 0.73 Tore pro Spiel (n=15), Sassuolos Abwehr aber 2.2 Gegentore pro Spiel; Verfügbarkeit nur Paketstand."
+    },
+    {
+     "annahme": "Sassuolos Abwehr (Leysen, Torwart Turati fehlen) ist nicht so offen, dass Parma zweimal trifft.",
+     "tragfaehig": "UNKLAR",
+     "begruendung": "Keine aktuelle Quelle für Aufstellung, Paket: Leysen, Turati, Adžić out."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] BASE_FALLBACK, XI-Anpassung aus, Basisabstand 22 trägt nur die Richtung, nicht die Torgrenze → Wirkung auf Annahme 2: Favourite hängt an Parmas Torausbeute, nicht am Elo. [VERFUEGBARKEIT] A3/A8 NICHT_PRUEFBAR, Lücke. [A2] Torpuffer negativ (-0.05, xG -0.29) → Linie trägt nur knapp."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Vasilije Adžić",
+     "team": "Sassuolo",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Paket UNAVAILABLE; 3 Tore in 7 Spielen, schwächt Sassuolos Angriff, nicht Parmas Torgrenze."
+    },
+    {
+     "spieler": "Diego Carlos",
+     "team": "Parma",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Innenverteidiger fehlt laut Paket; erhöht Parmas Abwehrlast, trifft Parma-Torgrenze nicht direkt."
+    }
+   ],
+   "momentum": "SPORT: Sassuolo L5 0.4/1.4 Tore, xG 0.99/2.39 (n=5), 0 Siege; Parma L5 0.6/2.2, xG 1.12/2.42, 1 Sieg | ECOBET: Sassuolo 9/12 (Beleg B), Parma 12/13 (Beleg B), Parma gut lesbar | MODELL: nur Momentaufnahme, Fallback beide Seiten | MARKT: Team-Tore Under 59/73 Gruppe (Beleg A), Zelle 9/11 (Beleg C), Serie A 2.89 Tore, BTTS 53 %.",
+   "stability_kritik": "Rang 1/17, Stufe HOCH, 65.7 Punkte, Marktklasse SPEZIFISCH. KONFLIKT: Stability HOCH (Rang 1) gegen mein VORSICHT | GEGENBELEG: Torpuffer A2 negativ (-0.05, xG -0.29), Sassuolo xGA 2.6 und fehlende aktuelle Verfügbarkeitsquelle; die Stufe ist ein Ordnungsindex ohne belegte Trennschärfe | TEILWEISE: Parmas Angriff ist sehr schwach (0.73 Tore), der Index also nicht unplausibel, der offene Teil (Abwehrlage Sassuolo, Quelle fehlt) bleibt.",
+   "profil_hinweise": "WETTBEWERB: Serie A 2.89 Tore, Over 2.5 55 %, BTTS 53 % | GRUPPE: 59/73 (Beleg A) | ZELLE: 9/11 (Beleg C) | TEAM: Parma gegen das Team 7/8, gesamt 12/13 gut lesbar; Sassuolo gegen das Team 5/7 | TYP/KONSTELLATION: zwei formschwache Teams, Abstiegsduell, Parma als harmloser Gast | STABILITY: kein Trefferbild nach Stufe im Paket.",
+   "anomalien": [
+    "A2 Torpuffer negativ → Annahme 1, Einzelfall."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: Parma erzielt höchstens ein Tor. Verlust bei 1:2, 2:2, 0:2, 2:3 (jedes Spiel mit zwei Parma-Toren), kein PUSH.\nStärkster Einwand: Sassuolos Abwehr lässt 2.4 Tore pro Spiel zu (L10, xGA 2.6), Parma könnte zweimal treffen. Antwort: Parmas Angriff ist in der Datenlage der schwächste im Paket (0.73 Tore, 47 % torlos in der Saison). Die Antwort ist nur eine Häufigkeit, keine heutige Wahrscheinlichkeit, und ohne aktuelle Verfügbarkeitsquelle bleibt das Urteil bei VORSICHT.\nRISIKOREGISTER:\nR1 [RELEVANT] Sassuolos Abwehr (xGA 2.6) kann Parmas zwei Tore ermöglichen | Annahme 1 | Bruch: Parma-Konter erzielen 2 Tore | Hinweis heute: xGA 2.60 L10, kein Beleg zu Aufstellung\nR2 [RELEVANT] Keine aktuelle Quelle zur Verfügbarkeit | Annahme 2 | Bruch: unbekannte Rückkehrer oder Ausfälle | Hinweis heute: Suche lieferte nur veraltete Treffer\nR3 [NEBENSAECHLICH] Elo-Fallback | Annahme 1 | Bruch: keiner für die Torgrenze | Hinweis heute: Basis 22\nVORSICHT: zwei relevante Risiken, eines davon eine echte Lücke; kein belegt kritisches Risiko.",
+   "hauptrisiko": "[RELEVANT] Sassuolos offene Abwehr → Annahme 1 → Bruch: Parma erzielt zwei Tore",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://en.legaseriea.it/serie-a/news/sassuolo-vs-parma-emilia-derby",
+     "datum": "2026-01",
+     "art": "OFFIZIELL",
+     "aussage": "Suchtreffer-Auszug einer alten Vorschau (Saison 2025/26), für heute nicht tragend; nur als Hinweis, dass Parma historisch wenig auswärts trifft, nicht als aktuelle Quelle verwendet."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Parma Team Goals Under 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.33,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Wechsel; keine ausreichende Grundlage für eine Einsatzempfehlung wegen fehlender aktueller Verfügbarkeitsquelle und negativem Torpuffer, Quote 1.33 (1.3 bis 1.37, 5 Anbieter) vergütet das offene Risiko nicht klar."
+   },
+   "alternativen": [
+    {
+     "markt": "Match Total Under 3.5",
+     "quote": 1.355,
+     "urteil": "Breiter und robust gegen 2:2; verliert erst ab vier Toren; ähnlicher Preis, Gegenprobe nicht vollständig durchgeführt."
+    },
+    {
+     "markt": "Sassuolo or Draw",
+     "quote": 1.214,
+     "urteil": "Verliert bei Parma-Sieg; Parma-Sieg-Quote 4.15, Elo-Fallback."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits- oder Aufstellungsquelle gefunden (Suchtreffer veraltet).",
+    "Keine Quelle zu Spielrahmen oder Trainerlage heute.",
+    "Quote nur SUPPLEMENT, frühe Tageserhebung."
+   ],
+   "fixture_id": "ITA2627_54d63210f19a",
+   "zeit": {
+    "nr": "03",
+    "match": "Sassuolo – Parma",
+    "anpfiff_utc": "2026-12-19T14:00:00Z",
+    "anpfiff_ch": "15:00",
+    "frist_ch": "14:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:13:15Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Bayer Leverkusen Team Goals Over 1.5",
+    "quote": 1.22
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 2.5",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche zu diesem Spiel. Leverkusen L5 fünf Siege (2.8 Tore), Frankfurt mit 1.92 Gegentoren pro Spiel; Over 2.5 in 92 % bzw. 77 % der Saisonspiele. Hauptwelt Leverkusen-Sieg mit drei bis vier Toren."
+   },
+   "hauptwelt": "Leverkusen dominiert zu Hause (Schüsse 18.3 pro Spiel L10) und gewinnt 2:1 oder 3:1; Frankfurt trifft einmal.",
+   "gegenwelt": "Frankfurt verteidigt die Box gut oder Leverkusen verwertet nur eine Chance: 1:0, 1:1, 0:0, oder Frankfurt kontert zum 1:2.",
+   "bruchmechanismus": {
+    "beschreibung": "Leverkusen erzielt höchstens ein Tor.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Leverkusen scoreless nur 8 % der Saisonspiele, L5 xG 3.01; die Gegenwelt braucht schwache Verwertung oder starke Frankfurter Abwehr, für die kein heutiger Hinweis vorliegt."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Leverkusen erzielt zu Hause mindestens zwei Tore gegen Frankfurts durchlässige Auswärtsabwehr.",
+     "tragfaehig": "JA",
+     "begruendung": "Saison 2.46 Tore pro Spiel (n=13), Frankfurt 1.92 Gegentore, L5 Leverkusen xG 3.01; Fallzahl klein."
+    },
+    {
+     "annahme": "Die Ausfälle (Andrich, Terrier bei Leverkusen) ändern Offensivqualität nicht.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Beide mit wenig Minuten (147 bzw. 33), Wirkung gering, aber keine aktuelle Aufstellungsquelle."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] angepasst 130 gegen Basis 115, XI-Anpassung klein (-2.6 / -17.7) → stützt Annahme 1. [A6] Frankfurt ECOBET nur 6/10 lesbar → Frankfurts Verhalten ist schlecht modelliert, Wirkung auf Annahme 1. [VERFUEGBARKEIT] A3/A8 NICHT_PRUEFBAR, Lücke."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Robin Koch",
+     "team": "Eintracht Frankfurt",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Innenverteidiger mit 588 Minuten fehlt laut Paket; schwächt Frankfurts Abwehr, stützt den Markt."
+    },
+    {
+     "spieler": "Robert Andrich",
+     "team": "Bayer Leverkusen",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Mittelfeld, 147 Minuten; geringe Wirkung auf die Torgrenze."
+    }
+   ],
+   "momentum": "SPORT: Leverkusen L5 2.8/0.4 Tore, xG nur in 3 Spielen (3.08/0.89); Frankfurt L5 1.8/1.4 (xG n=4) | ECOBET: Leverkusen 10/15 (Beleg B), Torfehler ZU_WENIGE 3; Frankfurt 6/10, schwer lesbar (A6) | MODELL: Momentaufnahme, Anpassung gering | MARKT: Gruppe 141/182 (Beleg A), Zelle 18/25 (Beleg B), Bundesliga 3.35 Tore, Over 2.5 67 %.",
+   "stability_kritik": "Rang 16/17, Stufe MITTEL, 49.0 Punkte, B_worlds nur 10. Die Stabilität ist die zweitniedrigste des Tages, obwohl meine Einschätzung des Teamtor-Marktes positiv ist. KONFLIKT: niedriger Rang gegen mein VORSICHT mit hoher sportlicher Plausibilität | GEGENBELEG: Rangverlust stammt aus wenigen Welten (B=10) und Frankfurts schwerer Lesbarkeit, nicht aus einem belegten sportlichen Bruchpfad; Leverkusen L5 fünf Siege | TEILWEISE: ohne Aufstellungsquelle bleibt die Differenz teils offen.",
+   "profil_hinweise": "WETTBEWERB: Bundesliga 3.35 Tore, BTTS 61 % | GRUPPE: 141/182 (Beleg A) | ZELLE: 18/25 (Beleg B) | TEAM: Leverkusen auf das Team 6/7, Frankfurt gegen das Team 0/2 (Beleg C, klein) | TYP/KONSTELLATION: dominantes Heimteam gegen offensive, undichte Auswärtself | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "A6 Frankfurt schwer lesbar (6/10) → Annahme 1, Einzelfall."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: Leverkusen erzielt mindestens zwei Tore. Verlust bei 0:0, 1:0, 1:1, 1:2 (jedes Spiel mit höchstens einem Leverkusen-Tor), kein PUSH. Der Master führt 1:1 und 1:2 als konkurrierende Spielstände.\nStärkster Einwand: Rang 16/17 und die Leverkusen-Fehlschläge (ZU_WENIGE 3 von 15) warnen vor Torgrenzen, die der Master zu hoch ansetzt. Antwort: Leverkusen scoreless nur 8 % der Spiele; ohne aktuelle Quellen bleibt es bei VORSICHT.\nRISIKOREGISTER:\nR1 [RELEVANT] Leverkusen verwertet nur ein Tor (1:0, 1:1) | Annahme 1 | Bruch: Leverkusen trifft einmal | Hinweis heute: Torfehler ZU_WENIGE 3, ECOBET Leverkusen 7/10 L10\nR2 [RELEVANT] Keine aktuelle Aufstellungsquelle | Annahme 2 | Bruch: unbekannte Rotation | Hinweis heute: Lücke\nR3 [NEBENSAECHLICH] Frankfurt schwer lesbar | Annahme 1 | Bruch: keiner direkt | Hinweis heute: A6",
+   "hauptrisiko": "[RELEVANT] Leverkusen trifft nur einmal → Annahme 1 → Bruch: 1:0 oder 1:1",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Bayer Leverkusen Team Goals Over 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.22,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "VERTRETBAR",
+    "skip_art": "KEIN_SKIP",
+    "warum_nicht_favourite": "Kein Wechsel; Markt bleibt FAVOURITE. Quote 1.22 (1.2 bis 1.25, 5 Anbieter) ist für einen Markt mit klaren Verlustspielständen vertretbar; Auswahl NEIN wegen fehlender aktueller Quellen und niedrigem Stabilitätsrang."
+   },
+   "alternativen": [
+    {
+     "markt": "Match Total Over 1.5",
+     "quote": 1.042,
+     "urteil": "Quote zu kurz, ein Gewinn kaum mehr als 0.04 je Einheit."
+    },
+    {
+     "markt": "Bayer Leverkusen to win",
+     "quote": 1.422,
+     "urteil": "Strenger (Sieg nötig), 1:1 und 1:2 verlieren."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "GER2627_064635bc9962",
+   "zeit": {
+    "nr": "04",
+    "match": "Bayer Leverkusen – Eintracht Frankfurt",
+    "anpfiff_utc": "2026-12-19T14:30:00Z",
+    "anpfiff_ch": "15:30",
+    "frist_ch": "15:00",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:13:15Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Match Total Over 1.5",
+    "quote": 1.138
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 1.5",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche. Beide Teams undicht (2.08/2.15 Gegentore), Over 2.5 jeweils 77 % bzw. 69 %. Hauptwelt offenes Spiel mit zwei bis vier Toren."
+   },
+   "hauptwelt": "Elversberg spielt zu Hause offen, HSV (mit fünf Ausfällen) hält schlecht: 2:1, 2:2, 1:2.",
+   "gegenwelt": "Beide Angriffe versagen oder die Abwehr hält: 0:0, 1:0, 0:1 (torlos in 38 % bzw. 46 % der Saisonspiele).",
+   "bruchmechanismus": {
+    "beschreibung": "Das Spiel endet mit null oder einem Tor.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Scoreless-Anteile Elversberg 38 %, HSV 46 % (n=13 je), HSV Saison nur 1.0 Tor; zwei Tore sind also keine Selbstverständlichkeit."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Die beiden Angriffe erzielen zusammen mindestens zwei Tore.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Elversberg Over 1.5 77 %, HSV 77 % in n=13; Torflaute-Wahrscheinlichkeit nicht klein."
+    },
+    {
+     "annahme": "Beide Abwehren bleiben anfällig (xGA 2.03 / 1.71).",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "L10-Werte, kleine Fenster, keine Aufstellungsquelle."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] Basis +5, angepasst -61 zugunsten HSV (XI-Anpassung 66 Punkte); für Over 1.5 keine Richtung nötig (A1 NICHT_ANWENDBAR) → keine Wirkung auf Annahme 1. [A6] beide Teams schwer lesbar (6/11 je) → Annahme 1 unsicher. [VERFUEGBARKEIT] A3/A8 NICHT_PRUEFBAR, Lücke."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Yussuf Poulsen",
+     "team": "Hamburger SV",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Stürmer, 2 Tore in 273 Minuten; schwächt HSV-Torgefahr, berührt Annahme 1."
+    },
+    {
+     "spieler": "Miro Muheim",
+     "team": "Hamburger SV",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Linksverteidiger mit 2 Toren, 1 Assist; schwächt Offensivbreite."
+    }
+   ],
+   "momentum": "SPORT: Elversberg L5 2.0/2.2 Tore, xG 2.31/1.82 (n=5); HSV L5 1.2/1.8, xG 1.78/1.59 (n=5) | ECOBET: beide 6/11 (Beleg C), schwer lesbar | MODELL: Momentaufnahme, XI-Anpassung 66 Punkte Richtungswechsel | MARKT: Gruppe 128/156 (Beleg A), Zelle 22/28 (Beleg B), Bundesliga 3.35 Tore.",
+   "stability_kritik": "Rang 13/17, Stufe MITTEL, 51.2 Punkte, Marktklasse BREIT. Der Rang ist plausibel für einen breiten Markt mit zwei schwer lesbaren Teams. Kein wesentlicher Konflikt mit VORSICHT.",
+   "profil_hinweise": "WETTBEWERB: Bundesliga 3.35 Tore, BTTS 61 % | GRUPPE: 128/156 (Beleg A) | ZELLE: 22/28 (Beleg B) | TEAM: Elversberg gegen das Team 3/6, HSV auf das Team 0/2 (Beleg C) | TYP/KONSTELLATION: zwei offene, schwer lesbare Teams, kein Favorit | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "A6 beide Teams schwer lesbar → Annahme 1, Einzelfall."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: mindestens zwei Tore insgesamt. Verlust bei 0:0, 1:0, 0:1, kein PUSH. Der Master nennt 1:0 als konkurrierenden Spielstand.\nStärkster Einwand: Torlos-Anteile von 38 % und 46 % sprechen gegen eine Over-1.5-Sicherheit. Antwort: Gegentore 2.1 pro Spiel auf beiden Seiten und Bundesliga 3.35 Tore; die Quote 1.138 bezahlt das Risiko aber knapp (Verlust kostet 1, Gewinn 0.138).\nRISIKOREGISTER:\nR1 [RELEVANT] Torarmes Spiel durch Verwertungsschwäche | Annahme 1 | Bruch: 1:0 oder 0:0 | Hinweis heute: Scoreless 38 %/46 %, A6\nR2 [RELEVANT] Keine aktuelle Aufstellungsquelle | Annahme 2 | Bruch: unbekannte Ausfälle | Hinweis heute: Lücke\nR3 [NEBENSAECHLICH] Richtungswechsel Elo | Annahme 1 | Bruch: keiner | Hinweis heute: A1 nicht anwendbar",
+   "hauptrisiko": "[RELEVANT] Verwertungsschwäche → Annahme 1 → Bruch: 0:0 oder 1:0",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Match Total Over 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.138,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Wechsel; Verzicht wegen knapper Vergütung bei benanntem Verlustpfad und fehlender aktueller Quellen."
+   },
+   "alternativen": [
+    {
+     "markt": "SV Elversberg Team Goals Over 1.5",
+     "quote": 1.55,
+     "urteil": "Strenger (zwei Elversberg-Tore), nicht begründet."
+    },
+    {
+     "markt": "Hamburger SV Team Goals Under 2.5",
+     "quote": 1.1,
+     "urteil": "Quote zu kurz."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "GER2627_0d6c0d4d8570",
+   "zeit": {
+    "nr": "05",
+    "match": "SV Elversberg – Hamburger SV",
+    "anpfiff_utc": "2026-12-19T14:30:00Z",
+    "anpfiff_ch": "15:30",
+    "frist_ch": "15:00",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:13:15Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "FRAGIL",
+   "favourite": {
+    "markt": "SC Paderborn Team Goals Under 1.5",
+    "quote": 1.5
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 1.5",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche. Augsburg trifft im Schnitt 2.38 (nie torlos in 13 Spielen), Paderborn L5 2.2 Tore und 2.4 Gegentore. Hauptwelt Augsburg-Sieg 2:1 oder 3:1. Over 1.5 trägt alle diese Verläufe."
+   },
+   "hauptwelt": "Augsburg dominiert das Heimspiel und gewinnt 2:0 oder 3:1; Paderborn erzielt höchstens ein Tor.",
+   "gegenwelt": "Paderborn trifft zweimal (1:2, 2:2, 2:3) wie in den letzten fünf Spielen (2.2 Tore, xG 2.31) oder Augsburg trifft nur einmal.",
+   "bruchmechanismus": {
+    "beschreibung": "Paderborn erzielt zwei oder mehr Tore.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Paderborn L5 2.2 Tore bei xG 2.31, L10 1.7 bei xG 1.86 (n=5/10); Augsburg lässt 2.2 pro Spiel zu (L10), der Torpuffer A2 ist negativ (-0.45)."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Paderborns Auswärtstorausbeute bleibt bei höchstens einem Tor.",
+     "tragfaehig": "NEIN",
+     "begruendung": "Gesamt-L5 2.2 und L10 1.7 Tore sprechen dagegen; nur der sechs Spiele grosse Auswärtsausschnitt des Masters stützt sie, A6 Paderborn schwer lesbar (4/9)."
+    },
+    {
+     "annahme": "Augsburgs Heimabwehr hält Paderborn unter zwei Tore.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Augsburg Gegentore 1.92 Saison, 2.2 L10; Fallback-Elo."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[A2] Torpuffer negativ (-0.45 Tore/xG) → Annahme 1. [A6] Paderborn nur 4/9 lesbar, ECOBET-Trefferbild für Paderborn L5 1/5 → Annahme 1 wackelt. [ELO] BASE_FALLBACK, nur Richtung getragen → keine Wirkung auf die Torgrenze. [VERFUEGBARKEIT] A3/A8 NICHT_PRUEFBAR, Lücke."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Mattes Hansen",
+     "team": "SC Paderborn",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Verteidiger mit 590 Minuten fehlt laut Paket; erhöht Paderborns Abwehrlast, wirkt nicht auf Paderborns Torgrenze."
+    },
+    {
+     "spieler": "Laurin Curda",
+     "team": "SC Paderborn",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Mittelfeld mit 610 Minuten; schwächt Spielaufbau, könnte Paderborns Tore begrenzen."
+    }
+   ],
+   "momentum": "SPORT: Augsburg L5 2.6/2.0, xG 2.06/1.27 (n=4); Paderborn L5 2.2/2.4, xG 2.31/2.48 (n=5), nur 0.8 Punkte pro Spiel | ECOBET: Augsburg 7/9, Paderborn 4/9 (Beleg C), Torfehler ZU_VIELE 2 | MODELL: Fallback, nur Momentaufnahme | MARKT: Gruppe Team-Tore Under zusammen mit Zelle 59/73 laut Vergleichsspiel, Bundesliga 3.35 Tore, BTTS 61 %.",
+   "stability_kritik": "Rang 3/17, Stufe HOCH, 64.0 Punkte, Marktklasse SPEZIFISCH, Datenabzug -4. KONFLIKT: Stability HOCH gegen mein FRAGIL | GEGENBELEG: Paderborn L5 2.2 und L10 1.7 Tore, xG 2.31, Torpuffer A2 negativ, Paderborn schwer lesbar; der Index bewertet eine enge Marktklasse hoch, prüft aber die Annahme zu Paderborns Gesamtform nicht | TEILWEISE: der Auswärtsausschnitt des Masters (sechs Spiele) kann ein schwächeres Auswärtsbild zeigen, den ich nicht prüfen konnte; deshalb nicht OFFEN, aber ungelöst.",
+   "profil_hinweise": "WETTBEWERB: Bundesliga 3.35 Tore, Over 2.5 67 % | GRUPPE/ZELLE: Team-Tore Under laut Paketzeile, genaue Zahlen für diesen Markt nicht ausgewertet | TEAM: Paderborn auf das Team 0/1, gegen das Team 3/5, gesamt 4/9 (Beleg C) | TYP/KONSTELLATION: Aufsteigerartiges Team mit offener Abwehr und hoher Torquote gegen formstarkes Heimteam | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "A2 Torpuffer negativ (-0.45) und A6 Paderborn schwer lesbar → Annahme 1, Einzelfall."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: Paderborn erzielt höchstens ein Tor. Verlust bei 0:2, 1:2, 2:2, 2:3 (jedes Spiel mit zwei Paderborn-Toren), kein PUSH. Der Master gibt 2:1 und 2:2 selbst als Randspielstände an.\nStärkster Einwand: Paderborn trifft auswärts laut Master selten. Antwort: Das Paket zeigt L5 2.2 und L10 1.7 Tore mit xG 2.31 bzw. 1.86; die Quote 1.5 bei Augsburgs Abwehr mit 2.2 Gegentoren ist ein knapper Preis für ein Risiko, das die Gesamtform nicht stützt.\nRISIKOREGISTER:\nR1 [KRITISCH] Paderborns Gesamtform widerspricht der Annahme eines Ein-Tor-Limits | Annahme 1 | Bruch: Paderborn trifft zweimal | Hinweis heute: L5 2.2 Tore, xG 2.31, A2 negativ\nR2 [RELEVANT] Paderborn schwer lesbar (A6) | Annahme 1 | Bruch: Modell unterschätzt Paderborn | Hinweis heute: 4/9\nR3 [RELEVANT] Keine aktuelle Aufstellungsquelle | Annahme 2 | Bruch: unbekannte Rückkehrer | Hinweis heute: Lücke\nAlternative: Augsburg Team Goals Over 1.5 (BALANCED-Pfad, Quote 1.39). Gewinn: Augsburg erzielt mindestens zwei Tore; Verlust bei 0:0, 1:0, 1:1, 0:1, 0:2 (Augsburg höchstens ein Tor), kein PUSH. Augsburg scoreless 0 % in 13 Spielen, L5 2.6 Tore. Der Master führt 1:0 und 1:1 als konkurrierende Spielstände. Belegbar nur über Paketdaten.",
+   "hauptrisiko": "[KRITISCH] Paderborns Gesamtform → Annahme 1 → Bruch: Paderborn trifft zweimal",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Augsburg Team Goals Over 1.5",
+    "quelle": "BALANCED",
+    "quote": 1.39,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "VERTRETBAR",
+    "skip_art": "KEIN_SKIP",
+    "warum_nicht_favourite": "GRUND: Das Paderborn-Limit des FAVOURITE steht gegen L5 2.2/L10 1.7 Tore und negativen Torpuffer (KRITISCH, Annahme 1). | ZUSATZRISIKO: Augsburg muss selbst zweimal treffen; 1:0 und 1:1, die den FAVOURITE trugen, verlieren neu. | ZUSATZERTRAG: Quote 1.39 statt 1.5, also niedriger Preis, kein Ertragsvorteil. | DOMINANZ: keine Teilmengenbeziehung; unterscheidend sind 1:0, 1:1, 0:2-Spielstände. | ERGEBNIS: Wechsel nur wegen belegter Schwäche des FAVOURITE, Markt aber nur mit Paketdaten geprüft (Augsburg scoreless 0 %, 2.38 Tore); Auswahl NEIN."
+   },
+   "alternativen": [
+    {
+     "markt": "SC Paderborn Team Goals Under 1.5",
+     "quote": 1.5,
+     "urteil": "FAVOURITE, wegen Paderborns Gesamtform FRAGIL."
+    },
+    {
+     "markt": "Match Total Over 1.5",
+     "quote": 1.086,
+     "urteil": "Quote zu kurz, ein Gewinn nur 0.086."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "GER2627_be444d58cf54",
+   "zeit": {
+    "nr": "06",
+    "match": "Augsburg – SC Paderborn",
+    "anpfiff_utc": "2026-12-19T14:30:00Z",
+    "anpfiff_ch": "15:30",
+    "frist_ch": "15:00",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:14:12Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "BESTAETIGT",
+   "favourite": {
+    "markt": "Match Total Over 1.5",
+    "quote": 1.155
+   },
+   "blind": {
+    "ki_top_markt": "Beide Teams treffen: Ja",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche. Mainz Gegentore 2.15 (L10 2.5), BTTS 77 %, L5 BTTS 100 %; Köln trifft L5 2.2 und mit mehreren Offensiv- und Torwartausfällen. Hauptwelt: beide Teams treffen, 2:1, 1:2, 2:2."
+   },
+   "hauptwelt": "Offener Schlagabtausch: Mainz trifft gegen Kölns Defensive mit Ersatztorwart, Köln antwortet; 2:1, 1:1, 2:2, 1:2.",
+   "gegenwelt": "Beide Offensiven versagen oder Mainz gewinnt knapp zu null: 0:0, 1:0, 0:1.",
+   "bruchmechanismus": {
+    "beschreibung": "Das Spiel endet 0:0, 1:0 oder 0:1.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Beide Teams sind in 85 % der Saisonspiele über 1.5 Tore (n=13), Mainz scoreless 8 %, Köln 23 %; keine Hinweise auf ein Defensivspiel."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Mindestens eines der beiden Teams erzielt zwei Tore oder beide treffen einmal.",
+     "tragfaehig": "JA",
+     "begruendung": "Mainz Over 1.5 85 %, Köln 85 % (n=13), Mainz GA 2.15, Köln GA 1.38; beide L5 Over 1.5 100 %."
+    },
+    {
+     "annahme": "Kölns Ausfälle (Schwäbe, Dallinga, Hübers u. a.) schwächen die Abwehr, nicht den Angriff entscheidend.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Dallinga 2 Tore in 156 Minuten fehlt, Torwart Schwäbe fehlt; ohne aktuelle Quelle nur Paketstatus."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] Basis +31, angepasst -2.4 (Richtungswechsel, A1 nicht anwendbar) → keine Wirkung auf Annahme 1. [A6] Köln 6/10 schwer lesbar → Wirkung gering für Total. [VERFUEGBARKEIT] Köln: sieben Ausfälle laut Paket, Mainz fünf; A3/A8 NICHT_PRUEFBAR, Lücke."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Marvin Schwäbe",
+     "team": "FC Cologne",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Stammtorwart (630 Minuten) laut Paket weg; Ersatz erhöht Tor-Erwartung, stützt Over 1.5."
+    },
+    {
+     "spieler": "Thijs Dallinga",
+     "team": "FC Cologne",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Stürmer, 2 Tore in 156 Minuten; schwächt Kölns Torgefahr leicht."
+    },
+    {
+     "spieler": "Kaishu Sano",
+     "team": "Mainz 05",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Mittelfeld mit 623 Minuten; schwächt Mainz im Zentrum."
+    }
+   ],
+   "momentum": "SPORT: Mainz L5 1.6/2.2 Tore, xG 1.25/1.97 (n=5); Köln L5 2.2/1.2, xG 2.33/1.83 (n=5) | ECOBET: Mainz 8/9, Köln 6/10 (Beleg C), Köln ZU_WENIGE 3 | MODELL: Momentaufnahme, Richtungswechsel Basis +31 zu -2 | MARKT: Bundesliga 3.35 Tore, Over 2.5 67 %, BTTS 61 %.",
+   "stability_kritik": "Rang 14/17, Stufe MITTEL, 50.7 Punkte, Marktklasse BREIT. Der Rang ist für einen breiten Markt niedrig, weil die Stufe breite Märkte nicht belohnt; ich halte ihn für unterbewertet. KONFLIKT: Rang 14 gegen mein BESTAETIGT | GEGENBELEG: beide Teams Over 1.5 in 85 % der Spiele, Mainz Gegentore 2.15, Köln-Torwart ausgefallen | AUFGELOEST: Differenz durch Marktklasse und Datenabzug erklärt, kein sportlicher Gegenbefund.",
+   "profil_hinweise": "WETTBEWERB: Bundesliga 3.35 Tore, Over 2.5 67 % | GRUPPE/ZELLE: Match-Total-Over-Märkte für diese Paarung nicht einzeln ausgewertet, keine Daten | TEAM: Mainz 8/9, Köln 6/10 (Beleg C) | TYP/KONSTELLATION: zwei offene Teams, Köln-Torwart fehlt | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "Kölns A6 schwer lesbar → Wirkung auf Total gering, Einzelfall."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: mindestens zwei Tore insgesamt. Verlust bei 0:0, 1:0, 0:1, kein PUSH. Der Master nennt 0:0 als Randspielstand, 1:0/0:1 als Bruchfälle.\nStärkster Einwand: Köln hat nur 1.38 Gegentore und trifft auswärts nicht jedes Mal; ein torarmes 1:0 ist möglich. Antwort: Mainz Gegentore 2.15, Köln-Torwart und weitere Abwehrspieler fehlen, beide Teams liegen in 85 % der Saisonspiele über 1.5; das Hauptrisiko wiegt nicht stärker, weil es keine nachgewiesene Ursache heute gibt. Die Aussage stützt sich allein auf Paketdaten (keine Quelle zu Aufstellungen), daher wird die Verfügbarkeit nicht als belegt gewertet.\nRISIKOREGISTER:\nR1 [RELEVANT] Torarmes 1:0 oder 0:0 | Annahme 1 | Bruch: beide Angriffe scheitern | Hinweis heute: keiner, historische Häufigkeit 15 % je Team\nR2 [NEBENSAECHLICH] Kölns Ausfälle | Annahme 2 | Bruch: keiner für Total | Hinweis heute: Paketstatus\nR3 [NEBENSAECHLICH] Elo-Richtungswechsel | Annahme 1 | Bruch: keiner | Hinweis heute: A1 nicht anwendbar",
+   "hauptrisiko": "[RELEVANT] Beide Angriffe scheitern → Annahme 1 → Bruch: 0:0 oder 1:0",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Match Total Over 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.155,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Wechsel; sportlich bestätigt, wirtschaftlich nicht eingesetzt: ein Verlust kostet 1, ein Gewinn 0.155, und die Aufstellungsquellen fehlen."
+   },
+   "alternativen": [
+    {
+     "markt": "Beide Teams treffen: Ja",
+     "quote": 1.487,
+     "urteil": "Strenger (beide müssen treffen), 1:0 und 2:0 verlieren, keine Gegenprobe für den Wechsel."
+    },
+    {
+     "markt": "Match Total Over 2.5",
+     "quote": 1.538,
+     "urteil": "Strenger, Dreier nötig."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "GER2627_ea0db93fd0d4",
+   "zeit": {
+    "nr": "07",
+    "match": "Mainz 05 – FC Cologne",
+    "anpfiff_utc": "2026-12-19T14:30:00Z",
+    "anpfiff_ch": "15:30",
+    "frist_ch": "15:00",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:14:12Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Match Total Under 3.5",
+    "quote": 1.29
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Under 3.5",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche. Leeds hat die Liga-Defensive (0.8 Gegentore), Fulham trifft nur 1.0 pro Spiel und hat sechs Ausfälle; Hauptwelt enges Spiel mit einem bis drei Toren."
+   },
+   "hauptwelt": "Leeds kontrolliert zu Hause ein enges Spiel: 1:0, 2:0, 1:1, 2:1.",
+   "gegenwelt": "Offenes Spiel mit vier Toren: 3:1, 2:2, durch Leeds-Effizienz (L5 1.8 Tore) oder Fulhams Chancen (xG 1.46) und fehlende Torwartroutine (Lecomte out).",
+   "bruchmechanismus": {
+    "beschreibung": "Das Spiel erreicht vier oder mehr Tore.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Over 3.5 in nur 13 % der Leeds- und 20 % der Fulham-Saisonspiele (n=15 je); Leeds Gegentore 0.8."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Die Gesamttorzahl bleibt bei höchstens drei.",
+     "tragfaehig": "JA",
+     "begruendung": "Leeds Over 3.5 13 %, Fulham 20 %, beide Teams schwach in Toren (1.27/1.0); Fallzahl 15."
+    },
+    {
+     "annahme": "Fulhams Ausfälle (Bobb, Smith Rowe, Sessegnon) verschärfen die Torarmut, nicht das Gegenteil.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Ausfälle bestätigt nur durch Paket; ein ausgefallener Torwart könnte Fulhams Abwehr öffnen."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] BASE_FALLBACK beide Seiten, Abstand 37, XI-Anpassung 0 → A1 nicht anwendbar, Wirkung auf Annahme 1 keine. [VERFUEGBARKEIT] Ausfälle Leeds (Aaronson, Okafor, Joseph) und Fulham (Bobb, Smith Rowe, Larsson, King, Sessegnon, Lecomte) nur aus Paket, A3/A8 NICHT_PRUEFBAR, Lücke."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Emile Smith Rowe",
+     "team": "Fulham",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Offensiver Mittelfeldspieler; schwächt Fulhams Torgefahr, stützt Under."
+    },
+    {
+     "spieler": "Oscar Bobb",
+     "team": "Fulham",
+     "status": "AUSGEFALLEN",
+     "wirkung": "595 Minuten, 1 Tor; wichtiger Angreifer, stützt Under."
+    },
+    {
+     "spieler": "Noah Okafor",
+     "team": "Leeds United",
+     "status": "AUSGEFALLEN",
+     "wirkung": "482 Minuten, 1 Tor; schwächt Leeds-Offensive leicht."
+    }
+   ],
+   "momentum": "SPORT: Leeds L5 1.8/0.8 Tore, xG 1.71/1.06 (n=5), L10 1.2/0.9; Fulham L5 1.0/1.6, xG 1.46/1.74, 0.6 ppg | ECOBET: Leeds 6/8, Fulham 7/10 (Beleg C) | MODELL: Fallback, keine Entwicklung beurteilbar | MARKT: PL 2.87 Tore, Over 2.5 53.5 %, Zelle/Gruppe für Under 3.5 nicht einzeln ausgewertet.",
+   "stability_kritik": "Rang 10/17, Stufe MITTEL, 54.0 Punkte, Datenabzug -3. Der Index hängt an der Mehrheit der Welten, die unter vier Tore bleiben; ich traue ihm mit Vorbehalt, kein wesentlicher Konflikt mit VORSICHT.",
+   "profil_hinweise": "WETTBEWERB: PL 2.87 Tore, Over 2.5 53.5 % | GRUPPE/ZELLE: keine Daten für diesen Markt in meiner Auswertung | TEAM: Leeds auf das Team 2/2, Fulham gegen das Team 1/3 (Beleg C) | TYP/KONSTELLATION: Aufsteiger mit starker Abwehr gegen formschwachen Gast ohne Offensivspieler | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "Keine Anomalie mit Wirkung auf die tragenden Annahmen."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: höchstens drei Tore insgesamt. Verlust bei 3:1, 2:2, 4:0, 2:3 usw. (vier oder mehr), kein PUSH. Der Master nennt 3:1 und 2:2 als Randspielstände.\nStärkster Einwand: Leeds L5 1.8 Tore und Fulham xGA 1.74 zeigen ein mögliches Vier-Tore-Spiel; der Master gibt das Risiko selbst an. Antwort: Anteile Over 3.5 nur 13 % und 20 % der Saisonspiele; die Antwort ist eine Häufigkeit, keine heutige Prognose.\nRISIKOREGISTER:\nR1 [RELEVANT] Vier-Tore-Spiel durch Effizienz oder offenes Spiel | Annahme 1 | Bruch: 3:1 oder 2:2 | Hinweis heute: Leeds L5 1.8 Tore, Fulham xGA 1.74\nR2 [RELEVANT] Keine aktuelle Aufstellungsquelle (Fulham-Torwart) | Annahme 2 | Bruch: Fulham-Abwehr bricht | Hinweis heute: Lecomte laut Paket out\nR3 [NEBENSAECHLICH] Elo-Fallback | Annahme 1 | Bruch: keiner | Hinweis heute: A1 nicht anwendbar",
+   "hauptrisiko": "[RELEVANT] Vier-Tore-Spiel → Annahme 1 → Bruch: 3:1 oder 2:2",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Match Total Under 3.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.29,
+    "quote_quelle": "ODDS",
+    "einstufung": "VERTRETBAR",
+    "skip_art": "KEIN_SKIP",
+    "warum_nicht_favourite": "Kein Wechsel; FAVOURITE ist auch meine Blindwahl. Quote 1.29 ist für den benannten Vier-Tore-Pfad vertretbar; Auswahl NEIN wegen fehlender aktueller Verfügbarkeitsquellen."
+   },
+   "alternativen": [
+    {
+     "markt": "Fulham Team Goals Under 1.5",
+     "quote": 1.26,
+     "urteil": "Verliert bei Fulham-Zwei-Tore (xG 1.46), ähnlicher Preis, etwas riskanter bei fehlender Torwartinformation."
+    },
+    {
+     "markt": "Match Total Over 1.5",
+     "quote": 1.298,
+     "urteil": "Verliert bei 0:0, 1:0, 0:1; Leeds scoreless 33 %."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "ENG2627_725be92df53c",
+   "zeit": {
+    "nr": "08",
+    "match": "Leeds United – Fulham",
+    "anpfiff_utc": "2026-12-19T15:00:00Z",
+    "anpfiff_ch": "16:00",
+    "frist_ch": "15:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:15:49Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Coventry City Team Goals Under 2.5",
+    "quote": 1.03
+   },
+   "blind": {
+    "ki_top_markt": "Bournemouth or Draw",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche. Elo-Abstand 108 zugunsten Bournemouth, Coventry Gegentore 2.2 (L5 2.8), Awoniyi und Wright fehlen. Bournemouth xG 1.99 bei nur 1.0 Toren L5, also Verwertungsschwäche. Hauptwelt Heimsieg 2:1 oder 2:0."
+   },
+   "hauptwelt": "Bournemouth dominiert, Coventry trifft null oder einmal.",
+   "gegenwelt": "Bournemouth verteidigt wie zuletzt (L5 2.0 Gegentore, drei Niederlagen in Folge) schwach und Coventry trifft zwei- bis dreimal, oder Bournemouth verwertet erneut schlecht und verliert.",
+   "bruchmechanismus": {
+    "beschreibung": "Coventry erzielt drei oder mehr Tore.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Coventry Saison 1.07 Tore, Over 2.5 total in 67 % (wegen Gegentoren), L5 1.2 Tore; Awoniyi und Wright fehlen. Drei Coventry-Tore wären Randereignis."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Coventry erzielt höchstens zwei Tore.",
+     "tragfaehig": "JA",
+     "begruendung": "Coventry Tore pro Spiel 1.07 Saison, 1.2 L5; Sturm mit zwei Ausfällen."
+    },
+    {
+     "annahme": "Bournemouths Abwehr bleibt gut genug.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Bournemouth L5 2.0 Gegentore, drei Niederlagen in Folge, XI-Anpassung 60 Punkte zugunsten Coventry (A1 wirkt gegen den FAVOURITE)."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[A1] XI-Anpassung 60 Punkte zugunsten Coventry (Basis +168, angepasst +108) → wirkt gegen Richtung, aber die Torgrenze betrifft Coventrys Angriff nur indirekt. [A6] Coventry 7/12 schwer lesbar → Annahme 1. [VERFUEGBARKEIT] A3/A8 NICHT_PRUEFBAR, Lücke."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Taiwo Awoniyi",
+     "team": "Coventry City",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Stürmer mit 282 Minuten; stützt die Torgrenze."
+    },
+    {
+     "spieler": "Haji Wright",
+     "team": "Coventry City",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Stürmer laut Paket out; stützt die Torgrenze."
+    },
+    {
+     "spieler": "Alex Scott",
+     "team": "Bournemouth",
+     "status": "FRAGLICH",
+     "wirkung": "Mittelfeld, 449 Minuten; kleine Wirkung auf Bournemouths Abwehrabsicherung."
+    }
+   ],
+   "momentum": "SPORT: Bournemouth L5 1.0/2.0 Tore, xG 1.65/1.93 (n=4) → Pechserie möglich, 3 Niederlagen in Folge; Coventry L5 1.2/2.8, xG 1.42/2.30 (n=5) | ECOBET: Bournemouth 14/17 (Beleg B), Coventry 7/12, schwer lesbar | MODELL: Basis +168, angepasst +108, Momentaufnahme | MARKT: PL 2.87 Tore, Over 2.5 53.5 %; Zelle für diesen Markt nicht einzeln geprüft.",
+   "stability_kritik": "Rang 5/17, Stufe HOCH, 56.0 Punkte. Die Stufe stützt sich auf Coventrys schwachen Angriff; der Datenabzug -3 relativiert. Ich traue ihr für die Obergrenze, aber der Markt zahlt nichts. Kein sportlicher Konflikt mit VORSICHT (VORSICHT aus Preis- und Datengründen).",
+   "profil_hinweise": "WETTBEWERB: PL 2.87 Tore | GRUPPE/ZELLE: keine Daten in meiner Auswertung | TEAM: Bournemouth auf das Team 7/7, gesamt 14/17 gut lesbar; Coventry 7/12 | TYP/KONSTELLATION: starker Gastgeber in Verwertungskrise gegen schwachen Gast ohne Sturm | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "A1 wirkt gegen den FAVOURITE (XI-Anpassung zugunsten Coventry) → Wirkung auf Annahme 2 begrenzt, Einzelfall."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: Coventry erzielt höchstens zwei Tore. Verlust bei Coventry-Dreier (z. B. 2:3, 0:3, 1:3), kein PUSH. Der Master nennt 2:3 als Randspielstand.\nStärkster Einwand: Bournemouth kassiert 2.0 Tore pro Spiel (L5), Coventry traf gegen Villa 0 und kassierte 6, spielt aber auswärts gelegentlich offen. Antwort: Drei Coventry-Tore bräuchten Verwertung weit über dem Saisonschnitt (1.07).\nPreis: Quote 1.03 (3 Anbieter 1.03 bis 1.04) bedeutet Nettogewinn 0.03, ein Verlust kostet 1; das ist keine sinnvolle Vergütung, auch wenn der Markt sportlich selten fällt.\nRISIKOREGISTER:\nR1 [RELEVANT] Bournemouths Abwehr bricht, Coventry trifft dreimal | Annahme 2 | Bruch: 2:3 | Hinweis heute: L5 2.0 Gegentore, A1 pro Coventry\nR2 [NEBENSAECHLICH] Coventry schwer lesbar | Annahme 1 | Bruch: Modell unterschätzt Coventry | Hinweis heute: 7/12\nR3 [RELEVANT] Keine aktuelle Aufstellungsquelle | Annahme 2 | Bruch: Coventry-Rückkehrer | Hinweis heute: Lücke",
+   "hauptrisiko": "[RELEVANT] Bournemouths Abwehr bricht → Annahme 2 → Bruch: Coventry trifft dreimal",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Coventry City Team Goals Under 2.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.03,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "KEIN_SINNVOLLER_MARKT",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Wechsel; sportlich plausibel, wirtschaftlich nicht sinnvoll: Quote 1.03 vergütet ein Restrisiko nicht, bei dem ein Verlust das 33-fache des Gewinns kostet. Alternativen (Bournemouth or Draw 1.083) tragen das Sieg-Risiko aus Bournemouths Form und sind nicht tiefer geprüft."
+   },
+   "alternativen": [
+    {
+     "markt": "Bournemouth or Draw",
+     "quote": 1.083,
+     "urteil": "Verlust bei Coventry-Sieg (Quote 7.49), Bournemouth drei Niederlagen in Folge; nicht tiefer geprüft."
+    },
+    {
+     "markt": "Bournemouth Team Goals Over 1.5",
+     "quote": 1.39,
+     "urteil": "Verlust bei 1:0, 1:1, 0:0 (Bournemouth L5 1.0 Tore); Zusatzbedingung."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "ENG2627_7971c4e80c1d",
+   "zeit": {
+    "nr": "09",
+    "match": "Bournemouth – Coventry City",
+    "anpfiff_utc": "2026-12-19T15:00:00Z",
+    "anpfiff_ch": "16:00",
+    "frist_ch": "15:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:15:49Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Manchester City Team Goals 1-3",
+    "quote": null
+   },
+   "blind": {
+    "ki_top_markt": "Manchester City or Draw",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche. Elo-Abstand 310, City trifft 2.0 pro Spiel (nur 7 % torlos), Hull hat acht Ausfälle trotz starker L5 (0.6 Gegentore). Hauptwelt City-Sieg 2:0 oder 3:1."
+   },
+   "hauptwelt": "City baut Druck auf und gewinnt 2:0, 2:1 oder 3:1; Hull trifft höchstens einmal.",
+   "gegenwelt": "Hull hält mit Kontern gegen Citys Gegentore (1.33 pro Spiel) und trifft selbst: 1:1, 1:2; oder City trifft nicht (0:0, 0:1) oder erzielt vier Tore.",
+   "bruchmechanismus": {
+    "beschreibung": "City bleibt torlos oder erzielt vier oder mehr Tore.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "City scoreless nur 7 % (Saison), Over 3.5 total 40 %; Hull Abwehr mit Ausfällen im Mittelfeld. Das Vier-Tore-Szenario hängt an Citys Verwertung (xG 2.22)."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "City erzielt mindestens ein Tor.",
+     "tragfaehig": "JA",
+     "begruendung": "City torlos in nur 7 % der Saisonspiele (n=15), Gegner Hull mit acht Ausfällen."
+    },
+    {
+     "annahme": "City erzielt nicht vier oder mehr Tore.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "City Saison 2.0 Tore, L5 1.8; ein Vier-Tore-Spiel liegt im Rand, Hulls Auswärtsstichprobe klein (Master)."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[QUOTE] Für den FAVOURITE gibt es keine Vorab-Quote (ODDS, SUPPLEMENT, Rohtabelle) → wirtschaftliche Prüfung unmöglich. [A4/A5] NICHT_PRUEFBAR (Preis fehlt, zu wenige Fälle 13). [ELO] Basis +297, angepasst +310 → stützt Annahme 1. [VERFUEGBARKEIT] Hull acht Ausfälle laut Paket, McBurnie als PREDICTED_STARTER und OUT widersprüchlich → Lücke."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Oliver McBurnie",
+     "team": "Hull City",
+     "status": "UNBESTAETIGT",
+     "wirkung": "Paket: OUT, aber PREDICTED_STARTER: Widerspruch; Stürmer mit 712 Minuten, trifft Hulls Torgefahr."
+    },
+    {
+     "spieler": "Mateo Kovačić",
+     "team": "Manchester City",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Mittelfeld, 91 Minuten; geringe Wirkung auf Citys Torgrenze."
+    }
+   ],
+   "momentum": "SPORT: City L5 1.8/1.4 Tore, xG 1.99, L10 1.6/1.7 (n=7 xG) → Resultate unter xG; Hull L5 2.0/0.6, xG 1.50/1.44, 2.6 ppg → Resultate über xG (Glück möglich) | ECOBET: City 10/16 (Beleg B), Hull 7/11 | MODELL: Basis +297, angepasst +310 | MARKT: Team-Torkorridor nur 13 Fälle (A5), PL 2.87 Tore.",
+   "stability_kritik": "Rang 2/17, Stufe HOCH, 64.3 Punkte, Marktklasse SPEZIFISCH. Die Stabilität hängt an der Welt 'City erzielt 1 bis 3'; ich traue ihr für die Sportlage, aber der Preis fehlt vollständig, sodass keine Differenz zur Quote geprüft werden kann (A4 nicht prüfbar). Kein sportlicher Konflikt, VORSICHT aus Datenlücke.",
+   "profil_hinweise": "WETTBEWERB: PL 2.87 Tore | GRUPPE: Team-Torkorridor 13 Fälle, A5 nicht prüfbar | TEAM: City auf das Team 6/10, gegen das Team 2/3; Hull gegen das Team 3/7 (Beleg C) | TYP/KONSTELLATION: klarer Favorit gegen Aufsteiger-Überperformer mit Ausfällen | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "Fehlender Preis für den FAVOURITE → verhindert wirtschaftliche Freigabe, Einzelfall (kein Muster, Gedächtnis leer)."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: City erzielt ein bis drei Tore. Verlust bei 0:0, 0:1, 0:2 (City torlos) und bei City-Vierern (4:0, 4:1, 5:2); kein PUSH. Der Master führt 0:1 und 4:1 als Randspielstände.\nStärkster Einwand: Hull ist in guter Form (2.6 ppg, 0.6 Gegentore L5) und City hat in dieser Saison einzelne Nullnummern (Brighton 0:1). Antwort: Hulls Form beruht auf Resultaten über xG, acht Ausfälle schwächen die Abwehr, City ist nur in 7 % der Spiele torlos.\nRISIKOREGISTER:\nR1 [RELEVANT] City scheitert an Hulls Defensivblock | Annahme 1 | Bruch: 0:0 oder 0:1 | Hinweis heute: Hull L5 0.6 Gegentore, Brighton-Spiel 0:1\nR2 [RELEVANT] City erzielt vier Tore | Annahme 2 | Bruch: 4:0, 4:1 | Hinweis heute: Over 3.5 total 40 %, xG 2.22\nR3 [RELEVANT] Kein Preis vorhanden | Wirtschaft | Bruch: nicht wirtschaftlich nutzbar | Hinweis heute: Quote fehlt in A, B, C\nFazit: sportlich belastbar, aber wegen fehlendem Preis nicht nutzbar.",
+   "hauptrisiko": "[RELEVANT] City scheitert vor dem Tor → Annahme 1 → Bruch: 0:0 oder 0:1",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Manchester City Team Goals 1-3",
+    "quelle": "FAVOURITE",
+    "quote": null,
+    "quote_quelle": "nicht verfuegbar",
+    "einstufung": "KEIN_SINNVOLLER_MARKT",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Wechsel; sportlich bester Markt, aber keine dokumentierte Quote, daher keine wirtschaftliche Freigabe. Die verfügbaren Alternativen (City to win 1.226, Match Total Over 1.5 1.104) tragen Zusatzbedingungen bzw. geringe Vergütung und sind nicht tiefer geprüft."
+   },
+   "alternativen": [
+    {
+     "markt": "Manchester City to win",
+     "quote": 1.226,
+     "urteil": "Verlust bei Remis (6.75) und Hull-Sieg; Zusatzbedingung Sieg."
+    },
+    {
+     "markt": "Match Total Over 1.5",
+     "quote": 1.104,
+     "urteil": "Verlust bei 0:0, 1:0, 0:1; Quote zu kurz."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "ENG2627_81e411de6b9a",
+   "zeit": {
+    "nr": "10",
+    "match": "Manchester City – Hull City",
+    "anpfiff_utc": "2026-12-19T15:00:00Z",
+    "anpfiff_ch": "16:00",
+    "frist_ch": "15:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:15:49Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Match Total Under 3.5",
+    "quote": 1.256
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Under 2.5",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche. Beide Mannschaften torarm (Valencia 0.94, Espanyol 1.06 Tore pro Spiel), Espanyol L5 nur 0.8/0.6. Hauptwelt 1:0, 1:1, 0:0, 2:1."
+   },
+   "hauptwelt": "Torarmes enges Spiel: 1:1, 1:0, 0:1, 2:1 mit einem bis drei Toren.",
+   "gegenwelt": "Offenes Spiel mit vier Toren (2:2, 3:1), weil Valencias Heimdefensive (1.44 Gegentore) oder Espanyols Auswärtsform (xGA 1.35) brechen.",
+   "bruchmechanismus": {
+    "beschreibung": "Vier oder mehr Tore fallen.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Espanyol Over 3.5 12 %, Valencia 31 % (n=16 je), L5 Espanyol 0.8/0.6 Tore; kein heutiger Hinweis auf ein offenes Spiel."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Die Gesamttorzahl bleibt bei höchstens drei.",
+     "tragfaehig": "JA",
+     "begruendung": "Valencia Over 3.5 31 %, Espanyol 12 %; beide torarm, kleines n (16)."
+    },
+    {
+     "annahme": "Valencias Ausfälle (Dieng, López) ändern das Torbild nicht.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Nur Paketstatus, keine zweite Quelle; Espanyol ohne U. González, Moscardo, Calatrava."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] BASE_FALLBACK beide, Abstand 65, XI-Anpassung 0 → A1 nicht anwendbar. [VERFUEGBARKEIT] Ausfälle beider Teams nur aus Paket, A3/A8 NICHT_PRUEFBAR → Lücke. [QUOTE] AGGRESSIVE-Rollenmarkt (Espanyol Team Goals 1-2) ohne Quote → Auswahl der Alternative eingeschränkt."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Urko González",
+     "team": "RCD Espanyol",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Mittelfeld mit 498 Minuten; schwächt Espanyols Spielaufbau, stützt Under."
+    },
+    {
+     "spieler": "Aliou Dieng",
+     "team": "Valencia CF",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Mittelfeld, 222 Minuten; geringe Wirkung."
+    }
+   ],
+   "momentum": "SPORT: Valencia L5 1.4/1.2, xG 1.0/1.21 (n=5); Espanyol L5 0.8/0.6, xG 1.38/1.26 | ECOBET: Valencia 9/12 (Beleg B), Espanyol 8/12 (Beleg B) | MODELL: Fallback, Momentaufnahme | MARKT: La Liga 2.91 Tore, Over 2.5 54 %, aber diese Teams deutlich torärmer.",
+   "stability_kritik": "Rang 11/17, Stufe MITTEL, 53.3 Punkte, Datenabzug -4. Der Index ist für den Markt plausibel; ich traue ihm mit Vorbehalt. Kein wesentlicher Konflikt.",
+   "profil_hinweise": "WETTBEWERB: La Liga 2.91 Tore, BTTS 56 % (höher als beide Teams) | GRUPPE/ZELLE: keine Daten für diesen Markt in meiner Auswertung | TEAM: Valencia gegen das Team 6/7, Espanyol 8/12 (Beleg C/B) | TYP/KONSTELLATION: zwei torarme Mittelfeldteams | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "Quoten-Lücke AGGRESSIVE (PROVIDER_MARKET_NOT_COVERED) → nur Wirkung auf Alternativenprüfung."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: höchstens drei Tore. Verlust bei 2:2, 3:1, 4:0, 1:3 usw., kein PUSH. Der Master nennt 2:2 als Bruchfall.\nStärkster Einwand: Valencia Over 3.5 in 31 % der Saisonspiele, also fast jedes dritte Spiel; Valencia zu Hause kassiert 1.44 Gegentore. Antwort: die Häufigkeit gilt für Spiele gegen torreichere Gegner, Espanyol trifft nur 1.06 und L5 0.8; der Preis 1.256 vergütet das Restrisiko nur teilweise.\nRISIKOREGISTER:\nR1 [RELEVANT] Offenes Spiel mit vier Toren | Annahme 1 | Bruch: 2:2 oder 3:1 | Hinweis heute: Valencia Over 3.5 31 %\nR2 [RELEVANT] Keine aktuelle Aufstellungsquelle | Annahme 2 | Bruch: unbekannte Ausfälle | Hinweis heute: Lücke\nR3 [NEBENSAECHLICH] Elo-Fallback | Annahme 1 | Bruch: keiner | Hinweis heute: A1 nicht anwendbar",
+   "hauptrisiko": "[RELEVANT] Vier-Tore-Spiel → Annahme 1 → Bruch: 2:2 oder 3:1",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Match Total Under 3.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.256,
+    "quote_quelle": "ODDS",
+    "einstufung": "VERTRETBAR",
+    "skip_art": "KEIN_SKIP",
+    "warum_nicht_favourite": "Kein Wechsel; der FAVOURITE bleibt der passende Markt. Meine Blindwahl Under 2.5 (Quote 1.715) wäre strenger (drei Tore verlieren), verlangt ein zusätzliches Ereignis und ist nur mit Rohtabellenquote verfügbar. Auswahl NEIN, da aktuelle Quellen fehlen."
+   },
+   "alternativen": [
+    {
+     "markt": "Match Total Under 2.5",
+     "quote": 1.715,
+     "urteil": "Strenger, verliert bei 2:1 und 3:0; Hauptwelt-Spielstände 1:1, 1:0, 0:1 tragen ihn, aber der Preis bezahlt den Dreier."
+    },
+    {
+     "markt": "RCD Espanyol de Barcelona Team Goals Under 2.5",
+     "quote": 1.08,
+     "urteil": "Quote zu kurz."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "ESP2627_4c95a2e12508",
+   "zeit": {
+    "nr": "11",
+    "match": "Valencia CF – RCD Espanyol de Barcelona",
+    "anpfiff_utc": "2026-12-19T15:15:00Z",
+    "anpfiff_ch": "16:15",
+    "frist_ch": "15:45",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:15:49Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Match Total Over 1.5",
+    "quote": 1.222
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Under 3.5",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche. Elo ausgeglichen, beide Teams stark in der Defensive (0.6 bzw. 1.0 Gegentore L5), Milan ohne Rabiot, Chukwueze, Loftus-Cheek und Stammtorwart. Hauptwelt enges Spiel mit ein bis drei Toren, daher meine Blindwahl Under 3.5."
+   },
+   "hauptwelt": "Enges Spiel: 1:1, 2:1, 1:0 mit ein bis drei Toren.",
+   "gegenwelt": "Ein früher Treffer lässt beide Teams tief verteidigen und das Spiel bleibt bei null oder einem Tor, oder ein offenes 2:2.",
+   "bruchmechanismus": {
+    "beschreibung": "Das Spiel endet 0:0, 1:0 oder 0:1.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Milan L5 xG 1.07 bei 3 xG-Spielen (Tore 1.0), Como L5 xG 0.94 in 5 Spielen, Como BTTS L5 nur 20 %; ECOBET-Stabilität Rang 17/17."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Mindestens zwei Tore fallen.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Beide Teams Over 1.5 in 87 % der Saisonspiele (n=15), L5 Milan 60 %, Como 100 %; Milan-Offensive ohne Rabiot und Chukwueze geschwächt."
+    },
+    {
+     "annahme": "Como trifft mindestens einmal oder Milan zweimal.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Como scoreless 27 % der Saison, L5 xG 0.94; Milan 2.07 Tore Saison, aber Offensive mit fünf Ausfällen."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] Basis +15, angepasst -3 (Richtungswechsel, A1 nicht anwendbar) → keine Wirkung auf Annahme 1. [XG] Milan nur in 3 L5-Spielen mit xG (xG 1.07 gegen 1.0 Tore) → dünne Basis. [VERFUEGBARKEIT] Milan sieben Ausfälle laut Paket, A3/A8 NICHT_PRUEFBAR, Lücke."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Adrien Rabiot",
+     "team": "AC Milan",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Mittelfeld mit 4 Toren, 3 Assists in 486 Minuten; grosser Verlust für Milans Torgefahr, trifft Annahme 2."
+    },
+    {
+     "spieler": "Samuel Chukwueze",
+     "team": "AC Milan",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Flügel mit 2 Assists; schwächt Milans Offensive."
+    },
+    {
+     "spieler": "Moise Kean",
+     "team": "Como",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Stürmer, 127 Minuten, geringe Wirkung auf Como."
+    }
+   ],
+   "momentum": "SPORT: Milan L5 2.0/0.6 Tore (xG nur n=3: 1.07/0.91), 4 Siege; Como L5 1.2/0.6, xG 0.94, L10 2.1/0.7 | ECOBET: Milan 12/18, Como 13/16 (Beleg B) | MODELL: Momentaufnahme, Richtungswechsel | MARKT: Serie A 2.89 Tore, Over 2.5 55 %; Gruppe/Zelle für dieses Total nicht einzeln geprüft.",
+   "stability_kritik": "Rang 17/17, Stufe MITTEL, 45.0 Punkte, Marktklasse BREIT. Die niedrigste Stabilität des Tages trotz breitem Markt. KONFLIKT: Index niedrig gegen Marktsicherheit Over 1.5 | GEGENBELEG: beide Teams Over 1.5 in 87 % der Saisonspiele, Milan nie torlos in 15 Spielen; die Schwäche des Index kommt aus dem Datenabzug und der engen Spielstand-Vielfalt | TEILWEISE: die Offensivausfälle Milans und Como L5-xG 0.94 stützen den niedrigen Rang teilweise, daher VORSICHT.",
+   "profil_hinweise": "WETTBEWERB: Serie A 2.89 Tore, BTTS 53 % | GRUPPE/ZELLE: keine Daten in meiner Auswertung | TEAM: Milan 12/18, Como 13/16 (Beleg B) | TYP/KONSTELLATION: zwei defensiv stabile Spitzenteams, Milan mit Offensivausfällen | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "Niedrigster Stabilitätsrang des Tages bei breitem Markt → Einzelfall."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: mindestens zwei Tore. Verlust bei 0:0, 1:0, 0:1, kein PUSH. Der Master führt 0:0 als Randspielstand und beschreibt als Bruch ein torarmes Spiel nach frühem Tor.\nStärkster Einwand: Milan (0.6 Gegentore L5) und Como (xG 0.94) sind defensiv stark und Milans Angriff verliert Rabiot; ein 1:0 ist plausibel. Antwort: Milan nie torlos in 15 Spielen, Como scoreless nur 27 %, beide Over 1.5 in 87 %; die Gegenwelt wird nicht durch einen heutigen Beleg gestützt, aber die niedrige Stabilität bleibt ein Warnsignal.\nRISIKOREGISTER:\nR1 [RELEVANT] Torarmes Spiel durch Milans Offensivausfälle | Annahme 2 | Bruch: 1:0 oder 0:0 | Hinweis heute: Rabiot, Chukwueze, Loftus-Cheek out laut Paket\nR2 [RELEVANT] Niedrigste Stabilität (17/17) | Annahme 1 | Bruch: Modell unterschätzt ein torarmes Spiel | Hinweis heute: Rang 17\nR3 [NEBENSAECHLICH] Elo-Richtungswechsel | Annahme 1 | Bruch: keiner | Hinweis heute: A1 nicht anwendbar",
+   "hauptrisiko": "[RELEVANT] Milans Offensivausfälle → Annahme 2 → Bruch: 1:0 oder 0:0",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Match Total Over 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.222,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Wechsel; meine Blindwahl Under 3.5 (nur Rohtabelle, nicht tiefer geprüft) wäre Obermenge, aber ohne Quote im Rollenpaket. Verzicht, weil bei niedrigster Stabilität des Tages und Offensivausfällen Quote 1.222 das Risiko nicht klar vergütet."
+   },
+   "alternativen": [
+    {
+     "markt": "AC Milan or Draw",
+     "quote": 1.458,
+     "urteil": "SAFE-Pfad, verliert bei Como-Sieg; Elo ausgeglichen."
+    },
+    {
+     "markt": "AC Milan to win",
+     "quote": 2.499,
+     "urteil": "Strenger, Sieg nötig."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "ITA2627_f34073930e84",
+   "zeit": {
+    "nr": "12",
+    "match": "AC Milan – Como",
+    "anpfiff_utc": "2026-12-19T17:00:00Z",
+    "anpfiff_ch": "18:00",
+    "frist_ch": "17:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:18:10Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "BESTAETIGT",
+   "favourite": {
+    "markt": "Tottenham Hotspur Team Goals Under 2.5",
+    "quote": 1.1
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Under 3.5",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche. Tottenham trifft 1.07 (Over 2.5 total nur 20 % der Spiele, L5 0 %), Liverpool xG 2.35 L5 aber nur 1.4 Tore, beide mit Offensivausfällen (Ekitiké, Simons, Odobert, Richarlison). Hauptwelt 1:0, 1:1, 2:1."
+   },
+   "hauptwelt": "Enges Spiel mit ein bis drei Toren, Liverpool leicht überlegen: 1:1, 2:0, 2:1.",
+   "gegenwelt": "Liverpool-Abwehr ohne Bradley, Leoni und möglicherweise van Dijk lässt Tottenham-Chancen zu und Tottenham trifft dreimal; oder ein torloses Spiel.",
+   "bruchmechanismus": {
+    "beschreibung": "Tottenham erzielt drei oder mehr Tore.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Tottenham Saison 1.07 Tore, Over 2.5 total 20 %, L5 Over 2.5 0 %; Spurs mit vier Offensivausfällen. Dagegen: A1 verschiebt Elo um 61 Punkte zugunsten Tottenham, Liverpools Abwehr mit Ausfällen."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Tottenham erzielt höchstens zwei Tore.",
+     "tragfaehig": "JA",
+     "begruendung": "Spurs 1.07 Tore Saison (n=15), Over 2.5 total 20 %, Offensive mit Simons, Odobert, Richarlison, Sávio out laut Paket."
+    },
+    {
+     "annahme": "Liverpools Abwehr bleibt durchschnittlich.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Van Dijk DOUBTFUL, Bradley und Leoni out; Liverpool Gegentore 1.0 Saison, 1.2 L10."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[A1] XI-Anpassung 61 Punkte zugunsten Tottenham (Basis +117, angepasst +56) → wirkt gegen den FAVOURITE, aber Spurs bleiben offensiv geschwächt → Wirkung auf Annahme 2. [A3/A8] NICHT_PRUEFBAR → Lücke, keine bestätigte Aufstellung."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Virgil van Dijk",
+     "team": "Liverpool",
+     "status": "FRAGLICH",
+     "wirkung": "Paketstatus DOUBTFUL, PREDICTED_STARTER; sein Ausfall würde Spurs-Chancen erhöhen, trifft Annahme 2."
+    },
+    {
+     "spieler": "Xavi Simons",
+     "team": "Tottenham Hotspur",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Kreativspieler; schwächt Tottenhams Torgefahr, stützt den Markt."
+    },
+    {
+     "spieler": "Richarlison",
+     "team": "Tottenham Hotspur",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Stürmer, 69 Minuten; stützt den Markt."
+    },
+    {
+     "spieler": "Hugo Ekitiké",
+     "team": "Liverpool",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Stürmer; schwächt Liverpool, indirekt neutral für Tottenham-Tore."
+    }
+   ],
+   "momentum": "SPORT: Liverpool L5 0.8/1.4 Tore, xG 1.84/1.36 (n=4), L10 xG 2.24 → Pechserie möglich; Tottenham L5 1.2/0.8, xG 1.67/0.90 (n=5) | ECOBET: Liverpool 12/19, Tottenham 9/12 (Beleg B), Tottenham L5 5/5 gut lesbar | MODELL: Basis +117, angepasst +56, Momentaufnahme | MARKT: PL 2.87 Tore, Over 2.5 53.5 %; Zelle für Team Goals Under 2.5 bei Vergleichsfällen mit Quote 1.02-1.07 nur grob vergleichbar.",
+   "stability_kritik": "Rang 4/17, Stufe HOCH, 59.0 Punkte, B_worlds 20.0. Ich traue ihr, weil Tottenham L5 und Saison unter 1.3 Tore bleibt und vier Offensivspieler fehlen. Kein wesentlicher Konflikt; der A1-Richtungsverlust (61 Punkte) ändert die Torgrenze nicht.",
+   "profil_hinweise": "WETTBEWERB: PL 2.87 Tore | GRUPPE: Team-Tore Under 59/73 (Beleg A, aus Paket anderer Spiele) | TEAM: Tottenham 9/12, gut lesbar; Liverpool 12/19 | TYP/KONSTELLATION: Heimteam in Pechserie gegen defensiv sicheres Gastteam mit Offensivausfällen | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "A1 wirkt gegen den FAVOURITE (61 Punkte) → Wirkung auf Annahme 2 begrenzt, Einzelfall."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: Tottenham erzielt höchstens zwei Tore. Verlust bei Tottenham-Dreier (z. B. 3:3, 1:3, 0:3), kein PUSH. Der Master nennt 3:1 als Randspielstand.\nStärkster Einwand: Liverpools xG liegt L10 bei 2.24, die Abwehr hat Ausfälle, Tottenham-Elo wird in der Anpassung aufgewertet (A1). Antwort: Tottenham-Dreier bräuchten Verwertung weit über dem Saisonschnitt von 1.07 bei vier ausgefallenen Offensivspielern. Das Hauptrisiko wiegt nicht stärker, weil Tottenham zuletzt nie über 2 Tore im Spiel lag (L5 Over 2.5 0 %). Quelle nur Paket.\nRISIKOREGISTER:\nR1 [RELEVANT] Liverpool-Abwehr geschwächt (van Dijk fraglich, Bradley, Leoni out) | Annahme 2 | Bruch: Tottenham-Dreier | Hinweis heute: Paketstatus, keine zweite Quelle\nR2 [NEBENSAECHLICH] A1 zugunsten Tottenham | Annahme 2 | Bruch: Modell überschätzt Spurs | Hinweis heute: 61 Punkte\nR3 [NEBENSAECHLICH] Keine Aufstellungsquelle | Annahme 1 | Bruch: unbekannt | Hinweis heute: Lücke",
+   "hauptrisiko": "[RELEVANT] Liverpools Abwehrausfälle → Annahme 2 → Bruch: Tottenham erzielt drei Tore",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Tottenham Hotspur Team Goals Under 2.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.1,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Wechsel; sportlich bestätigt, aber wirtschaftlich nicht eingesetzt: Quote 1.1 (1.09 bis 1.11, 4 Anbieter) = Nettogewinn 0.10 bei Verlust 1, ohne aktuelle Aufstellungsbestätigung."
+   },
+   "alternativen": [
+    {
+     "markt": "Match Total Under 3.5",
+     "quote": 1.543,
+     "urteil": "Strenger (Gesamttore), verliert bei 2:2, 3:1; höhere Quote, Zusatzrisiko beider Teams."
+    },
+    {
+     "markt": "Both Teams To Score: No",
+     "quote": 2.414,
+     "urteil": "Verliert bei jedem Spiel mit Toren beider Teams (1:1, 2:1); Hauptwelt des Masters ist 1:1."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "ENG2627_d20ad7b43a8c",
+   "zeit": {
+    "nr": "13",
+    "match": "Liverpool – Tottenham Hotspur",
+    "anpfiff_utc": "2026-12-19T17:30:00Z",
+    "anpfiff_ch": "18:30",
+    "frist_ch": "18:00",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:18:10Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "BESTAETIGT",
+   "favourite": {
+    "markt": "CA Osasuna Team Goals Under 2.5",
+    "quote": 1.1
+   },
+   "blind": {
+    "ki_top_markt": "Villarreal CF or Draw",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche. Villarreal L5 fünf Siege (2.2 Tore) bei Elo +65 angepasst; Osasuna trifft 1.0 pro Spiel und kassiert 1.81. Hauptwelt Villarreal gewinnt oder 1:1/1:2 offen."
+   },
+   "hauptwelt": "Villarreal hat die bessere Form und trifft, Osasuna antwortet höchstens einmal.",
+   "gegenwelt": "Osasuna erzielt dreimal zu Hause in einem offenen Spiel (xG 1.12 L5, aber Villarreal Gegentore 1.25 pro Spiel).",
+   "bruchmechanismus": {
+    "beschreibung": "Osasuna erzielt drei oder mehr Tore.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Osasuna Saison 1.0 Tore, L5 1.0, Over 2.5 total nur 38 %; drei Osasuna-Tore wären weit über dem Schnitt."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Osasuna erzielt höchstens zwei Tore.",
+     "tragfaehig": "JA",
+     "begruendung": "Osasuna 1.0 Tore Saison (n=16), L5 1.0, xG 1.12; Elo-Abstand zu Villarreal 65 zuungunsten Osasuna."
+    },
+    {
+     "annahme": "Osasunas Ausfälle (Bretones, Torwart Fernández, Gómez) ändern das Angriffsbild nicht.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Nur Paketstatus; Moi Gómez (410 Minuten, 1 Assist) fehlt im Mittelfeld."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] angepasst -65 zugunsten Villarreal (Basis -100) → stützt Annahme 1 indirekt. [VERFUEGBARKEIT] Villarreal ohne Veiga, Buchanan, Diatta, Saliba; Oluwaseyi fraglich; A3/A8 NICHT_PRUEFBAR → Lücke. [QUOTE] FAVOURITE nur SUPPLEMENT, ODDS ohne Quote."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Moi Gómez",
+     "team": "CA Osasuna",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Mittelfeld mit 410 Minuten und 1 Assist; schwächt Osasunas Offensive, stützt den Markt."
+    },
+    {
+     "spieler": "Abel Bretones",
+     "team": "CA Osasuna",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Linksverteidiger mit 705 Minuten; schwächt die Abwehr, nicht die Torgrenze."
+    },
+    {
+     "spieler": "Tajon Buchanan",
+     "team": "Villarreal CF",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Flügel, 488 Minuten; schwächt Villarreals Angriff, keine Wirkung auf Osasuna-Tore."
+    }
+   ],
+   "momentum": "SPORT: Osasuna L5 1.0/1.4 Tore, xG 1.12/1.80 (n=5), Gegnerniveau 1.36; Villarreal L5 2.4/0.8 (xG n=3: 1.82/1.09), fünf Siege | ECOBET: Osasuna 11/13, Villarreal 13/17 (Beleg B), beide gut lesbar | MODELL: Basis -100, angepasst -65, Momentaufnahme | MARKT: La Liga 2.91 Tore; Zelle für Team Goals Under 2.5 aus Vergleichsfällen (Quote 1.02-1.07) grob vergleichbar.",
+   "stability_kritik": "Rang 6/17, Stufe HOCH, 55.2 Punkte. Der Index stützt sich auf Osasunas schwache Torausbeute; ich traue ihm. Kein wesentlicher Konflikt.",
+   "profil_hinweise": "WETTBEWERB: La Liga 2.91 Tore | GRUPPE: Team-Tore Under 59/73 (Beleg A, Paket anderer Spiele) | TEAM: Osasuna 11/13, Villarreal 13/17 (Beleg B) | TYP/KONSTELLATION: Heimteam mit schwachem Angriff gegen formstarken Gast | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "Keine Anomalie mit Wirkung auf die tragenden Annahmen."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: Osasuna erzielt höchstens zwei Tore. Verlust bei Osasuna-Dreier (3:1, 3:3, 3:0), kein PUSH. Der Master nennt 3:1 als Randspielstand.\nStärkster Einwand: Villarreal kassiert 1.25 Gegentore und xG 2.04 zeigt ein offenes Spiel. Antwort: Osasuna erzielte in der Saison im Schnitt 1.0 Tore und müsste das Dreifache erreichen; das Hauptrisiko wiegt nicht stärker, weil es kein heutiges Indiz gibt (Osasuna L5 xG 1.12).\nRISIKOREGISTER:\nR1 [NEBENSAECHLICH] Osasuna trifft dreimal in einem offenen Spiel | Annahme 1 | Bruch: 3:1, 3:3 | Hinweis heute: kein Hinweis, L5 1.0 Tore\nR2 [RELEVANT] Keine aktuelle Aufstellungsquelle | Annahme 2 | Bruch: unbekannte Rückkehrer | Hinweis heute: Lücke\nR3 [NEBENSAECHLICH] Villarreal-Angriffsausfälle | Annahme 1 | Bruch: keiner | Hinweis heute: Paketstatus",
+   "hauptrisiko": "[NEBENSAECHLICH] Osasuna-Dreier → Annahme 1 → Bruch: 3:1 oder 3:3",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "CA Osasuna Team Goals Under 2.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.1,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Wechsel; sportlich bestätigt, aber Quote 1.1 (1.1 bis 1.12, 4 Anbieter) vergütet den Verlust von 1 Einheit nur mit 0.10; ohne Aufstellungsquelle keine Einsatzempfehlung."
+   },
+   "alternativen": [
+    {
+     "markt": "Match Total Under 3.5",
+     "quote": 1.417,
+     "urteil": "Strenger (beide Teams), verliert bei 2:2 und 3:1."
+    },
+    {
+     "markt": "Both Teams To Score: Yes",
+     "quote": 1.581,
+     "urteil": "Strenger, Hauptwelt 1:1 trägt, aber 1:0 und 2:0 verlieren."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "ESP2627_b92e0100aae5",
+   "zeit": {
+    "nr": "14",
+    "match": "CA Osasuna – Villarreal CF",
+    "anpfiff_utc": "2026-12-19T17:30:00Z",
+    "anpfiff_ch": "18:30",
+    "frist_ch": "18:00",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:18:10Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "BESTAETIGT",
+   "favourite": {
+    "markt": "Match Total Over 1.5",
+    "quote": 1.073
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 2.5",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche. Leipzig: Over 3.5 in 77 % der Saisonspiele, L5 BTTS 100 %, 2.77 Tore pro Spiel bei 1.77 Gegentoren; Dortmund ohne Kobel (Torwart) und Can. Hauptwelt torreiches Spiel mit mindestens drei Toren."
+   },
+   "hauptwelt": "Offenes Spiel mit Toren auf beiden Seiten: 2:2, 2:1, 1:2, 3:2.",
+   "gegenwelt": "Dortmund verteidigt wie in der Saison (0.85 Gegentore) und Leipzig verwertet nicht: 1:0, 0:0, 0:1.",
+   "bruchmechanismus": {
+    "beschreibung": "Höchstens ein Tor fällt im gesamten Spiel.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Leipzig Over 1.5 in 100 % der 13 Saisonspiele, scoreless 8 %; Dortmund scoreless 8 %. Ein Spiel mit höchstens einem Tor wäre ein Randereignis."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Mindestens zwei Tore fallen.",
+     "tragfaehig": "JA",
+     "begruendung": "Leipzig Over 1.5 100 % (n=13), Dortmund 62 %, Leipzig L5 2.8 Tore; beide Teams nur in je 8 % der Saisonspiele torlos."
+    },
+    {
+     "annahme": "Dortmunds Ausfälle (Kobel, Can) und Leipzigs Abwehrausfälle (Lukeba fraglich, Seiwald) erhöhen die Torerwartung.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Nur Paketstatus; keine zweite Quelle."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] Basis -70, angepasst -81 zugunsten Dortmund (A1 nicht anwendbar) → keine Wirkung auf Annahme 1. [VERFUEGBARKEIT] Kobel (630 Minuten) laut Paket out; A3/A8 NICHT_PRUEFBAR → Lücke. [XG] Leipzig nur 3 L5-Spiele mit xG (Tore 1.33 bei xG 1.94, aber xGA 2.89)."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Gregor Kobel",
+     "team": "Borussia Dortmund",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Stammtorwart (630 Minuten); Ersatz erhöht Torerwartung, stützt Over 1.5."
+    },
+    {
+     "spieler": "Castello Lukeba",
+     "team": "RB Leipzig",
+     "status": "FRAGLICH",
+     "wirkung": "Innenverteidiger, PREDICTED_STARTER, DOUBTFUL; bei Ausfall mehr Leipzig-Gegentore, stützt den Markt."
+    },
+    {
+     "spieler": "Emre Can",
+     "team": "Borussia Dortmund",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Verteidiger/Mittelfeld; stützt den Markt leicht."
+    }
+   ],
+   "momentum": "SPORT: Leipzig L5 1.6/2.2 Tore (xG nur n=3: 1.94/2.89), L10 2.6/1.7, xG 2.95; Dortmund L5 1.8/1.2, xG 1.46/2.07 (n=3) → Dortmund-Resultate über xG | ECOBET: Leipzig 13/17, Dortmund 11/16 (Beleg B) | MODELL: Momentaufnahme | MARKT: Bundesliga 3.35 Tore, Over 2.5 67 %, BTTS 61 %.",
+   "stability_kritik": "Rang 12/17, Stufe MITTEL, 51.7 Punkte, Marktklasse BREIT. Der mittlere Rang für einen breiten, sehr kurzen Markt ist plausibel, weil die Stabilitätsstufe breite Märkte nicht stark belohnt; sportlich halte ich den Markt für robuster. KONFLIKT: Rang 12 gegen mein BESTAETIGT | GEGENBELEG: beide Teams in je 92 % der Saisonspiele nicht torlos, Leipzig 100 % Over 1.5 | AUFGELOEST: Unterschied durch die breite Marktklasse und den Datenabzug erklärt, kein sportlicher Gegenbefund.",
+   "profil_hinweise": "WETTBEWERB: Bundesliga 3.35 Tore, Over 2.5 67 % | GRUPPE/ZELLE: keine Daten in meiner Auswertung | TEAM: Leipzig 13/17, Dortmund 11/16 (Beleg B) | TYP/KONSTELLATION: offensives Heimteam mit lecker Abwehr gegen defensiv sonst stabiles Gastteam ohne Stammtorwart | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "Keine Anomalie mit Wirkung auf die tragenden Annahmen."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: mindestens zwei Tore. Verlust bei 0:0, 1:0, 0:1, kein PUSH. Der Master nennt 0:0 als Randspielstand.\nStärkster Einwand: Dortmund hat die zweitbeste Abwehr (0.85 Gegentore, 54 % Zu-Null) und Leipzig hat in 3 xG-Spielen nur 1.33 Tore bei xG 1.94. Antwort: Leipzig war in 13 Saisonspielen nie unter zwei Toren im Spiel, Kobels Ausfall und mögliche Leipzig-Abwehrausfälle sprechen zusätzlich für Tore. Das Hauptrisiko wiegt nicht stärker, weil kein heutiger Hinweis auf ein torarmes Spiel besteht.\nMarktwechsel: Over 2.5 (1.303) wäre eine Teilmenge (strenger), verliert bei 1:1, 2:0, 0:2, die der Master als modal bzw. konkurrierend führt; deshalb kein Wechsel.\nRISIKOREGISTER:\nR1 [NEBENSAECHLICH] Torarmes 1:0 durch Dortmunds Abwehr | Annahme 1 | Bruch: 1:0 oder 0:0 | Hinweis heute: kein Hinweis, Leipzig 100 % Over 1.5\nR2 [RELEVANT] Keine aktuelle Aufstellungsquelle | Annahme 2 | Bruch: unbekannte Rückkehrer (Kobel) | Hinweis heute: Lücke\nR3 [NEBENSAECHLICH] Elo-Richtung | Annahme 1 | Bruch: keiner | Hinweis heute: A1 nicht anwendbar",
+   "hauptrisiko": "[NEBENSAECHLICH] Torarmes Spiel → Annahme 1 → Bruch: 1:0 oder 0:0",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Match Total Over 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.073,
+    "quote_quelle": "ODDS",
+    "einstufung": "KEIN_SINNVOLLER_MARKT",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "GRUND: kein Wechsel, sportlich bester Markt. | ZUSATZRISIKO: Over 2.5 (1.303) verlangt ein drittes Tor und verliert bei 1:1, 2:0, 1:0 | ZUSATZERTRAG: 1.303 statt 1.073 | DOMINANZ: Over 2.5 ist Teilmenge, also strengere Wette | ERGEBNIS: kein Wechsel; Verzicht, weil Quote 1.073 (Nettogewinn 0.073 gegen 1 Einheit Verlust) auch bei BESTAETIGT keinen sinnvollen Ertrag bietet."
+   },
+   "alternativen": [
+    {
+     "markt": "Match Total Over 2.5",
+     "quote": 1.303,
+     "urteil": "Strenger (Teilmenge), 1:1 ist laut Master modal und verliert; keine Verbesserung."
+    },
+    {
+     "markt": "Both Teams To Score: Yes",
+     "quote": 1.315,
+     "urteil": "Verliert bei 1:0, 2:0; Hauptwelt trägt, aber Dortmund Zu-Null 54 %."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "GER2627_227e13f8b0bf",
+   "zeit": {
+    "nr": "15",
+    "match": "RB Leipzig – Borussia Dortmund",
+    "anpfiff_utc": "2026-12-19T17:30:00Z",
+    "anpfiff_ch": "18:30",
+    "frist_ch": "18:00",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:18:10Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Match Total Over 1.5",
+    "quote": 1.196
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 1.5",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche. Roma 2.73 Tore und 0.93 Gegentore, Juventus 1.6/1.13; Roma ohne Mancini, Molina, Wesley, Juventus ohne Zhegrova, Milik, Grabara, Locatelli, Thuram. Hauptwelt Roma gewinnt knapp, mindestens zwei Tore."
+   },
+   "hauptwelt": "Roma gewinnt 2:1 oder 2:0, Juventus trifft einmal.",
+   "gegenwelt": "Beide Abwehren (je 47 % Zu-Null) halten: 1:0, 0:0, 0:1.",
+   "bruchmechanismus": {
+    "beschreibung": "Höchstens ein Tor fällt im gesamten Spiel.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Roma Clean Sheet 47 % Saison, Juventus 47 %; Juventus-Angriff ohne Zhegrova und Milik, Roma-Abwehr aber ohne Mancini und Molina. Over 1.5 Roma 87 %, Juve 93 %."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Mindestens zwei Tore fallen.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Roma Over 1.5 87 %, Juve 93 % (n=15); Roma L5 2.6 Tore, aber beide Teams Clean Sheet 47 %."
+    },
+    {
+     "annahme": "Roma erzielt mindestens ein Tor gegen Juventus ohne Torwart Grabara.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Roma scoreless nur 13 %; Juve-Torwart laut Paket out, Ersatz unbekannt."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] BASE_FALLBACK, Abstand 33, A1 nicht anwendbar → keine Wirkung auf Annahme 1. [XG] Roma nur 3 L5-Spiele mit xG (2.67), Juve 1.21/0.73 → dünn. [VERFUEGBARKEIT] Roma fünf, Juve sieben Ausfälle laut Paket; A3/A8 NICHT_PRUEFBAR → Lücke."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Gianluca Mancini",
+     "team": "AS Roma",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Innenverteidiger mit 654 Minuten; schwächt Romas Abwehr, stützt Over 1.5."
+    },
+    {
+     "spieler": "Kamil Grabara",
+     "team": "Juventus",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Torwart laut Paket out; Ersatz unbekannt, stützt Over 1.5 leicht."
+    },
+    {
+     "spieler": "Edon Zhegrova",
+     "team": "Juventus",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Flügel mit 2 Toren in 174 Minuten; schwächt Juventus-Angriff, belastet Over 1.5."
+    }
+   ],
+   "momentum": "SPORT: Roma L5 1.4/1.0 Tore (xG n=3: 2.67), L10 2.6/1.3; Juventus L5 2.8/1.4, Over 2.5 L5 100 % | ECOBET: Roma 14/17, Juve 12/17 (Beleg B) | MODELL: Fallback, Momentaufnahme | MARKT: Serie A 2.89 Tore, BTTS 53 %.",
+   "stability_kritik": "Rang 15/17, Stufe MITTEL, 50.7 Punkte, Marktklasse BREIT. Die niedrige Stabilität ist für einen breiten Markt mit zwei sehr starken Defensivteams nachvollziehbar. KONFLIKT: niedriger Rang gegen die hohen Over-1.5-Häufigkeiten | GEGENBELEG: Roma 87 % und Juve 93 % Over 1.5, Juve L5 Over 2.5 100 % | TEILWEISE: Clean-Sheet-Anteile von je 47 % halten das 1:0 offen, daher VORSICHT statt BESTAETIGT.",
+   "profil_hinweise": "WETTBEWERB: Serie A 2.89 Tore, BTTS 53 % | GRUPPE/ZELLE: keine Daten in meiner Auswertung | TEAM: Roma 14/17, Juve 12/17 (Beleg B) | TYP/KONSTELLATION: zwei defensiv starke Spitzenteams mit Ausfällen, Topspiel | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "Keine Anomalie mit Wirkung auf die tragenden Annahmen."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: mindestens zwei Tore. Verlust bei 0:0, 1:0, 0:1, kein PUSH. Der Master nennt 0:0 als Randspielstand.\nStärkster Einwand: Clean-Sheet-Anteile von 47 % bei beiden Teams machen ein 1:0 oder 0:0 zu einem Standard-Szenario eines Topspiels. Antwort: Beide Teams sind in 87 % bzw. 93 % der Saisonspiele über 1.5 Toren, Roma trifft L5 2.6 und beide haben Abwehrausfälle (Mancini, Grabara); ein heutiger Hinweis auf ein torarmes Spiel fehlt, aber die niedrige Stabilität (15/17) und das Topspiel-Profil geben VORSICHT.\nRISIKOREGISTER:\nR1 [RELEVANT] Topspiel mit starken Defensiven endet 1:0 oder 0:0 | Annahme 1 | Bruch: 1:0 | Hinweis heute: Clean Sheets 47 %/47 %\nR2 [RELEVANT] Keine aktuelle Aufstellungsquelle | Annahme 2 | Bruch: unbekannte Rückkehrer | Hinweis heute: Lücke\nR3 [NEBENSAECHLICH] Elo-Fallback | Annahme 1 | Bruch: keiner | Hinweis heute: A1 nicht anwendbar",
+   "hauptrisiko": "[RELEVANT] Defensivstarkes Topspiel → Annahme 1 → Bruch: 1:0 oder 0:0",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "Match Total Over 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.196,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Wechsel; FAVOURITE entspricht meiner Blindwahl. Verzicht, weil Quote 1.196 bei 47 % Clean Sheets beider Teams und Niedrigstabilität das Risiko nicht klar vergütet und aktuelle Aufstellungsquellen fehlen."
+   },
+   "alternativen": [
+    {
+     "markt": "AS Roma or Draw",
+     "quote": 1.248,
+     "urteil": "SAFE-Pfad, verliert bei Juve-Sieg; Elo-Fallback."
+    },
+    {
+     "markt": "AS Roma Team Goals Over 1.5",
+     "quote": 1.8,
+     "urteil": "Strenger, Roma muss zweimal treffen, ohne Gegenprobe."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "ITA2627_65571157d181",
+   "zeit": {
+    "nr": "16",
+    "match": "AS Roma – Juventus",
+    "anpfiff_utc": "2026-12-19T19:45:00Z",
+    "anpfiff_ch": "20:45",
+    "frist_ch": "20:15",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:18:11Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "status": "ANALYSIERT",
+   "urteil": "BESTAETIGT",
+   "favourite": {
+    "markt": "FC Barcelona Team Goals Over 1.5",
+    "quote": 1.1
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 2.5",
+    "begruendung": "Reihenfolge: blinde Datei, Notiz in ARBEIT.md, dann ECOBET-Datei; keine Webrecherche. Barcelona 4.0 Tore pro Spiel (17 Spiele, nie torlos, zehn Siege am Stück), Elo +261; Sociedad L5 2.8 Gegentore. Yamal und Pedri fehlen laut Paket. Hauptwelt hoher Heimsieg mit drei bis vier Toren."
+   },
+   "hauptwelt": "Barcelona gewinnt klar, 3:1 oder 4:1; Sociedad trifft einmal.",
+   "gegenwelt": "Ohne Yamal (8 Tore) und Pedri verwertet Barcelona nur einmal oder Sociedad bremst das Spiel: 1:0, 1:1, 1:2.",
+   "bruchmechanismus": {
+    "beschreibung": "Barcelona erzielt höchstens ein Tor.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Barcelona nie torlos in 17 Spielen, L5 3.8 Tore bei xG 3.29; die Ausfälle sind belegt, ihr Effekt in den letzten Spielen jedoch nicht (Yamal 10 Einsätze, 8 Tore)."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Barcelona erzielt mindestens zwei Tore.",
+     "tragfaehig": "JA",
+     "begruendung": "Saison 4.0, L5 3.8 Tore (n=17/5), L10 zehn Siege; Sociedad Gegentore 2.0, L5 2.8."
+    },
+    {
+     "annahme": "Der Ausfall von Yamal und Pedri bremst Barcelona nicht entscheidend.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Yamal 8 Tore und 6 Assists in 849 Minuten fehlt laut Paket; die L5-Daten enthalten möglicherweise Spiele mit ihm, keine zweite Quelle."
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] Basis +286, angepasst +261 (XI-Anpassung gering) → stützt Annahme 1. [VERFUEGBARKEIT] Yamal, Pedri, Christensen out laut Paket; ob die L5-Daten schon ohne Yamal gelten, ist unbekannt → Lücke. [QUOTE] FAVOURITE nur Supplement mit 2 Anbietern (1.1 bis 1.13)."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Lamine Yamal",
+     "team": "FC Barcelona",
+     "status": "UNBESTAETIGT",
+     "wirkung": "Paket UNAVAILABLE, bester Torschütze (8 Tore); Ausfall würde Barcelonas Torgefahr senken, trifft Annahme 2; keine zweite Quelle."
+    },
+    {
+     "spieler": "Pedri",
+     "team": "FC Barcelona",
+     "status": "UNBESTAETIGT",
+     "wirkung": "Paket UNAVAILABLE, 737 Minuten; Spielkontrolle fehlt, trifft Annahme 2."
+    },
+    {
+     "spieler": "Ander Barrenetxea",
+     "team": "Real Sociedad",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Flügel mit 2 Toren; schwächt Sociedad-Angriff, nicht Barcelonas Tore."
+    }
+   ],
+   "momentum": "SPORT: Barcelona L5 3.8/0.8 Tore (xG n=4: 3.29/1.0), L10 3.7/0.9, zehn Siege; Sociedad L5 1.6/2.6, 0.6 ppg | ECOBET: Barcelona 18/19 (Beleg B), Sociedad 16/19 | MODELL: Basis +286, angepasst +261 | MARKT: La Liga 2.91 Tore; Vergleichsfälle Team-Tore-Märkte mit Quote 1.0x nur grob vergleichbar.",
+   "stability_kritik": "Rang 7/17, Stufe HOCH, 55.0 Punkte. Die Stufe stützt sich auf Barcelonas sehr hohen Torschnitt; sie berücksichtigt die Ausfälle über die XI-Anpassung nur gering. Ich traue ihr für diesen Markt, kein wesentlicher Konflikt.",
+   "profil_hinweise": "WETTBEWERB: La Liga 2.91 Tore | GRUPPE/ZELLE: keine Daten in meiner Auswertung | TEAM: Barcelona 18/19 (Beleg B) sehr gut lesbar, Sociedad 16/19 | TYP/KONSTELLATION: dominantes Heimteam mit Ausfällen gegen schwächelnden Gast | STABILITY: kein Trefferbild nach Stufe.",
+   "anomalien": [
+    "Keine Anomalie mit Wirkung auf die tragenden Annahmen."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich."
+   ],
+   "begruendung": "Gewinnbedingung: Barcelona erzielt mindestens zwei Tore. Verlust bei 0:0, 1:0, 1:1, 1:2 (jedes Spiel mit höchstens einem Barca-Tor), kein PUSH. Der Master führt 2:2 und 1:2 als Rand- bzw. Konkurrenzstände; 1:2 verliert diesen Markt.\nStärkster Einwand: Yamal und Pedri fehlen; Sociedad könnte das Spiel kontrollieren. Antwort: Barcelona traf in 17 Saisonspielen immer, im Schnitt 4.0; das Hauptrisiko ist nicht stärker, weil kein heutiger Hinweis auf einen Torrückgang vorliegt. Die Ausfälle sind nur durch das Paket belegt.\nPreis: Quote 1.10 mit nur 2 Anbietern; Nettogewinn 0.10 gegen 1 Einheit Verlust bei einem sportlich sehr breiten Markt, aber auf dünner Preisbasis.\nRISIKOREGISTER:\nR1 [RELEVANT] Ausfälle Yamal/Pedri | Annahme 2 | Bruch: Barcelona trifft nur einmal | Hinweis heute: Paketstatus UNAVAILABLE, keine zweite Quelle\nR2 [NEBENSAECHLICH] Sociedad bremst das Spiel | Annahme 1 | Bruch: 1:0, 1:1 | Hinweis heute: Sociedad GA 2.0, kein Hinweis\nR3 [NEBENSAECHLICH] Nur zwei Preisanbieter | Wirtschaft | Bruch: Quote unzuverlässig | Hinweis heute: 1.1 bis 1.13",
+   "hauptrisiko": "[RELEVANT] Ausfälle von Yamal und Pedri → Annahme 2 → Bruch: Barcelona trifft nur einmal",
+   "quellen": [],
+   "empfehlung": {
+    "markt": "FC Barcelona Team Goals Over 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.1,
+    "quote_quelle": "SUPPLEMENT",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Wechsel; sportlich bestätigt. Verzicht wegen Quote 1.1 auf nur zwei Anbietern bei unbestätigten Yamal-/Pedri-Ausfällen: das Verhältnis von Preis und Restrisiko ist nicht überzeugend. FC Barcelona to win (1.118) verlangt zusätzlich einen Sieg, keine bessere Prognose."
+   },
+   "alternativen": [
+    {
+     "markt": "FC Barcelona to win",
+     "quote": 1.118,
+     "urteil": "Breiter Pfad, aber verliert bei 1:1, 2:2, 1:2; ähnlicher Preis."
+    },
+    {
+     "markt": "Match Total Over 3.5",
+     "quote": 1.379,
+     "urteil": "Strenger, vier Tore nötig; 3:1 verliert."
+    }
+   ],
+   "luecken": [
+    "Keine aktuelle Verfügbarkeits-/Aufstellungsquelle recherchiert (Websuche lieferte für diese Paarung keine verwertbaren aktuellen Treffer, Budget begrenzt).",
+    "Zweite unabhängige Quelle fehlt, Verfügbarkeit nur Paketstand.",
+    "Quote nur frühe Tageserhebung."
+   ],
+   "fixture_id": "ESP2627_43fd4df56988",
+   "zeit": {
+    "nr": "17",
+    "match": "FC Barcelona – Real Sociedad",
+    "anpfiff_utc": "2026-12-19T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-19T07:18:11Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  }
+ ],
+ "publication_id": "2026-12-19_COWORK_0830",
+ "status": "OK",
+ "date": "2026-12-19",
+ "veroeffentlichung": {
+  "eingang_utc": "2026-12-19T07:20:15Z",
+  "eingang_ch": "19.12.2026 08:20:15",
+  "publiziert_utc": "2026-12-19T07:30:03Z",
+  "publiziert_ch": "19.12.2026 08:30:03",
+  "gegencheck_sha256": "bf9666bcea3aafb4dfb6ddb3ef2b169f78ea39048fa8c7f0c74dcb07a866fe32",
+  "auftrag_sha256": "24aaf13a518c7426508351be16a4b4053f0e41f9ed51198e3159674f502d6e3d",
+  "paket_sha256": "a68026e0e8c5f39fda3a419fc63e76e2a7c7a2ce47eb5e33289b85d43340a0fb",
+  "warnungen": []
+ },
+ "master_kontext": {
+  "quelle": "2026-12-19_0253.json",
+  "master_spiele": 17,
+  "ausgeschlossen": [],
+  "spiele": {
+   "ITA2627_54d63210f19a": {
+    "home": "Sassuolo",
+    "away": "Parma",
+    "wettbewerb": "Serie A",
+    "anpfiff_utc": "2026-12-19T14:00:00+00:00",
+    "favourite": "Parma Team Goals Under 1.5",
+    "stab_rang": 1,
+    "stab_stufe": "HOCH",
+    "stab_score": 65.7,
+    "stab_ampel": "YELLOW"
+   },
+   "ENG2627_81e411de6b9a": {
+    "home": "Manchester City",
+    "away": "Hull City",
+    "wettbewerb": "Premier League",
+    "anpfiff_utc": "2026-12-19T15:00:00+00:00",
+    "favourite": "Manchester City Team Goals 1-3",
+    "stab_rang": 2,
+    "stab_stufe": "HOCH",
+    "stab_score": 64.3,
+    "stab_ampel": "YELLOW"
+   },
+   "GER2627_be444d58cf54": {
+    "home": "Augsburg",
+    "away": "SC Paderborn",
+    "wettbewerb": "Bundesliga",
+    "anpfiff_utc": "2026-12-19T14:30:00+00:00",
+    "favourite": "SC Paderborn Team Goals Under 1.5",
+    "stab_rang": 3,
+    "stab_stufe": "HOCH",
+    "stab_score": 64.0,
+    "stab_ampel": "YELLOW"
+   },
+   "ENG2627_d20ad7b43a8c": {
+    "home": "Liverpool",
+    "away": "Tottenham Hotspur",
+    "wettbewerb": "Premier League",
+    "anpfiff_utc": "2026-12-19T17:30:00+00:00",
+    "favourite": "Tottenham Hotspur Team Goals Under 2.5",
+    "stab_rang": 4,
+    "stab_stufe": "HOCH",
+    "stab_score": 59.0,
+    "stab_ampel": "YELLOW"
+   },
+   "ENG2627_7971c4e80c1d": {
+    "home": "Bournemouth",
+    "away": "Coventry City",
+    "wettbewerb": "Premier League",
+    "anpfiff_utc": "2026-12-19T15:00:00+00:00",
+    "favourite": "Coventry City Team Goals Under 2.5",
+    "stab_rang": 5,
+    "stab_stufe": "HOCH",
+    "stab_score": 56.0,
+    "stab_ampel": "YELLOW"
+   },
+   "ESP2627_b92e0100aae5": {
+    "home": "CA Osasuna",
+    "away": "Villarreal CF",
+    "wettbewerb": "La Liga",
+    "anpfiff_utc": "2026-12-19T17:30:00+00:00",
+    "favourite": "CA Osasuna Team Goals Under 2.5",
+    "stab_rang": 6,
+    "stab_stufe": "HOCH",
+    "stab_score": 55.2,
+    "stab_ampel": "YELLOW"
+   },
+   "ESP2627_43fd4df56988": {
+    "home": "FC Barcelona",
+    "away": "Real Sociedad",
+    "wettbewerb": "La Liga",
+    "anpfiff_utc": "2026-12-19T20:00:00+00:00",
+    "favourite": "FC Barcelona Team Goals Over 1.5",
+    "stab_rang": 7,
+    "stab_stufe": "HOCH",
+    "stab_score": 55.0,
+    "stab_ampel": "YELLOW"
+   },
+   "ESP2627_b96dfd1c7020": {
+    "home": "Sevilla FC",
+    "away": "R. Racing Club",
+    "wettbewerb": "La Liga",
+    "anpfiff_utc": "2026-12-19T13:00:00+00:00",
+    "favourite": "Sevilla FC or Draw",
+    "stab_rang": 8,
+    "stab_stufe": "MITTEL",
+    "stab_score": 54.7,
+    "stab_ampel": "YELLOW"
+   },
+   "ENG2627_3d5fafe21b9f": {
+    "home": "Brentford",
+    "away": "Newcastle United",
+    "wettbewerb": "Premier League",
+    "anpfiff_utc": "2026-12-19T12:30:00+00:00",
+    "favourite": "Newcastle United Team Goals Under 2.5",
+    "stab_rang": 9,
+    "stab_stufe": "MITTEL",
+    "stab_score": 54.0,
+    "stab_ampel": "YELLOW"
+   },
+   "ENG2627_725be92df53c": {
+    "home": "Leeds United",
+    "away": "Fulham",
+    "wettbewerb": "Premier League",
+    "anpfiff_utc": "2026-12-19T15:00:00+00:00",
+    "favourite": "Match Total Under 3.5",
+    "stab_rang": 10,
+    "stab_stufe": "MITTEL",
+    "stab_score": 54.0,
+    "stab_ampel": "YELLOW"
+   },
+   "ESP2627_4c95a2e12508": {
+    "home": "Valencia CF",
+    "away": "RCD Espanyol de Barcelona",
+    "wettbewerb": "La Liga",
+    "anpfiff_utc": "2026-12-19T15:15:00+00:00",
+    "favourite": "Match Total Under 3.5",
+    "stab_rang": 11,
+    "stab_stufe": "MITTEL",
+    "stab_score": 53.3,
+    "stab_ampel": "YELLOW"
+   },
+   "GER2627_227e13f8b0bf": {
+    "home": "RB Leipzig",
+    "away": "Borussia Dortmund",
+    "wettbewerb": "Bundesliga",
+    "anpfiff_utc": "2026-12-19T17:30:00+00:00",
+    "favourite": "Match Total Over 1.5",
+    "stab_rang": 12,
+    "stab_stufe": "MITTEL",
+    "stab_score": 51.7,
+    "stab_ampel": "YELLOW"
+   },
+   "GER2627_0d6c0d4d8570": {
+    "home": "SV Elversberg",
+    "away": "Hamburger SV",
+    "wettbewerb": "Bundesliga",
+    "anpfiff_utc": "2026-12-19T14:30:00+00:00",
+    "favourite": "Match Total Over 1.5",
+    "stab_rang": 13,
+    "stab_stufe": "MITTEL",
+    "stab_score": 51.2,
+    "stab_ampel": "YELLOW"
+   },
+   "GER2627_ea0db93fd0d4": {
+    "home": "Mainz 05",
+    "away": "FC Cologne",
+    "wettbewerb": "Bundesliga",
+    "anpfiff_utc": "2026-12-19T14:30:00+00:00",
+    "favourite": "Match Total Over 1.5",
+    "stab_rang": 14,
+    "stab_stufe": "MITTEL",
+    "stab_score": 50.7,
+    "stab_ampel": "YELLOW"
+   },
+   "ITA2627_65571157d181": {
+    "home": "AS Roma",
+    "away": "Juventus",
+    "wettbewerb": "Serie A",
+    "anpfiff_utc": "2026-12-19T19:45:00+00:00",
+    "favourite": "Match Total Over 1.5",
+    "stab_rang": 15,
+    "stab_stufe": "MITTEL",
+    "stab_score": 50.7,
+    "stab_ampel": "YELLOW"
+   },
+   "GER2627_064635bc9962": {
+    "home": "Bayer Leverkusen",
+    "away": "Eintracht Frankfurt",
+    "wettbewerb": "Bundesliga",
+    "anpfiff_utc": "2026-12-19T14:30:00+00:00",
+    "favourite": "Bayer Leverkusen Team Goals Over 1.5",
+    "stab_rang": 16,
+    "stab_stufe": "MITTEL",
+    "stab_score": 49.0,
+    "stab_ampel": "YELLOW"
+   },
+   "ITA2627_f34073930e84": {
+    "home": "AC Milan",
+    "away": "Como",
+    "wettbewerb": "Serie A",
+    "anpfiff_utc": "2026-12-19T17:00:00+00:00",
+    "favourite": "Match Total Over 1.5",
+    "stab_rang": 17,
+    "stab_stufe": "MITTEL",
+    "stab_score": 45.0,
+    "stab_ampel": "YELLOW"
+   }
+  }
+ }
+}
