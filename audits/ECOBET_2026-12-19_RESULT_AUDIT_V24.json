@@ -1,0 +1,1483 @@
+{
+  "append_only": true,
+  "audit_generated_at": "2026-12-19T22:30:03Z",
+  "audit_id": "2026-12-19_2026-12-19_0253_V24",
+  "authority": {
+    "publication_admission": "C:\\ECOBET\\ecobet_v24_release\\authority\\ECOBET_RESULT_AUDIT_PUBLICATION_APPROVAL_V1.md",
+    "sha256": "sha256:63d5e1cdf4c5fce5363d882e84002d86e6f7eeb4581d05eff2daa6480d7935cd"
+  },
+  "match_audit_records": [
+    {
+      "committed_model": {
+        "aggressive": "Match Goals 2-4",
+        "balanced": "Match Total Over 1.5",
+        "favourite": "Newcastle United Team Goals Under 2.5",
+        "favourite_meta": {
+          "expression": "Newcastle United Team Goals Under 2.5",
+          "nsp_reason": null,
+          "result": "MISS",
+          "state": null
+        },
+        "favourite_prediction": "Newcastle United Team Goals Under 2.5",
+        "paths": {
+          "aggressive": {
+            "expression": "Match Goals 2-4",
+            "outcome": "MISS",
+            "path_id": "aggressive:C3"
+          },
+          "balanced": {
+            "expression": "Match Total Over 1.5",
+            "outcome": "HIT",
+            "path_id": "balanced:C2"
+          },
+          "safe": {
+            "expression": "Newcastle United Team Goals Under 2.5",
+            "outcome": "MISS",
+            "path_id": "safe:C1"
+          }
+        },
+        "safe": "Newcastle United Team Goals Under 2.5"
+      },
+      "fixture": {
+        "away": "Newcastle United",
+        "competition": null,
+        "home": "Brentford",
+        "kickoff": "2026-12-19T12:30:00+00:00",
+        "kickoff_utc": "2026-12-19T12:30:00+00:00"
+      },
+      "fixture_id": "ENG2627_3d5fafe21b9f",
+      "immutable_prediction_core_hash": "sha256:a55c77ce57b15a2e6c19de784111a14a8dc4e7e0b178fcd670d9fe675e6f3b87",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "MISS",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1557519,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 4,
+            "home": 1
+          },
+          "fixture_id": "ENG2627_3d5fafe21b9f",
+          "half_time": {
+            "away": 1,
+            "home": 1
+          },
+          "identity_basis": "TOLERANT_NAME_TOKENS_BOTH_SIDES_AND_EXACT_KICKOFF",
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "MISS",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "MISS",
+        "score_90_detail": {
+          "away": 4,
+          "home": 1
+        },
+        "score_90_plus_stoppage": "1-4",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:334a13f6cffb0bdaa3add304e19c5b5654d5e77e1aba5e801ef2401b796b2663"
+    },
+    {
+      "committed_model": {
+        "aggressive": "Match Goals 1-3",
+        "balanced": "Match Total Under 3.5",
+        "favourite": "Match Total Under 3.5",
+        "favourite_meta": {
+          "expression": "Match Total Under 3.5",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "Match Total Under 3.5",
+        "paths": {
+          "aggressive": {
+            "expression": "Match Goals 1-3",
+            "outcome": "HIT",
+            "path_id": "aggressive:c5"
+          },
+          "balanced": {
+            "expression": "Match Total Under 3.5",
+            "outcome": "HIT",
+            "path_id": "balanced:c3"
+          },
+          "safe": {
+            "expression": "Fulham Team Goals Under 1.5",
+            "outcome": "HIT",
+            "path_id": "safe:c2"
+          }
+        },
+        "safe": "Fulham Team Goals Under 1.5"
+      },
+      "fixture": {
+        "away": "Fulham",
+        "competition": null,
+        "home": "Leeds United",
+        "kickoff": "2026-12-19T15:00:00+00:00",
+        "kickoff_utc": "2026-12-19T15:00:00+00:00"
+      },
+      "fixture_id": "ENG2627_725be92df53c",
+      "immutable_prediction_core_hash": "sha256:a8d6099219706835c9c9afb83ea97f60fd10586b6394f9ff2d0110034fb6e7d9",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "HIT",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1557522,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 0,
+            "home": 3
+          },
+          "fixture_id": "ENG2627_725be92df53c",
+          "half_time": {
+            "away": 0,
+            "home": 0
+          },
+          "identity_basis": "TOLERANT_NAME_TOKENS_BOTH_SIDES_AND_EXACT_KICKOFF",
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 0,
+          "home": 3
+        },
+        "score_90_plus_stoppage": "3-0",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:2c39a3bbf1e924ac870cd15168cd5636cc8407c9904eeeaf330b2c8eeff6840e"
+    },
+    {
+      "committed_model": {
+        "aggressive": "Bournemouth Team Goals Over 1.5",
+        "balanced": "Bournemouth or Draw",
+        "favourite": "Coventry City Team Goals Under 2.5",
+        "favourite_meta": {
+          "expression": "Coventry City Team Goals Under 2.5",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "Coventry City Team Goals Under 2.5",
+        "paths": {
+          "aggressive": {
+            "expression": "Bournemouth Team Goals Over 1.5",
+            "outcome": "MISS",
+            "path_id": "aggressive:C3"
+          },
+          "balanced": {
+            "expression": "Bournemouth or Draw",
+            "outcome": "HIT",
+            "path_id": "balanced:C2"
+          },
+          "safe": {
+            "expression": "Coventry City Team Goals Under 2.5",
+            "outcome": "HIT",
+            "path_id": "safe:C1"
+          }
+        },
+        "safe": "Coventry City Team Goals Under 2.5"
+      },
+      "fixture": {
+        "away": "Coventry City",
+        "competition": null,
+        "home": "Bournemouth",
+        "kickoff": "2026-12-19T15:00:00+00:00",
+        "kickoff_utc": "2026-12-19T15:00:00+00:00"
+      },
+      "fixture_id": "ENG2627_7971c4e80c1d",
+      "immutable_prediction_core_hash": "sha256:ab38825447efc0ee2afd825ba6afa6a1535e891fd9cbe7c7f626637a9b81149e",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "MISS",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1557518,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 1,
+            "home": 1
+          },
+          "fixture_id": "ENG2627_7971c4e80c1d",
+          "half_time": {
+            "away": 0,
+            "home": 1
+          },
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 1,
+          "home": 1
+        },
+        "score_90_plus_stoppage": "1-1",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:2cf84a06670e944dff4c81f8f072d4fd61333d96e670ff351eb4cb3d30c8f9b8"
+    },
+    {
+      "committed_model": {
+        "aggressive": "Manchester City to win",
+        "balanced": "Manchester City Team Goals 1-3",
+        "favourite": "Manchester City Team Goals 1-3",
+        "favourite_meta": {
+          "expression": "Manchester City Team Goals 1-3",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "Manchester City Team Goals 1-3",
+        "paths": {
+          "aggressive": {
+            "expression": "Manchester City to win",
+            "outcome": "HIT",
+            "path_id": "aggressive:C1"
+          },
+          "balanced": {
+            "expression": "Manchester City Team Goals 1-3",
+            "outcome": "HIT",
+            "path_id": "balanced:C6"
+          },
+          "safe": {
+            "expression": "Match Total Over 1.5",
+            "outcome": "HIT",
+            "path_id": "safe:C3"
+          }
+        },
+        "safe": "Match Total Over 1.5"
+      },
+      "fixture": {
+        "away": "Hull City",
+        "competition": null,
+        "home": "Manchester City",
+        "kickoff": "2026-12-19T15:00:00+00:00",
+        "kickoff_utc": "2026-12-19T15:00:00+00:00"
+      },
+      "fixture_id": "ENG2627_81e411de6b9a",
+      "immutable_prediction_core_hash": "sha256:7a88fac2aa4309ae6c090ae675e923fdaa22a2b21c59b6c8a9f3d66df96b7080",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "HIT",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1557524,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 1,
+            "home": 2
+          },
+          "fixture_id": "ENG2627_81e411de6b9a",
+          "half_time": {
+            "away": 0,
+            "home": 1
+          },
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 1,
+          "home": 2
+        },
+        "score_90_plus_stoppage": "2-1",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:f645ffcb0aca52aa6b64a3b098eaf5f363b997ebe17b2e3859a06778fdcb41bd"
+    },
+    {
+      "committed_model": {
+        "aggressive": "Both Teams To Score: No",
+        "balanced": "Match Total Under 3.5",
+        "favourite": "Tottenham Hotspur Team Goals Under 2.5",
+        "favourite_meta": {
+          "expression": "Tottenham Hotspur Team Goals Under 2.5",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "Tottenham Hotspur Team Goals Under 2.5",
+        "paths": {
+          "aggressive": {
+            "expression": "Both Teams To Score: No",
+            "outcome": "MISS",
+            "path_id": "aggressive:C3"
+          },
+          "balanced": {
+            "expression": "Match Total Under 3.5",
+            "outcome": "HIT",
+            "path_id": "balanced:C2"
+          },
+          "safe": {
+            "expression": "Tottenham Hotspur Team Goals Under 2.5",
+            "outcome": "HIT",
+            "path_id": "safe:C4"
+          }
+        },
+        "safe": "Tottenham Hotspur Team Goals Under 2.5"
+      },
+      "fixture": {
+        "away": "Tottenham Hotspur",
+        "competition": null,
+        "home": "Liverpool",
+        "kickoff": "2026-12-19T17:30:00+00:00",
+        "kickoff_utc": "2026-12-19T17:30:00+00:00"
+      },
+      "fixture_id": "ENG2627_d20ad7b43a8c",
+      "immutable_prediction_core_hash": "sha256:3700e020d4b5f898a09a221ce54bc655469ac9e2123d728deaa1adeb190b07ec",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "MISS",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1557523,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 1,
+            "home": 2
+          },
+          "fixture_id": "ENG2627_d20ad7b43a8c",
+          "half_time": {
+            "away": 0,
+            "home": 1
+          },
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 1,
+          "home": 2
+        },
+        "score_90_plus_stoppage": "2-1",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:f3b8a9946bcb2ca9ce5ce4b613ab5fedf8d7f3e49776b65f3fedd35f52a0426c"
+    },
+    {
+      "committed_model": {
+        "aggressive": "Match Total Over 3.5",
+        "balanced": "FC Barcelona to win",
+        "favourite": "FC Barcelona Team Goals Over 1.5",
+        "favourite_meta": {
+          "expression": "FC Barcelona Team Goals Over 1.5",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "FC Barcelona Team Goals Over 1.5",
+        "paths": {
+          "aggressive": {
+            "expression": "Match Total Over 3.5",
+            "outcome": "MISS",
+            "path_id": "aggressive:c_total_four"
+          },
+          "balanced": {
+            "expression": "FC Barcelona to win",
+            "outcome": "HIT",
+            "path_id": "balanced:c_home_win"
+          },
+          "safe": {
+            "expression": "FC Barcelona Team Goals Over 1.5",
+            "outcome": "HIT",
+            "path_id": "safe:c_home_two"
+          }
+        },
+        "safe": "FC Barcelona Team Goals Over 1.5"
+      },
+      "fixture": {
+        "away": "Real Sociedad",
+        "competition": null,
+        "home": "FC Barcelona",
+        "kickoff": "2026-12-19T20:00:00+00:00",
+        "kickoff_utc": "2026-12-19T20:00:00+00:00"
+      },
+      "fixture_id": "ESP2627_43fd4df56988",
+      "immutable_prediction_core_hash": "sha256:1cc5598e7d72ff9b4d8dd86f768b87a860b368ec37f8eb722142bb93d5c889bd",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "MISS",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1570495,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 0,
+            "home": 3
+          },
+          "fixture_id": "ESP2627_43fd4df56988",
+          "half_time": {
+            "away": 0,
+            "home": 2
+          },
+          "identity_basis": "TOLERANT_NAME_TOKENS_BOTH_SIDES_AND_EXACT_KICKOFF",
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 0,
+          "home": 3
+        },
+        "score_90_plus_stoppage": "3-0",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:ef120b39dc4688d7e684788442d8c1d03cdc6ae0a64fb34df302d23476cf70f3"
+    },
+    {
+      "committed_model": {
+        "aggressive": "RCD Espanyol de Barcelona Team Goals 1-2",
+        "balanced": "Match Total Under 3.5",
+        "favourite": "Match Total Under 3.5",
+        "favourite_meta": {
+          "expression": "Match Total Under 3.5",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "Match Total Under 3.5",
+        "paths": {
+          "aggressive": {
+            "expression": "RCD Espanyol de Barcelona Team Goals 1-2",
+            "outcome": "HIT",
+            "path_id": "aggressive:c_away_interval"
+          },
+          "balanced": {
+            "expression": "Match Total Under 3.5",
+            "outcome": "HIT",
+            "path_id": "balanced:c_under35"
+          },
+          "safe": {
+            "expression": "RCD Espanyol de Barcelona Team Goals Under 2.5",
+            "outcome": "HIT",
+            "path_id": "safe:c_away_under25"
+          }
+        },
+        "safe": "RCD Espanyol de Barcelona Team Goals Under 2.5"
+      },
+      "fixture": {
+        "away": "RCD Espanyol de Barcelona",
+        "competition": null,
+        "home": "Valencia CF",
+        "kickoff": "2026-12-19T15:15:00+00:00",
+        "kickoff_utc": "2026-12-19T15:15:00+00:00"
+      },
+      "fixture_id": "ESP2627_4c95a2e12508",
+      "immutable_prediction_core_hash": "sha256:22109b5f633ddb218e9406da3bcb8134285dce87e62d4f179204e628f5f34091",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "HIT",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1570502,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 2,
+            "home": 0
+          },
+          "fixture_id": "ESP2627_4c95a2e12508",
+          "half_time": {
+            "away": 2,
+            "home": 0
+          },
+          "identity_basis": "TOLERANT_NAME_TOKENS_BOTH_SIDES_AND_EXACT_KICKOFF",
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 2,
+          "home": 0
+        },
+        "score_90_plus_stoppage": "0-2",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:4ef0a0d92172b4730273d4c3819369efe9f7d02506ff22359b23a14433d5a6e8"
+    },
+    {
+      "committed_model": {
+        "aggressive": "Both Teams To Score: Yes",
+        "balanced": "Match Total Under 3.5",
+        "favourite": "CA Osasuna Team Goals Under 2.5",
+        "favourite_meta": {
+          "expression": "CA Osasuna Team Goals Under 2.5",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "CA Osasuna Team Goals Under 2.5",
+        "paths": {
+          "aggressive": {
+            "expression": "Both Teams To Score: Yes",
+            "outcome": "HIT",
+            "path_id": "aggressive:C3"
+          },
+          "balanced": {
+            "expression": "Match Total Under 3.5",
+            "outcome": "MISS",
+            "path_id": "balanced:C2"
+          },
+          "safe": {
+            "expression": "CA Osasuna Team Goals Under 2.5",
+            "outcome": "HIT",
+            "path_id": "safe:C1"
+          }
+        },
+        "safe": "CA Osasuna Team Goals Under 2.5"
+      },
+      "fixture": {
+        "away": "Villarreal CF",
+        "competition": null,
+        "home": "CA Osasuna",
+        "kickoff": "2026-12-19T17:30:00+00:00",
+        "kickoff_utc": "2026-12-19T17:30:00+00:00"
+      },
+      "fixture_id": "ESP2627_b92e0100aae5",
+      "immutable_prediction_core_hash": "sha256:2938e327e59f17455c6f0cff678e4ff6aad700a3f1e9e84759d539cbb865f233",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "HIT",
+        "balanced_result": "MISS",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1570499,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 3,
+            "home": 1
+          },
+          "fixture_id": "ESP2627_b92e0100aae5",
+          "half_time": {
+            "away": 3,
+            "home": 1
+          },
+          "identity_basis": "TOLERANT_NAME_TOKENS_BOTH_SIDES_AND_EXACT_KICKOFF",
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 3,
+          "home": 1
+        },
+        "score_90_plus_stoppage": "1-3",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:86f124cef7e27d8b1d2bfdc52c405cc7df4af14d7beb22b4ab1941dc664e3289"
+    },
+    {
+      "committed_model": {
+        "aggressive": "Sevilla FC Team Goals Over 1.5",
+        "balanced": "Sevilla FC or Draw",
+        "favourite": "Sevilla FC or Draw",
+        "favourite_meta": {
+          "expression": "Sevilla FC or Draw",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "Sevilla FC or Draw",
+        "paths": {
+          "aggressive": {
+            "expression": "Sevilla FC Team Goals Over 1.5",
+            "outcome": "HIT",
+            "path_id": "aggressive:c5"
+          },
+          "balanced": {
+            "expression": "Sevilla FC or Draw",
+            "outcome": "HIT",
+            "path_id": "balanced:c1"
+          },
+          "safe": {
+            "expression": "R. Racing Club Team Goals Under 2.5",
+            "outcome": "HIT",
+            "path_id": "safe:c4"
+          }
+        },
+        "safe": "R. Racing Club Team Goals Under 2.5"
+      },
+      "fixture": {
+        "away": "R. Racing Club",
+        "competition": null,
+        "home": "Sevilla FC",
+        "kickoff": "2026-12-19T13:00:00+00:00",
+        "kickoff_utc": "2026-12-19T13:00:00+00:00"
+      },
+      "fixture_id": "ESP2627_b96dfd1c7020",
+      "immutable_prediction_core_hash": "sha256:2c731825742e0f6109b8ec08b80ca5dfecfdf70383c69264aab9e0942fae72c8",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "HIT",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1570501,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 0,
+            "home": 4
+          },
+          "fixture_id": "ESP2627_b96dfd1c7020",
+          "half_time": {
+            "away": 0,
+            "home": 2
+          },
+          "identity_basis": "TOLERANT_NAME_TOKENS_BOTH_SIDES_AND_EXACT_KICKOFF",
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 0,
+          "home": 4
+        },
+        "score_90_plus_stoppage": "4-0",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:e4a25a5049a6a31f6cecd21711d32b2f71fbd6a8d0ebbbe1a0ac63355a9488ee"
+    },
+    {
+      "committed_model": {
+        "aggressive": "Bayer Leverkusen to win",
+        "balanced": "Bayer Leverkusen Team Goals Over 1.5",
+        "favourite": "Bayer Leverkusen Team Goals Over 1.5",
+        "favourite_meta": {
+          "expression": "Bayer Leverkusen Team Goals Over 1.5",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "Bayer Leverkusen Team Goals Over 1.5",
+        "paths": {
+          "aggressive": {
+            "expression": "Bayer Leverkusen to win",
+            "outcome": "HIT",
+            "path_id": "aggressive:c2"
+          },
+          "balanced": {
+            "expression": "Bayer Leverkusen Team Goals Over 1.5",
+            "outcome": "HIT",
+            "path_id": "balanced:c6"
+          },
+          "safe": {
+            "expression": "Match Total Over 1.5",
+            "outcome": "HIT",
+            "path_id": "safe:c3"
+          }
+        },
+        "safe": "Match Total Over 1.5"
+      },
+      "fixture": {
+        "away": "Eintracht Frankfurt",
+        "competition": null,
+        "home": "Bayer Leverkusen",
+        "kickoff": "2026-12-19T14:30:00+00:00",
+        "kickoff_utc": "2026-12-19T14:30:00+00:00"
+      },
+      "fixture_id": "GER2627_064635bc9962",
+      "immutable_prediction_core_hash": "sha256:fbab8ee262bb9b3dea2b64d137eee3de803c9f20e4fd0e15d539df7027735eee",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "HIT",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1575259,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 1,
+            "home": 4
+          },
+          "fixture_id": "GER2627_064635bc9962",
+          "half_time": {
+            "away": 0,
+            "home": 1
+          },
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 1,
+          "home": 4
+        },
+        "score_90_plus_stoppage": "4-1",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:9765796647fa41e54432c1dac2851ce3bf3b49400016bcbf0ace3e5ee0c93eda"
+    },
+    {
+      "committed_model": {
+        "aggressive": "SV Elversberg Team Goals Over 1.5",
+        "balanced": "Match Total Over 1.5",
+        "favourite": "Match Total Over 1.5",
+        "favourite_meta": {
+          "expression": "Match Total Over 1.5",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "Match Total Over 1.5",
+        "paths": {
+          "aggressive": {
+            "expression": "SV Elversberg Team Goals Over 1.5",
+            "outcome": "MISS",
+            "path_id": "aggressive:C3"
+          },
+          "balanced": {
+            "expression": "Match Total Over 1.5",
+            "outcome": "HIT",
+            "path_id": "balanced:C1"
+          },
+          "safe": {
+            "expression": "Hamburger SV Team Goals Under 2.5",
+            "outcome": "HIT",
+            "path_id": "safe:C2"
+          }
+        },
+        "safe": "Hamburger SV Team Goals Under 2.5"
+      },
+      "fixture": {
+        "away": "Hamburger SV",
+        "competition": null,
+        "home": "SV Elversberg",
+        "kickoff": "2026-12-19T14:30:00+00:00",
+        "kickoff_utc": "2026-12-19T14:30:00+00:00"
+      },
+      "fixture_id": "GER2627_0d6c0d4d8570",
+      "immutable_prediction_core_hash": "sha256:ef1239735bbc90f4c23c2ef6f88cb4495570a57469d8b2617d090720bb0cf119",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "MISS",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1575264,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 1,
+            "home": 1
+          },
+          "fixture_id": "GER2627_0d6c0d4d8570",
+          "half_time": {
+            "away": 0,
+            "home": 0
+          },
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 1,
+          "home": 1
+        },
+        "score_90_plus_stoppage": "1-1",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:e64c28991261c5f34d1a57c8467a00009ff066becf419d1187a8bc8c6ef0be6c"
+    },
+    {
+      "committed_model": {
+        "aggressive": "Match Total Over 2.5",
+        "balanced": "Both Teams To Score: Yes",
+        "favourite": "Match Total Over 1.5",
+        "favourite_meta": {
+          "expression": "Match Total Over 1.5",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "Match Total Over 1.5",
+        "paths": {
+          "aggressive": {
+            "expression": "Match Total Over 2.5",
+            "outcome": "MISS",
+            "path_id": "aggressive:C3"
+          },
+          "balanced": {
+            "expression": "Both Teams To Score: Yes",
+            "outcome": "MISS",
+            "path_id": "balanced:C2"
+          },
+          "safe": {
+            "expression": "Match Total Over 1.5",
+            "outcome": "HIT",
+            "path_id": "safe:C1"
+          }
+        },
+        "safe": "Match Total Over 1.5"
+      },
+      "fixture": {
+        "away": "Borussia Dortmund",
+        "competition": null,
+        "home": "RB Leipzig",
+        "kickoff": "2026-12-19T17:30:00+00:00",
+        "kickoff_utc": "2026-12-19T17:30:00+00:00"
+      },
+      "fixture_id": "GER2627_227e13f8b0bf",
+      "immutable_prediction_core_hash": "sha256:98fa7fa0b999be5278747254edb413c9c928f4e1ca005f10d58cd88153064ffb",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "MISS",
+        "balanced_result": "MISS",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1575258,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 0,
+            "home": 2
+          },
+          "fixture_id": "GER2627_227e13f8b0bf",
+          "half_time": {
+            "away": 0,
+            "home": 1
+          },
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 0,
+          "home": 2
+        },
+        "score_90_plus_stoppage": "2-0",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:1686414bce3f04dea601023d07a5bae8ad020b564742bf8209f0f28bb3396902"
+    },
+    {
+      "committed_model": {
+        "aggressive": "Augsburg to win",
+        "balanced": "Augsburg Team Goals Over 1.5",
+        "favourite": "SC Paderborn Team Goals Under 1.5",
+        "favourite_meta": {
+          "expression": "SC Paderborn Team Goals Under 1.5",
+          "nsp_reason": null,
+          "result": "MISS",
+          "state": null
+        },
+        "favourite_prediction": "SC Paderborn Team Goals Under 1.5",
+        "paths": {
+          "aggressive": {
+            "expression": "Augsburg to win",
+            "outcome": "HIT",
+            "path_id": "aggressive:C3"
+          },
+          "balanced": {
+            "expression": "Augsburg Team Goals Over 1.5",
+            "outcome": "HIT",
+            "path_id": "balanced:C2"
+          },
+          "safe": {
+            "expression": "SC Paderborn Team Goals Under 1.5",
+            "outcome": "MISS",
+            "path_id": "safe:C1"
+          }
+        },
+        "safe": "SC Paderborn Team Goals Under 1.5"
+      },
+      "fixture": {
+        "away": "SC Paderborn",
+        "competition": null,
+        "home": "Augsburg",
+        "kickoff": "2026-12-19T14:30:00+00:00",
+        "kickoff_utc": "2026-12-19T14:30:00+00:00"
+      },
+      "fixture_id": "GER2627_be444d58cf54",
+      "immutable_prediction_core_hash": "sha256:e25f5c4627dcec86918ce0c1c0fa9c453ed015b1459e92f20ff0e645035e7bd1",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "HIT",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1575261,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 2,
+            "home": 3
+          },
+          "fixture_id": "GER2627_be444d58cf54",
+          "half_time": {
+            "away": 1,
+            "home": 0
+          },
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "MISS",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "MISS",
+        "score_90_detail": {
+          "away": 2,
+          "home": 3
+        },
+        "score_90_plus_stoppage": "3-2",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:35c53e87a517e05ac4f121fda3c7a260be37832041999b35e82211a3a8fb1fa1"
+    },
+    {
+      "committed_model": {
+        "aggressive": "Mainz 05 Team Goals 1-3",
+        "balanced": "Both Teams To Score: Yes",
+        "favourite": "Match Total Over 1.5",
+        "favourite_meta": {
+          "expression": "Match Total Over 1.5",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "Match Total Over 1.5",
+        "paths": {
+          "aggressive": {
+            "expression": "Mainz 05 Team Goals 1-3",
+            "outcome": "HIT",
+            "path_id": "aggressive:C3"
+          },
+          "balanced": {
+            "expression": "Both Teams To Score: Yes",
+            "outcome": "HIT",
+            "path_id": "balanced:C2"
+          },
+          "safe": {
+            "expression": "Match Total Over 1.5",
+            "outcome": "HIT",
+            "path_id": "safe:C1"
+          }
+        },
+        "safe": "Match Total Over 1.5"
+      },
+      "fixture": {
+        "away": "FC Cologne",
+        "competition": null,
+        "home": "Mainz 05",
+        "kickoff": "2026-12-19T14:30:00+00:00",
+        "kickoff_utc": "2026-12-19T14:30:00+00:00"
+      },
+      "fixture_id": "GER2627_ea0db93fd0d4",
+      "immutable_prediction_core_hash": "sha256:07d475987f8a0dfb3900dd49389d3efca1c7c29ef59286465a8b21f3da531ef8",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "HIT",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1575265,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 2,
+            "home": 2
+          },
+          "fixture_id": "GER2627_ea0db93fd0d4",
+          "half_time": {
+            "away": 1,
+            "home": 2
+          },
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 2,
+          "home": 2
+        },
+        "score_90_plus_stoppage": "2-2",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:f6eecc51df5e4c48aa0e4c6b960c12fdb624294b1a80b4ef1b8fa431653a1e41"
+    },
+    {
+      "committed_model": {
+        "aggressive": "Sassuolo to win",
+        "balanced": "Sassuolo or Draw",
+        "favourite": "Parma Team Goals Under 1.5",
+        "favourite_meta": {
+          "expression": "Parma Team Goals Under 1.5",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "Parma Team Goals Under 1.5",
+        "paths": {
+          "aggressive": {
+            "expression": "Sassuolo to win",
+            "outcome": "HIT",
+            "path_id": "aggressive:C3"
+          },
+          "balanced": {
+            "expression": "Sassuolo or Draw",
+            "outcome": "HIT",
+            "path_id": "balanced:C2"
+          },
+          "safe": {
+            "expression": "Parma Team Goals Under 1.5",
+            "outcome": "HIT",
+            "path_id": "safe:C1"
+          }
+        },
+        "safe": "Parma Team Goals Under 1.5"
+      },
+      "fixture": {
+        "away": "Parma",
+        "competition": null,
+        "home": "Sassuolo",
+        "kickoff": "2026-12-19T14:00:00+00:00",
+        "kickoff_utc": "2026-12-19T14:00:00+00:00"
+      },
+      "fixture_id": "ITA2627_54d63210f19a",
+      "immutable_prediction_core_hash": "sha256:c0cf2b0db49e04946f0d206cfb694c2aebc657eeb6638219478f9e2568469043",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "HIT",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1550244,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 1,
+            "home": 4
+          },
+          "fixture_id": "ITA2627_54d63210f19a",
+          "half_time": {
+            "away": 1,
+            "home": 0
+          },
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 1,
+          "home": 4
+        },
+        "score_90_plus_stoppage": "4-1",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:6a064e27f8c4e5afa123380947c8981bd6befdaa8c0202a7fa604f61f65a60eb"
+    },
+    {
+      "committed_model": {
+        "aggressive": "AS Roma Team Goals Over 1.5",
+        "balanced": "Match Total Over 1.5",
+        "favourite": "Match Total Over 1.5",
+        "favourite_meta": {
+          "expression": "Match Total Over 1.5",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "Match Total Over 1.5",
+        "paths": {
+          "aggressive": {
+            "expression": "AS Roma Team Goals Over 1.5",
+            "outcome": "MISS",
+            "path_id": "aggressive:c3"
+          },
+          "balanced": {
+            "expression": "Match Total Over 1.5",
+            "outcome": "HIT",
+            "path_id": "balanced:c2"
+          },
+          "safe": {
+            "expression": "AS Roma or Draw",
+            "outcome": "MISS",
+            "path_id": "safe:c1"
+          }
+        },
+        "safe": "AS Roma or Draw"
+      },
+      "fixture": {
+        "away": "Juventus",
+        "competition": null,
+        "home": "AS Roma",
+        "kickoff": "2026-12-19T19:45:00+00:00",
+        "kickoff_utc": "2026-12-19T19:45:00+00:00"
+      },
+      "fixture_id": "ITA2627_65571157d181",
+      "immutable_prediction_core_hash": "sha256:047d55a52ac95a66343f87b4a5457a8094e38879dde9a9dbdeb71a28a08d2980",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "MISS",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1550238,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 3,
+            "home": 0
+          },
+          "fixture_id": "ITA2627_65571157d181",
+          "half_time": {
+            "away": 2,
+            "home": 0
+          },
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "MISS",
+        "score_90_detail": {
+          "away": 3,
+          "home": 0
+        },
+        "score_90_plus_stoppage": "0-3",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:449b6205df790357d6a14957b100cc03964c8c20f5c86643cf2b9f7861aecbc1"
+    },
+    {
+      "committed_model": {
+        "aggressive": "AC Milan to win",
+        "balanced": "Match Total Over 1.5",
+        "favourite": "Match Total Over 1.5",
+        "favourite_meta": {
+          "expression": "Match Total Over 1.5",
+          "nsp_reason": null,
+          "result": "HIT",
+          "state": null
+        },
+        "favourite_prediction": "Match Total Over 1.5",
+        "paths": {
+          "aggressive": {
+            "expression": "AC Milan to win",
+            "outcome": "MISS",
+            "path_id": "aggressive:C2"
+          },
+          "balanced": {
+            "expression": "Match Total Over 1.5",
+            "outcome": "HIT",
+            "path_id": "balanced:C3"
+          },
+          "safe": {
+            "expression": "AC Milan or Draw",
+            "outcome": "HIT",
+            "path_id": "safe:C1"
+          }
+        },
+        "safe": "AC Milan or Draw"
+      },
+      "fixture": {
+        "away": "Como",
+        "competition": null,
+        "home": "AC Milan",
+        "kickoff": "2026-12-19T17:00:00+00:00",
+        "kickoff_utc": "2026-12-19T17:00:00+00:00"
+      },
+      "fixture_id": "ITA2627_f34073930e84",
+      "immutable_prediction_core_hash": "sha256:73e72efe1865f796793f0a0cc07c7cd660ba5e0b6dfbd9640aac7e0ec537c756",
+      "immutable_prediction_core_hash_basis": "DERIVED_SHA256_OF_IMMUTABLE_ORIGINAL_PREDICTION_CORE",
+      "result_settlement": {
+        "aggressive_result": "MISS",
+        "balanced_result": "HIT",
+        "evidence": {
+          "acquisition_status": "CONFIRMED_API_FOOTBALL",
+          "api_fixture_id": 1550237,
+          "evidence_status": "CONFIRMED_API_FOOTBALL",
+          "final_90": {
+            "away": 1,
+            "home": 1
+          },
+          "fixture_id": "ITA2627_f34073930e84",
+          "half_time": {
+            "away": 0,
+            "home": 1
+          },
+          "identity_status": "MATCHED",
+          "internal_raw_path": "C:\\ECOBET\\ecobet_v24_release\\state\\result_audit_v2_4\\evidence\\api_football\\2026-12-19\\b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc.json",
+          "provider": "API_FOOTBALL",
+          "query": "https://v3.football.api-sports.io/fixtures?date=2026-12-19&timezone=UTC",
+          "raw_sha256": "sha256:b65e875ae635880dbb2077f110acdfb61fe4435bbe57eeadb77251de24e11bbc",
+          "result_status": "FT",
+          "retrieved_at": "2026-12-19T22:30:03Z"
+        },
+        "favourite_result": "HIT",
+        "result_sources": [
+          {
+            "name": "API_FOOTBALL",
+            "status": "CONFIRMED_API_FOOTBALL"
+          }
+        ],
+        "safe_result": "HIT",
+        "score_90_detail": {
+          "away": 1,
+          "home": 1
+        },
+        "score_90_plus_stoppage": "1-1",
+        "status": "SETTLED"
+      },
+      "settlement_scope_id": "sha256:a89ad00b3e600c138373f61f857cb836e7f6f69ea3cba8ab8efc92522139a12f"
+    }
+  ],
+  "record_type": "result_audit",
+  "run_audit_record": {
+    "audit_coverage": {
+      "complete": true,
+      "coverage_pct": 100.0,
+      "nsp_no_settlement_required": 0,
+      "pending": 0,
+      "predictions_total": 17,
+      "settled": 17,
+      "settlement_due": 17,
+      "timezone_day_basis": "Europe/Zurich",
+      "version": "ECOBET_AUDIT_COVERAGE_V1"
+    },
+    "match_coverage": 17,
+    "mode": "DAILY_PRODUCTION",
+    "model_kpis": {
+      "aggressive": {
+        "HIT": 9,
+        "MISS": 8,
+        "NOT_APPLICABLE": 0,
+        "NSP": 0,
+        "PENDING": 0,
+        "PUSH": 0,
+        "UNMAPPABLE": 0,
+        "VOID": 0,
+        "denominator": 17,
+        "hit_rate": 0.5294117647058824
+      },
+      "balanced": {
+        "HIT": 15,
+        "MISS": 2,
+        "NOT_APPLICABLE": 0,
+        "NSP": 0,
+        "PENDING": 0,
+        "PUSH": 0,
+        "UNMAPPABLE": 0,
+        "VOID": 0,
+        "denominator": 17,
+        "hit_rate": 0.8823529411764706
+      },
+      "favourite": {
+        "HIT": 15,
+        "MISS": 2,
+        "NOT_APPLICABLE": 0,
+        "NSP": 0,
+        "PENDING": 0,
+        "PUSH": 0,
+        "UNMAPPABLE": 0,
+        "VOID": 0,
+        "denominator": 17,
+        "hit_rate": 0.8823529411764706
+      },
+      "safe": {
+        "HIT": 14,
+        "MISS": 3,
+        "NOT_APPLICABLE": 0,
+        "NSP": 0,
+        "PENDING": 0,
+        "PUSH": 0,
+        "UNMAPPABLE": 0,
+        "VOID": 0,
+        "denominator": 17,
+        "hit_rate": 0.8235294117647058
+      }
+    },
+    "original_record_path": "C:\\ECOBET\\ecobet_v2\\state\\daily_runs_operational_final\\2026-12-19\\published\\ECOBET_LRUN_4bbaaef240de478c8aea0474bdc9711b\\2026-12-19_0253.json",
+    "original_record_sha256": "sha256:3ac9f46d531bbd71ddc8487f8c70fae276064b7a1ee858fb6292c25ef05f78ff",
+    "publication_based_admission": true,
+    "regular_prediction_count": 17,
+    "run_id": "2026-12-19_0253"
+  },
+  "schema_version": "ECOBET_RESULT_AUDIT_V2_4"
+}
