@@ -1,0 +1,940 @@
+{
+ "counts": {
+  "derived": 17,
+  "fixtures": 17,
+  "owner_favourite": {
+   "NO_READ": 4,
+   "SELECTED": 13
+  }
+ },
+ "data_status": "AUTOMATIC_UNVALIDATED",
+ "data_status_note": null,
+ "disclaimer": "Modellinterne Einschaetzung, abgeleitet aus bereits veroeffentlichten ECOBET V2.4 Prediction-Ergebnissen. Keine Wahrscheinlichkeit, keine Quote, keine Erfolgsgarantie. Noch nicht validiert.",
+ "fixtures": [
+  {
+   "away": "Newcastle United",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Match Goals 2-4",
+    "balanced": "Match Total Over 1.5",
+    "favourite": "Newcastle United Team Goals Under 2.5",
+    "favourite_source": "SAFE",
+    "safe": "Newcastle United Team Goals Under 2.5"
+   },
+   "fixture_id": "ENG2627_3d5fafe21b9f",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "goals_max": 2,
+    "goals_min": 1,
+    "read": "Brentford 1-2",
+    "scope": "HOME",
+    "status": "READ",
+    "team": "Brentford"
+   },
+   "home": "Brentford",
+   "kickoff_utc": "2026-12-19T12:30:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "Brentford 1-2",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "Brentford 1-2",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Fulham",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Match Goals 1-3",
+    "balanced": "Match Total Under 3.5",
+    "favourite": "Match Total Under 3.5",
+    "favourite_source": "BALANCED",
+    "safe": "Fulham Team Goals Under 1.5"
+   },
+   "fixture_id": "ENG2627_725be92df53c",
+   "goal_range": {
+    "coverage_status": "GLEICHWERTIG",
+    "covered_by": {
+     "expression": "Fulham Team Goals Under 1.5",
+     "roles": [
+      "SAFE"
+     ]
+    },
+    "evidence": "STRONG",
+    "goals_max": 1,
+    "goals_min": 0,
+    "read": "Fulham 0-1",
+    "scope": "AWAY",
+    "status": "READ",
+    "team": "Fulham"
+   },
+   "home": "Leeds United",
+   "kickoff_utc": "2026-12-19T15:00:00+00:00",
+   "owner_favourite": {
+    "candidates": [],
+    "reason": "Rohreads fehlen oder bereits abgedeckt",
+    "selected": null,
+    "status": "NO_READ"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Coventry City",
+   "direction": {
+    "coverage_status": "GLEICHWERTIG",
+    "covered_by": {
+     "expression": "Bournemouth or Draw",
+     "roles": [
+      "BALANCED"
+     ]
+    },
+    "evidence": "MEDIUM",
+    "read": "1X",
+    "read_text": "Heimsieg oder Unentschieden",
+    "status": "READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Bournemouth Team Goals Over 1.5",
+    "balanced": "Bournemouth or Draw",
+    "favourite": "Coventry City Team Goals Under 2.5",
+    "favourite_source": "SAFE",
+    "safe": "Coventry City Team Goals Under 2.5"
+   },
+   "fixture_id": "ENG2627_7971c4e80c1d",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "goals_max": 1,
+    "goals_min": 0,
+    "read": "Coventry City 0-1",
+    "scope": "AWAY",
+    "status": "READ",
+    "team": "Coventry City"
+   },
+   "home": "Bournemouth",
+   "kickoff_utc": "2026-12-19T15:00:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "Coventry City 0-1",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "Coventry City 0-1",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Hull City",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Manchester City to win",
+    "balanced": "Manchester City Team Goals 1-3",
+    "favourite": "Manchester City Team Goals 1-3",
+    "favourite_source": "BALANCED",
+    "safe": "Match Total Over 1.5"
+   },
+   "fixture_id": "ENG2627_81e411de6b9a",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "goals_max": 4,
+    "goals_min": 2,
+    "read": "Gesamtspiel 2-4",
+    "scope": "TOTAL",
+    "status": "READ",
+    "team": null
+   },
+   "home": "Manchester City",
+   "kickoff_utc": "2026-12-19T15:00:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "Gesamtspiel 2-4",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "Gesamtspiel 2-4",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Tottenham Hotspur",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Both Teams To Score: No",
+    "balanced": "Match Total Under 3.5",
+    "favourite": "Tottenham Hotspur Team Goals Under 2.5",
+    "favourite_source": "SAFE",
+    "safe": "Tottenham Hotspur Team Goals Under 2.5"
+   },
+   "fixture_id": "ENG2627_d20ad7b43a8c",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "goals_max": 2,
+    "goals_min": 0,
+    "read": "Liverpool 0-2",
+    "scope": "HOME",
+    "status": "READ",
+    "team": "Liverpool"
+   },
+   "home": "Liverpool",
+   "kickoff_utc": "2026-12-19T17:30:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "Liverpool 0-2",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "Liverpool 0-2",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Real Sociedad",
+   "direction": {
+    "coverage_status": "STAERKER_ABGEDECKT",
+    "covered_by": {
+     "expression": "FC Barcelona to win",
+     "roles": [
+      "BALANCED"
+     ]
+    },
+    "evidence": "MEDIUM",
+    "read": "1X",
+    "read_text": "Heimsieg oder Unentschieden",
+    "status": "READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Match Total Over 3.5",
+    "balanced": "FC Barcelona to win",
+    "favourite": "FC Barcelona Team Goals Over 1.5",
+    "favourite_source": "SAFE",
+    "safe": "FC Barcelona Team Goals Over 1.5"
+   },
+   "fixture_id": "ESP2627_43fd4df56988",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "MEDIUM",
+    "goals_max": 3,
+    "goals_min": 2,
+    "read": "FC Barcelona 2-3",
+    "scope": "HOME",
+    "status": "READ",
+    "team": "FC Barcelona"
+   },
+   "home": "FC Barcelona",
+   "kickoff_utc": "2026-12-19T20:00:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "MEDIUM",
+      "read": "FC Barcelona 2-3",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "MEDIUM",
+     "read": "FC Barcelona 2-3",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "RCD Espanyol de Barcelona",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "RCD Espanyol de Barcelona Team Goals 1-2",
+    "balanced": "Match Total Under 3.5",
+    "favourite": "Match Total Under 3.5",
+    "favourite_source": "BALANCED",
+    "safe": "RCD Espanyol de Barcelona Team Goals Under 2.5"
+   },
+   "fixture_id": "ESP2627_4c95a2e12508",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "MEDIUM",
+    "goals_max": 1,
+    "goals_min": 0,
+    "read": "Valencia CF 0-1",
+    "scope": "HOME",
+    "status": "READ",
+    "team": "Valencia CF"
+   },
+   "home": "Valencia CF",
+   "kickoff_utc": "2026-12-19T15:15:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "MEDIUM",
+      "read": "Valencia CF 0-1",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "MEDIUM",
+     "read": "Valencia CF 0-1",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Villarreal CF",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Both Teams To Score: Yes",
+    "balanced": "Match Total Under 3.5",
+    "favourite": "CA Osasuna Team Goals Under 2.5",
+    "favourite_source": "SAFE",
+    "safe": "CA Osasuna Team Goals Under 2.5"
+   },
+   "fixture_id": "ESP2627_b92e0100aae5",
+   "goal_range": {
+    "coverage_status": "KOMBINATION",
+    "covered_by": {
+     "expression": "Both Teams To Score: Yes + Match Total Under 3.5",
+     "roles": [
+      "AGGRESSIVE",
+      "BALANCED"
+     ]
+    },
+    "evidence": "STRONG",
+    "goals_max": 2,
+    "goals_min": 1,
+    "read": "CA Osasuna 1-2",
+    "scope": "HOME",
+    "status": "READ",
+    "team": "CA Osasuna"
+   },
+   "home": "CA Osasuna",
+   "kickoff_utc": "2026-12-19T17:30:00+00:00",
+   "owner_favourite": {
+    "candidates": [],
+    "reason": "Rohreads fehlen oder bereits abgedeckt",
+    "selected": null,
+    "status": "NO_READ"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "R. Racing Club",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Sevilla FC Team Goals Over 1.5",
+    "balanced": "Sevilla FC or Draw",
+    "favourite": "Sevilla FC or Draw",
+    "favourite_source": "BALANCED",
+    "safe": "R. Racing Club Team Goals Under 2.5"
+   },
+   "fixture_id": "ESP2627_b96dfd1c7020",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "goals_max": 2,
+    "goals_min": 1,
+    "read": "Sevilla FC 1-2",
+    "scope": "HOME",
+    "status": "READ",
+    "team": "Sevilla FC"
+   },
+   "home": "Sevilla FC",
+   "kickoff_utc": "2026-12-19T13:00:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "Sevilla FC 1-2",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "Sevilla FC 1-2",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Eintracht Frankfurt",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Bayer Leverkusen to win",
+    "balanced": "Bayer Leverkusen Team Goals Over 1.5",
+    "favourite": "Bayer Leverkusen Team Goals Over 1.5",
+    "favourite_source": "BALANCED",
+    "safe": "Match Total Over 1.5"
+   },
+   "fixture_id": "GER2627_064635bc9962",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "goals_max": 4,
+    "goals_min": 2,
+    "read": "Gesamtspiel 2-4",
+    "scope": "TOTAL",
+    "status": "READ",
+    "team": null
+   },
+   "home": "Bayer Leverkusen",
+   "kickoff_utc": "2026-12-19T14:30:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "Gesamtspiel 2-4",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "Gesamtspiel 2-4",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Hamburger SV",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "SV Elversberg Team Goals Over 1.5",
+    "balanced": "Match Total Over 1.5",
+    "favourite": "Match Total Over 1.5",
+    "favourite_source": "BALANCED",
+    "safe": "Hamburger SV Team Goals Under 2.5"
+   },
+   "fixture_id": "GER2627_0d6c0d4d8570",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "goals_max": 2,
+    "goals_min": 1,
+    "read": "SV Elversberg 1-2",
+    "scope": "HOME",
+    "status": "READ",
+    "team": "SV Elversberg"
+   },
+   "home": "SV Elversberg",
+   "kickoff_utc": "2026-12-19T14:30:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "SV Elversberg 1-2",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "SV Elversberg 1-2",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Borussia Dortmund",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Match Total Over 2.5",
+    "balanced": "Both Teams To Score: Yes",
+    "favourite": "Match Total Over 1.5",
+    "favourite_source": "SAFE",
+    "safe": "Match Total Over 1.5"
+   },
+   "fixture_id": "GER2627_227e13f8b0bf",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "goals_max": 2,
+    "goals_min": 1,
+    "read": "RB Leipzig 1-2",
+    "scope": "HOME",
+    "status": "READ",
+    "team": "RB Leipzig"
+   },
+   "home": "RB Leipzig",
+   "kickoff_utc": "2026-12-19T17:30:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "RB Leipzig 1-2",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "RB Leipzig 1-2",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "SC Paderborn",
+   "direction": {
+    "coverage_status": "STAERKER_ABGEDECKT",
+    "covered_by": {
+     "expression": "Augsburg to win",
+     "roles": [
+      "AGGRESSIVE"
+     ]
+    },
+    "evidence": "MEDIUM",
+    "read": "1X",
+    "read_text": "Heimsieg oder Unentschieden",
+    "status": "READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Augsburg to win",
+    "balanced": "Augsburg Team Goals Over 1.5",
+    "favourite": "SC Paderborn Team Goals Under 1.5",
+    "favourite_source": "SAFE",
+    "safe": "SC Paderborn Team Goals Under 1.5"
+   },
+   "fixture_id": "GER2627_be444d58cf54",
+   "goal_range": {
+    "coverage_status": "GLEICHWERTIG",
+    "covered_by": {
+     "expression": "SC Paderborn Team Goals Under 1.5",
+     "roles": [
+      "FAVOURITE"
+     ]
+    },
+    "evidence": "STRONG",
+    "goals_max": 1,
+    "goals_min": 0,
+    "read": "SC Paderborn 0-1",
+    "scope": "AWAY",
+    "status": "READ",
+    "team": "SC Paderborn"
+   },
+   "home": "Augsburg",
+   "kickoff_utc": "2026-12-19T14:30:00+00:00",
+   "owner_favourite": {
+    "candidates": [],
+    "reason": "Rohreads fehlen oder bereits abgedeckt",
+    "selected": null,
+    "status": "NO_READ"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "FC Cologne",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Mainz 05 Team Goals 1-3",
+    "balanced": "Both Teams To Score: Yes",
+    "favourite": "Match Total Over 1.5",
+    "favourite_source": "SAFE",
+    "safe": "Match Total Over 1.5"
+   },
+   "fixture_id": "GER2627_ea0db93fd0d4",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "goals_max": 2,
+    "goals_min": 1,
+    "read": "Mainz 05 1-2",
+    "scope": "HOME",
+    "status": "READ",
+    "team": "Mainz 05"
+   },
+   "home": "Mainz 05",
+   "kickoff_utc": "2026-12-19T14:30:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "Mainz 05 1-2",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "Mainz 05 1-2",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Parma",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Sassuolo to win",
+    "balanced": "Sassuolo or Draw",
+    "favourite": "Parma Team Goals Under 1.5",
+    "favourite_source": "SAFE",
+    "safe": "Parma Team Goals Under 1.5"
+   },
+   "fixture_id": "ITA2627_54d63210f19a",
+   "goal_range": {
+    "coverage_status": "GLEICHWERTIG",
+    "covered_by": {
+     "expression": "Parma Team Goals Under 1.5",
+     "roles": [
+      "FAVOURITE"
+     ]
+    },
+    "evidence": "STRONG",
+    "goals_max": 1,
+    "goals_min": 0,
+    "read": "Parma 0-1",
+    "scope": "AWAY",
+    "status": "READ",
+    "team": "Parma"
+   },
+   "home": "Sassuolo",
+   "kickoff_utc": "2026-12-19T14:00:00+00:00",
+   "owner_favourite": {
+    "candidates": [],
+    "reason": "Rohreads fehlen oder bereits abgedeckt",
+    "selected": null,
+    "status": "NO_READ"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Juventus",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "AS Roma Team Goals Over 1.5",
+    "balanced": "Match Total Over 1.5",
+    "favourite": "Match Total Over 1.5",
+    "favourite_source": "BALANCED",
+    "safe": "AS Roma or Draw"
+   },
+   "fixture_id": "ITA2627_65571157d181",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "goals_max": 2,
+    "goals_min": 1,
+    "read": "AS Roma 1-2",
+    "scope": "HOME",
+    "status": "READ",
+    "team": "AS Roma"
+   },
+   "home": "AS Roma",
+   "kickoff_utc": "2026-12-19T19:45:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "AS Roma 1-2",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "AS Roma 1-2",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  },
+  {
+   "away": "Como",
+   "direction": {
+    "coverage_status": null,
+    "covered_by": null,
+    "evidence": null,
+    "read": null,
+    "status": "NO_READ"
+   },
+   "existing_predictions": {
+    "aggressive": "AC Milan to win",
+    "balanced": "Match Total Over 1.5",
+    "favourite": "Match Total Over 1.5",
+    "favourite_source": "BALANCED",
+    "safe": "AC Milan or Draw"
+   },
+   "fixture_id": "ITA2627_f34073930e84",
+   "goal_range": {
+    "coverage_status": "NEU",
+    "covered_by": null,
+    "evidence": "STRONG",
+    "goals_max": 2,
+    "goals_min": 1,
+    "read": "AC Milan 1-2",
+    "scope": "HOME",
+    "status": "READ",
+    "team": "AC Milan"
+   },
+   "home": "AC Milan",
+   "kickoff_utc": "2026-12-19T17:00:00+00:00",
+   "owner_favourite": {
+    "candidates": [
+     {
+      "evidence": "STRONG",
+      "read": "AC Milan 1-2",
+      "source": "GOAL_RANGE"
+     }
+    ],
+    "reason": "einziger neuer Kandidat",
+    "selected": {
+     "evidence": "STRONG",
+     "read": "AC Milan 1-2",
+     "source": "GOAL_RANGE"
+    },
+    "status": "SELECTED"
+   },
+   "run_id": "2026-12-19_0253",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  }
+ ],
+ "generated_at_utc": "2026-12-19T04:05:01.937099+00:00",
+ "logical_run_id": "ECOBET_LRUN_4bbaaef240de478c8aea0474bdc9711b",
+ "publication_id": "2026-12-19_0253",
+ "rules": {
+  "coverage_and_owner_favourite": "RULES_COVERAGE_OWNERFAV_v1",
+  "direction": "DIRECTION_READ_SCENARIO_V1",
+  "goal_range": "GOAL_RANGE_EXT_V1_V2_STAB_MIN_0.67",
+  "imported_pins": {
+   "C:\\ECOBET\\reports\\OWNERFAV_V1_20261105\\RULES_COVERAGE_OWNERFAV_v1.md": "646b9b144e2d4bb88e1e91a61fbce0b2a57b961908abfbe1c67ff663a6ffa497",
+   "C:\\ECOBET\\reports\\OWNERFAV_V1_20261105\\coverage_ownerfav.py": "9af22a43803db0a6b21987ff216358f3d1f5451e0a605d7851216cd9be079158",
+   "C:\\ECOBET\\reports\\READS_SHADOW_V1\\RULES_READS_v1.md": "13dfcde3b206f858bbd41f1a5f62dc7625576c6ea9fd816a5402c3da2484bc60",
+   "C:\\ECOBET\\reports\\READS_SHADOW_V1\\reads_runner.py": "c025df64a96c1b46c62937528767bc03a96fc4d10a65f08b38a5da5f4b057089"
+  },
+  "rules_sha256": "7484a1a98baf3905f255f1ba65955ea4580b2fdaa84d9eb495c90f2aa505bf75",
+  "runner": "READS_RUNNER_V2_1"
+ },
+ "run_date": "2026-12-19",
+ "run_id": "2026-12-19_0253",
+ "schema": "ECOBET_READS_PUBLIC_V1",
+ "source": {
+  "derived_file_sha256": "6c88c6b1be21fab0fac8e6dafabb801e028f9a413cfeb18310a0276b993269d2",
+  "published_at_utc": "2026-12-19T02:55:44.924435+00:00",
+  "record_content_hash": "sha256:8bf3c6afb569f4c8515c32dad73352ada3d33f7b00c1075b9c16adf993a7fcaa",
+  "source_file_sha256": "3ac9f46d531bbd71ddc8487f8c70fae276064b7a1ee858fb6292c25ef05f78ff"
+ }
+}
