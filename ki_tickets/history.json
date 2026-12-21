@@ -1,6 +1,6 @@
 {
  "schema": "ECOBET_KI_TICKETS_HISTORY_V1",
- "erzeugt_utc": "2026-12-21T06:30:02Z",
+ "erzeugt_utc": "2026-12-21T07:30:02Z",
  "einsatz_chf": 5.0,
  "tage": {
   "2026-12-12": {
@@ -43,6 +43,12 @@
    "status": "KEIN_TICKET",
    "tickets": 0,
    "kein_ticket_grund": "Kein Spiel erhielt AUSWAHL: JA: Die Recherche beschraenkte sich auf Suchtreffer-Auszuege ohne geoeffnete Originalquelle und ohne zweite unabhaengige Quelle, Aufstellungen sind unbestaetigt. Damit sind die notwendigen Pruefungen fuer ein Ticket-Bein nicht vollstaendig; es wird nicht aufgefuellt.",
+   "abgelehnt": 0
+  },
+  "2026-12-21": {
+   "status": "OK",
+   "tickets": 1,
+   "kein_ticket_grund": null,
    "abgelehnt": 0
   }
  },
@@ -283,6 +289,63 @@
      "quote_quelle": "ODDS",
      "ergebnis": "GEWONNEN",
      "resultat": "3:0"
+    }
+   ]
+  },
+  {
+   "ticket_id": "2026-12-21_T1",
+   "datum": "2026-12-21",
+   "ticket_nr": 1,
+   "typ": "KOMBI_SPIELUEBERGREIFEND",
+   "anzahl_spiele": 2,
+   "anzahl_maerkte": 2,
+   "gesamtquote": 1.68,
+   "einsatz_chf": 5.0,
+   "moegliche_auszahlung_chf": 8.39,
+   "enthaelt_spielintern": false,
+   "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+   "abrechnung": {
+    "status": "OFFEN",
+    "beine": [
+     {
+      "fixture_id": "ESP2627_26212969d004",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "ENG2627_c095083f4547",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     }
+    ],
+    "auszahlung_chf": null,
+    "netto_chf": null,
+    "effektive_quote": null
+   },
+   "beine": [
+    {
+     "fixture_id": "ESP2627_26212969d004",
+     "spiel": "Athletic Club – Real Betis",
+     "wettbewerb": "La Liga",
+     "anpfiff_utc": "2026-12-21T20:00:00Z",
+     "markt": "Match Total Under 3.5",
+     "typ": "EINZEL",
+     "quote": 1.46,
+     "quote_quelle": "ODDS",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "ENG2627_c095083f4547",
+     "spiel": "Chelsea – Aston Villa",
+     "wettbewerb": "Premier League",
+     "anpfiff_utc": "2026-12-21T20:00:00Z",
+     "markt": "Match Total Over 1.5",
+     "typ": "EINZEL",
+     "quote": 1.15,
+     "quote_quelle": "SUPPLEMENT",
+     "ergebnis": "OFFEN",
+     "resultat": null
     }
    ]
   }
