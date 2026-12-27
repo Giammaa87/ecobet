@@ -1,0 +1,864 @@
+{
+ "schema": "ECOBET_COWORK_GEGENCHECK_V1",
+ "datum": "2026-12-27",
+ "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+ "sitzung": {
+  "start_ch": "2026-12-27 08:08",
+  "ende_ch": "2026-12-27 08:30",
+  "reihenfolge_blind_dann_ecobet": true,
+  "hinweise": [
+   "Drei Spiele analysiert (Kern, je Spiel Blindphase mit eigener Recherche, dann ECOBET-Datei); keine tiefere Vertiefung mit Originalquellen: alle Quellen sind Suchtreffer-Auszuege, keine Seite wurde geoeffnet.",
+   "Anzahl Suchen nicht gezaehlt; es waren je Spiel eine Suche. Kein Abrufbudget-Limit, aber bewusst knappe Recherche.",
+   "Offene Leitfragen: bestaetigte Aufstellungen aller drei Spiele (Lacroix/Joao Pedro, de Ligt/Martinez/Mbeumo, Saka) erst kurz vor Anpfiff.",
+   "Blindphase: ECOBET-Dateien wurden zuvor nur gestaged (kopiert) und erst nach der jeweiligen Blindnotiz gelesen.",
+   "Keine Resultate der heutigen Spiele gesehen. Quoten Stand 02:05-02:20 UTC."
+  ]
+ },
+ "rueckblick": [
+  {
+   "fixture_id": "GER2627_583f0456d8d9",
+   "datum": "2026-12-20",
+   "ursachenklasse": "FACHLICHE_FEHLINTERPRETATION",
+   "analyse": {
+    "warum_bestaetigt": "VORSICHT, nicht bestaetigt: Under 1.5 passte zur Heim-Torflaute.",
+    "uebersehene_warnsignale": "Gladbachs schwaechste Abwehr und Schalkes drei Tore in letzten Spielen wurden benannt, aber zu wenig gewichtet.",
+    "richtig_erkannt": "Verlustpfade 2:1, 2:2 korrekt genannt.",
+    "ueberbewertet": "Heim-Torflaute (0 Tore in sechs Spielen) zu stark gewichtet.",
+    "marktwechsel": "Kein Wechsel; Alternativen BTTS Nein verlor, Over 1.5 gewann.",
+    "rang_einordnung": "Rang 2 von 17 trotz benannten Risikos zu hoch; waere Over 1.5 besser gewesen."
+   },
+   "muster_schluessel": "UNDER_LINIE_GEGEN_GESCHWAECHTE_ABWEHR"
+  },
+  {
+   "fixture_id": "ITA2627_2afb50fff0b1",
+   "datum": "2026-12-20",
+   "ursachenklasse": "SPORTLICHE_VARIANZ",
+   "analyse": {
+    "warum_bestaetigt": "VORSICHT, nicht bestaetigt: Over 1.5 breit, aber Cagliari-Torflaute.",
+    "uebersehene_warnsignale": "Keine, 1:0 war genannt.",
+    "richtig_erkannt": "Hauptrisiko 1:0/0:0 und niedriges Torino-xG.",
+    "ueberbewertet": "Nichts erkennbar.",
+    "marktwechsel": "Kein Wechsel; Over 1.5 verlor mit 1:0.",
+    "rang_einordnung": "Rang 5 von 17 war nicht fehlerhaft, aber die kurze Quote 1.323 verguetete das Risiko kaum."
+   }
+  },
+  {
+   "fixture_id": "ITA2627_a7857ab612ae",
+   "datum": "2026-12-20",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "VORSICHT: Genoa or Draw trug nur bei leichtem Heimvorteil.",
+    "uebersehene_warnsignale": "Udinese-Sieg 0:2 war als Hauptrisiko benannt.",
+    "richtig_erkannt": "Preisluecke 1.297 und Risiko Udinese-Sieg.",
+    "ueberbewertet": "Udinese L10 0.5 ppg (Gegenstueck war Warnsignal).",
+    "marktwechsel": "Kein Wechsel; die Alternativen (Over 1.5, BTTS Nein) gewannen.",
+    "rang_einordnung": "Rang 7 von 17 passte zu VORSICHT, aber Verwertungsrang 11 war schon kritisch."
+   }
+  },
+  {
+   "fixture_id": "ENG2627_c095083f4547",
+   "datum": "2026-12-21",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "VORSICHT bei BTTS Ja wegen Nuller-Risiko.",
+    "uebersehene_warnsignale": "Keine.",
+    "richtig_erkannt": "Nuller einer Seite (Villa) als Risiko; Wechsel auf Over 1.5 gewann +0.15.",
+    "ueberbewertet": "Over 2.5 verlor, war aber nur Alternative.",
+    "marktwechsel": "BTTS Ja -> Over 1.5 (Obermenge) bewaehrt.",
+    "rang_einordnung": "Rang 2 von 2 und Verwertung 2 passend."
+   },
+   "muster_schluessel": "BTTS_JA_GRUPPE_SCHWACH"
+  },
+  {
+   "fixture_id": "ENG2627_eda7cc72b4bd",
+   "datum": "2026-12-26",
+   "ursachenklasse": "FACHLICHE_FEHLINTERPRETATION",
+   "analyse": {
+    "warum_bestaetigt": "BESTAETIGT, weil vier Tore weit ausserhalb des typischen Bildes lagen.",
+    "uebersehene_warnsignale": "Fulham-Abwehr ohne Robinson/Charles, Brighton-Offensive: R1 war benannt, aber nur RELEVANT eingestuft.",
+    "richtig_erkannt": "Hauptrisiko 1:3/0:4/2:2 stand im Register.",
+    "ueberbewertet": "Brightons Auswaertstor-Grenze (kaum mehr als zwei) war zu optimistisch.",
+    "marktwechsel": "Kein Wechsel; Fulham Team Goals Under 1.5/2.5 und BTTS Nein haetten gewonnen.",
+    "rang_einordnung": "BESTAETIGT, Rang 2 von 7 war zu hoch, VORSICHT haette gepasst."
+   },
+   "muster_schluessel": "UNDER_LINIE_GEGEN_GESCHWAECHTE_ABWEHR"
+  },
+  {
+   "fixture_id": "ENG2627_25e57792dd28",
+   "datum": "2026-12-26",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "FRAGIL, nicht bestaetigt.",
+    "uebersehene_warnsignale": "Keine.",
+    "richtig_erkannt": "BTTS Ja fragil (A5, beide Annahmen BEDINGT), Wechsel auf Under 3.5 gewann +0.412.",
+    "ueberbewertet": "Over 1.5 (1.211) verlor, war aber nur Nebenmarkt.",
+    "marktwechsel": "BTTS Ja -> Under 3.5 mit Bilanz begruendet, bewaehrt.",
+    "rang_einordnung": "Rang 7 von 7 richtig."
+   },
+   "muster_schluessel": "BTTS_JA_GRUPPE_SCHWACH"
+  },
+  {
+   "fixture_id": "ENG2627_0928774ffdf8",
+   "datum": "2026-12-20",
+   "ursachenklasse": "FACHLICHE_FEHLINTERPRETATION",
+   "analyse": {
+    "warum_bestaetigt": "VORSICHT: Arsenal Over 1.5 Teamtore, trotz Gewinn.",
+    "uebersehene_warnsignale": "xG 2.55 und United 2.4 Gegentore wurden zu wenig gegen Remisserie/Saka-Ausfall gewichtet.",
+    "richtig_erkannt": "Hauptrisiko 1:0/1:1 war benannt, trat nicht ein.",
+    "ueberbewertet": "Remisserie und niedrigste Stability.",
+    "marktwechsel": "Kein Wechsel; Empfehlung gewann +0.36.",
+    "rang_einordnung": "Rang 14 von 17 trotz Gewinn zu tief, Treffer hing nicht an Glueck."
+   }
+  },
+  {
+   "fixture_id": "ENG2627_4bbc7148512f",
+   "datum": "2026-12-20",
+   "ursachenklasse": "SPORTLICHE_VARIANZ",
+   "analyse": {
+    "warum_bestaetigt": "VORSICHT bei Palace Team Goals Under 2.5.",
+    "uebersehene_warnsignale": "Keine, Palace traf zweimal (unter der Linie).",
+    "richtig_erkannt": "Sunderland-Zentrum geschwaecht, Palace offene Abwehr.",
+    "ueberbewertet": "Palace 3+ Tore als Risiko wurde zu gross gewichtet.",
+    "marktwechsel": "Kein Wechsel; Quote 1.08 minimal.",
+    "rang_einordnung": "Rang 13 von 17 bei Gewinn ohne Gluecksverdacht, aber Quote 1.08 begruendet niedrigen Verwertungsrang."
+   }
+  },
+  {
+   "fixture_id": "ESP2627_9563d945989f",
+   "datum": "2026-12-20",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "VORSICHT wegen fehlender Quote.",
+    "uebersehene_warnsignale": "Keine.",
+    "richtig_erkannt": "Markt nicht einsetzbar ohne Preis, Boye-Zweifel.",
+    "ueberbewertet": "Alaves ohne Tor (0:0, 0:1) wurde zu stark gewichtet.",
+    "marktwechsel": "Kein Wechsel, Treffer ohne Preis.",
+    "rang_einordnung": "Rang 15 von 17 wegen fehlendem Preis nachvollziehbar, sportlich zu tief."
+   },
+   "muster_schluessel": "SAFE_MARKT_OHNE_QUOTE"
+  },
+  {
+   "fixture_id": "GER2627_cb91dd2ad9ad",
+   "datum": "2026-12-20",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "VORSICHT, kein Preis.",
+    "uebersehene_warnsignale": "Die Hoffenheim-Abwehr-Schwaeche wurde benannt; das 1:5 war ein Hoffenheim-Torfest, nicht Union-Tore.",
+    "richtig_erkannt": "Markt nicht bepreist, Hoffenheim-Ausfaelle.",
+    "ueberbewertet": "Union trifft zweimal wurde als Risiko nicht erfuellt.",
+    "marktwechsel": "Kein Wechsel, Treffer ohne Preis.",
+    "rang_einordnung": "Rang 16 von 17 nur wegen fehlendem Preis, sportlich passabel."
+   },
+   "muster_schluessel": "SAFE_MARKT_OHNE_QUOTE"
+  }
+ ],
+ "ranking_qualitaet": [
+  {
+   "rang": 1,
+   "fixture_id": "ENG2627_b426a300768d",
+   "urteil": "BESTAETIGT",
+   "kurz": "B:hoch | F:niedrig (Markt-Fragilitaet: nur Palace-Sieg bricht) | E:mittel (Quellen nur Auszuege, Elo PARTIAL) — vor Spiel 01, weil X2 nur einen Palace-Sieg (7.61) verliert und Stability HOCH Rang 1 ist."
+  },
+  {
+   "rang": 2,
+   "fixture_id": "ENG2627_11284fc24a83",
+   "urteil": "BESTAETIGT",
+   "kurz": "B:hoch | F:mittel (Markt-Fragilitaet: 1:0/0:1 bricht) | E:mittel — hinter Spiel 03, weil der Markt an zwei Toren haengt und Coventry/Chelsea je 30-40 % torlose L10-Spiele haben; vor Spiel 02, weil beide Teams L10 zu 90 % Over 1.5 lieferten."
+  },
+  {
+   "rang": 3,
+   "fixture_id": "ENG2627_d53a232633d0",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:hoch (Annahme-Fragilitaet: beide Angriffe muessen treffen) | E:niedrig (A5, A6, Zelle 2/12, Aufstellungszweifel) — letzter Platz: BTTS-Gruppe zahlt Risiko nicht, Stability NIEDRIG, ein Nuller beider 40 % torlosen Teams bricht den FAVOURITE."
+  }
+ ],
+ "ranking_verwertung": [
+  {
+   "rang": 1,
+   "fixture_id": "ENG2627_11284fc24a83",
+   "markt": "Match Total Over 1.5",
+   "quote": 1.157,
+   "einstufung": "VERTRETBAR",
+   "kurz": "AUSWAHL: NEIN | Sportlich tragfaehig (L10 Over 1.5 je 90 %), aber Quote 1.157 (ODDS, Stand 02:06Z) verguetet 1:0/0:1 nur duenn, Aufstellungen unbestaetigt, keine Vertiefung mit Originalquellen; Restrisiko ein Tor oder weniger."
+  },
+  {
+   "rang": 2,
+   "fixture_id": "ENG2627_d53a232633d0",
+   "markt": "Match Total Over 1.5",
+   "quote": 1.172,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Marktwechsel von BTTS Ja auf Obermenge begruendet, aber Quote 1.172 (ODDS) duenn, United-Zweifel (de Ligt, Martinez, Mbeumo) und Forest ohne Wood offen; beide Teams L10 40 % torlos."
+  },
+  {
+   "rang": 3,
+   "fixture_id": "ENG2627_b426a300768d",
+   "markt": "Arsenal or Draw",
+   "quote": 1.078,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Sportlich bestaetigt (BESTAETIGT, Rang 1 Qualitaet), aber Quote 1.078 (ODDS) bringt rund 0.08 Nettogewinn bei 1 Einheit Verlust pro Palace-Sieg; Restrisiko Palace-Effizienz; wirtschaftlich nicht eingesetzt."
+  }
+ ],
+ "anomalien": [
+  {
+   "beschreibung": "Klumpenrisiko Marktfamilie: Zwei der drei empfohlenen Maerkte sind Match Total Over 1.5 in Premier-League-Spielen mit leckenden Abwehren; beide brechen bei Torarmut (1:0/0:1). Gleiche Marktfamilie beweist keine statistische Abhaengigkeit, aber gemeinsame Annahme 'beide Abwehren geben Chancen ab'.",
+   "fixtures": [
+    "ENG2627_11284fc24a83",
+    "ENG2627_d53a232633d0"
+   ],
+   "einordnung": "EINZELFALL"
+  },
+  {
+   "beschreibung": "Quotenluecken bei SAFE-Pfaden: Second Half Over 0.5 (Spiel 01) ohne Quote in ODDS und SUPPLEMENT (PROVIDER_MARKET_NOT_COVERED); in Spiel 03 liegt Arsenal Team Goals Over 0.5 nur im SUPPLEMENT vor. Erinnert an die Rueckblick-Faelle Alaves/Union ohne Preis.",
+   "fixtures": [
+    "ENG2627_11284fc24a83",
+    "ENG2627_b426a300768d"
+   ],
+   "einordnung": "WIEDERKEHREND",
+   "muster_schluessel": "SAFE_MARKT_OHNE_QUOTE"
+  },
+  {
+   "beschreibung": "A6 (beide Teams schwer lesbar) und A5 (BTTS-Gruppe schwach) treffen im selben Spiel denselben Markt; BTTS-Fall im Rueckblick (Chelsea-Villa, Tottenham-Bournemouth) hatte dieselbe Struktur.",
+   "fixtures": [
+    "ENG2627_d53a232633d0"
+   ],
+   "einordnung": "WIEDERKEHREND",
+   "muster_schluessel": "BTTS_JA_GRUPPE_SCHWACH"
+  }
+ ],
+ "lernnotizen": [
+  {
+   "text": "Under-Linien gegen geschwaechte Abwehr: Schalke Team Goals Under 1.5 (Rueckblick Fall 1) und Fulham Under 3.5 (Fall 5) verloren, obwohl das Hauptrisiko benannt war; beide Male wurde trotzdem hoch gerankt (2 von 17, 2 von 7). Nur zwei Faelle, kein Muster.",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "UNDER_LINIE_GEGEN_GESCHWAECHTE_ABWEHR"
+  },
+  {
+   "text": "BTTS Ja: im Rueckblick Chelsea-Villa und Tottenham-Bournemouth jeweils Nuller einer Seite; heute BTTS-Gruppe Preis-Treffer 56 % gegen 67 % implizit. Marktwechsel auf Over 1.5 hat sich bei beiden Rueckblickfaellen bewaehrt (zwei Faelle).",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "BTTS_JA_GRUPPE_SCHWACH"
+  },
+  {
+   "text": "Wirtschaftlich dünne Quoten (1.08-1.17) fuehren heute zu null Auswahl-Markierungen; die Rueckblick-Auswahl zeigt, dass kurze Quoten (z. B. Genoa or Draw 1.297) auch bei VORSICHT verloren.",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "KURZE_QUOTE_KEIN_SCHUTZ"
+  }
+ ],
+ "grenzen": [
+  "Alle Quellen sind nur Suchtreffer-Auszuege, keine Originalseiten geoeffnet; tragende Verfuegbarkeitsaussagen nur einfach belegt oder Vorhersage.",
+  "Keine bestaetigten Aufstellungen; Vorbericht-Stand frueh am Tag, Quoten Stand 02:05-02:20 UTC.",
+  "Quotenluecke: SAFE Second Half Over 0.5 in Spiel 01 (PROVIDER_MARKET_NOT_COVERED), nicht bewertbar.",
+  "Fehlergedaechtnis leer: kein belastbarer Abgleich moeglich.",
+  "Keine notwendige Vertiefung (Originalquellen, Klubseiten) durchgefuehrt, daher keine Auswahlmarkierung JA und keine Tickets."
+ ],
+ "spiele": [
+  {
+   "fixture_id": "ENG2627_11284fc24a83",
+   "status": "ANALYSIERT",
+   "urteil": "BESTAETIGT",
+   "favourite": {
+    "markt": "Match Total Over 1.5",
+    "quote": 1.157
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 1.5",
+    "begruendung": "Reihenfolge: blind (Paket blind + Recherche S1-S5), erst danach ECOBET-Datei geoeffnet. Eingabe: Elo-Luecke -158 bis -171 zugunsten Chelsea; Coventry L10 2.3 Gegentore bei xGA 1.8, Chelsea ohne Colwill (gesperrt), James, Hato. Eigene Herleitung: Chelsea Favorit, aber nicht dominant (Auswaertsform schwach), beide Defensiven geben Chancen ab; Haupt 1:2/1:3, Over 1.5 bricht in der Gegenwelt (Coventry tief, Chelsea ineffizient) am wenigsten schnell. Richtungsmaerkte tragen die Coventry-Heimwelt nicht."
+   },
+   "hauptwelt": "Chelsea (Palmer, Rogers, Neto, Joao Pedro verfuegbar) kommen gegen Coventrys offene Abwehr (L10 17.3 Schuesse zugelassen, 2.3 Gegentore) zu Torchancen und gewinnen oder trennen sich nach einem Schlagabtausch; Coventry trifft per Konter/Standard mindestens einmal. Typisch 1:2, 0:2, 1:1, 2:2.",
+   "gegenwelt": "Coventry (Lampard, tiefer Block) verteidigt kompakt, Chelsea findet ohne Spielwitz im Aufbau keine Wege und es bleibt bei 1:0 oder 0:1 (oder 0:0), wie Chelseas 0:2 gegen Villa am 21.12. zeigt, dass Chelsea auch ohne Tor bleiben kann.",
+   "bruchmechanismus": {
+    "beschreibung": "Torarmes Spiel mit hoechstens einem Tor (0:0, 1:0, 0:1): Chelsea bleibt ineffizient und Coventry trifft nicht.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Beide L10-Fenster zeigen Over 1.5 in 90 % (n=10 je Team), Coventry hat in 10 Spielen nur ein Clean Sheet gegen sich (0.1), Chelsea ist mit drei Abwehrausfaellen geschwaecht; Gegenindiz: Coventry L10 30 % torlos, Chelsea L5 20 % torlos."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Beide Defensiven geben heute genug Chancen ab (Coventry offen, Chelsea mit Abwehrausfaellen).",
+     "tragfaehig": "JA",
+     "begruendung": "Coventry L10 2.3 Gegentore/xGA 1.8 und 17.3 Schuesse zugelassen (Eingabe); Chelsea ohne Colwill (gesperrt), James, Hato bei einfach belegten Quellen S2/S3.",
+     "quellen": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "annahme": "Mindestens zwei Tore fallen, weil Chelsea trifft und Coventry mindestens einmal antwortet.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Chelsea-Offensive (Palmer, Rogers, Neto) ist nach Quellen verfuegbar, aber ein 0:2 gegen Villa vor sechs Tagen zeigt Nuller-Risiko; Coventry L5 nur 0.8 Tore bei 40 % torlos. Ein Chelsea-Sieg 1:0 ist nicht auszuschliessen.",
+     "quellen": [
+      "S4",
+      "S5"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "JA",
+    "befund": "[ELO] ACTIVE, Anpassung gering (Coventry -6.7, Chelsea -19.9), kein Fallback -> Annahme 1 gestuetzt. [FORM] Resultate bis 19./21.12. vollstaendig, kein Fehlbestand (A7) -> keine Luecke. [AUFSTELLUNG] Alle Status PREDICTED, kein CONFIRMED_STARTER; Lacroix im Paket OUT, in S4 als Startspieler vorhergesagt -> Widerspruch, ohne Wirkung auf Over 1.5 (Luecke). [A3/A8] NICHT_PRUEFBAR, selbst geprueft (Verfuegbarkeit s. dort; keine Master-Anomalie gefunden)."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Levi Colwill",
+     "team": "Chelsea",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Gesperrt (fuenf Gelbe); schwaecht Chelseas Innenverteidigung, erhoeht Tore beider Seiten, stuetzt Over 1.5.",
+     "quellen": [
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Reece James",
+     "team": "Chelsea",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Aussenverteidiger-Ausfall, stuetzt Over 1.5 eher als es es bricht.",
+     "quellen": [
+      "S2",
+      "S4"
+     ]
+    },
+    {
+     "spieler": "Jorrel Hato",
+     "team": "Chelsea",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Fehlt in der Abwehr, kein Bezug zu Unter-Szenario.",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Maxence Lacroix",
+     "team": "Chelsea",
+     "status": "UNBESTAETIGT",
+     "wirkung": "Paket OUT, Vorbericht S4 sieht ihn in der Startelf; fuer Over 1.5 ohne entscheidende Wirkung.",
+     "quellen": [
+      "S4"
+     ]
+    },
+    {
+     "spieler": "Joao Pedro",
+     "team": "Chelsea",
+     "status": "UNBESTAETIGT",
+     "wirkung": "Start oder Bank offen (Welbeck als Alternative); beruehrt Torgefahr, aber nicht die Gewinnlinie wesentlich.",
+     "quellen": [
+      "S5"
+     ]
+    },
+    {
+     "spieler": "Taiwo Awoniyi",
+     "team": "Coventry City",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Knoechelverletzung, Coventry-Sturm duenn; bremst eher Coventry-Tore, Gegenindiz zu Over 1.5.",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "spieler": "Josh Eccles",
+     "team": "Coventry City",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Mittelfeld-Ausfall, geringe Marktwirkung.",
+     "quellen": [
+      "S1"
+     ]
+    }
+   ],
+   "momentum": "SPORT: Coventry L5 0.8 Tore/2.6 Gegentore (n=5, xG 1.25/2.31), L10 1.2/2.3; Chelsea L5 2.0/1.8, L10 1.5/1.6, Auswaerts schwaecher (Paket, n=7 Auswaertsspiele); beide mit offenen Spielen | ECOBET: Coventry L5 3/5, Chelsea L5 2/5 (Beleg C, kleine Stichprobe), Chelsea-Misses meist BTTS/Torfehler, kein Over-1.5-Fehlschlag in der Liste | MODELL: nur Momentaufnahme, Elo ACTIVE, keine Entwicklung beurteilbar | MARKT: Match Over Zelle 18/20, Gruppe 136/165 (82 %), letzte 25: 23/25; Preis-Treffer 82 % bei roh 84 % implizit (71 Faelle); Liga 2.87 Tore/Spiel, Over 2.5 54 %.",
+   "stability_kritik": "Stability MITTEL (49.7, Rang 2 von 3): Abzuege nur aus Datenabzug -3 und knapper Pfadkonkurrenz; Ich traue dem Index hier maessig: Over 1.5 haengt nicht an einem Szenario, sondern an 'mindestens zwei Tore', und beide Teams liefern das in 90 % der L10-Spiele. Kein wesentlicher Master-KI-Konflikt (KONFLIKT: keiner | GEGENBELEG: -- | AUFGELOEST: beide urteilen tragfaehig bei MITTEL).",
+   "profil_hinweise": "WETTBEWERB: PL 2.87 Tore/Spiel, Over 2.5 54 %, ECOBET 96/133 (Beleg A) | GRUPPE: Match Over 136/165 (82 %, Beleg A), Preis 82 % gegen 84 % impliziert | ZELLE: Over 1.5 18/20 (Beleg B) | TEAM: Coventry gesamt 8/13, Chelsea 9/14 (Beleg B) | TYP/KONSTELLATION: leckender Aufsteiger gegen auswaerts verwundbaren Favoriten mit Abwehrausfaellen; Vergleichsfaelle (Atalanta-Napoli, Mainz-Koeln) sind 2:2-Over-1.5-Treffer mit aehnlichem Preis, passen zum Markt, nicht zwingend zum Teamtyp | STABILITY: kein Trefferbild nach Stufe im Paket, keine Daten.",
+   "anomalien": [
+    "SAFE-Markt Second Half Over 0.5 hat keine Quote (PROVIDER_MARKET_NOT_COVERED): Pfadstuetzung des Masters 'UNBEKANNT', fuer das Urteil ohne Wirkung, keine Annahme beruehrt."
+   ],
+   "fehlermuster": [
+    "GEDAECHTNIS_LEER | Stufe 0 | nicht pruefbar | gedaechtnis.md ist leer, kein Abgleich moeglich",
+    "RUECKBLICK_CHELSEA_VILLA_2026-12-21 | Fall | trifft zu | Chelsea blieb gegen Villa ohne Tor (0:2) und Over 1.5 gewann damals trotzdem, ein Nuller einer Seite kippt Over 1.5 nicht; Lehre: Over 1.5 statt BTTS war richtig, hier wieder Over 1.5",
+    "RUECKBLICK_UNDER_GEGEN_GESCHWAECHTE_ABWEHR | Stufe 1 | trifft nicht zu | betrifft Under-Maerkte, hier Over-Markt"
+   ],
+   "begruendung": "BESTAETIGT: Over 1.5 traegt die Hauptwelt (1:2, 0:2, 1:1, 2:1) und bricht nur in der Nuller/Einzeltor-Welt. Beide Defensiven sind erwiesen offen, Chelsea hat drei Abwehrausfaelle. Verlustpfade (6.7a): 0:0, 1:0, 0:1 (kein PUSH); 1:0 und 0:1 sind wegen Coventrys Heim-Torflaute (L5 40 % torlos) und Chelseas Auswaertsineffizienz real, aber L10 Over 1.5 in 90 % beider Teams. Warum das Hauptrisiko nicht staerker wiegt: es ist nicht das typische Resultat beider Mannschaften. Staerkster Einwand: Lampards Coventry verteidigt tief und Chelsea rotiert nach Villa; Antwort: Coventry konzedierte L10 17 Schuesse pro Spiel. Preis 1.157: rund sechs Gewinne je Verlust (reine Preisarithmetik).\nRISIKOREGISTER:\nR1 [RELEVANT] Torarmes 1:0/0:1/0:0 | Annahme 2 | Bruch: Chelsea ineffizient, Coventry ohne Tor | Hinweis heute: Coventry L5 40 % torlos, Chelsea 0:2 gegen Villa (Paket, S5)\nR2 [NEBENSAECHLICH] Chelsea-Abwehrausfaelle Colwill/James/Hato | Annahme 1 | Bruch: keiner, stuetzt Tore | Hinweis heute: belegt (S2, S3)\nR3 [NEBENSAECHLICH] Lacroix/Joao Pedro Aufstellung unbestaetigt | Annahme 2 | Bruch: schwacher Chelsea-Sturm | Hinweis heute: kein Hinweis auf Ausfall (S4)\nR4 [NEBENSAECHLICH] SAFE-Pfad ohne Quote | wirtschaftlich | kein Spielbruch.",
+   "hauptrisiko": "[RELEVANT] Torarmes Spiel mit hoechstens einem Tor (1:0 oder 0:1) -> Annahme 2 -> Bruch: Chelsea ineffizient und Coventry ohne Tor",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://www.football365.com/match-preview/coventry-vs-chelsea-prediction-returning-stars-to-give-visitors-all-three-points",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Awoniyi und Eccles bei Coventry mit Knoechelverletzungen noch Wochen out; Anstoss 14 Uhr GMT."
+    },
+    {
+     "id": "S2",
+     "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/james-chances-colwill-latest-chelsea-injury-suspension-list-vs-coventry_611785.html",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Chelsea-Ausfallliste mit Hato out, James und Colwill als Themen, Gittens nahe Rueckkehr."
+    },
+    {
+     "id": "S3",
+     "url": "https://roundtable.io/sports/soccer/premier-league/chelsea/match-day/coventry-vs-chelsea-premier-league-preview-team-news-prediction-how-to-watch",
+     "datum": "2026-12-23",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Colwill nach fuenf Gelben gesperrt, Neto auf vier Gelben."
+    },
+    {
+     "id": "S4",
+     "url": "https://britbrief.co.uk/sports/football/chelsea-xi-vs-coventry-lacroix-and-joao-pedro-set-to-start.html",
+     "art": "UNKLAR",
+     "aussage": "Suchtreffer-Auszug: Vorhergesagte Chelsea-Elf mit Lacroix und Joao Pedro; Colwill gesperrt; Emegha, James, Hato, Anselmino out; nur Vorhersage."
+    },
+    {
+     "id": "S5",
+     "url": "https://www.footballdream.in/blog/coventry-city-vs-chelsea-gw17-premier-league-2026-27",
+     "art": "UNKLAR",
+     "aussage": "Suchtreffer-Auszug: Coventry verlor GW15 0:6 gegen Villa, Joao Pedro mit 75 % Einsatzchance, Chelsea auswaerts schwach; nur Vorbericht."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Match Total Over 1.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.157,
+    "quote_quelle": "ODDS",
+    "einstufung": "VERTRETBAR",
+    "skip_art": "KEIN_SKIP",
+    "warum_nicht_favourite": "Kein Marktwechsel: FAVOURITE bleibt der empfohlene Markt. Quote 1.157 (Stand 2026-12-27T02:06:23Z) verguetet das Restrisiko eines 1:0/0:1 nur duenn."
+   },
+   "alternativen": [
+    {
+     "markt": "Match Total Over 2.5",
+     "quote": 1.542,
+     "urteil": "Strengere Teilmenge von Over 1.5: verliert zusaetzlich 1:1, 2:0, 0:2 und 1:0 (mit mehr Tor). Hoehere Quote ist strengere Wette, keine bessere Prognose; nicht empfohlen."
+    },
+    {
+     "markt": "Both Teams To Score: Yes",
+     "quote": 1.584,
+     "urteil": "Verliert Chelsea-Zu-Null-Siege (0:2, 0:3); Chelsea-Nuller und Coventry-Torflaute stehen im Paket; nicht empfohlen."
+    },
+    {
+     "markt": "Chelsea Draw No Bet",
+     "quote": null,
+     "urteil": "Keine Quote im Paket (nicht verfuegbar); nicht bewertet."
+    },
+    {
+     "markt": "Chelsea or Draw",
+     "quote": 1.18,
+     "urteil": "Quote aus Rohtabelle (DC_X2); verliert nur Coventry-Sieg (4.65), aber Chelsea auswaerts schwach; nicht gepruefte Richtung, nicht empfohlen."
+    }
+   ],
+   "luecken": [
+    "Keine bestaetigte Aufstellung (alle PREDICTED), Lacroix im Paket OUT gegen S4 predicted: widerspruechlich, ohne Wirkung auf Over 1.5.",
+    "Quellen S4/S5 sind Vorhersagen und nur Suchtreffer-Auszuege, keine Originalseiten geoeffnet; S1-S3 nur Auszuege.",
+    "Quote Stand frueh am Tag (02:06Z), keine Aussagen zur Quotenbewegung.",
+    "SAFE Second Half Over 0.5 ohne Quote (nicht bewertbar)."
+   ],
+   "zeit": {
+    "nr": "01",
+    "match": "Coventry City – Chelsea",
+    "anpfiff_utc": "2026-12-27T14:00:00Z",
+    "anpfiff_ch": "15:00",
+    "frist_ch": "14:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-27T07:12:55Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "ENG2627_d53a232633d0",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Both Teams To Score: Yes",
+    "quote": 1.513
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 1.5",
+    "begruendung": "Reihenfolge: blind (Paket blind + Recherche S1-S4), danach ECOBET-Datei. Eingabe: United Tabellenletzter-Zone, in 16 Spielen kein Clean Sheet (0.0), L10 2.6 Gegentore; Forest ungeschlagen in fuenf, aber ohne Wood/McAtee, Elo-Anpassung -63. Eigene Herleitung: offenes, aber unklares Spiel (Remis oder knapper Sieg), beide treffen moeglich, ein Nuller einer Seite real (beide L10 ca. 40 % torlos). Over 1.5 deckt Zu-Null-Siege ab und bricht erst bei 0:0/1:0/0:1; BTTS Yes verlangt zwei Treffer verschiedener Teams."
+   },
+   "hauptwelt": "United (hohe Schusszahl: 19 pro Spiel, xG 1.9) kommt zu vielen Chancen, die geschwaechte Defensive (Martinez, de Ligt, Yoro fraglich/out) gibt Forest Konterchancen; 2:1, 1:1, 1:2 mit einem engen Spielstand.",
+   "gegenwelt": "Ein Team bleibt ohne Tor: United ineffizient (L10 40 % torlos) oder Forest ohne Wood und McAtee harmlos (L10 40 % torlos); 1:0, 2:0 oder 0:1.",
+   "bruchmechanismus": {
+    "beschreibung": "Ein Team bleibt ohne Tor (2:0, 1:0, 0:2, 0:1, 0:0) und BTTS Yes verliert, obwohl die Gesamtzahl der Tore reicht.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Beide Teams haben L10 40 % torlose Spiele (n=10), BTTS-Zelle des Masters 2/12 und Gruppe BTTS Ja 59 % bei Preis-Treffer 56 % gegen 67 % implizit (A5); Gegenindiz: United L5 BTTS 80 %, kein Clean Sheet der Saison."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Die beobachteten Chancenrouten beider Teams bleiben heute relevant (United kreiert, Forest kontert).",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "United xG L5 2.27 aber nur 1.4 Tore, Forest ohne Wood und McAtee; Alter und Gegnerniveau der Stichprobe gemischt (Paket, A6 beide Teams schwer lesbar).",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "annahme": "Keiner der beiden Angriffe bleibt ohne Tor.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Beide Teams L10 je 40 % torlos (n=10), L5 je 20 %; Forest ohne Wood und McAtee, United-Tore L5 nur 1.4 bei xG 2.27; Fenster klein, Annahme nur bedingt tragfaehig.",
+     "quellen": [
+      "S1"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] ACTIVE, Forest-Anpassung -63 (XI schwach) verschiebt Luecke 20 -> 80 zugunsten United, fuer BTTS richtungsfrei -> keine Annahme beruehrt. [A6] United 11/19, Forest 9/15 schwer lesbar -> Luecke in Annahme 1. [A5] BTTS-Gruppe schwach -> Prueffall Annahme 2. [AUFSTELLUNG] alle PREDICTED, Martinez im Paket OUT/StarterTipp, S2 sieht Martinez/de Ligt/Mbeumo als Zweifel -> Widerspruch, Luecke. [A3/A8] NICHT_PRUEFBAR, selbst gesucht: keine Master-Anomalie gefunden."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Matthijs de Ligt",
+     "team": "Manchester United",
+     "status": "FRAGLICH",
+     "wirkung": "Spaetes Fitnesstest laut S2; schwaecht Defensive, stuetzt Tore beider Seiten.",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Lisandro Martinez",
+     "team": "Manchester United",
+     "status": "FRAGLICH",
+     "wirkung": "Paket OUT, S2 Major doubt; Abwehr dann weiter geschwaecht, stuetzt Forest-Tore.",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Bryan Mbeumo",
+     "team": "Manchester United",
+     "status": "FRAGLICH",
+     "wirkung": "Knoechel/Fuss, Major doubt (S2); Rashford als Ersatz, geringer Verlust an Torgefahr, beruehrt United-Tor-Annahme.",
+     "quellen": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Chris Wood",
+     "team": "Nottingham Forest",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Hamstring; Forest-Sturm duenner, bruchnah fuer 'Forest ohne Tor'.",
+     "quellen": [
+      "S4"
+     ]
+    },
+    {
+     "spieler": "James McAtee",
+     "team": "Nottingham Forest",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Muskelproblem, fehlt im Dezember; Kreativverlust, beruehrt Forest-Tor-Annahme.",
+     "quellen": [
+      "S3",
+      "S4"
+     ]
+    }
+   ],
+   "momentum": "SPORT: United L5 1.4 Tore/2.4 Gegentore (n=5, in 4 xG-Spielen xG 2.27/1.54), ppg 0.6; Forest L5 1.6/1.2, ppg 1.8, ungeschlagen in fuenf; Gegnerniveau United L10 1.58 hoeher | ECOBET: United L5 5/5 aber gesamt 11/19, Forest gesamt 9/15, beide in A6 schwer lesbar (Beleg B/C) | MODELL: nur Momentaufnahme, Elo ACTIVE, keine Entwicklung beurteilbar | MARKT: BTTS Ja Gruppe 40/68 (59 %), letzte 25: 13/25, Zelle 2/12; Preis-Treffer 56 % bei 67 % implizit (41 Faelle); Liga BTTS 54 %.",
+   "stability_kritik": "Stability NIEDRIG (38.5, Rang 3 von 3; Komponenten: Welten B 2.0, Pfade C 2, Datenabzug -3). KONFLIKT: keiner mit meiner Einschaetzung | GEGENBELEG: BTTS-Zelle 2/12 und Preis-Treffer unter implizit bestaetigen den Index | AUFGELOEST: Ich traue der niedrigen Stability, weil BTTS an zwei Tor-Annahmen haengt, die beide nur BEDINGT tragen.",
+   "profil_hinweise": "WETTBEWERB: PL BTTS 54 %, 2.87 Tore/Spiel, ECOBET 96/133 (Beleg A) | GRUPPE: BTTS Ja 40/68 (59 %, Beleg A), Preis-Treffer 56 % bei roh 67 % | ZELLE: 2/12 (Beleg B, kleine Stichprobe) | TEAM: United 11/19, Forest 9/15 (Beleg B), United auf das Team 4/5 | TYP/KONSTELLATION: schwache Heim-Defensive gegen konterstarken Gast ohne Stuermer; Vergleichsfall Man United-Brentford 0:4 (BTTS verloren) zeigt Nuller-Risiko, Rennes-Brest nicht vergleichbar | STABILITY: kein Trefferbild nach Stufe im Paket, keine Daten.",
+   "anomalien": [
+    "A5 und A6 loesen beide aus und treffen denselben Markt (BTTS Ja): Gruppen-Historie schwach, beide Teams schwer lesbar. Wirkung: Annahmen 1 und 2 nur BEDINGT."
+   ],
+   "fehlermuster": [
+    "GEDAECHTNIS_LEER | Stufe 0 | nicht pruefbar | gedaechtnis.md ist leer, kein Abgleich moeglich",
+    "RUECKBLICK_TOTTENHAM_BOURNEMOUTH_2026-12-26 | Fall | trifft zu | BTTS Ja scheiterte dort an einem Nuller, Wechsel auf breiteren Markt (Under 3.5) gewann; heute gleiche Struktur (BTTS-Gruppe schwach, zwei BEDINGT-Annahmen), Lehre: breiterer Markt",
+    "RUECKBLICK_CHELSEA_VILLA_2026-12-21 | Fall | trifft zu | BTTS Ja verlor bei Zu-Null, Over 1.5 gewann; gleiche Lehre"
+   ],
+   "begruendung": "VORSICHT: BTTS Ja passt zur Hauptwelt (2:1, 1:1, 1:2), haengt aber an zwei BEDINGT-Annahmen: beide Angriffe muessen treffen, obwohl beide Teams in L10 zu 40 % torlos blieben und Forest ohne Wood/McAtee antritt. Verlustpfade BTTS Ja: 1:0, 2:0, 3:0, 0:1, 0:2, 0:0 (kein PUSH). Das eine Risiko, das den Unterschied zu BESTAETIGT macht: Nuller einer Seite (R1). Unterschied zum Master: Master wählt BTTS wegen der Zwei-Seiten-Interaktion; ich waehle Over 1.5, weil derselbe Spielverlauf auch 2:0 und 0:2 abdeckt. Staerkster Einwand: United kassiert in jedem Saisonspiel (0.0 Clean Sheet), also BTTS-Gewinn bei Forest-Tor; Antwort: das stuetzt Forest-Tor, nicht United-Tor, und United L10 40 % torlos.\nRISIKOREGISTER:\nR1 [RELEVANT] Ein Team bleibt ohne Tor | Annahme 2 | Bruch: 1:0, 2:0, 0:1 | Hinweis heute: beide L10 40 % torlos, Wood und McAtee out (S3, S4)\nR2 [RELEVANT] BTTS-Gruppe/Zelle schwach, Preis unter implizit | Annahme 1 | Bruch: Preis verguetet Risiko nicht | Hinweis heute: A5, 56 % gegen 67 %\nR3 [RELEVANT] Beide Teams schwer lesbar (A6) | Annahme 1 | Bruch: Modellbild trifft nicht | Hinweis heute: 11/19, 9/15\nR4 [NEBENSAECHLICH] United-Abwehrausfaelle | Annahme 1 | Bruch: keiner, stuetzt Forest-Tor | Hinweis heute: Martinez/de Ligt Zweifel (S2)",
+   "hauptrisiko": "[RELEVANT] Ein Team bleibt ohne Tor (United ineffizient oder Forest ohne Wood/McAtee) -> Annahme 2 -> Bruch: 1:0, 2:0 oder 0:1",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://www.sportsmole.co.uk/football/man-utd/preview/man-utd-vs-nottm-forest-prediction-team-news-lineups_611802.html",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Vorschau Man United gegen Forest, Anstoss 16:30 GMT, Old Trafford; Form United L3 D3."
+    },
+    {
+     "id": "S2",
+     "url": "https://www.sportsmole.co.uk/football/injury-news/feature/de-ligt-mbeumo-update-man-united-injury-suspension-list-vs-forest_611781.html",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: de Ligt, Martinez und Mbeumo mit Zweifeln fuer Sonntag, spaete Fitnesstests."
+    },
+    {
+     "id": "S3",
+     "url": "https://britbrief.co.uk/sports/football/man-utd-vs-forest-team-news-injuries-and-predicted-lineup.html",
+     "art": "UNKLAR",
+     "aussage": "Suchtreffer-Auszug: Mbeumo moeglicherweise out, Rashford als Fluegelalternative; Vorhersage."
+    },
+    {
+     "id": "S4",
+     "url": "https://www.footballdream.in/blog/manchester-united-vs-nottingham-forest-gw17-premier-league-2026-27",
+     "art": "UNKLAR",
+     "aussage": "Suchtreffer-Auszug: United 20. mit 11 Punkten, Wood (Hamstring) bei Forest out, Murillo zurueck, Tipp 1:1."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Match Total Over 1.5",
+    "quelle": "SAFE",
+    "quote": 1.172,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "GRUND: BTTS Ja haengt an zwei BEDINGT-Annahmen und die BTTS-Gruppe zahlt das Risiko nicht (A5, A6); Over 1.5 umgeht den Nuller einer Seite (2:0, 0:2 gewinnen). | ZUSATZRISIKO: keines, Over 1.5 ist breiter; verliert nur 0:0, 1:0, 0:1, was auch BTTS verliert | ZUSATZERTRAG: negativ, Quote 1.172 statt 1.513 | DOMINANZ: Obermenge von BTTS Ja (jedes BTTS-Ergebnis hat mindestens zwei Tore); niedrigerer Preis ist normal | ERGEBNIS: Wechsel auf robusteren Markt sportlich begruendet, aber bei 1.172 (rund sechs Gewinne je Verlust) wirtschaftlich wenig attraktiv und nicht zum Einsatz empfohlen."
+   },
+   "alternativen": [
+    {
+     "markt": "Match Total Over 2.5",
+     "quote": 1.589,
+     "urteil": "Strenger als Over 1.5, verliert 1:1 und alle 2-Tore-Spiele; nicht empfohlen."
+    },
+    {
+     "markt": "Match Total Under 3.5",
+     "quote": 1.521,
+     "urteil": "Verliert Spiele mit vier Toren (2:2, 3:1), United L10 Over 3.5 50 %; nicht empfohlen."
+    },
+    {
+     "markt": "Both Teams To Score: No",
+     "quote": 2.428,
+     "urteil": "Gegen die Hauptwelt; United kassiert in jedem Spiel; nicht empfohlen."
+    }
+   ],
+   "luecken": [
+    "Keine bestaetigte Aufstellung, mehrere United-Zweifel (de Ligt, Martinez, Mbeumo) bis kurz vor Anpfiff offen; Paket und Quellen widerspruechlich.",
+    "Alle Quellen nur Suchtreffer-Auszuege, keine Originalseite geoeffnet, S3/S4 nur Vorhersagen.",
+    "Vertiefung (Quelle der Ausfaelle, Klubseiten) aus Zeitgruenden nicht durchgefuehrt.",
+    "Quote Stand 02:05Z, Quotenbewegung unbekannt."
+   ],
+   "zeit": {
+    "nr": "02",
+    "match": "Manchester United – Nottingham Forest",
+    "anpfiff_utc": "2026-12-27T16:30:00Z",
+    "anpfiff_ch": "17:30",
+    "frist_ch": "17:00",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-27T07:12:55Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "ENG2627_b426a300768d",
+   "status": "ANALYSIERT",
+   "urteil": "BESTAETIGT",
+   "favourite": {
+    "markt": "Arsenal or Draw",
+    "quote": 1.078
+   },
+   "blind": {
+    "ki_top_markt": "Arsenal or Draw",
+    "begruendung": "Reihenfolge: blind (Paket blind + Recherche S1-S4), danach ECOBET-Datei. Eingabe: Elo-Basisluecke -235, angepasst -139 (beide Teams nur PARTIAL, LOW_PLAYER_VALUE_COVERAGE); Palace 38 Gegentore (meiste der Liga), 7.8 Schuesse pro Spiel L5, Arsenal Tabellenfuehrer. Eigene Herleitung: Arsenal diktiert, Palace trifft aber regelmaessig (L5 BTTS 100 %), Haupt 1:2/0:2; ein Arsenal-Sieg wird durch Remis-Neigung auswaerts und Saka-Zweifel nicht sicher, Palace-Sieg bleibt Randwelt. Markt, der Hauptwelt und Gegenwelt (Remis) abdeckt: Arsenal or Draw."
+   },
+   "hauptwelt": "Arsenal setzt Palaces offene Abwehr (L10 19 Schuesse zugelassen, 2.6 Gegentore, kein Clean Sheet) unter Druck und gewinnt knapp, wobei Palace per Konter oder Standard trifft: 1:2, 0:2, 1:3.",
+   "gegenwelt": "Palace, aus dem Selhurst-Park-Umfeld mit hoher Effizienz (xG 1.1 bei 2.0 Toren L5) und Arsenal mit Remis-Serie auswaerts und Saka-Fragezeichen: 1:1 oder 2:2 (Remis traegt X2), oder Palace gewinnt 2:1, wenn Arsenals Chancen nur ein Tor ergeben.",
+   "bruchmechanismus": {
+    "beschreibung": "Palace gewinnt (2:1, 1:0, 3:2): Arsenal erzielt hoechstens ein Tor oder die Abwehr gibt eine Fuehrung ab.",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Palace-Sieg zahlt 7.61 (Rohtabelle), Palace L10 PPG 0.5 und 2.6 Gegentore; Gegenindiz: Palace fuehrte zuletzt 2:0 und holte nur 2:2 (S2/S3), Elo-Anpassung +96 zugunsten Palace (A1) und Arsenal hat in der Saison mehrfach 1:0/1:1 statt Siege."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Palaces defensive Anfaelligkeit bleibt gegen Arsenal bestehen.",
+     "tragfaehig": "JA",
+     "begruendung": "Palace L10 xGA 2.12, 19 Schuesse zugelassen, 0 Clean Sheets in 16 Saisonspielen (Eingabe) und 38 Gegentore (S2); Mitchell, Strand Larsen, Timber, Riad, Ahanor out bzw. fraglich.",
+     "quellen": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "annahme": "Arsenal erzielt mindestens ein Tor beziehungsweise verliert nicht gegen Palace.",
+     "tragfaehig": "JA",
+     "begruendung": "Arsenal scoreless nur 0 % L10 und 6 % Saison (n=16), L10 1.8 Tore, xG 1.84; Saka zweifelhaft (S2, S3) schwaecht Fluegel, aber keine Ausfaelle in Zentrum bekannt.",
+     "quellen": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "annahme": "Palaces gute Effizienz kippt die Partie nicht.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Palace L5 2.0 Tore bei xG 1.1 und nur 7.8 Schuessen (Eingabe, n=5/4 xG-Spiele) ist Ueberperformance, die zurueckfallen kann; Palace fuehrte 2:0 gegen Sunderland und verlor Punkte erst durch Abwehrfehler.",
+     "quellen": [
+      "S2"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[ELO] Beide Teams PARTIAL (LOW_PLAYER_VALUE_COVERAGE), Anpassung Arsenal -77.9, Palace +18.4: Luecke schrumpft von 235 auf 139 -> Annahme 1 und 2 bleiben getragen, aber Datenluecke (A1 ausgeloest). [AUFSTELLUNG] Alle PREDICTED; Saka im Paket OUT, S3 sieht Rueckkehr moeglich -> Widerspruch ohne Marktwirkung. [A3/A8] NICHT_PRUEFBAR, selbst geprueft: keine Master-Anomalie, aber 'Palace-XI staerker' stuetzt sich auf lueckenhafte Spielerwerte."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Bukayo Saka",
+     "team": "Arsenal",
+     "status": "FRAGLICH",
+     "wirkung": "Oberschenkel, Rueckkehr laut FPL-Tipp moeglich, Arteta ohne Datum; schwaecht Arsenal-Fluegel, X2 nur bei Palace-Sieg betroffen.",
+     "quellen": [
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Jean-Philippe Mateta",
+     "team": "Crystal Palace",
+     "status": "FRAGLICH",
+     "wirkung": "75 % laut Quelle; schwaecht Palace-Sturm, Strand Larsen ebenfalls out. Stuetzt X2.",
+     "quellen": [
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Tyrick Mitchell",
+     "team": "Crystal Palace",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Knie, 25 % laut Quelle; Palace-Abwehr geschwaecht.",
+     "quellen": [
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Quinten Timber",
+     "team": "Crystal Palace",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Knoechel, Rueckkehr 2. Januar; Mittelfeld duenn.",
+     "quellen": [
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Ismaila Sarr",
+     "team": "Crystal Palace",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Leiste, nur Lauftraining; Palace-Offensive geschwaecht.",
+     "quellen": [
+      "S3"
+     ]
+    }
+   ],
+   "momentum": "SPORT: Palace L5 2.0 Tore/2.0 Gegentore, xG 1.16/1.98 (4 xG-Spiele), L10 PPG 0.5; Arsenal L5 2.2/1.8 (UUNSS), L10 1.9/1.5, Gegnerniveau 1.67-1.8 hoch (Paket, n=7 xG-Spiele) | ECOBET: Palace 14/15 gesamt, Arsenal 15/19 (Beleg B/C), kein Team in A6 | MODELL: nur Momentaufnahme, Elo beide PARTIAL, keine Entwicklung beurteilbar | MARKT: Doppelte Chance Gruppe 86/115 (75 %), letzte 25: 16/25, Zelle 10/11 (Beleg C), Preis-Treffer 71 % bei 84 % implizit (35 Faelle); Liga 2.87 Tore/Spiel.",
+   "stability_kritik": "Stability HOCH (60.7, Rang 1 von 3): Komponenten A 30.0, B 16.7, C 7, E 10, Datenabzug -3. Ich traue dem Index hier grundsaetzlich, weil X2 nur den Palace-Sieg (7.61) verliert. KONFLIKT: Preis-Treffer der Gruppe 71 % gegen 84 % impliziert (A5 nicht ausgeloest) | GEGENBELEG: Gruppen-Zahl stammt aus 35 gemischten Fallen, die Zelle fuer Arsenal-Auswaertsspiel liegt nicht vor | AUFGELOEST: keine Abweichung zum Master, nur Preis-Hinweis.",
+   "profil_hinweise": "WETTBEWERB: PL 2.87 Tore/Spiel, ECOBET 96/133 (Beleg A) | GRUPPE: Doppelte Chance 86/115 (75 %, Beleg A), Preis 71 % gegen 84 % | ZELLE: 10/11 (Beleg C, kleine Stichprobe) | TEAM: Palace auf das Team keine Faelle, gegen das Team 8/9; Arsenal auf das Team 8/10 (Beleg C) | TYP/KONSTELLATION: Tabellenfuehrer mit Auswaertsremis-Serie gegen leckenden Abstiegskandidaten; Vergleichsfaelle (Valencia-Real, Gladbach-Dortmund) HIT, Monza-Como MISS (Favorit verlor) | STABILITY: kein Trefferbild nach Stufe im Paket, keine Daten.",
+   "anomalien": [
+    "A1 ausgeloest: XI-Anpassung verschiebt Elo-Verhaeltnis um 96 Punkte zugunsten Palace (beide Teams LOW_PLAYER_VALUE_COVERAGE); bei X2 wirkt das gegen den FAVOURITE, aber Luecke bleibt 139: Wirkung auf Annahme 3, keine Annahmeverletzung."
+   ],
+   "fehlermuster": [
+    "GEDAECHTNIS_LEER | Stufe 0 | nicht pruefbar | gedaechtnis.md ist leer, kein Abgleich moeglich",
+    "RUECKBLICK_ARSENAL_UNITED_2026-12-20 | Fall | trifft nicht zu | Arsenal-Remisserie und Saka-Ausfall damals verleiteten zu niedrigem Rang; heute reicht X2 auch bei Remis, kein vergleichbarer Tor-Schwellen-Bruch",
+    "RUECKBLICK_SUNDERLAND_PALACE_2026-12-20 | Fall | trifft zu | Palace fuehrte 2:0 und verlor Punkte (2:2), Abwehr und Effizienz volatil; Lehre: Palace trifft, aber X2 verlangt nur Nicht-Niederlage Arsenals"
+   ],
+   "begruendung": "BESTAETIGT: Arsenal or Draw verliert nur einen Palace-Sieg; Palaces Abwehr (38 Gegentore, 0 Clean Sheets) und Verletztenliste sprechen dagegen, dass die Heimmannschaft dreifach punktet. Verlustpfade (6.7a): 1:0, 2:1, 3:2, 3:1 (Palace gewinnt, kein PUSH); Arsenal braucht nur einen Punkt. Warum das Hauptrisiko nicht staerker wiegt: Palace-Sieg ist kein typisches Resultat (Palace L10 PPG 0.5), Elo-Rest 139 Punkte. Staerkster Einwand: A1 + Palace-Ueberperformance und Arsenals Remisserie, Saka fraglich. Antwort: ein Remis ist von X2 gedeckt, die Ueberperformance steht gegen xG 1.1 und 7.8 Schuesse. Preis 1.078: rund 13 Gewinne je Verlust, Ertrag minimal.\nRISIKOREGISTER:\nR1 [RELEVANT] Palace gewinnt knapp | Annahme 3 | Bruch: 2:1/1:0 durch Effizienz | Hinweis heute: Palace L5 2.0 Tore bei xG 1.1, Palace fuehrte 2:0 (S2)\nR2 [RELEVANT] Elo-Anpassung +96 pro Palace bei Datenluecke | Annahme 1 | Bruch: Arsenal schwaecher als Basis | Hinweis heute: A1, beide PARTIAL\nR3 [NEBENSAECHLICH] Saka fraglich | Annahme 2 | Bruch: Arsenal nur ein Tor, X2 trotzdem gedeckt | Hinweis heute: Rueckkehr moeglich (S2, S3)\nR4 [NEBENSAECHLICH] Preis 1.078 | wirtschaftlich | kein Spielbruch.",
+   "hauptrisiko": "[RELEVANT] Palace gewinnt knapp durch ueberdurchschnittliche Effizienz -> Annahme 3 -> Bruch: 2:1 oder 1:0",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://www.sportsmole.co.uk/football/arsenal/preview/crystal-palace-vs-arsenal-prediction-team-news-lineups_611801.html",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Anstoss 19 Uhr GMT, Selhurst Park, moegliche Palace-Elf mit Henderson, Nketiah; Arsenal-Elf nur Vorhersage."
+    },
+    {
+     "id": "S2",
+     "url": "https://khelnow.com/football/crystal-palace-vs-arsenal-preview-premier-league-202612",
+     "datum": "2026-12-26",
+     "art": "UNKLAR",
+     "aussage": "Suchtreffer-Auszug: Palace fuehrte 2:0 und spielte 2:2 gegen Sunderland, sieben Punkte aus Fuehrungen gelassen; Saka verletzt; Arsenal Tabellenfuehrer."
+    },
+    {
+     "id": "S3",
+     "url": "https://www.footballdream.in/blog/crystal-palace-vs-arsenal-gw17-premier-league-2026-27",
+     "art": "UNKLAR",
+     "aussage": "Suchtreffer-Auszug: Palace 38 Gegentore (meiste), Mateta 75 %, Sarr/Timber/Ahanor/Riad out, Mitchell 25 %, Saka-Rueckkehr unklar, Tipp 2:1 Arsenal."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Arsenal or Draw",
+    "quelle": "FAVOURITE",
+    "quote": 1.078,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Marktwechsel: sportlich bester Markt bleibt der FAVOURITE (BESTAETIGT). Wirtschaftlich nicht eingesetzt: Quote 1.078 (Stand 2026-12-27T02:05:08Z) bringt rund 0.08 Nettogewinn je Einheit gegen 1 Einheit Verlust, ein Palace-Sieg kostet den ganzen Einsatz."
+   },
+   "alternativen": [
+    {
+     "markt": "Arsenal to win",
+     "quote": 1.374,
+     "urteil": "Strengere Wette (verliert zusaetzlich jedes Remis); Arsenal L10 mit fuenf Remis in zehn Spielen (Paket-Resultatfolge SSUUUUUNSS), nicht empfohlen."
+    },
+    {
+     "markt": "Arsenal Team Goals Over 0.5",
+     "quote": 1.06,
+     "urteil": "Quote nur im SUPPLEMENT (4 Anbieter), sportlich robust, wirtschaftlich minimal; nicht empfohlen."
+    },
+    {
+     "markt": "Match Total Over 1.5",
+     "quote": 1.167,
+     "urteil": "Rohtabelle; sportlich plausibel, anderes Risiko (0:0, 1:0, 0:1), fuer dieses Urteil nicht geprueft."
+    }
+   ],
+   "luecken": [
+    "Keine bestaetigte Aufstellung (alle PREDICTED), Saka-Status widerspruechlich.",
+    "Beide Elo-Anpassungen nur PARTIAL (LOW_PLAYER_VALUE_COVERAGE), Anpassung Palace +18 bei geschwaechter Mannschaft ist ein Hinweis auf Datenqualitaet.",
+    "Quellen nur Suchtreffer-Auszuege von Vorschau-Seiten, keine unabhaengigen Klub-Quellen, keine Originalseite geoeffnet.",
+    "Kombinationsquoten (Arsenal-Sieg + Over 1.5 = 1.53) nicht tickettauglich geprueft."
+   ],
+   "zeit": {
+    "nr": "03",
+    "match": "Crystal Palace – Arsenal",
+    "anpfiff_utc": "2026-12-27T19:00:00Z",
+    "anpfiff_ch": "20:00",
+    "frist_ch": "19:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-27T07:12:55Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  }
+ ],
+ "publication_id": "2026-12-27_COWORK_0820",
+ "status": "OK",
+ "date": "2026-12-27",
+ "veroeffentlichung": {
+  "eingang_utc": "2026-12-27T07:14:05Z",
+  "eingang_ch": "27.12.2026 08:14:05",
+  "publiziert_utc": "2026-12-27T07:20:03Z",
+  "publiziert_ch": "27.12.2026 08:20:03",
+  "gegencheck_sha256": "3d414c77d018f9e44f164807923bb7657b36034bace726ff91813906b9ae897b",
+  "auftrag_sha256": "24aaf13a518c7426508351be16a4b4053f0e41f9ed51198e3159674f502d6e3d",
+  "paket_sha256": "1dfde9b641b8c7ebe46fdd116e59712b6d811bc6210b1ed54f6d669bd2aad58b",
+  "warnungen": [
+   "Manchester United - Nottingham Forest: Alternative 'Both Teams To Score: No' steht nicht woertlich im Eingabepaket."
+  ]
+ },
+ "master_kontext": {
+  "quelle": "2026-12-27_0219.json",
+  "master_spiele": 3,
+  "ausgeschlossen": [],
+  "spiele": {
+   "ENG2627_b426a300768d": {
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "wettbewerb": "Premier League",
+    "anpfiff_utc": "2026-12-27T19:00:00+00:00",
+    "favourite": "Arsenal or Draw",
+    "stab_rang": 1,
+    "stab_stufe": "HOCH",
+    "stab_score": 60.7,
+    "stab_ampel": "YELLOW"
+   },
+   "ENG2627_11284fc24a83": {
+    "home": "Coventry City",
+    "away": "Chelsea",
+    "wettbewerb": "Premier League",
+    "anpfiff_utc": "2026-12-27T14:00:00+00:00",
+    "favourite": "Match Total Over 1.5",
+    "stab_rang": 2,
+    "stab_stufe": "MITTEL",
+    "stab_score": 49.7,
+    "stab_ampel": "YELLOW"
+   },
+   "ENG2627_d53a232633d0": {
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "wettbewerb": "Premier League",
+    "anpfiff_utc": "2026-12-27T16:30:00+00:00",
+    "favourite": "Both Teams To Score: Yes",
+    "stab_rang": 3,
+    "stab_stufe": "NIEDRIG",
+    "stab_score": 38.5,
+    "stab_ampel": "YELLOW"
+   }
+  }
+ }
+}
