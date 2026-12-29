@@ -1,0 +1,965 @@
+{
+ "schema": "ECOBET_COWORK_GEGENCHECK_V1",
+ "datum": "2026-12-29",
+ "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+ "sitzung": {
+  "start_ch": "2026-12-29 08:09",
+  "ende_ch": "2026-12-29 08:20",
+  "reihenfolge_blind_dann_ecobet": true,
+  "anzahl_suchen": 9,
+  "hinweise": [
+   "Drei Spiele analysiert: Spiel 01 und 03 mit Kern plus Marktprüfung der Alternative (Spiel 03: Over 1.5 vollständig nach 6.7a und 7.1), Spiel 02 mit Kern und gezielter Vertiefung der Hull-Sperren durch zwei Quellen. Keine Spiele nicht analysiert.",
+   "Selbstauskunft anzahl_suchen: 9 WebSearch-Aufrufe plus 5 WebFetch-Abrufe; das Abrufbudget hat die Recherche nicht begrenzt.",
+   "Offene Leitfragen: bestätigte Aufstellungen (Marmoush, Maddison, Mendy, Giles, Stach, City-Torwart); Brighton-Auswärtsprofil gegen Spurs-Heimabwehr ohne Adarabioyo; Evertons Torchance ohne Grealish.",
+   "Reihenfolge blind dann ECOBET für alle drei Spiele eingehalten; im Spiel 01 wurde der H2H-Wert der blinden Eingabe im Blindvotum nicht gewichtet (siehe Lernnotiz).",
+   "Kein Ticket (tickets.json mit leerer Liste und Begründung); nur Hull - Leeds trägt AUSWAHL: JA."
+  ]
+ },
+ "rueckblick": [
+  {
+   "fixture_id": "ENG2627_eda7cc72b4bd",
+   "datum": "2026-12-26",
+   "ursachenklasse": "FACHLICHE_FEHLINTERPRETATION",
+   "analyse": {
+    "warum_bestaetigt": "Ich bestätigte Match Total Under 3.5, weil beide Teams zusammen kaum vier Tore erreichten (L10 Over 3.5 10 %/20 %) und schrieb 'vier Tore brauchen beides'. Das trug nicht: Brighton erzielte vier allein.",
+    "uebersehene_warnsignale": "Brighton Saison 2.0 Tore, Fulham ohne Robinson und L5 xGA 2.14, Vergleichsfall Everton-Fulham 2:2; den 0:4-Pfad hatte ich im Register, aber nur als RELEVANT mit 'kein Hinweis' bewertet, obwohl die Hinweise (Fulham-Abwehr, Brighton-Offensive) schon da waren.",
+    "richtig_erkannt": "Die Fulham-Abwehrschwäche und die Brighton-Torquote hatte ich korrekt benannt; Fulham-Teammärkte (Under 1.5, Under 2.5) gewannen.",
+    "ueberbewertet": "Die Preisaussage 'rund 2.7 Gewinne je Verlust' war nicht falsch, aber BESTAETIGT war für einen offenen Einseitenpfad zu sicher.",
+    "marktwechsel": "Kein Wechsel, FAVOURITE und Empfehlung gleich (Under 3.5, 1.375, VERLOREN); eine robustere Wahl wäre Fulham Team Goals Under 2.5 gewesen, aber bei Quote 1.06 wirtschaftlich zu kurz.",
+    "rang_einordnung": "Rang 2 von 7 (Verwertung 1) war zu hoch: ein Totals-Markt gegen einen torstarken Auswärtsfavoriten hätte VORSICHT verdient."
+   },
+   "muster_schluessel": "UNDER_TOTAL_EINSEITIGER_VIERTORE"
+  },
+  {
+   "fixture_id": "ENG2627_d53a232633d0",
+   "datum": "2026-12-27",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Ich bestätigte BTTS Ja nicht, sondern stufte VORSICHT ein: beide Teams waren in L10 zu 40 % torlos, Forest ohne Wood/McAtee.",
+    "uebersehene_warnsignale": "Keine wesentlichen; die Preislücke der BTTS-Gruppe (A5, 56 % gegen 67 %) hatte ich genannt.",
+    "richtig_erkannt": "Der Nuller einer Seite (R1) war das benannte Hauptrisiko und trat als 2:0 ein.",
+    "ueberbewertet": "Die Rolle von Uniteds Abwehrausfällen (R4) war nebensächlich, das Urteil hing zu Recht am Nuller.",
+    "marktwechsel": "Wechsel auf Match Total Over 1.5 (1.172, GEWONNEN): Obermenge von BTTS Ja, Bilanz sauber begründet; er hat sich bewährt, zahlte aber nur 0.172.",
+    "rang_einordnung": "Rang 3 von 3 war passend, VORSICHT statt FRAGIL ist rückblickend vertretbar, da der Ausweichmarkt trug."
+   },
+   "muster_schluessel": "BTTS_JA_NULLER_EINER_SEITE"
+  },
+  {
+   "fixture_id": "ENG2627_25e57792dd28",
+   "datum": "2026-12-26",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: FRAGIL, weil BTTS Ja an zwei nur BEDINGT tragenden Torannahmen hing (Spurs ohne Simons, Odobert, Sávio).",
+    "uebersehene_warnsignale": "Keine; Bournemouths Auswärtstore in allen zehn Spielen hatte ich als Gegenargument gewogen und verworfen.",
+    "richtig_erkannt": "Kritisches Risiko 'Team bleibt ohne Tor' trat als 1:0 ein; Under 3.5 (1.412) gewann.",
+    "ueberbewertet": "Mein Over 1.5 als geprüfter Markt verlor (1.211) - ein Hinweis, dass auch Ausweichmärkte an einem 1:0 hängen.",
+    "marktwechsel": "Wechsel auf Match Total Under 3.5 gewann; die Bilanz (Spurs-Offensive geschwächt) trug, der Ertrag lag mit 1.412 über dem BTTS-Preis nicht deutlich, aber der Markt war robuster.",
+    "rang_einordnung": "Rang 7 von 7 (Qualität) und Rang 2 (Verwertung) passten zum Ausgang."
+   },
+   "muster_schluessel": "BTTS_JA_NULLER_EINER_SEITE"
+  },
+  {
+   "fixture_id": "ENG2627_14d56276c145",
+   "datum": "2026-12-26",
+   "ursachenklasse": "SPORTLICHE_VARIANZ",
+   "analyse": {
+    "warum_bestaetigt": "VORSICHT statt BESTAETIGT wegen torarmem 1:0-Pfad; das Ergebnis 0:2 liegt im normalen Schwankungsbereich.",
+    "uebersehene_warnsignale": "Keine; Sunderland trotz Ausfällen (Xhaka, Brobbey, Talbi) mit zwei Toren.",
+    "richtig_erkannt": "Evertons Heimform (kein Sieg, ppg 0.4) und Over 1.5 wurden richtig gewichtet, die Empfehlung gewann (1.349).",
+    "ueberbewertet": "Die Ausdünnung des Sunderland-Angriffs wurde überbewertet; die Mannschaft traf trotzdem doppelt, was Rang 6 von 7 zu tief erscheinen lässt.",
+    "marktwechsel": "Kein Wechsel, FAVOURITE und Empfehlung gleich (Over 1.5).",
+    "rang_einordnung": "Rang 6 von 7 (Verwertung 5) war zu tief für einen Markt, der trug; ein Treffer bei guter Begründung, aber ohne Rangbewertung nach Ergebnis zu beurteilen."
+   }
+  },
+  {
+   "fixture_id": "ENG2627_1577e01385a0",
+   "datum": "2026-12-26",
+   "ursachenklasse": "SPORTLICHE_VARIANZ",
+   "analyse": {
+    "warum_bestaetigt": "VORSICHT wegen Hull-Clean-Sheet-Neigung und Liverpool-Ausfällen; das 1:1 liegt im Rahmen.",
+    "uebersehene_warnsignale": "Keine wesentlichen.",
+    "richtig_erkannt": "Hull-Heimdefensive und Liverpool-Probleme als Risiko benannt; Over 1.5 gewann trotzdem mit 1:1.",
+    "ueberbewertet": "Das 1:0-Risiko (R1) wurde eher überbewertet: Rang Verwertung 7 von 7 war zu tief, die Quote 1.139 war kurz, nicht fehlerhaft.",
+    "marktwechsel": "Kein Wechsel, FAVOURITE und Empfehlung gleich; Treffer.",
+    "rang_einordnung": "Rang 5 von 7 und Verwertung 7 von 7 ergaben sich aus kurzer Quote und realem 1:0-Risiko; das Ergebnis bestätigt die Vorsicht nicht, widerlegt sie aber auch nicht."
+   }
+  },
+  {
+   "fixture_id": "ENG2627_75a39d7b44f8",
+   "datum": "2026-12-26",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "VORSICHT: Villa-Teamtore 1-3 ohne Preis und mit Nuller-Risiko; Villa gewann 2:0.",
+    "uebersehene_warnsignale": "Keine; die fehlende Quote (PROVIDER_MARKET_NOT_COVERED) hatte ich als wirtschaftliches Risiko genannt.",
+    "richtig_erkannt": "Risiko 'Villa ohne Tor' trat nicht ein, aber das Fehlen eines Preises und der enge Over-1.5-Preis (1.248) waren korrekt benannt; Over 1.5 gewann.",
+    "ueberbewertet": "Villas Torgefahr war nach 3.0 Toren in L5 eher stärker als meine VORSICHT annahm.",
+    "marktwechsel": "Wechsel auf Match Total Over 1.5 (1.248, GEWONNEN) war nötig, weil der FAVOURITE nicht bepreist war; Bilanz fehlte nicht, der Markt hielt.",
+    "rang_einordnung": "Rang 4 von 7 und Verwertung 6 von 7 passen; ein Treffer ohne Quote des FAVOURITE war wirtschaftlich nicht verwertbar."
+   }
+  },
+  {
+   "fixture_id": "ENG2627_847a6efed37d",
+   "datum": "2026-12-26",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "BESTAETIGT für Ipswich Team Goals Under 2.5 (Obergrenze L10 0.9 Tore); das 0:0 bestätigte die Obergrenze.",
+    "uebersehene_warnsignale": "Keine; Brentford ohne Stammtorhüter erhöhte nur die Torchance, nicht Ipswichs Treffsicherheit.",
+    "richtig_erkannt": "Hauptrisiko 'Ipswich trifft dreimal' trat nicht ein; Empfehlung 1.08 gewann.",
+    "ueberbewertet": "Die Trainerunsicherheit (R2) war nebensächlich; die Torobergrenze hing nicht an ihr.",
+    "marktwechsel": "Kein Wechsel; mein geprüfter Markt Match Total Over 1.5 (1.163) verlor beim 0:0, ein Hinweis auf die Anfälligkeit von Over 1.5 bei einer Torflaute.",
+    "rang_einordnung": "Rang 1 von 7 war passend, aber Verwertung 3: bei 1.08 war der Markt sportlich belastbar, wirtschaftlich zu kurz."
+   }
+  }
+ ],
+ "ranking_qualitaet": [
+  {
+   "rang": 1,
+   "fixture_id": "ENG2627_38ec132e1c43",
+   "urteil": "BESTAETIGT",
+   "kurz": "B:hoch | F:niedrig (Annahme-Fragilität: Hull-Flügelkrise öffnet Leeds) | E:mittel (Hull-Sperren durch zwei Quellen, Leeds-Aufstellung einfach belegt, A7-Lücke harmlos) — vor Tottenham-Brighton, weil die Totalgrenze hier beide Seiten bei 24 % bzw. 12 % Over 3.5 deckt und die Nähe des 4-Tore-Bruchs zum typischen Resultatbild beider Teams (L10 Over 3.5 20 % bzw. 10 %) klar geringer ist als bei Brighton mit zwei 4:0 in Folge."
+  },
+  {
+   "rang": 2,
+   "fixture_id": "ENG2627_18e60e8cb1b7",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Annahme-Fragilität: Brighton-Obergrenze, 4:0 im Eingabestand fehlt) | E:mittel (Spurs-Ausfälle einfach belegt, Brighton-Resultate belegt, H2H nur als Summe) — hinter Hull-Leeds, weil Brighton mit zwei 4:0 und dem Direktvergleich Ø 4.2 Tore den 4-Tore-Pfad stützt; vor Everton-City, weil der FAVOURITE hier kein kritisches Risiko trägt und sein Bruch ein Zwei-Teams-Ereignis bleibt."
+  },
+  {
+   "rang": 3,
+   "fixture_id": "ENG2627_9baa60948770",
+   "urteil": "FRAGIL",
+   "kurz": "B:niedrig | F:hoch (Annahme-Fragilität: Everton-Tor, plus Marktfragilität BTTS) | E:mittel (Evertons 0:2 und Grealish-Ausfall belegt, Torwartfrage einfach) — letzter Rang, weil der BTTS-FAVOURITE an einem belegten kritischen Risiko hängt (zwei der vier Master-Hauptspielstände verlieren ihn) und die Gruppe historisch das Risiko nicht vergütet; ein Ausweichmarkt (Over 1.5) ist robuster, aber dann ein anderer Markt."
+  }
+ ],
+ "ranking_verwertung": [
+  {
+   "rang": 1,
+   "fixture_id": "ENG2627_38ec132e1c43",
+   "markt": "Match Total Under 3.5",
+   "quote": 1.262,
+   "einstufung": "VERTRETBAR",
+   "kurz": "AUSWAHL: JA | Tragender Grund: beide Teams selten über drei Tore (Hull Saison Over 3.5 24 %, Leeds 12 %), Leeds auswärts L5 drei Mal torlos, die beiden letzten Resultate 1:1 und 0:2; Verlustpfade (4:0, 3:1, 2:2, 1:3) geprüft. Wichtigstes Restrisiko: Hull ohne Aussenverteidiger, Leeds mit drei Toren. Quote 1.262 (ODDS, Stand 02:05 UTC), rund vier Gewinne je Verlust, Gruppe historisch 67 % gegen 75 % roh, daher nur vertretbar; kein ungeklärter Master-Konflikt."
+  },
+  {
+   "rang": 2,
+   "fixture_id": "ENG2627_18e60e8cb1b7",
+   "markt": "Match Total Under 3.5",
+   "quote": 1.369,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Sportlich spielbar (VORSICHT), aber der Preis zahlt den realen 4-Tore-Pfad nicht (Brighton zweimal 4:0, Fulham-Brighton 0:4 verlorener Vergleichsfall, Direktvergleich Ø 4.2 Tore). Restrisiko: Brighton drei Tore oder 2:2. Quote 1.369 (ODDS), rund 2.7 Gewinne je Verlust, Gruppenpreis 67 % gegen 75 % roh."
+  },
+  {
+   "rang": 3,
+   "fixture_id": "ENG2627_9baa60948770",
+   "markt": "Match Total Over 1.5",
+   "quote": 1.167,
+   "einstufung": "WENIG_ATTRAKTIV",
+   "kurz": "AUSWAHL: NEIN | Marktwechsel von BTTS Ja (FRAGIL) auf die Obermenge Over 1.5: sportlich robuster, aber bei 1.167 kostet ein 1:0 oder 0:1 rund sechs Gewinne und ist real (Everton L5 ein Tor pro Spiel, City-Rotation, zwei verlorene Over-1.5-Fälle im Rückblick). Quote 1.167 (ODDS, SAFE). Platz hinter Tottenham-Brighton, weil der Ursprungsmarkt FRAGIL ist; ein gewechselter Markt steht nicht höher, nur weil er sicherer wirkt."
+  }
+ ],
+ "anomalien": [
+  {
+   "beschreibung": "Klumpenrisiko: Tottenham - Brighton und Hull - Leeds haben denselben FAVOURITE (Match Total Under 3.5), gleiche Anpfiffzeit, gleiche Master-Ampel YELLOW mit Datenabzug -3 und dieselbe Annahme (Torobergrenze aus Venue-Historie ohne die Resultate vom 26.12.). Gleiche Marktfamilie beweist keine statistische Abhängigkeit zwischen den Spielen, aber ein gemeinsamer Daten- oder Modellfehler (veraltete Torobergrenzen) würde beide treffen.",
+   "fixtures": [
+    "ENG2627_18e60e8cb1b7",
+    "ENG2627_38ec132e1c43"
+   ],
+   "einordnung": "EINZELFALL"
+  },
+  {
+   "beschreibung": "A7 ist in allen drei Spielen ausgelöst: der Master-Eingang endet bei beiden Teams eines Spiels mit dem 19./20.12., das Spiel vom 26.12. fehlt (nur Resultat ergänzt). Gleichförmige Datenlücke; in Tottenham - Brighton (Brighton 4:0) und Everton - City (Everton 0:2) liegt die fehlende Zeile genau auf einem Bruchpfad.",
+   "fixtures": [
+    "ENG2627_18e60e8cb1b7",
+    "ENG2627_38ec132e1c43",
+    "ENG2627_9baa60948770"
+   ],
+   "einordnung": "EINZELFALL"
+  },
+  {
+   "beschreibung": "BTTS-Ja-FAVOURITE in Everton - City: Master-Hauptvariation 0:2 und Randwelt 0:1 verlieren ihn selbst (Spielstände-Abdeckung 2/4), A5 meldet Gruppe 58 % und Preis 55 % gegen 67 %; passt zu den Rückblick-Fällen Tottenham - Bournemouth 1:0 und Manchester United - Forest 2:0 (beide BTTS Ja verloren an einem Nuller).",
+   "fixtures": [
+    "ENG2627_9baa60948770"
+   ],
+   "einordnung": "WIEDERKEHREND",
+   "muster_schluessel": "BTTS_JA_NULLER_EINER_SEITE"
+  }
+ ],
+ "lernnotizen": [
+  {
+   "text": "Under-Total-Märkte gegen torstarke Auswärtsteams nicht mit 'vier Tore brauchen beide Teams' begründen: Brighton schoss am 26.12. (Fulham 0:4) und 20.12. (Ipswich 4:0) allein vier Tore; ein Einseitenpfad zu vier Toren gehört ins Risikoregister. Betrifft ENG2627_eda7cc72b4bd, ENG2627_18e60e8cb1b7.",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "UNDER_TOTAL_EINSEITIGER_VIERTORE"
+  },
+  {
+   "text": "BTTS-Ja-FAVOURITES scheitern in den Rückblick-Fällen an einem Nuller (Tottenham - Bournemouth 1:0, Manchester United - Forest 2:0); heute Everton - City mit gleichem Risiko. Nur Stufe-1-Hinweis aus nicht repräsentativer Auswahl, keine Regel.",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "BTTS_JA_NULLER_EINER_SEITE"
+  },
+  {
+   "text": "Match Total Over 1.5 als Ausweichmarkt verlor im Rückblick bei 1:0 (Tottenham - Bournemouth) und 0:0 (Ipswich - Brentford): ein Obermengen-Wechsel beseitigt das Nuller-Risiko einer Seite, nicht das Torflaute-Risiko. Gilt nur als Beobachtung.",
+   "status": "BEOBACHTUNG"
+  },
+  {
+   "text": "Prozess: Die blinde Eingabe enthält den Direktvergleich (Summenwerte) und die Torquoten; in der Blindnotiz zu Tottenham - Brighton wurde der H2H-Schnitt von 4.2 Toren nicht gewichtet. Blinde Eingabe künftig vollständig auswerten, bevor das Blindvotum notiert wird.",
+   "status": "BEOBACHTUNG"
+  },
+  {
+   "text": "Quoten für Rollenmärkte fehlen teils (Everton - City: nur ODDS/Rohtabelle, Hull - Leeds SAFE nur im Supplement 1.04, Match Goals 1-3 nirgends): Märkte ohne Quote bleiben ungeprüfter Wirtschaftlichkeit; keine Quote erfunden.",
+   "status": "BEOBACHTUNG"
+  }
+ ],
+ "grenzen": [
+  "Alle drei Spiele nur über Vorschauen und Medienberichte (Sports Mole, Sportschau, index.hr, SoccerNews, ESPN-Suchtreffer) geprüft; bestätigte Aufstellungen gibt es zum Zeitpunkt der Analyse (Vormittag, vor 09:00 CH) nicht; Aufstellungsstand bleibt bei jedem Spiel 'voraussichtlich'. Bei Marmoush, Maddison, Mendy, Giles, Stach und dem City-Torwart ist die Lage offen.",
+  "Die Verfügbarkeitsaussagen stammen überwiegend von Sports Mole (einfach belegt); zwei unabhängige Quellen gibt es nur für die Hull-Sperren (index.hr, SoccerNews) und teilweise für Grealish (ESPN Vorsaison). Suchtreffer-Auszüge sind als solche gekennzeichnet.",
+  "Paket meldet eingeschränkt: Quoten-Lücke Hull - Leeds, AGGRESSIVE Match Goals 1-3 (PROVIDER_MARKET_NOT_COVERED); Match Goals 1-3 und 1-4, Teamtore- und Halbzeit-Märkte haben in den anderen Spielen ebenfalls keine Quote. Märkte ohne Quote sind nicht bewertet.",
+  "Einzelresultate früherer Spiele und Direktvergleiche wurden nicht einzeln recherchiert; Aussagen dazu beruhen auf den Summenwerten der Eingabe.",
+  "Quoten stammen aus der frühen Tageserhebung (02:05-02:17 UTC, Kombiquoten 06:30 UTC); Bewegung bis zum Anpfiff ist unbekannt.",
+  "Fehlergedächtnis ist leer; Stufe-1-Hinweise aus dem Rückblick (sieben nicht repräsentative Spiele) dienen nur als Prüfaufträge.",
+  "Spiel-Datei 02 wurde vor der Ablieferung einmal sprachlich korrigiert (Tippfehler in Annahme 3); inhaltlich keine Änderung, siehe PROTOKOLL.md."
+ ],
+ "spiele": [
+  {
+   "fixture_id": "ENG2627_18e60e8cb1b7",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Match Total Under 3.5",
+    "quote": 1.369
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Under 3.5",
+    "begruendung": "Reihenfolge: blinde Eingabe + Recherche (Sports Mole, Stand 27./28.12.), Blindnotiz in ARBEIT.md geschrieben, erst danach die ECOBET-Datei geöffnet. Hauptwelt kontrolliertes, enges Spiel (1:1, 0:1, 1:2, 1:0), Brighton leicht überlegen; Under 3.5 deckt den Korridor 0-3 Tore ab und bricht erst bei 4+ Toren. Hinweis: Den Direktvergleich in der blinden Eingabe (21 Tore in fünf Duellen) habe ich in der Blindnotiz nicht gewichtet; das Blindvotum bleibt trotzdem als abgegeben bestehen."
+   },
+   "hauptwelt": "Brighton (Dritter, beste Abwehr, 2.12 Saisontore) ist leicht überlegen, trifft aber auf ein Spurs-Team, das zuhause hoch presst (PPDA 5.97 L10) und defensiv zuletzt stabil war (L10 0.7 Gegentore, 5 Clean Sheets). Spurs ohne Simons, Odobert, Savio, Mudryk; Marmoush fraglich, Maddison nur dosiert. Erwartet: enges Spiel mit ein bis drei Toren, 1:1, 0:1, 1:2, 1:0 (Brighton-Torschütze ist wahrscheinlicher als Spurs-Doppelpack).",
+   "gegenwelt": "Brighton wiederholt die Muster der beiden 4:0-Siege (Ipswich 20.12., Fulham 26.12.): Pressing-Umschalttore gegen Spurs' hohe Linie ohne Adarabioyo, 3:1 oder 4:0 für Brighton; oder ein offener 2:2-Schlagabtausch, wie es der Direktvergleich nahelegt (21 Tore in fünf Duellen laut Eingabe). Beides liefert vier oder mehr Tore und lässt Under 3.5 verlieren.",
+   "bruchmechanismus": {
+    "beschreibung": "Brighton schiesst drei Tore (3:1, 4:0, 1:3) oder beide Teams treffen je zweimal (2:2): vier oder mehr Tore insgesamt.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Für den Bruch: Brightons zwei letzte Spiele endeten 4:0 (S3, S5), Saison Over 3.5 in 6 von 17 Spielen (Eingabe), Direktvergleich Ø 4.2 Tore (n=5, Eingabe), Spurs ohne Adarabioyo (S2). Dagegen: beide Gegner der 4:0 waren Abstiegskandidaten (Fulham seit 9 Spielen sieglos, Ipswich), Spurs L10 Over 3.5 0 %, Brighton Auswärts-L10 nur ein Spiel über 2.5 (Master-Zusatzmaterial, enthält Europapokal), BTTS Brighton 3/17 und Spurs 6/17 (Eingabe). Ein klarer Hinweis auf den Bruch heute fehlt, die Gegenhinweise sind nicht stärker."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Brighton schiesst auswärts höchstens zwei Tore (Torobergrenze aus der Venue-Historie des Masters gilt weiter).",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Die Venue-Daten des Masters enthalten das 4:0 von Fulham nicht (A7: Spiel fehlt im Eingang). Brighton traf zuletzt zweimal viermal, Hürzeler-Elf spielt im 4-2-3-1 mit Kostoulas, Gómez, Hinshelwood torgefährlich (S3, S5). Gegner waren schwach; Spurs haben zuhause L10 0.9 Gegentore. Deshalb nur bedingt tragfähig.",
+     "quellen": [
+      "S3",
+      "S5",
+      "S1"
+     ]
+    },
+    {
+     "annahme": "Tottenham erzielt höchstens zwei Tore (offensiv ausgedünnt).",
+     "tragfaehig": "JA",
+     "begruendung": "Spurs L5 0.8, L10 1.2 Tore, Saison 1.06; Simons, Odobert, Savio, Mudryk out, Marmoush fraglich (S1, S2). Drei Spurs-Tore wären weit vom Resultatbild.",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "annahme": "Kein offener Schlagabtausch mit beidseitigem Doppeltreffer (2:2) oder 3:1.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Torprofil spricht dagegen (Brighton BTTS 18 %, Spurs 35 % Saison; Clean-Sheet-Quoten 65 % bzw. 41 %), der Direktvergleich (Ø 4.2 Tore, n=5, Eingabe) spricht dafür; Stichprobe klein und Trainer/Kader teils anders.",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "annahme": "Die fehlenden Spiele vom 26.12. (Spurs 1:0, Brighton 4:0) ändern das Masterbild nicht.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Brighton 4:0 hebt Brightons Torbild deutlich (Paket L5: 2.6 Tore), Spurs 1:0 stützt eher Under. Das Master-Zusatzmaterial nennt dies selbst als Bruchmechanismus.",
+     "quellen": [
+      "S3"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[A7 Eingabestand] Tottenham fehlt 1:0 gegen Bournemouth (26.12.), Brighton fehlt 4:0 in Fulham (26.12.), nur Resultate ergänzt, kein xG → Wirkung auf Annahme 1 und 4 (Brighton-Obergrenze). | [Master-Zusatz] Auswärts-L10 Brighton enthält Europapokal und Saisonwechsel, Heimfenster Spurs beginnt im Mai → Wirkung auf Annahme 1, Datenfenster heterogen. | [Elo] ACTIVE, aber Spurs-Gate PARTIAL (LOW_PLAYER_VALUE_COVERAGE), Richtungswechsel Basis -81 → angepasst +77; für Totals richtungsfrei, Lücke bei der Stärke. | [A3] keine strukturierten Verfügbarkeitsdaten im Paket → eigene Recherche (S1, S2) ersetzt das, Aufstellung bleibt unbestätigt. | [Direktvergleich] H2H-Tore (21 in 5) fehlen in der Master-Begründung → Wirkung auf Annahme 3."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Omar Marmoush",
+     "team": "Tottenham Hotspur",
+     "status": "FRAGLICH",
+     "wirkung": "Zweiter Offensivspieler; Spurs-Torgefahr sinkt ohne ihn, stützt Under-Märkte; Fitnesstest laut Vorschau.",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "spieler": "James Maddison",
+     "team": "Tottenham Hotspur",
+     "status": "UNBESTAETIGT",
+     "wirkung": "Kreativspieler, Minuten werden gesteuert, könnte auf der Bank starten; Spurs-Offensive leicht schwächer bei Bankplatz.",
+     "quellen": [
+      "S1",
+      "S6"
+     ]
+    },
+    {
+     "spieler": "Tosin Adarabioyo",
+     "team": "Tottenham Hotspur",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Innenverteidiger fehlt; schwächt Spurs-Abwehr gegen Brightons Tempo, erhöht Brighton-Torchance (Annahme 1).",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Xavi Simons / Wilson Odobert / Savio / Mykhaylo Mudryk",
+     "team": "Tottenham Hotspur",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Offensivpersonal fehlt langfristig; senkt Spurs-Tore, stützt Annahme 2; Master berücksichtigt das über XI-Anpassung (+59.7).",
+     "quellen": [
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Lewis Dunk",
+     "team": "Brighton & Hove Albion",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Abwehrchef fehlt, schwächt Brighton-Defensive; erhöht Spurs-Torchance leicht (Annahme 3).",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "spieler": "Kaoru Mitoma / Malick Yalcouyé / Evan Ferguson",
+     "team": "Brighton & Hove Albion",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Angriffs-/Mittelfeldbreite sinkt; Brighton hat trotzdem zuletzt 4:0 gewonnen, Wirkung auf Totals gering.",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "spieler": "Stefanos Tzimas",
+     "team": "Brighton & Hove Albion",
+     "status": "FRAGLICH",
+     "wirkung": "Reserve im Sturm; keine Marktwirkung.",
+     "quellen": [
+      "S1"
+     ]
+    }
+   ],
+   "momentum": "SPORT: Brighton L5 2.6 Tore/0.8 (Paket, 2 xG-Spiele, xG 2.76), zwei 4:0 in Folge, Platz 3, Europapokal-Belastung (5 Spiele in 21 Tagen); Spurs L5 0.8/1.2, L10 1.2/0.7 (9 xG-Spiele, xG 1.71/0.99), Platz 11, zuletzt 1:0 gegen Bournemouth; Datenbasis Paket n=5/10 und Sportschau/Reuters-Berichte. | ECOBET: Spurs L5 4/5, L10 8/10 (Beleg C), Brighton L5 4/5, L10 7/10; Torfehler Brighton ZU_WENIGE 3, Spurs ZU_WENIGE 3 → Master unterschätzt Brightons Tore wiederholt (MISS Fulham 0:4, Craiova 4:0), n klein. | MODELL: nur Momentaufnahme, keine Entwicklung beurteilbar; Elo-Basis -81 für Spurs, angepasst +77 (Flip), Totals richtungsfrei. | MARKT: Match Under Gruppe 107/148 (72 %), letzte 25: 16/25 (64 %), Zelle 16/22 (73 %), Preis-Treffer 67 % bei roh 75 % impliziert (n=70); Premier League 2.87 Tore/Spiel, Over 2.5 54 %, BTTS 54 %.",
+   "stability_kritik": "Stability Rang 2 von 3, MITTEL, 54 Punkte, Datenabzug -3 (YELLOW); Pfade überlappen (SAFE Spurs Under 2.5). Ich traue ihr bedingt: der Datenabzug bildet das fehlende 4:0 von Brighton nicht als Bruchhinweis ab, und die Master-Ampel nennt CLOSE_PATH_COMPETITION. Kein wesentlicher Konflikt zwischen Stability MITTEL und meinem Urteil VORSICHT; Master und ich bestätigen denselben Markt aus denselben Daten, das ist keine unabhängige Bestätigung.",
+   "profil_hinweise": "WETTBEWERB: Premier League 2.87 Tore/Spiel, Over 2.5 54 %, BTTS 54 %; ECOBET Liga 98/136 (Beleg A). | GRUPPE: Match Under 107/148 (72 %), letzte 25: 16/25; Preis 67 % bei 75 % roh implizit (n=70) → Preis zahlt Risiko historisch knapp nicht. | ZELLE: Match Total Under 3.5 16/22 (Beleg B). | TEAM: Spurs auf das Team 2/2, neutral 7/11; Brighton auf das Team 5/7, gegen das Team 2/3, jeweils kleine Fallzahl (Beleg C). | TYP/KONSTELLATION: Aufstrebender Auswärtsfavorit mit starkem Angriff gegen formschwachen Heim-Underdog mit Personalnot; Vergleichsfälle (Fulham-Brighton 0:4 MISS, Everton-Fulham 2:2 MISS, Tottenham-Arsenal 1:1 HIT) zeigen, dass Under 3.5 bei Teams mit Zweifach-Torpotenzial reißt. | STABILITY: kein Trefferbild nach Stability-Stufe im Paket.",
+   "anomalien": [
+    "Direktvergleich Ø 4.2 Tore (21 Tore in 5 Duellen, Eingabe) ist im Master-Pfad nicht erwähnt; einzelne Beobachtung, Wirkung auf Annahme 3. Einordnung EINZELFALL.",
+    "Paket meldet Elo-Richtungswechsel (Basis Brighton +81 → angepasst Spurs +77) bei Spurs-Gate PARTIAL; für Totals ohne Richtungswirkung, aber starker XI-Zuschlag für Spurs trotz Ausfällen wirkt wenig plausibel. Einordnung EINZELFALL."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (gedaechtnis.md ohne Einträge).",
+    "RUECKBLICK Fulham - Brighton 2026-12-26 (Under 3.5, 0:4) | Stufe 1 | trifft teilweise zu | Gleiche Marktart und gleiches Team: Brighton schoss auswärts allein vier Tore; mein damaliges 'vier Tore brauchen beide Teams' war falsch. Heute berücksichtigt: Brightons Obergrenze nur BEDINGT.",
+    "RUECKBLICK Tottenham - Bournemouth 2026-12-26 | Stufe 1 | nicht prüfbar | BTTS-Fall, anderer Markt; Spurs-Angriff ohne Kreativspieler bestätigt sich als torarm (1:0)."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Brighton trifft drei oder vier Mal (3:1, 4:0) | Annahme 1 | Bruch: 3:0, 3:1, 4:0, 1:3 | Hinweis heute: zwei 4:0 in Folge, Saison Over 3.5 in 6/17 (Eingabe), Spurs ohne Adarabioyo (S2, S3, S5); Gegner waren schwach (Fulham 9 Spiele sieglos)\nR2 [RELEVANT] Offener 2:2-/3:1-Schlagabtausch | Annahme 3 | Bruch: 2:2, 3:1 | Hinweis heute: Direktvergleich Ø 4.2 Tore (Eingabe), aber BTTS Brighton 3/17, Spurs 6/17\nR3 [RELEVANT] Master-Eingabestand ohne 4:0 von Fulham | Annahme 4 | Bruch: Torobergrenze falsch justiert | Hinweis heute: A7 ausgelöst, Master nennt es selbst als Bruchmechanismus\nR4 [NEBENSAECHLICH] Marmoush/Maddison Einsatz | Annahme 2 | Bruch: keiner, stärkere Spurs würden Tore erhöhen aber nicht auf 3+ | Hinweis heute: Fitnesstest offen (S1)\nR5 [NEBENSAECHLICH] Elo-Richtungswechsel | keine Annahme berührt, Totals richtungsfrei (A1)\nVORSICHT statt BESTAETIGT: Das eine Risiko, das den Unterschied macht, ist R1: Brighton hat zuletzt zweimal vier Tore geschossen, und der direkt vergleichbare Fall Fulham-Brighton 0:4 (Under 3.5) ging verloren. Warum nicht stärker (nicht FRAGIL): beide 4:0 kamen gegen sieglose Abstiegskandidaten, Spurs L10 nur 0.7 Gegentore und 0 % Over 3.5, Brighton auswärts L10 nur ein Spiel über 2.5, kein belegter konkreter Bruch heute. Stärkster Einwand gegen VORSICHT: Brighton-Form und Direktvergleich. Antwort: Drei Brighton-Tore plus ein Spurs-Tor müssen zusammenkommen, dafür fehlt ein Heute-Beleg. Verlustresultate Under 3.5: 4:0, 3:1, 2:2, 1:3, 0:4 und höher; PUSH gibt es nicht. Preis 1.369: ein Verlust braucht rund 2.7 Gewinne, die Gruppe zahlte historisch knapp unter dem Preis (67 % gegen 75 % roh). Quote früh am Tag erhoben.",
+   "hauptrisiko": "[RELEVANT] Brighton schiesst drei oder vier Tore (Form 4:0, 4:0) → Annahme 1 → Bruch: 3:1, 4:0 oder 1:3",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://www.sportsmole.co.uk/football/spurs/preview/spurs-vs-brighton-prediction-team-news-lineups_611902.html",
+     "datum": "2026-12-28",
+     "art": "FACHMEDIUM",
+     "aussage": "Vorschau mit Ausfällen beider Teams, voraussichtlichen Aufstellungen, Tabellenlage; Marmoush fraglich, Maddison zurück. Seite abgerufen, Kopie vom 28.12.; voraussichtliche Aufstellung, keine Bestätigung."
+    },
+    {
+     "id": "S2",
+     "url": "https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/marmoush-chances-savio-latest-tottenham-injury-suspension-list-vs-brighton_611852.html",
+     "datum": "2026-12-26",
+     "art": "FACHMEDIUM",
+     "aussage": "Verletztenliste Spurs: Adarabioyo, Savio, Simons, Odobert, Mudryk out; Marmoush leichter Zweifel. Alter drei Tage."
+    },
+    {
+     "id": "S3",
+     "url": "https://www.sportschau.de/fussball/premier-league/spielbericht-fulham-brighton-100.html",
+     "datum": "2026-12-26",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Brighton gewinnt 4:0 bei Fulham, dritter Sieg in Folge, vorher 4:0 gegen Ipswich."
+    },
+    {
+     "id": "S4",
+     "url": "https://www.thestar.com.my/sport/football/2026/12/27/soccer-ruthless-brighton-show-they-belong-at-the-top-after-4-0-win-over-fulham",
+     "datum": "2026-12-27",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug (Reuters): Hinshelwood trifft doppelt beim 4:0 in Fulham; Brighton Zweiter. Gleiche Tatsache wie S3, keine unabhängige Zusatzquelle."
+    },
+    {
+     "id": "S5",
+     "url": "https://www.bbntimes.com/society/brighton-vs-ipswich-diego-gomez-double-lifts-brighton-to-third-with-4-0-win",
+     "datum": "2026-12-20",
+     "art": "UNKLAR",
+     "aussage": "Suchtreffer-Auszug: Brighton schlägt Ipswich 4:0, Gómez trifft doppelt; Ipswich 35 Spiele ohne Clean Sheet."
+    },
+    {
+     "id": "S6",
+     "url": "https://www.sportsmole.co.uk/football/spurs/predicted-lineups/could-maddisons-minutes-be-managed-how-spurs-could-line-up-against-brighton_611904.html",
+     "datum": "2026-12-28",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Maddisons Minuten könnten gesteuert werden, Bank möglich; Marmoush mit Fitnesstest."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Match Total Under 3.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.369,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "Kein Marktwechsel; der FAVOURITE bleibt der beste geprüfte Markt, ist aber wirtschaftlich nicht einzusetzen: Preis 1.369 bei realem 4-Tore-Pfad (Brighton 4:0, 4:0; Fall Fulham-Brighton 0:4 verloren), Gruppenpreis historisch 67 % gegen 75 % roh implizit. Alternativen geprüft: Tottenham Hotspur Team Goals Under 2.5 (1.12 SUPPLEMENT) ist sportlich robuster, zahlt rund 8 Gewinne je Verlust nicht; Both Teams To Score: No (2.198) bricht bei 1:1, 1:2, 2:1 und liegt mitten in meiner Hauptwelt."
+   },
+   "alternativen": [
+    {
+     "markt": "Tottenham Hotspur Team Goals Under 2.5",
+     "quote": 1.12,
+     "urteil": "Sportlich robust (Spurs L5 0.8 Tore), aber Preis rund acht Gewinne je Verlust; wirtschaftlich zu kurz."
+    },
+    {
+     "markt": "Both Teams To Score: No",
+     "quote": 2.198,
+     "urteil": "Torprofil stützt (Brighton BTTS 18 %), aber 1:1 und 1:2 liegen in meiner Hauptwelt; nicht vollständig geprüft, keine Empfehlung."
+    },
+    {
+     "markt": "Match Total Over 1.5",
+     "quote": 1.237,
+     "urteil": "Bricht bei 0:0, 1:0, 0:1; Spurs L10 Over 1.5 80 %, Brighton 60 %; Preis kurz, keine bessere Lage als der FAVOURITE."
+    },
+    {
+     "markt": "First Half Under 1.5",
+     "quote": 1.44,
+     "urteil": "Nicht im neutralen Marktuniversum, Master-AGGRESSIVE; Brighton Auswärts L10 sechsmal torlos zur Pause (Master), nicht eigenständig geprüft."
+    },
+    {
+     "markt": "Match Goals 1-3",
+     "quote": null,
+     "urteil": "Keine Quote im Paket (nicht verfügbar)."
+    }
+   ],
+   "luecken": [
+    "Aufstellungen unbestätigt: nur voraussichtliche Elf (Sports Mole), Marmoush und Maddison offen.",
+    "Alle Verfügbarkeitsaussagen stammen von Sports Mole (einfach belegt), keine zweite unabhängige Originalquelle geöffnet.",
+    "Direktvergleich nur als Summenwerte (n=5) in der Eingabe, Einzelresultate nicht recherchiert.",
+    "A8 Master-Anomalie nicht prüfbar, eigene Prüfung nur auf Datenebene.",
+    "Quoten früh am Tag erhoben, mögliche Bewegung bis Anpfiff unbekannt."
+   ],
+   "zeit": {
+    "nr": "01",
+    "match": "Tottenham Hotspur – Brighton & Hove Albion",
+    "anpfiff_utc": "2026-12-29T19:30:00Z",
+    "anpfiff_ch": "20:30",
+    "frist_ch": "20:00",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-29T07:18:40Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "ENG2627_38ec132e1c43",
+   "status": "ANALYSIERT",
+   "urteil": "BESTAETIGT",
+   "favourite": {
+    "markt": "Match Total Under 3.5",
+    "quote": 1.262
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Under 2.5",
+    "begruendung": "Reihenfolge: blinde Eingabe + Recherche (Sports Mole, Stand 27.12.), Blindnotiz in ARBEIT.md, dann erst die ECOBET-Datei. Hauptwelt eng und torarm (1:1, 1:0, 0:1, 0:0): Leeds hat mehr Ball, spielt auswärts aber nur 0.8 Tore (3 von 5 L5 torlos), Hull kompakt im 5-3-2 mit neun ungeschlagenen Heimspielen. Under 2.5 bildete diese Hauptwelt am genauesten ab, bricht aber schon bei 2:1/1:2, die in beiden Teams real sind (Hull L10 Over 2.5 30 %, Leeds 40 %). Der Master wählt die breitere Linie 3.5; sie ist eine Obermenge meines Blindmarkts."
+   },
+   "hauptwelt": "Leeds (Elo-Favorit, ruhiger Ballbesitz, Ampadu zurück) kontrolliert, findet gegen ein improvisiertes Hull-Flügelspiel aber nur ein bis zwei Tore; Hull steht kompakt im 5-3-2, verteidigt zuhause (neun Heimspiele ungeschlagen) und kontert über Belloumi, Thomas, Cho. Erwartet: 1:1, 0:1, 1:0, 2:1, 0:0, also null bis drei Tore.",
+   "gegenwelt": "Hull ohne jeden gelernten Aussenverteidiger (Norton-Cuffy und Gourna-Douath gesperrt, Coyle, Targett, Stroud out, Giles fraglich, Mendy angeschlagen) wird über die Flügel aufgerissen; Leeds trifft drei Mal (3:1, 3:0) oder es kommt zum 2:2, weil Hull-Wingbacks Belloumi und Thomas offensiv kippen. Vier oder mehr Tore wären nötig, um den FAVOURITE zu kippen.",
+   "bruchmechanismus": {
+    "beschreibung": "Leeds nutzt die improvisierte Hull-Defensive für drei Tore oder beide Teams treffen je zweimal: vier oder mehr Tore (3:1, 2:2, 4:0, 1:3).",
+    "heute_relevant": "NIEDRIG",
+    "begruendung": "Für den Bruch: Hull-Aussenverteidigerkrise (zwei Quellen, S1, S4, S5), Hull xGA 1.7 gegen 1.0 Gegentore (Defensive über Soll), 16-20 Schüsse gegen. Dagegen: Leeds Saison nur 12 % Over 3.5, L5 0.6 torlos, auswärts nur ein Sieg aus acht (S1), Hull Saison 24 % Over 3.5 und Angriff ohne McBurnie; vier Tore brauchen praktisch einen Doppeltreffer beider Seiten oder drei Leeds-Tore."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Leeds erzielt auswärts höchstens zwei bis drei Tore, kein Torfestival trotz Hulls Flügelproblemen.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Leeds L10 1.3 Tore, auswärts 0.8 (Master), L5 drei von fünf torlos; Hull ohne Aussenverteidiger erhöht die Chancenzahl (xG Leeds L10 1.74). Bedingt, weil Hulls Defensive über Soll läuft und Leeds' Sturm (Calvert-Lewin, Okafor, Wilson) ohne Stach und Aaronson dünn ist.",
+     "quellen": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "annahme": "Hull erzielt höchstens zwei Tore (kein Heim-Doppelschlag über 2).",
+     "tragfaehig": "JA",
+     "begruendung": "Hull Saison 1.35 Tore, L5 1.4; McBurnie out; Heimdaten: sechs von acht unter vier Tore (Master). Leeds L10 nur 0.8 Gegentore.",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "annahme": "Der Eingabestand ohne die Resultate vom 26.12. (Hull 1:1 gegen Liverpool, Leeds 0:2 in Villa) verfälscht das Torbild nicht.",
+     "tragfaehig": "JA",
+     "begruendung": "Beide fehlenden Resultate (1:1, 0:2) bestätigen das torarme Bild; kein Hinweis auf höhere Torzahlen.",
+     "quellen": [
+      "S1"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "JA",
+    "befund": "[A7 Eingabestand] Hull fehlt 1:1 gegen Liverpool, Leeds fehlt 0:2 in Aston Villa (beide 26.12., nur Resultat) → stützt Annahme 3, beide Resultate torarm. | [A3 Verfügbarkeit] Paket hat keine strukturierten Verfügbarkeitsangaben, Master kennt die Hull-Sperren (Norton-Cuffy, Gourna-Douath) laut Blind-Eingabe bereits als SUSPENDED; XI-Anpassung Hull -41 deckt das teilweise ab → Lücke, eigene Recherche S1, S4, S5. | [Master-Zusatz] Hull-Heimfenster nur acht Spiele, Leeds-Auswärtsfenster über Saisonwechsel → Annahme 1 etwas weniger belastbar. | [Elo] ACTIVE, READY/READY, XI-Anpassung zugunsten Leeds +67; für Totals richtungsfrei."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Brooke Norton-Cuffy",
+     "team": "Hull City",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Gesperrt (fünfte Gelbe); einziger gelernter Aussenverteidiger, Hull-Flügel wird improvisiert, erhöht Leeds-Torchance (Annahme 1).",
+     "quellen": [
+      "S1",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "spieler": "Lucas Gourna-Douath",
+     "team": "Hull City",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Gesperrt; Hjerto-Dahl oder Mouzakitis ersetzen, Mittelfeld etwas weniger zweikampfstark.",
+     "quellen": [
+      "S1",
+      "S4"
+     ]
+    },
+    {
+     "spieler": "Nobel Mendy",
+     "team": "Hull City",
+     "status": "FRAGLICH",
+     "wirkung": "Hamstring, gegen Liverpool ausgewechselt; Innenverteidiger, Vertreter Herrington (5-3-2).",
+     "quellen": [
+      "S1",
+      "S4",
+      "S5"
+     ]
+    },
+    {
+     "spieler": "Ryan Giles",
+     "team": "Hull City",
+     "status": "FRAGLICH",
+     "wirkung": "Wadenproblem, letzter gelernter Linksverteidiger; bei Ausfall spielen Belloumi/Thomas als Wingbacks.",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Lewie Coyle / Matt Targett / Elliot Stroud / Oli McBurnie",
+     "team": "Hull City",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Drei Aussenverteidiger und der Stammstürmer fehlen; schwächt Hull-Defensive und -Angriff, wirkt auf beide Seiten des Totals.",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Ethan Ampadu",
+     "team": "Leeds United",
+     "status": "VERFUEGBAR",
+     "wirkung": "Kapitän zurück nach Sperre; stabilisiert Leeds-Mittelfeld, eher unter-freundlich.",
+     "quellen": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Anton Stach",
+     "team": "Leeds United",
+     "status": "FRAGLICH",
+     "wirkung": "Rippenverletzung, Tanaka ersetzt; Leeds-Kreativität etwas geringer.",
+     "quellen": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Gabriel Gudmundsson",
+     "team": "Leeds United",
+     "status": "FRAGLICH",
+     "wirkung": "Adduktoren; Linksverteidigung, Bard als Ersatz; geringe Totalwirkung.",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "spieler": "Brenden Aaronson / Mateo Joseph",
+     "team": "Leeds United",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Langzeitausfälle, im Paket enthalten; Leeds-Angriff schmaler, stützt Under.",
+     "quellen": [
+      "S1"
+     ]
+    }
+   ],
+   "momentum": "SPORT: Hull L5 1.4 Tore/0.8 Gegentore (4 xG-Spiele: xG 1.18/1.55, Defensive über Soll), L10 1.5/1.0, neun Heimspiele ungeschlagen; Leeds L5 1.0/1.0 (xG 1.72/1.09), L10 1.3/0.8, auswärts ein Sieg aus acht (S1); Fallzahl n=5/10, xG nur 4 bzw. 9 Spiele. | ECOBET: Hull L5 5/5, L10 8/10 (Beleg C), Leeds L5 5/5, L10 8/10; Hull Torfehler ZU_WENIGE 2, Leeds ZU_VIELE 1 (Chelsea 1:4); beide Teams aktuell gut lesbar. | MODELL: nur Momentaufnahme, keine Entwicklung beurteilbar; Elo Basis Leeds +136, angepasst +203 (gleiche Richtung, kein Flip), beide ACTIVE; Totals richtungsfrei. | MARKT: Match Under Gruppe 107/148 (72 %), letzte 25 16/25 (64 %), Zelle 16/22 (73 %); Preis-Treffer 67 % gegen roh 75 % (n=70); Premier League 2.87 Tore/Spiel, Over 2.5 54 %, BTTS 54 %.",
+   "stability_kritik": "Stability Rang 1 von 3, MITTEL, 54.4 Punkte, Datenabzug -3 (YELLOW). Sie trägt hier mässig: Index-Unterschied zu Spiel 01 (54.0) ist minimal, die Master-Ampel nennt CLOSE_PATH_COMPETITION. Mein Urteil BESTAETIGT liegt über der Stufe MITTEL, weil der Datenabzug (-3) marktirrelevant ist und die Hull-Sperren meinen Bruchpfad nur bedingt öffnen. Kein wesentlicher Konflikt; Master und ich nutzen dieselben Daten, die Übereinstimmung ist keine doppelte Bestätigung.",
+   "profil_hinweise": "WETTBEWERB: Premier League 2.87 Tore/Spiel, Over 2.5 54 %, BTTS 54 %; ECOBET 98/136 (Beleg A). | GRUPPE: Match Under 107/148 (72 %), Preis 67 % bei 75 % roh (n=70), Preis historisch knapp nicht vergütet. | ZELLE: Match Total Under 3.5 16/22 (Beleg B). | TEAM: Hull neutral 6/6, gegen das Team 3/7, auf das Team keine Fälle; Leeds auf das Team 2/2, neutral 5/6, alles Beleg C. | TYP/KONSTELLATION: Heimaussenseiter mit Personalnot im Defensivblock gegen ruhigen, auswärts torarmen Favoriten; Vergleichsfälle (Leeds-Fulham 3:0 HIT, Everton-Fulham 2:2 MISS) zeigen, dass der Markt bei offenen Spielen mit 2:2 reisst. | STABILITY: kein Trefferbild nach Stability-Stufe im Paket.",
+   "anomalien": [
+    "Hull-Aussenverteidigerkrise (zwei Quellen) ist im Master-Text nicht ausdrücklich genannt; Wirkung auf Annahme 1, aber Leeds-Auswärtstorbilanz hält dagegen. Einordnung EINZELFALL.",
+    "Hull-Defensive läuft über Soll (1.0 Gegentore gegen xGA 1.7, 16-20 Schüsse gegen); Master nennt es selbst. Einordnung EINZELFALL."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (gedaechtnis.md ohne Einträge).",
+    "RUECKBLICK Aston Villa - Leeds 2026-12-26 | Stufe 1 | nicht prüfbar | Leeds 0:2 ohne Tor stützt das Leeds-Auswärtsbild; keine Ursache heute vergleichbar.",
+    "RUECKBLICK Hull City - Liverpool 2026-12-26 | Stufe 1 | trifft zu | Hull zuhause 1:1, Heimspiele mit wenig Toren; zeigt Hulls Heimspiele als torarm, stützt die Lage."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [RELEVANT] Hull-Flügelnot öffnet Leeds für drei Tore (3:1, 4:0) | Annahme 1 | Bruch: 3:0 reicht nicht, 3:1, 4:0 oder 4:1 verliert | Hinweis heute: keine gelernten Aussenverteidiger, Mendy angeschlagen (S1, S4, S5); aber Leeds L5 drei Mal torlos\nR2 [RELEVANT] 2:2-Schlagabtausch | Annahme 1 und 2 | Bruch: 2:2, 3:1 | Hinweis heute: Hull xGA 1.7 und Leeds xG 1.7, beide Resultate zuletzt aber torarm (1:1, 0:2)\nR3 [NEBENSAECHLICH] Eingabestand ohne 26.12. | Annahme 3 | Bruch: keiner, beide Resultate sprechen für Under | Hinweis heute: A7\nR4 [NEBENSAECHLICH] Stach/Gudmundsson/Okafor offen | Annahme 1 | Bruch: schwächerer Leeds-Angriff stützt Under | Hinweis heute: Quelle S1/S3\nR5 [NEBENSAECHLICH] Elo-Anpassung zugunsten Leeds | keine Annahme berührt, Totals richtungsfrei (A1)\nBESTAETIGT: Das benannte Hauptrisiko R1 wiegt nicht stärker, weil vier Tore praktisch zwei Dinge brauchen: Leeds drei Mal oder Hull zweimal plus Leeds zweimal; Leeds blieb in drei von fünf L5-Spielen ohne Tor, Hull zweimal torlos in zehn, die beiden jüngsten Resultate (1:1, 0:2) waren torarm, Over 3.5 liegt bei Hull 24 %, bei Leeds 12 % (Saison, Eingabe). Zwei unabhängige Quellen bestätigen die Hull-Sperren, offene Fragen (Giles, Mendy, Stach) berühren die Totalgrenze nur am Rand. Stärkster Einwand gegen BESTAETIGT: Hull ohne jeden gelernten Aussenverteidiger und defensiv über Soll. Antwort: Dann ist Leeds' erstes und zweites Tor wahrscheinlicher, Under 3.5 lässt aber drei Tore zu (z. B. 0:3, 1:2, 2:1). Marktprüfung 6.7a: Gewinn bei 0 bis 3 Toren, Verlust bei 4:0, 3:1, 2:2, 1:3, 0:4 und mehr, kein PUSH. Preis 1.262: rund vier Gewinne je Verlust (Nettogewinn 0.262); die Gruppe zahlte historisch 67 % gegen roh 75 %, daher nur VERTRETBAR. Alternativen: Under 2.5 (1.73) ist eine strengere Teilmenge (bricht auch bei 2:1, 1:2), keine bessere Prognose; Hull Team Goals Under 2.5 (1.04 SUPPLEMENT) zahlt rund 25 Gewinne je Verlust nicht.",
+   "hauptrisiko": "[RELEVANT] Hull ohne Aussenverteidiger öffnet Leeds für drei Tore → Annahme 1 → Bruch: 3:1, 4:0 oder 2:2",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://www.sportsmole.co.uk/football/hull-city/preview/hull-city-vs-leeds-prediction-team-news-lineups_611875.html",
+     "datum": "2026-12-27",
+     "art": "FACHMEDIUM",
+     "aussage": "Vorschau Hull-Leeds: Hull-Ausfälle und Sperren, Leeds-Rückkehrer Ampadu, Stach fraglich, Leeds auswärts ein Sieg aus acht. Abgerufene Kopie, voraussichtliche Aufstellung."
+    },
+    {
+     "id": "S2",
+     "url": "https://www.sportsmole.co.uk/football/hull-city/predicted-lineups/triple-blow-triple-change-how-hull-could-line-up-against-leeds_611877.html",
+     "datum": "2026-12-27",
+     "art": "FACHMEDIUM",
+     "aussage": "Hull: Gourna-Douath und Norton-Cuffy gesperrt, Coyle, Targett, Stroud, McBurnie out, Mendy und Giles fraglich; voraussichtlich 5-3-2 mit Thomas und Belloumi als Wingbacks."
+    },
+    {
+     "id": "S3",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/predicted-lineups/ampadu-returns-okafor-call-how-leeds-could-line-up-against-hull_611879.html",
+     "datum": "2026-12-27",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Ampadu kehrt aus Sperre zurück, Stach mit Rippenproblem zweifelhaft, Tanaka neben Ampadu; Okafor möglicherweise vor Longstaff."
+    },
+    {
+     "id": "S4",
+     "url": "https://www.index.hr/sport/clanak/jakirovicev-novi-nemoguci-zadatak/2872965.aspx",
+     "datum": "2026-12-27",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Norton-Cuffy und Gourna-Douath mit fünften Gelben gesperrt gegen Leeds, Mendy musste verletzt vom Platz. Unabhängige Zweitquelle zur Sperre."
+    },
+    {
+     "id": "S5",
+     "url": "https://www.soccernews.com/prediction-hull-city-vs-leeds-united/410733/",
+     "datum": "2026-12-28",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Norton-Cuffy gesperrt, Mendy voraussichtlich ausgefallen; Prognose Unentschieden."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Match Total Under 3.5",
+    "quelle": "FAVOURITE",
+    "quote": 1.262,
+    "quote_quelle": "ODDS",
+    "einstufung": "VERTRETBAR",
+    "skip_art": "KEIN_SKIP",
+    "warum_nicht_favourite": "Kein Marktwechsel: der empfohlene Markt ist der FAVOURITE. Eigener Blindmarkt Match Total Under 2.5 (1.73, ROHTABELLE) ist die strengere Teilmenge und bricht zusätzlich bei 2:1 und 1:2; höherer Preis, aber keine bessere Prognose, daher kein Wechsel."
+   },
+   "alternativen": [
+    {
+     "markt": "Match Total Under 2.5",
+     "quote": 1.73,
+     "urteil": "Teilmenge des FAVOURITE, bricht zusätzlich bei 2:1, 1:2 und 3:0; strengere Wette, nicht empfohlen."
+    },
+    {
+     "markt": "Hull City Team Goals Under 2.5",
+     "quote": 1.04,
+     "urteil": "Sportlich sehr robust, Preis rund 25 Gewinne je Verlust nicht vergütet; wirtschaftlich nicht sinnvoll."
+    },
+    {
+     "markt": "Match Total Over 1.5",
+     "quote": 1.326,
+     "urteil": "Bricht bei 0:0, 1:0, 0:1; beide Teams L5 Over 1.5 80-100 %, Leeds auswärts jedoch dreimal torlos; kein Vorteil gegenüber dem FAVOURITE."
+    },
+    {
+     "markt": "Both Teams To Score: No",
+     "quote": 1.845,
+     "urteil": "Leeds BTTS 18-20 %, Hull 53-60 %; bricht bei 1:1 und 2:1, die in meiner Hauptwelt liegen; nicht empfohlen."
+    },
+    {
+     "markt": "Match Goals 1-3",
+     "quote": null,
+     "urteil": "Keine Quote im Paket (PROVIDER_MARKET_NOT_COVERED), nicht verfügbar."
+    }
+   ],
+   "luecken": [
+    "Aufstellungen unbestätigt; Mendy, Giles, Stach, Gudmundsson, Okafor offen.",
+    "Verfügbarkeitsaussagen im Kern von Sports Mole, Sperren durch zwei Quellen (S4, S5) gestützt; Originalquelle der Klubs nicht geöffnet.",
+    "A8 Master-Anomalie nicht prüfbar; keine eigene Anomalie ausser Hull-Flügelkrise gefunden.",
+    "Hull-Heimprofil nur acht Spiele, Leeds-Auswärtsfenster über Saisonwechsel (Master).",
+    "Quoten früh am Tag erhoben (02:05 UTC), Bewegung bis Anpfiff unbekannt."
+   ],
+   "zeit": {
+    "nr": "02",
+    "match": "Hull City – Leeds United",
+    "anpfiff_utc": "2026-12-29T19:30:00Z",
+    "anpfiff_ch": "20:30",
+    "frist_ch": "20:00",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-29T07:18:40Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  },
+  {
+   "fixture_id": "ENG2627_9baa60948770",
+   "status": "ANALYSIERT",
+   "urteil": "FRAGIL",
+   "favourite": {
+    "markt": "Both Teams To Score: Yes",
+    "quote": 1.618
+   },
+   "blind": {
+    "ki_top_markt": "Match Total Over 1.5",
+    "begruendung": "Reihenfolge: blinde Eingabe + Recherche (Sports Mole, Stand 27./28.12.), Blindnotiz in ARBEIT.md, dann erst die ECOBET-Datei. Hauptwelt: City dominiert und gewinnt mit ein bis drei Toren, Everton kommt über Umschalten und Standards zu höchstens einem Tor (0:2, 1:2, 1:3). Over 1.5 trägt diese Welt auch bei Everton-Nuller (0:2, 0:3) und bricht nur bei 0:0, 1:0, 0:1; BTTS Ja hätte ich blind nicht gewählt, weil es an einem Everton-Tor hängt, das ich nur als bedingt sah (Form 0.2 Punkte je Spiel in L5, Grealish nicht spielberechtigt)."
+   },
+   "hauptwelt": "City (Elo +210, xG L10 2.09 gegen 1.16) kontrolliert das Spiel gegen ein formschwaches Everton (drei Niederlagen in Serie, 0:2 gegen Sunderland zuhause, L10 nur 0.72 npxG). Everton ohne Grealish (nicht spielberechtigt) und Nørgaard hat Umschaltmomente und Standards. Erwartet: City-Sieg mit zwei bis drei Toren, Everton null oder ein Tor; 0:2, 1:2, 0:1 (Master-Hauptvariation 0:2 gehört dazu).",
+   "gegenwelt": "Everton hält wie in den meisten Heimspielen unter Moyes mit, trifft einmal (Ndiaye, Dewsbury-Hall, Standards) und City verwirft Chancen und spielt Rotation (Torwart Rulli statt Donnarumma, fünf Spiele in 21 Tagen): 1:1, 2:2, 2:1. Für BTTS Ja reicht schon dieses eine Everton-Tor.",
+   "bruchmechanismus": {
+    "beschreibung": "Everton bleibt ohne Tor (0:1, 0:2, 0:3): jede Variante mit City-Sieg und Everton-Nuller verliert BTTS Ja, ebenso 0:0.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Für den Bruch: Everton 0:2 gegen Sunderland vor drei Tagen ohne Tor (Eingabe), L10 npxG 0.72 gegen xG 1.37, Torquote 1.0 pro Spiel, Grealish nicht einsetzbar (S1, S3), Sports Mole erwartet 0:2 (S1), Master nennt 0:2 selbst als PRIMARY_VARIATION; City-Clean-Sheet in 6 von 19 Auswärtsspielen (Master). Dagegen: Everton traf in 16 von 19 Heimspielen (Master), City kassierte in 9 von 10 Spielen, Donnarumma gilt als fehleranfällig (S2), BTTS L5 bei beiden 80 %."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Everton erzielt gegen City mindestens ein Tor (zuhause, ein Tor ist realistisch).",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Eingabe: Everton Saison zu 29 % torlos, L10 30 %, zuletzt 0:2 zuhause ohne Tor; npxG L10 nur 0.72, Grealish nicht spielberechtigt, Barry mit vielen vergebenen Grosschancen (S1). Für ein Tor sprechen die Master-Heimzahlen (16/19 getroffen), die höhere City-Gegentorquote und der Torwartwechsel. Mit der Datenlücke 26.12. (0:2) nur bedingt tragfähig.",
+     "quellen": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    },
+    {
+     "annahme": "City erzielt auswärts mindestens ein Tor.",
+     "tragfaehig": "JA",
+     "begruendung": "City traf in 18 von 19 Auswärtsspielen (Master), Saison torlos nur 6 %, L10 xG 2.09; Everton L5 2.0 Gegentore. City-Rotation (Torwart) betrifft die Offensive kaum.",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "annahme": "Das Master-Bild ohne die Resultate vom 26.12. (Everton 0:2 gegen Sunderland, City 2:1 in Newcastle) ist noch gültig.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Everton-Nuller ist genau das Bruchmuster; der Master kennt das Resultat nur als fehlende Zeile (A7). City-Sieg in Newcastle nach Donnarumma-Fehler (S2) stützt BTTS-Neigung bei City-Spielen, ändert aber nichts an Evertons Torproblem.",
+     "quellen": [
+      "S1"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[A7 Eingabestand] Everton fehlt 0:2 gegen Sunderland (26.12.), City fehlt 2:1 in Newcastle, nur Resultate, kein xG → Wirkung auf Annahme 1 und 3: Everton-Nuller ist die Bruchvariante. | [Elo] ACTIVE, beide Teams PARTIAL (LOW_PLAYER_VALUE_COVERAGE), XI-Anpassung +15 für City; BTTS ist richtungsfrei, aber die Stärkebasis ist weniger belastbar. | [A3 Verfügbarkeit] keine strukturierten Angaben im Paket; eigene Recherche: Grealish nicht spielberechtigt (S1, S3), Nørgaard out, Garner zurück, Donnarumma evtl. nicht im Tor (S1, S2) → Torwartwechsel nicht im Master. | [A5 ausgelöst] BTTS-Ja-Gruppe 40/69 (58 %), Preis 55 % bei 67 % roh → Wirkung auf Annahme 1 (Historie, kein Spielbefund). | [Master-Zusatz] Heimfenster Everton beginnt in der Vorsaison, Auswärtsfenster City gemischt (Europa), PPDA lückenhaft."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Jack Grealish",
+     "team": "Everton",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Leihspieler, gegen Stammverein City nicht spielberechtigt; Evertons Hauptkreativer fehlt, Ndiaye und Dewsbury-Hall tragen das Spiel; schwächt Annahme 1.",
+     "quellen": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Christian Nørgaard",
+     "team": "Everton",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Achillessehne bis März/April; Mittelfeldschutz geringer, erhöht City-Chancen eher als Evertons Torgefahr.",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "spieler": "James Garner",
+     "team": "Everton",
+     "status": "VERFUEGBAR",
+     "wirkung": "Zurück aus Gelbsperre; stabilisiert Mittelfeld, leicht positiv für Everton-Spielaufbau.",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "spieler": "Gianluigi Donnarumma",
+     "team": "Manchester City",
+     "status": "FRAGLICH",
+     "wirkung": "Nach vier Torfehlern möglicherweise draussen, Rulli im Tor; Everton-Torchance leicht höher, unklar.",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Mateo Kovacic",
+     "team": "Manchester City",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Einziger City-Ausfall; Mittelfeldrotation, geringe Wirkung auf Totals oder BTTS.",
+     "quellen": [
+      "S1"
+     ]
+    }
+   ],
+   "momentum": "SPORT: Everton L5 1.0 Tore/2.0 Gegentore, ppg 0.2 (4 xG-Spiele: xG 1.67/2.03), L10 1.0/1.8, npxG L10 0.72 (9 xG-Spiele), drei Niederlagen in Serie, sieben Ligaspiele ohne Sieg (S1); City L5 1.8/1.6 (3 xG-Spiele: xG 2.65/1.34), L10 1.7/1.6 (7 xG-Spiele: 1.98/1.20), drei Siege in Folge in allen Wettbewerben (S1). | ECOBET: Everton L5 4/5, L10 8/10, gegen das Team 5/5, Torfehler ZU_VIELE 2; City L5 5/5, L10 8/10, auf das Team 6/10, vier MISS bei City-Teamtoren und -Resultat (Beleg C, n klein); Master liest City-Torzahlen unzuverlässig. | MODELL: nur Momentaufnahme, keine Entwicklung beurteilbar; Elo Basis +195, angepasst +210 für City (gleiche Richtung), beide Teams Gate PARTIAL. | MARKT: BTTS Ja Gruppe 40/69 (58 %), letzte 25: 12/25 (48 %), Zelle 2/13 (Beleg B, sehr klein), Preis-Treffer 55 % bei roh 67 % (n=42); Premier League BTTS 54 %, 2.87 Tore pro Spiel.",
+   "stability_kritik": "KONFLIKT: Master wählt BTTS Ja mit Stability MITTEL 40.7 (Rang 3 von 3, Marktklasse SPEZIFISCH, Abdeckung der Spielstände nur 2/4), ich stufe FRAGIL | GEGENBELEG: zwei der vier wahrscheinlichsten Master-Spielstände (0:2 als PRIMARY_VARIATION, 0:1) verlieren BTTS selbst; Everton blieb am 26.12. zuhause ohne Tor, L10 npxG 0.72; A5 meldet 58 % Treffer und Preis 55 % gegen 67 %. Für BTTS sprechen City 9 Gegentorspiele in 10 und Everton 16 Tore in 19 Heimspielen (Master) | AUFGELOEST: Die Differenz geht auf Annahme 1 (Everton-Tor) und die geringe Spielstände-Abdeckung zurück, nicht auf einen Datenfehler; die Stability bleibt für mich plausibel niedrig, der Datenabzug -3 ist marktrelevant (Everton-0:2 fehlt).",
+   "profil_hinweise": "WETTBEWERB: Premier League BTTS 54 %, 2.87 Tore/Spiel, Over 2.5 54 %; ECOBET 98/136 (Beleg A). | GRUPPE: BTTS Ja 40/69 (58 %), letzte 25: 12/25; Preis 55 % bei 67 % roh impliziert (n=42), Gruppe zahlt das Risiko historisch nicht. | ZELLE: BTTS Ja im Paket 2/13 (Beleg B, sehr kleine Fallzahl, nur Beobachtung). | TEAM: Everton gegen das Team 5/5, Torfehler ZU_VIELE 2; City auf das Team 6/10, gegen das Team 2/3, vier MISS (Beleg C). | TYP/KONSTELLATION: formschwacher Heimaussenseiter ohne Hauptkreativen gegen auswärts torreichen Spitzenklub mit unsicherem Torwart; Vergleichsfälle Tottenham-Bournemouth 1:0 MISS und Manchester United-Forest 2:0 MISS (BTTS-Favoriten ohne Tor einer Seite). | STABILITY: kein Trefferbild nach Stability-Stufe im Paket.",
+   "anomalien": [
+    "Master-Hauptvariation 0:2 und Randwelt 0:1 verlieren den eigenen FAVOURITE BTTS Ja: die Abdeckung der Spielstände ist nur 2/4, obwohl die Zelle als Wahl 'beste Interaktion' beschrieben wird. Einordnung EINZELFALL.",
+    "A5 ausgelöst: BTTS-Gruppe historisch schwach (58 %, Preis 55 % gegen 67 %); zusammen mit den Rückblick-Fällen Tottenham-Bournemouth und Manchester United-Forest ein wiederkehrender Hinweis auf BTTS-Ja-Favoriten, die an einem Nuller scheitern. Einordnung WIEDERKEHREND, Schlüssel BTTS_JA_NULLER_EINER_SEITE (Stufe 1, nur Beobachtung)."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (gedaechtnis.md ohne Einträge).",
+    "BTTS_JA_NULLER_EINER_SEITE (RUECKBLICK Tottenham - Bournemouth 1:0 und Manchester United - Nottingham Forest 2:0, beide 2026-12-26/27) | Stufe 1 | trifft zu | Heute gleiche Ursache: Everton ohne Hauptkreativen, zuletzt zuhause 0:2 ohne Tor; nur Prüfauftrag, keine Begründung, daher stütze ich das Urteil auf Evertons L10-npxG und die Master-Spielstände.",
+    "RUECKBLICK Everton - Sunderland 2026-12-26 (Over 1.5 GEWONNEN trotz 0:2 Heimniederlage) | Stufe 1 | nicht prüfbar | Fall zeigt, dass Over 1.5 bei Everton-Nuller hielt, ist aber eine Einzelbeobachtung."
+   ],
+   "begruendung": "RISIKOREGISTER:\nR1 [KRITISCH] Everton bleibt ohne Tor (0:1, 0:2, 0:3) | Annahme 1 | Bruch: jedes Resultat mit Everton-Nuller verliert BTTS Ja | Hinweis heute: 0:2 gegen Sunderland zuhause, L10 npxG 0.72, Grealish nicht einsetzbar (S1, S3), Master-Hauptvariation 0:2 selbst ein Nuller; Sports Mole tippt 0:2 (S1)\nR2 [RELEVANT] BTTS-Gruppe und Preis historisch schwach | Annahme 1 und 2 | Bruch: Preis 1.618 vergütet das Nuller-Risiko nicht | Hinweis heute: A5 58 %, Preis 55 % gegen 67 %, Zelle 2/13\nR3 [RELEVANT] Eingabestand ohne Everton 0:2 und City 2:1 | Annahme 3 | Bruch: Master überschätzt Evertons Torchance | Hinweis heute: A7 ausgelöst\nR4 [NEBENSAECHLICH] City-Torwartwechsel (Rulli) | Annahme 1 | Bruch: keiner, erhöht eher Everton-Tor | Hinweis heute: S1, S2 (nur Quelle Sports Mole)\nR5 [NEBENSAECHLICH] Elo-Anpassung, beide Gate PARTIAL | keine Annahme berührt, BTTS richtungsfrei (A1)\nFRAGIL: R1 ist belegt und berührt direkt die Annahme, an der BTTS hängt; zwei der vier Master-Hauptspielstände verlieren den FAVOURITE. Stärkster Einwand gegen FRAGIL: City hat in 9 von 10 Spielen Gegentore kassiert und Everton traf in 16 von 19 Heimspielen; beide L5 BTTS 80 %. Antwort: Diese Quoten stammen aus gemischten Fenstern (Vorsaison, Europa), seit L5 trifft Everton nur 1.0 pro Spiel, und BTTS Ja zahlt bei einem Nuller nichts; ein Everton-Tor bleibt möglich, trägt aber nur BEDINGT. Marktprüfung 6.7a BTTS Ja: Gewinn nur bei Toren beider Teams (1:1, 2:1, 1:2, 2:2, 1:3 ...), Verlust bei 0:0, 1:0, 2:0, 3:0, 0:1, 0:2, 0:3, kein PUSH. Ein anderer Markt ist besser begründet: Match Total Over 1.5 (1.167, SAFE), siehe empfehlung. Quote früh am Tag erhoben.",
+   "hauptrisiko": "[KRITISCH] Everton bleibt ohne Tor (0:2 in Heimform, Grealish out) → Annahme 1 → Bruch: 0:1, 0:2, 0:3 oder 0:0",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html",
+     "datum": "2026-12-28",
+     "art": "FACHMEDIUM",
+     "aussage": "Vorschau Everton-City: Nørgaard out, Garner zurück, Grealish nicht einsetzbar, City nur Kovacic out, Donnarumma evtl. ersetzt, Everton drei Ligaspiele ohne Sieg, Tipp 0:2. Abgerufene Kopie, voraussichtliche Aufstellungen."
+    },
+    {
+     "id": "S2",
+     "url": "https://www.sportsmole.co.uk/football/man-city/title-race/predicted-lineups/donnarumma-axed-predicted-man-city-xi-vs-everton_611923.html",
+     "datum": "2026-12-28",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Donnarumma nach viertem Torfehler der Saison möglicherweise gegen Rulli ersetzt, Maresca deutet Pause an. Gleicher Verlag wie S1, nicht unabhängig."
+    },
+    {
+     "id": "S3",
+     "url": "https://global.espn.com/football/story/_/id/46612565/manchester-city-vs-everton-kickoff-how-watch-tv-stats-team-news-premier-league-2025-26",
+     "datum": "2025-10-17",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug (Vorsaison): Grealish darf wegen Regeln zum Stammverein nicht gegen City spielen; stützt S1 als strukturelle Tatsache, aber nicht als aktuelle Meldung."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Match Total Over 1.5",
+    "quelle": "SAFE",
+    "quote": 1.167,
+    "quote_quelle": "ODDS",
+    "einstufung": "WENIG_ATTRAKTIV",
+    "skip_art": "WIRTSCHAFTLICH",
+    "warum_nicht_favourite": "GRUND: umgeht das KRITISCHE Risiko R1 (Everton-Nuller); 0:2 und 0:3 gewinnen Over 1.5, verlieren aber BTTS Ja. | ZUSATZRISIKO: keine zusätzliche Bedingung; Over 1.5 bricht nur bei 0:0, 1:0, 0:1, die BTTS Ja ebenfalls verlieren lässt. | ZUSATZERTRAG: negativ, die Quote sinkt von 1.618 (BTTS Ja, ODDS) auf 1.167 (ODDS, SAFE). | DOMINANZ: Over 1.5 ist eine Obermenge von BTTS Ja (jedes BTTS-Ja-Resultat hat mindestens zwei Tore), der niedrigere Preis ist normal. | ERGEBNIS: Wechsel sportlich begründet, aber wirtschaftlich nicht empfohlen: bei 1.167 kostet ein Verlust rund sechs Gewinne, und ein 1:0 oder 0:1 ist real (Everton L5 ein Tor pro Spiel, City-Rotation, zwei verlorene Over-1.5-Fälle im Rückblick); eigene Prüfung 6.7a: Gewinn ab zwei Toren, Verlust bei 0:0, 1:0, 0:1, kein PUSH, beide Teams L5 zu 100 % Over 1.5, L10 90 %."
+   },
+   "alternativen": [
+    {
+     "markt": "Manchester City to win",
+     "quote": 1.602,
+     "urteil": "Master-AGGRESSIVE; bricht bei jedem Unentschieden und Everton-Sieg, City L10 fünf Unentschieden; nicht empfohlen."
+    },
+    {
+     "markt": "Match Total Over 2.5",
+     "quote": 1.572,
+     "urteil": "Teilmenge von Over 1.5, bricht zusätzlich bei 0:2, 1:1, 2:0; strengere Wette, nicht besser als der Wechsel auf Over 1.5."
+    },
+    {
+     "markt": "Both Teams To Score: No",
+     "quote": 2.195,
+     "urteil": "Spiegelmarkt zum FAVOURITE; gewinnt bei Everton-Nuller (meine Hauptwelt), verliert bei 1:1/1:2; City BTTS 71-80 % in Form, keine eigene vollständige Prüfung."
+    },
+    {
+     "markt": "Match Total Under 3.5",
+     "quote": 1.53,
+     "urteil": "Bricht bei 2:2, 3:1, 1:3; Everton L5 2.0 Gegentore, City BTTS 80 %; kein Vorteil."
+    },
+    {
+     "markt": "Manchester City or Draw",
+     "quote": 1.162,
+     "urteil": "Rohtabelle DC_X2; Preis rund sechs Gewinne je Verlust; bei Evertons Heimsieg-Risiko nicht besser als Over 1.5."
+    },
+    {
+     "markt": "Match Goals 1-4",
+     "quote": null,
+     "urteil": "Keine Quote im Paket, nicht verfügbar."
+    }
+   ],
+   "luecken": [
+    "Aufstellungen unbestätigt; Torwart bei City (Donnarumma oder Rulli) offen, nur Sports-Mole-Vorschau (einfach belegt, S2 vom selben Verlag).",
+    "Grealish-Aussage gestützt durch Vorsaison-Quelle (S3) und S1; aktuelle zweite unabhängige Quelle nicht gefunden.",
+    "Keine xG-Daten für Everton 0:2 gegen Sunderland und City 2:1 in Newcastle; Chancenqualität dieser Spiele unbekannt.",
+    "A8 Master-Anomalie nicht prüfbar; Tagesform und Rotation bei City nicht belegbar.",
+    "Quoten früh am Tag erhoben (02:07 UTC), mögliche Bewegung bis Anpfiff unbekannt."
+   ],
+   "zeit": {
+    "nr": "03",
+    "match": "Everton – Manchester City",
+    "anpfiff_utc": "2026-12-29T20:15:00Z",
+    "anpfiff_ch": "21:15",
+    "frist_ch": "20:45",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2026-12-29T07:18:40Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  }
+ ],
+ "publication_id": "2026-12-29_COWORK_0830",
+ "status": "OK",
+ "date": "2026-12-29",
+ "veroeffentlichung": {
+  "eingang_utc": "2026-12-29T07:18:45Z",
+  "eingang_ch": "29.12.2026 08:18:45",
+  "publiziert_utc": "2026-12-29T07:30:03Z",
+  "publiziert_ch": "29.12.2026 08:30:03",
+  "gegencheck_sha256": "17cc6507d00b60609e8f1e21abd0327b5ad800c8b396dbed15731c471606b9fb",
+  "auftrag_sha256": "24aaf13a518c7426508351be16a4b4053f0e41f9ed51198e3159674f502d6e3d",
+  "paket_sha256": "3879da7897659655a755b1fff6daeb8cadcf923e4bf2518b46cb75b2d5780e9b",
+  "warnungen": [
+   "Everton - Manchester City: Alternative 'Both Teams To Score: No' steht nicht woertlich im Eingabepaket."
+  ]
+ },
+ "master_kontext": {
+  "quelle": "2026-12-29_0217.json",
+  "master_spiele": 3,
+  "ausgeschlossen": [],
+  "spiele": {
+   "ENG2627_38ec132e1c43": {
+    "home": "Hull City",
+    "away": "Leeds United",
+    "wettbewerb": "Premier League",
+    "anpfiff_utc": "2026-12-29T19:30:00+00:00",
+    "favourite": "Match Total Under 3.5",
+    "stab_rang": 1,
+    "stab_stufe": "MITTEL",
+    "stab_score": 54.4,
+    "stab_ampel": "YELLOW"
+   },
+   "ENG2627_18e60e8cb1b7": {
+    "home": "Tottenham Hotspur",
+    "away": "Brighton & Hove Albion",
+    "wettbewerb": "Premier League",
+    "anpfiff_utc": "2026-12-29T19:30:00+00:00",
+    "favourite": "Match Total Under 3.5",
+    "stab_rang": 2,
+    "stab_stufe": "MITTEL",
+    "stab_score": 54.0,
+    "stab_ampel": "YELLOW"
+   },
+   "ENG2627_9baa60948770": {
+    "home": "Everton",
+    "away": "Manchester City",
+    "wettbewerb": "Premier League",
+    "anpfiff_utc": "2026-12-29T20:15:00+00:00",
+    "favourite": "Both Teams To Score: Yes",
+    "stab_rang": 3,
+    "stab_stufe": "MITTEL",
+    "stab_score": 40.7,
+    "stab_ampel": "YELLOW"
+   }
+  }
+ }
+}
