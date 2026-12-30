@@ -1,6 +1,6 @@
 {
  "schema": "ECOBET_KI_TICKETS_HISTORY_V1",
- "erzeugt_utc": "2026-12-30T06:30:02Z",
+ "erzeugt_utc": "2026-12-30T08:30:02Z",
  "einsatz_chf": 5.0,
  "tage": {
   "2026-12-12": {
@@ -67,6 +67,12 @@
    "status": "KEIN_TICKET",
    "tickets": 0,
    "kein_ticket_grund": "Nur ein Spiel trägt AUSWAHL: JA (Hull City - Leeds United, Match Total Under 3.5 zu 1.262). Ein Ein-Bein-Ticket zu 1.262 fügt der Auswahlmarkierung nichts hinzu, und ein zweites Bein wäre nur über Spiele mit AUSWAHL: NEIN (Tottenham - Brighton, Everton - Manchester City) oder über eine Kombination mit zusätzlicher Richtungsbedingung zu haben; beides wäre Auffüllen wegen der Quote. Die dokumentierte Kombination Leeds United to win + Match Total Under 3.5 (2.40) verlangt einen Leeds-Auswärtssieg, obwohl Leeds nur einen von acht Auswärtsspielen gewann und die Sieg-Richtung hier nicht mein Befund ist.",
+   "abgelehnt": 0
+  },
+  "2026-12-30": {
+   "status": "OK",
+   "tickets": 1,
+   "kein_ticket_grund": null,
    "abgelehnt": 0
   }
  },
@@ -364,6 +370,80 @@
      "quote_quelle": "SUPPLEMENT",
      "ergebnis": "GEWONNEN",
      "resultat": "0:2"
+    }
+   ]
+  },
+  {
+   "ticket_id": "2026-12-30_T1",
+   "datum": "2026-12-30",
+   "ticket_nr": 1,
+   "typ": "KOMBI_SPIELUEBERGREIFEND",
+   "anzahl_spiele": 3,
+   "anzahl_maerkte": 3,
+   "gesamtquote": 1.67,
+   "einsatz_chf": 5.0,
+   "moegliche_auszahlung_chf": 8.36,
+   "enthaelt_spielintern": false,
+   "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+   "abrechnung": {
+    "status": "OFFEN",
+    "beine": [
+     {
+      "fixture_id": "ENG2627_b8f50ed26b8a",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "ENG2627_efe03d4df16c",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "ENG2627_abb406cecd12",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     }
+    ],
+    "auszahlung_chf": null,
+    "netto_chf": null,
+    "effektive_quote": null
+   },
+   "beine": [
+    {
+     "fixture_id": "ENG2627_b8f50ed26b8a",
+     "spiel": "Manchester United – Sunderland",
+     "wettbewerb": "Premier League",
+     "anpfiff_utc": "2026-12-30T19:30:00Z",
+     "markt": "Match Total Over 1.5",
+     "typ": "EINZEL",
+     "quote": 1.194,
+     "quote_quelle": "ODDS",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "ENG2627_efe03d4df16c",
+     "spiel": "Crystal Palace – Bournemouth",
+     "wettbewerb": "Premier League",
+     "anpfiff_utc": "2026-12-30T19:30:00Z",
+     "markt": "Match Total Over 1.5",
+     "typ": "EINZEL",
+     "quote": 1.195,
+     "quote_quelle": "ODDS",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "ENG2627_abb406cecd12",
+     "spiel": "Coventry City – Brentford",
+     "wettbewerb": "Premier League",
+     "anpfiff_utc": "2026-12-30T19:30:00Z",
+     "markt": "Match Total Over 1.5",
+     "typ": "EINZEL",
+     "quote": 1.172,
+     "quote_quelle": "ODDS",
+     "ergebnis": "OFFEN",
+     "resultat": null
     }
    ]
   }
