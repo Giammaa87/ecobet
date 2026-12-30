@@ -1,0 +1,145 @@
+{
+ "schema": "ECOBET_KI_TICKETS_DAY_V1",
+ "datum": "2026-12-30",
+ "publication_id": "2026-12-30_COWORK_0830",
+ "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+ "auftrag_sha256": "24aaf13a518c7426508351be16a4b4053f0e41f9ed51198e3159674f502d6e3d",
+ "einsatz_chf": 5.0,
+ "erstellt_utc": "2026-12-30T07:30:03Z",
+ "eingang_utc": "2026-12-30T07:22:32Z",
+ "status": "OK",
+ "tickets": [
+  {
+   "ticket_id": "2026-12-30_T1",
+   "ticket_nr": 1,
+   "typ": "KOMBI_SPIELUEBERGREIFEND",
+   "anzahl_spiele": 3,
+   "anzahl_maerkte": 3,
+   "gesamtquote": 1.67,
+   "einsatz_chf": 5.0,
+   "moegliche_auszahlung_chf": 8.36,
+   "auswahlbegruendung": "Drei Totals Over 1.5 aus dem Anpfiffblock 20:30 CH, alle mit AUSWAHL JA: durchlässige Abwehren auf beiden Seiten (Coventry 37 Gegentore, United in 16 von 17 Spielen mit Gegentor, Palace noch ohne Clean Sheet), dezimierte Verteidigungen (Brentford vier Ausfälle) und breite Resultatkorridore; keine BTTS-Abhängigkeit, keine Richtung nötig.",
+   "vergleich": "Nicht aufgenommen: Ipswich–Chelsea Team Goals Over 1.5 (Stability NIEDRIG, Pedro offen, AUSWAHL NEIN), Newcastle–Forest Under 3.5 (FAVOURITE FRAGIL, Direktvergleich 4.0 Tore), Aston Villa–Liverpool BTTS (WENIG_ATTRAKTIV, Personalwidersprüche), Fulham–Arsenal X2 (Quote 1.104 wirtschaftlich zu kurz). Eine zusätzliche Schwächung durch ein viertes, weniger überzeugendes Bein hätte nur die Quote erhöht, nicht die Belastbarkeit; Ticket 2 und 3 wurden nicht gebildet, da kein weiteres Spiel AUSWAHL JA erhielt. Keine Kombination geprüft, da Kombinationsquoten nicht geöffnet wurden; die Einzelmärkte sind die sinnvollere Wahl.",
+   "restrisiken": [
+    "Gemeinsame Annahme 'mindestens zwei Tore' in allen drei Beinen: ein torarmer Abend (je 0:0, 1:0 oder 0:1) trifft mehrere Beine; gleiche Marktfamilie allein beweist keine statistische Abhängigkeit zwischen den Spielen.",
+    "Aufstellungen nur vorhergesagt; bestätigte Elfen erst rund eine Stunde vor Anpfiff, Rotation und Ausfälle (Cunha, Larsen) können Torerwartung ändern.",
+    "Quoten früh am Tag erhoben (02:20 UTC), keine Quotenentwicklung geprüft; die Gesamtquote von rund 1.67 liegt bewusst unter der angestrebten 3.0, weil keine weiteren Spiele die Auswahlkriterien erfüllten.",
+    "Brentford-Torflaute (1 Tor in 180 Minuten) und Bournemouth-Flaute (drei torlose Ligaspiele in sechs) sind reale Bruchpfade für Beine 02 und 05."
+   ],
+   "beine": [
+    {
+     "fixture_id": "ENG2627_b8f50ed26b8a",
+     "spiel": "Manchester United – Sunderland",
+     "home": "Manchester United",
+     "away": "Sunderland",
+     "typ": "EINZEL",
+     "begruendung": "Over 1.5 bei Man United gegen Sunderland: United hat bis zum 27.12. in 16 von 17 Spielen kassiert und L5 1.8 Tore; Sunderland-Angriff ausgedünnt, doch United-Heimdruck mit hohem Schussvolumen trägt zwei Tore; Quote 1.194 aus dem BSD-Consensus.",
+     "verlustszenarien": "Verlust bei 0:0, 1:0 und 0:1; wahrscheinlichster Pfad ist ein 1:0 für United ohne Sesko und mit fraglichem Cunha gegen einen Sunderland-Block mit Clean Sheet in der Hälfte der letzten zehn Spiele.",
+     "markt": "Match Total Over 1.5",
+     "komponenten": [
+      "Match Total Over 1.5"
+     ],
+     "quote": 1.194,
+     "quote_quelle": "ODDS",
+     "quote_stand": "2026-12-30T02:20:11Z",
+     "quote_hinweis": null,
+     "wettbewerb": "Premier League",
+     "anpfiff_utc": "2026-12-30T19:30:00Z",
+     "anpfiff_ch": "20:30",
+     "verspaetet": false,
+     "favourite": "Match Total Over 1.5",
+     "favourite_quote": 1.194,
+     "master": {
+      "stab_rang": 6,
+      "stab_stufe": "MITTEL",
+      "stab_score": 50.7
+     },
+     "ki": {
+      "urteil": "VORSICHT",
+      "rang_qualitaet": 2,
+      "rang_verwertung": 1,
+      "einstufung": "VERTRETBAR",
+      "auswahl": "JA",
+      "kurz_verwertung": "AUSWAHL: JA | Tragender Grund: United schwach in der Abwehr (16 von 17 Spielen kassiert), Chancenvolumen hoch, Sunderland-Ausfälle gleichen sich über United-Tore aus; Restrisiko: 1:0 ohne Neuner (Sesko out, Cunha fraglich); Quote 1.194 (ODDS), rund fünf Gewinne je Verlust, Gruppe 82 % bei 84 %."
+     }
+    },
+    {
+     "fixture_id": "ENG2627_efe03d4df16c",
+     "spiel": "Crystal Palace – Bournemouth",
+     "home": "Crystal Palace",
+     "away": "Bournemouth",
+     "typ": "EINZEL",
+     "begruendung": "Over 1.5 bei Palace gegen Bournemouth: Palace L10 zu 100 % über 1.5, xGA 2.05, noch ohne Clean Sheet; Bournemouth xG 1.9; breiterer Markt als der Master-FAVOURITE BTTS; Quote 1.195 aus dem BSD-Consensus.",
+     "verlustszenarien": "Verlust bei 0:0, 1:0, 0:1; Pfad: Bournemouth bleibt wie in drei der letzten sechs Ligaspiele ohne Tor und Palace ohne Mateta/Sarr erzielt nur ein Tor.",
+     "markt": "Match Total Over 1.5",
+     "komponenten": [
+      "Match Total Over 1.5"
+     ],
+     "quote": 1.195,
+     "quote_quelle": "ODDS",
+     "quote_stand": "2026-12-30T02:20:11Z",
+     "quote_hinweis": null,
+     "wettbewerb": "Premier League",
+     "anpfiff_utc": "2026-12-30T19:30:00Z",
+     "anpfiff_ch": "20:30",
+     "verspaetet": false,
+     "favourite": "Both Teams To Score: Yes",
+     "favourite_quote": 1.57,
+     "master": {
+      "stab_rang": 1,
+      "stab_stufe": "HOCH",
+      "stab_score": 64.0
+     },
+     "ki": {
+      "urteil": "VORSICHT",
+      "rang_qualitaet": 4,
+      "rang_verwertung": 2,
+      "einstufung": "VERTRETBAR",
+      "auswahl": "JA",
+      "kurz_verwertung": "AUSWAHL: JA | Tragender Grund: Palace L10 zu 100 % über 1.5, noch kein Clean Sheet, xGA 2.05; Marktwechsel von BTTS (Quote 1.57) auf den breiteren SAFE-Markt wegen Bournemouth-Flaute; Restrisiko: 0:0, 1:0, 0:1 (Bournemouth drei torlose Ligaspiele in sechs); Quote 1.195 (ODDS)."
+     }
+    },
+    {
+     "fixture_id": "ENG2627_abb406cecd12",
+     "spiel": "Coventry City – Brentford",
+     "home": "Coventry City",
+     "away": "Brentford",
+     "typ": "EINZEL",
+     "begruendung": "Over 1.5 bei Coventry gegen Brentford: Coventry 37 Gegentore, Brentford ohne Collins, Hickey, Henry, Schuster, beide Teams L10 Over 1.5 zu 90 %; Marktwechsel vom FAVOURITE Brentford Team Goals Over 0.5 wegen Brentford-Torflaute; Quote 1.172 aus dem BSD-Consensus.",
+     "verlustszenarien": "Verlust bei 0:0, 1:0, 0:1; Pfad: Brentford (1 Tor in 180 Minuten) bleibt ohne Torerfolg und Coventry gewinnt knapp 1:0 oder spielt 0:0.",
+     "markt": "Match Total Over 1.5",
+     "komponenten": [
+      "Match Total Over 1.5"
+     ],
+     "quote": 1.172,
+     "quote_quelle": "ODDS",
+     "quote_stand": "2026-12-30T02:20:11Z",
+     "quote_hinweis": null,
+     "wettbewerb": "Premier League",
+     "anpfiff_utc": "2026-12-30T19:30:00Z",
+     "anpfiff_ch": "20:30",
+     "verspaetet": false,
+     "favourite": "Brentford Team Goals Over 0.5",
+     "favourite_quote": 1.12,
+     "master": {
+      "stab_rang": 4,
+      "stab_stufe": "MITTEL",
+      "stab_score": 51.2
+     },
+     "ki": {
+      "urteil": "VORSICHT",
+      "rang_qualitaet": 3,
+      "rang_verwertung": 3,
+      "einstufung": "VERTRETBAR",
+      "auswahl": "JA",
+      "kurz_verwertung": "AUSWAHL: JA | Tragender Grund: Coventry 37 Gegentore, Brentford ohne vier Abwehrspieler, beide L10 Over 1.5 zu 90 %; Marktwechsel von Brentford Team Goals Over 0.5 (1.12, SUPPLEMENT) auf Total wegen Brentford-Torflaute; Restrisiko: 0:0, 1:0, 0:1; Quote 1.172 (ODDS), rund sechs Gewinne je Verlust."
+     }
+    }
+   ]
+  }
+ ],
+ "abgelehnt": [],
+ "kein_ticket_grund": null,
+ "gesamtbeurteilung": "Nur ein Ticket gebildet: drei überzeugende, breite Totals Over 1.5 mit AUSWAHL JA, ohne Marktfamilien-Mischung mit BTTS. Zusätzliche Spiele wurden nicht aufgefüllt, die Gesamtquote bleibt unter 3.0.",
+ "hinweise": []
+}
