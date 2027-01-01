@@ -1,0 +1,460 @@
+{
+ "schema": "ECOBET_COWORK_GEGENCHECK_V1",
+ "datum": "2027-01-01",
+ "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+ "sitzung": {
+  "start_ch": "2027-01-01 08:10",
+  "ende_ch": "2027-01-01 08:40",
+  "reihenfolge_blind_dann_ecobet": true,
+  "anzahl_suchen": 3,
+  "hinweise": [
+   "Ein Spiel analysiert (Leeds United - Everton), Tiefe: Kern plus Prüfung des empfohlenen Markts; keine Vertiefung nach 3a ausgelöst, A7 über Paket-Ergänzung geklärt.",
+   "Recherche: drei Websuchen und zwei Seitenabrufe (Sports Mole, Africasoccer), Ergänzung durch Suchauszüge; kein Abrufbudget-Engpass.",
+   "Offene Leitfragen: Aufstellungen unbestätigt (Anpfiff 21:00 CH), Trainerlage/Taktik nur aus Vorschauen; Anzahl Suchen ist Selbstauskunft.",
+   "Blindreihenfolge eingehalten: blinde Eingabe und Recherche vor dem Öffnen von ecobet\\01_...md.",
+   "Kein Ticket erstellt (tickets.json mit leerer Liste und Begründung)."
+  ]
+ },
+ "rueckblick": [
+  {
+   "fixture_id": "ENG2627_eda7cc72b4bd",
+   "datum": "2026-12-26",
+   "ursachenklasse": "SYSTEMATISCHER_FEHLER_VERDACHT",
+   "analyse": {
+    "warum_bestaetigt": "Under 3.5 trug die Aussage, vier Tore seien weit vom typischen Resultatbild entfernt (L10 Over 3.5 10 %/20 %); die Begründung stützte sich auf Saisondurchschnitte beider Teams.",
+    "uebersehene_warnsignale": "Fulham-Abwehr ohne Robinson und mit Charles-Frage, L5 xGA 2.14: das Risiko R1 stand im Register, wurde aber nur als RELEVANT geführt und mit Durchschnittswerten wegdiskutiert; 0:4 ist der im Register genannte Bruch.",
+    "richtig_erkannt": "Das Hauptrisiko (Brighton drei Tore) war richtig benannt, auch der Everton-Fulham-Vergleichsfall 2:2 als Hinweis auf offene Fulham-Spiele.",
+    "ueberbewertet": "Die Abwertung von Fulhams eigener Offensive als Bedingung für vier Tore: es brauchte hier nur Brighton.",
+    "marktwechsel": "Kein Wechsel, Under 3.5 (Quote 1.375) war zugleich der FAVOURITE; die Alternative Fulham Team Goals Under 1.5/2.5 und BTTS Nein hätten gewonnen.",
+    "rang_einordnung": "Rang 2 von 7 und Verwertung 1 waren zu hoch, weil ein benanntes Abwehrproblem die Tore-Obergrenze direkt berührt; die Einstufung BESTAETIGT war nach damaligem Stand nicht nachvollziehbar stark genug begründet."
+   },
+   "muster_schluessel": "UNDER_3_5_BESTAETIGT_TROTZ_DEFENSIVLUECKEN"
+  },
+  {
+   "fixture_id": "ENG2627_d53a232633d0",
+   "datum": "2026-12-27",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: VORSICHT, weil BTTS Ja an zwei BEDINGT-Annahmen hing.",
+    "uebersehene_warnsignale": "Keine wesentlichen; das 2:0 lag im benannten Verlustbereich (1:0, 2:0, 0:1).",
+    "richtig_erkannt": "Nuller einer Seite (beide L10 40 % torlos, Forest ohne Wood/McAtee) als Hauptrisiko; Wechsel auf Over 1.5 deckte 2:0 ab.",
+    "ueberbewertet": "Nichts erkennbar.",
+    "marktwechsel": "Bilanz nach 7.1 nachvollziehbar (Obermenge des Spielverlaufs, niedriger Preis 1.172); hat sich bewährt.",
+    "rang_einordnung": "Rang 3 von 3 mit VORSICHT passte zum Ergebnis; ein Treffer allein beweist es nicht, die Begründung trug aber schon vor dem Ergebnis."
+   },
+   "muster_schluessel": "BTTS_JA_NULLER_RISIKO"
+  },
+  {
+   "fixture_id": "ENG2627_38ec132e1c43",
+   "datum": "2026-12-29",
+   "ursachenklasse": "SYSTEMATISCHER_FEHLER_VERDACHT",
+   "analyse": {
+    "warum_bestaetigt": "Hauptrisiko wurde als nicht stärker gewichtet, weil Leeds in drei von fünf L5-Spielen torlos blieb und die jüngsten Hull-Resultate torarm waren.",
+    "uebersehene_warnsignale": "Hull ohne jeden gelernten Aussenverteidiger und Mendy angeschlagen: das konkrete Warnsignal wurde gesehen (R1), aber gegen Saisonquoten aufgewogen. Die gleiche Konstellation (bekannte Abwehrlücke, Under-Markt) wie bei Fulham–Brighton.",
+    "richtig_erkannt": "Die Richtung (Hull-Schwäche öffnet Leeds) und der Bruchpfad 4:0 waren benannt; Hull Team Goals Under 2.5 und BTTS Nein wären aufgegangen.",
+    "ueberbewertet": "Leeds' Torflauten aus Auswärtsspielen wurden auf dieses Spiel übertragen.",
+    "marktwechsel": "Kein Wechsel; die Alternative Under 2.5 wurde als strengere Teilmenge zutreffend abgelehnt, Over 1.5 war die bessere Wahl gewesen.",
+    "rang_einordnung": "Rang 1 von 3 war zu hoch: ein konkret belegter Abwehrausfall hätte das Hauptrisiko auf KRITISCH heben müssen. Der zweite Fall in der Auswahl mit demselben Muster, eine einzelne Beobachtung, keine Regel."
+   },
+   "muster_schluessel": "UNDER_3_5_BESTAETIGT_TROTZ_DEFENSIVLUECKEN"
+  },
+  {
+   "fixture_id": "ENG2627_efe03d4df16c",
+   "datum": "2026-12-30",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: VORSICHT mit Wechsel auf Over 1.5.",
+    "uebersehene_warnsignale": "Keine wesentlichen; 0:2 lag im benannten Bruchbereich (Bournemouth ohne Tor).",
+    "richtig_erkannt": "Bournemouth-Flaute (drei torlose Ligaspiele in sechs) und schwache BTTS-Gruppe mit Preis unter implizit (A5) wurden als Hauptrisiko benannt.",
+    "ueberbewertet": "Palace-Offensive ohne Mateta/Sarr: Palace erzielte zwei Tore, die Sorge R3 wurde überbewertet, ohne dass sie die Empfehlung berührte.",
+    "marktwechsel": "Over 1.5 zu 1.195 begründet und erfolgreich; Bilanz nach 7.1 (Obermenge, niedrigerer Preis) stimmte.",
+    "rang_einordnung": "Rang 4 von 7 angemessen."
+   },
+   "muster_schluessel": "BTTS_JA_NULLER_RISIKO"
+  },
+  {
+   "fixture_id": "ENG2627_d02a768164bd",
+   "datum": "2026-12-30",
+   "ursachenklasse": "FACHLICHE_FEHLINTERPRETATION",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: FRAGIL, Wechsel auf Under 3.5.",
+    "uebersehene_warnsignale": "Die Forest-Torflaute (40 % torlos, Wood/McAtee out) wurde zum kritischen Risiko gemacht; Forest traf zweimal, das 2:2 (HZ 2:0) zeigt, dass ich die Torfähigkeit des Gastes gegen ein Heimteam mit Schwächen unterschätzte.",
+    "richtig_erkannt": "Das Risiko Newcastle zu Null und der Hinweis auf schwache BTTS-Gruppe waren sachlich, der Master lag aber mit BTTS Ja richtig.",
+    "ueberbewertet": "R1 als KRITISCH: die Belege (Auswärtsflaute, Ausfälle) rechtfertigten RELEVANT; Rang 7 von 7 war dadurch zu tief.",
+    "marktwechsel": "Under 3.5 (1.381) verlor bei 2:2, genau dem Resultat, das BTTS Ja trug: der Wechsel nahm die Gegenwelt des FAVOURITE in den Verlustbereich des neuen Markts, ohne dass die Bilanz 7.1 das als Zusatzrisiko ausreichend gewichtete.",
+    "rang_einordnung": "Rang 7 von 7 und FRAGIL waren zu streng; ein Fall, in dem die Abwertung des Masters der Fehler war."
+   }
+  },
+  {
+   "fixture_id": "ENG2627_9baa60948770",
+   "datum": "2026-12-29",
+   "ursachenklasse": "SPORTLICHE_VARIANZ",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: FRAGIL, weil Everton ohne Tor bleiben konnte (0:2 gegen Sunderland, Grealish out); das 0:0 bestätigte die Fragilität des BTTS-FAVOURITEN.",
+    "uebersehene_warnsignale": "Keine; ein Spiel ganz ohne Tor ist Varianz. Der Wechselmarkt Over 1.5 verlor genau bei 0:0, das im Register als Nuller-Pfad stand.",
+    "richtig_erkannt": "R1 (Everton bleibt ohne Tor) und die schwache Gruppenlage waren korrekt; BTTS Nein, Under 3.5 und City-or-Draw gewannen.",
+    "ueberbewertet": "Die Qualität von Over 1.5 als Ersatz: bei zugleich benanntem Everton-Nuller und City ohne Eile war 0:0/1:0 kein ferner Randfall.",
+    "marktwechsel": "Over 1.5 zu 1.167 war robuster gegenüber dem Everton-Nuller, aber nicht gegenüber einem torarmen Spiel; Wechsel war vertretbar, der Ertrag von nur 0.167 ließ kaum Spielraum.",
+    "rang_einordnung": "Rang 3 von 3 war stimmig für den FAVOURITE. Relevant für heute: Everton kam aus diesem 0:0, ein Hinweis auf Torarmut, aber gegen City, nicht gegen Leeds."
+   }
+  },
+  {
+   "fixture_id": "ENG2627_25e57792dd28",
+   "datum": "2026-12-26",
+   "ursachenklasse": "RICHTIG_ERKANNT",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: FRAGIL, Wechsel auf Under 3.5.",
+    "uebersehene_warnsignale": "Keine; das 1:0 war der erste benannte Bruchpfad.",
+    "richtig_erkannt": "Ein Team ohne Tor (Spurs-Angriff ohne Simons/Odobert/Sávio, Bournemouth 40 % torlos), schwache BTTS-Gruppe; Paketwiderspruch bei Williams-Barnett offen benannt.",
+    "ueberbewertet": "Nichts erkennbar; Over 1.5 als geprüfter Markt verlor mit 1:0, was die Vorsicht bestätigt.",
+    "marktwechsel": "Under 3.5 zu 1.412 gewann; Bilanz stimmte (breiter Markt, niedrigerer Preis).",
+    "rang_einordnung": "Rang 7 von 7 nach damaligem Stand korrekt; der Treffer ist durch die Begründung gedeckt, aber ein Einzelfall."
+   },
+   "muster_schluessel": "BTTS_JA_NULLER_RISIKO"
+  },
+  {
+   "fixture_id": "ENG2627_14d56276c145",
+   "datum": "2026-12-26",
+   "ursachenklasse": "SPORTLICHE_VARIANZ",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: VORSICHT mit Over 1.5 als Empfehlung.",
+    "uebersehene_warnsignale": "Keine, Sunderland traf zweimal trotz fehlenden Angriffspersonals.",
+    "richtig_erkannt": "Everton-Sieglosserie und mögliches torarmes Spiel als Risiko; Over 1.5 zu 1.349 gewann mit 0:2.",
+    "ueberbewertet": "Die Sunderland-Offensivschwäche (R1): Sunderland erzielte beide Tore, die Sorge wäre fast überflüssig gewesen; Evertons Torlosigkeit hatte ich dagegen nicht als Hauptrisiko.",
+    "marktwechsel": "Kein Wechsel: FAVOURITE Over 1.5 bestätigt als Empfehlung.",
+    "rang_einordnung": "Rang 6 von 7 mit Verwertung 5 war vorsichtig; der Treffer beweist die Rangfolge nicht, das Ergebnis lag aber im Korridor (2 Tore)."
+   }
+  },
+  {
+   "fixture_id": "ENG2627_ef4f2780014f",
+   "datum": "2026-12-30",
+   "ursachenklasse": "FACHLICHE_FEHLINTERPRETATION",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: VORSICHT, obwohl die Gruppe Team-Tore Over ihren Preis traf.",
+    "uebersehene_warnsignale": "Ipswich Tabellenletzter mit L5 0.2 Toren, Chelsea L5 2.2 Tore: das Bild sprach klar für Chelsea-Tore, ich gab Stability NIEDRIG (2/4 Abdeckung, R3) und der Pedro-Frage zu viel Gewicht.",
+    "richtig_erkannt": "Das Risiko war formal korrekt benannt, Chelsea-Tore wurden auf das Minimum reduziert.",
+    "ueberbewertet": "Stability NIEDRIG als sportliches Risiko (R3): es war Struktur, keine Evidenz; auch das Hauptrisiko Chelsea ≤1 Tor.",
+    "marktwechsel": "Kein Wechsel, FAVOURITE Chelsea Team Goals Over 1.5 zu 1.57 (SUPPLEMENT) blieb Empfehlung und gewann 0:4.",
+    "rang_einordnung": "Rang 6 von 7 war zu tief für einen klaren Fall; Lehre: NIEDRIG ist kein Fehlerbeleg (Auftrag 6.4a). Einzelne Beobachtung."
+   },
+   "muster_schluessel": "STABILITY_NIEDRIG_UEBERGEWICHTET"
+  },
+  {
+   "fixture_id": "ENG2627_1577e01385a0",
+   "datum": "2026-12-26",
+   "ursachenklasse": "SPORTLICHE_VARIANZ",
+   "analyse": {
+    "warum_bestaetigt": "Nicht bestätigt: VORSICHT trotz gewöhnlichem Over 1.5.",
+    "uebersehene_warnsignale": "Keine; 1:1 (HZ 0:1) liegt im Bereich der Hauptwelt.",
+    "richtig_erkannt": "Hull-Clean-Sheet-Serie und Liverpool-Ausfälle als Risiko für ein 1:0; Preis 1.139 zahlte nur wenig je Risiko.",
+    "ueberbewertet": "Das 1:0-Risiko, beide L10 Over 1.5 80 %; Liverpool traf trotz Ausfällen.",
+    "marktwechsel": "Kein Wechsel; Over 1.5 blieb Empfehlung und gewann, Verwertungsrang 7 spiegelt den knappen Preis wider.",
+    "rang_einordnung": "Rang 5 von 7 und Verwertung 7 waren eine vorsichtige Einordnung; ein Treffer auf gewöhnlichem Markt bestätigt nicht die Tiefe der Begründung."
+   }
+  }
+ ],
+ "ranking_qualitaet": [
+  {
+   "rang": 1,
+   "fixture_id": "ENG2627_0553cad33dc2",
+   "urteil": "VORSICHT",
+   "kurz": "B:mittel | F:mittel (Annahme-Fragilität: Unentschieden 1:1 als Bruch) | E:mittel (Aufstellungen nur vorhergesagt, A7 nur Resultate ergänzt) — einziges Spiel des Tages, daher kein Nachbar; relativ eingeordnet gegen die Rückblick-Fälle: solider Heimfavorit, aber zwei BEDINGT-Annahmen verhindern BESTAETIGT."
+  }
+ ],
+ "ranking_verwertung": [
+  {
+   "rang": 1,
+   "fixture_id": "ENG2627_0553cad33dc2",
+   "markt": "Leeds United to win",
+   "quote": 1.794,
+   "einstufung": "VERTRETBAR",
+   "kurz": "AUSWAHL: JA | Tragender Grund: Leeds zuhause seit acht Ligaspielen ungeschlagen (18 Punkte, S1), Everton ein Auswärtssieg in neun und ohne Ligasieg seit November; Verlustpfade geprüft (0:0, 1:1, 2:2, 0:1, 1:2), Restrisiko Unentschieden 1:1 und Evertons Auswärts-xG; dokumentierte Quote 1.794 (ODDS, Stand 02:05 UTC), Preis-Risiko-Verhältnis nachvollziehbar, aber nicht ATTRAKTIV; kein offener Master-Konflikt (Stability NIEDRIG erklärt, AUFGELOEST)."
+  }
+ ],
+ "anomalien": [
+  {
+   "beschreibung": "Tagesübergreifend nur ein Spiel im Paket: Klumpenrisiko nicht beurteilbar; gemeinsame Daten-Lücke A7 (fehlendes 29.12.-Spiel) betrifft beide Teams desselben Spiels, beide fehlenden Resultate stützen die Master-Richtung.",
+   "fixtures": [
+    "ENG2627_0553cad33dc2"
+   ],
+   "einordnung": "EINZELFALL"
+  }
+ ],
+ "lernnotizen": [
+  {
+   "text": "Under-3.5-Märkte mit benannter Abwehrlücke des Gegners (Fulham ohne Robinson, Hull ohne Aussenverteidiger) verloren zweimal bei 0:4 und 0:5; künftig eine konkret belegte Abwehrlücke nicht gegen Saisondurchschnitte aufrechnen. Auswahl nicht repräsentativ, nur Beobachtung.",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "UNDER_3_5_BESTAETIGT_TROTZ_DEFENSIVLUECKEN"
+  },
+  {
+   "text": "Vier von fünf BTTS-Ja-FAVOURITES in der Rückblick-Auswahl verloren durch einen Nuller (ManUnited-Forest, Palace-Bournemouth, Everton-City, Spurs-Bournemouth); die Auswahl bevorzugt Fehlschläge, daher keine Häufigkeitsaussage, aber Nuller-Risiko gezielt prüfen.",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "BTTS_JA_NULLER_RISIKO"
+  },
+  {
+   "text": "Ipswich-Chelsea: Stability NIEDRIG als Begründung für VORSICHT war übergewichtet, obwohl kein sportlicher Befund dahinterstand; heute ebenfalls NIEDRIG bei Leeds-Everton, daher dort nur als Hinweis gewertet.",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "STABILITY_NIEDRIG_UEBERGEWICHTET"
+  },
+  {
+   "text": "Newcastle-Forest: Wechsel auf Under 3.5 verlor bei 2:2, genau dem Resultat der Hauptwelt des BTTS-FAVOURITEN; ein Marktwechsel muss prüfen, ob die Gegenwelt des Masters den neuen Markt verliert.",
+   "status": "BEOBACHTUNG",
+   "muster_schluessel": "MARKTWECHSEL_GEGENWELT_VERLIERT"
+  },
+  {
+   "text": "Hull-Leeds 0:5 und Leeds-Gegentorprofil: Leeds ist in offenen Auswärtsspielen torgefährlich, für den Heimspiel-Siegmarkt heute aber nicht direkt übertragbar; Einzelfall.",
+   "status": "BEOBACHTUNG"
+  }
+ ],
+ "grenzen": [
+  "Nur ein Spiel am Tag; Rankings und Klumpenrisiko-Prüfung haben keine Vergleichsbasis.",
+  "Keine bestätigten Aufstellungen, Trainerlage und Taktik nur aus Vorschauen; Quellen teilweise nur als Suchauszug.",
+  "Quoten aus früher Tageserhebung (02:05 bis 02:11 UTC), keine Verläufe.",
+  "Gedächtnis leer (keine ausgewerteten Rückblicke), Rückblick-Auswahl nicht repräsentativ.",
+  "Keine Quelle zum Schiedsrichter oder Wetter; für den Siegmarkt nicht als entscheidend eingestuft."
+ ],
+ "spiele": [
+  {
+   "fixture_id": "ENG2627_0553cad33dc2",
+   "status": "ANALYSIERT",
+   "urteil": "VORSICHT",
+   "favourite": {
+    "markt": "Leeds United to win",
+    "quote": 1.794
+   },
+   "blind": {
+    "ki_top_markt": "Leeds United or Draw",
+    "begruendung": "Arbeitsreihenfolge: blinde Eingabe gelesen, blinde Recherche (Sports Mole, Africasoccer: Leeds zuhause stark, vier Heimsiege in Folge angestrebt, Everton ohne Ligasieg seit November), blinde Notizen festgehalten, erst danach die ECOBET-Datei geöffnet. Hauptwelt: Leeds kontrolliert zuhause, 1:0 oder 2:1; Gegenwelt: Everton verwertet einen seiner Chancen zum 1:1 oder Leeds bleibt wie in mehreren Auswärtsspielen ohne Tor. Blind gewählt wurde Leeds United or Draw, weil der Markt in der Gegenwelt 1:1 nicht bricht und nur einen Everton-Sieg (Quote 4.577 Rohtabelle) braucht; Elo-Abstand und Form sind Eingabe, nicht unabhängig bestätigt."
+   },
+   "hauptwelt": "Leeds diktiert zuhause (Heim L10 1.9 Tore, 1.89 xG, 14.0 Schüsse gegen 10.8), Everton steht auswärts mit 0.7 Toren und 16.9 zugelassenen Schüssen unter Druck; Leeds gewinnt 1:0, 2:0 oder 2:1 (Quelle für taktische Aussage: Master-Daten und Vorschauen, Belegqualität FACHMEDIUM/Eingabe, keine eigene Spielbeobachtung).",
+   "gegenwelt": "Everton (Grealish und Barry zurück, xG auswärts 1.4 bis 1.8) nutzt eine Chance zum 1:1 oder 1:0-Führung, Leeds bleibt wie in fünf der letzten zehn Spiele torlos oder scheitert im Abschluss; Resultate 1:1, 0:0, 0:1, 1:2, 2:2.",
+   "bruchmechanismus": {
+    "beschreibung": "Everton erzielt ein Tor (Umschaltmoment oder Standard) und Leeds trifft nur einmal oder gar nicht: 1:1, 0:0, 0:1.",
+    "heute_relevant": "MITTEL",
+    "begruendung": "Heute spricht vieles für Leeds (Heimbilanz, Everton ohne Sieg seit November, 0:0 gegen City), aber Everton erzeugt auswärts genug xG für ein Tor; das Unentschieden ist laut Master selbst COMPETING (1:1), die Quote 3.536 bewertet es nicht als Randfall."
+   },
+   "tragende_annahmen": [
+    {
+     "annahme": "Leeds wandelt sein Chancenplus zuhause in mindestens ein Tor um und erzielt mehr Tore als Everton.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Heim L10 1.9 Tore bei 1.89 xG und 5:0 bei Hull stützen es; aber Leeds blieb in fünf der letzten zehn Spiele torlos und erzielte zuhause nur in acht von 19 Spielen zwei oder mehr Tore (Master-Teambuch).",
+     "quellen": [
+      "S1"
+     ]
+    },
+    {
+     "annahme": "Everton holt auswärts keinen Punkt, weil es höchstens ein Tor erzielt und nicht ausgleicht.",
+     "tragfaehig": "BEDINGT",
+     "begruendung": "Everton hat in neun Auswärtsspielen nur einmal gewonnen, ist seit Anfang November sieglos und blieb am 29.12. torlos; die Auswärts-xG (1.38 bis 1.45) liegt aber über den Toren (0.7), mit Grealish und Barry ist ein Tor plausibel, ein Punkt bleibt möglich.",
+     "quellen": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "annahme": "Die Schlüsselspieler beider Teams sind im Wesentlichen wie vorhergesagt verfügbar (Leeds ohne Aaronson und Joseph, Everton ohne Nørgaard).",
+     "tragfaehig": "JA",
+     "begruendung": "Zwei Quellen nennen dieselben Ausfälle und keine neuen Meldungen; die Aufstellungen sind aber nur vorhergesagt, nicht bestätigt (Anpfiff 21:00 CH).",
+     "quellen": [
+      "S1",
+      "S2",
+      "S3"
+     ]
+    }
+   ],
+   "master_daten": {
+    "aktuell": "TEILWEISE",
+    "befund": "[A7 Eingabestand] Je Team fehlt das Spiel vom 29.12. (Leeds 5:0 bei Hull, Everton 0:0 gegen City), nur als Resultat ergänzt → Wirkung auf Annahme 1 und 2, beide Resultate stützen die Master-Richtung, keine Annahmeverletzung. [Elo] Basis-Abstand 38, angepasster 90.8, Status ACTIVE, Everton-Gate PARTIAL (Fallback-Grund LOW_PLAYER_VALUE_COVERAGE, Abdeckung 0.9) → Wirkung auf Annahme 2, Richtungsstärke zum Teil aus teilweiser Datenbasis, kein Befund. [Aufstellung] Alle Spieler PREDICTED, keine CONFIRMED_STARTER → Lücke zu Annahme 3. [Form/xG] xG-Abdeckung 9 von 10 Spielen je Team, Gegnerniveau 1.37 (Leeds) und 1.36 (Everton) ohne dokumentierte Skala → keine quantitative Aussage. [A3 und A8 NICHT_PRUEFBAR] eigene Verfügbarkeitsrecherche durchgeführt (S1 bis S3), keine Master-Anomalie gefunden, Lücke zur Trainerlage bleibt."
+   },
+   "verfuegbarkeit": [
+    {
+     "spieler": "Brenden Aaronson",
+     "team": "Leeds United",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Ausfall ohne tragende Rolle für den Siegmarkt (Wilson/Okafor/Stach als Alternativen), Master hat ihn als UNAVAILABLE.",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Mateo Joseph",
+     "team": "Leeds United",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Reservestürmer, Calvert-Lewin bleibt Spitze; kein Einfluss auf den Markt.",
+     "quellen": [
+      "S1",
+      "S2"
+     ]
+    },
+    {
+     "spieler": "Dominic Calvert-Lewin",
+     "team": "Leeds United",
+     "status": "VERFUEGBAR",
+     "wirkung": "Leeds' Hauptstürmer (laut Vorschauen als Unterschiedsspieler genannt); sein Ausfall würde Annahme 1 klar schwächen, dafür gibt es keinen Hinweis.",
+     "quellen": [
+      "S2",
+      "S4"
+     ]
+    },
+    {
+     "spieler": "Jean-Mattéo Bahoya",
+     "team": "Leeds United",
+     "status": "UNBESTAETIGT",
+     "wirkung": "Im Paket DOUBTFUL, in den Vorschauen nicht erwähnt; Bankspieler, keine Marktwirkung.",
+     "quellen": []
+    },
+    {
+     "spieler": "Christian Nørgaard",
+     "team": "Everton",
+     "status": "AUSGEFALLEN",
+     "wirkung": "Wadenverletzung, kaum Einsatzminuten (Paket: 2), keine Wirkung auf den Markt.",
+     "quellen": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Jack Grealish",
+     "team": "Everton",
+     "status": "VERFUEGBAR",
+     "wirkung": "Gegen Stammverein City nicht spielberechtigt, jetzt zurück; erhöht Evertons Kreativität und stützt die Gegenwelt (Annahme 2).",
+     "quellen": [
+      "S1",
+      "S3"
+     ]
+    },
+    {
+     "spieler": "Thierno Barry",
+     "team": "Everton",
+     "status": "VERFUEGBAR",
+     "wirkung": "Evertons Torjäger (13 Tore in allen Wettbewerben), erwartet zurück in der Spitze; erhöht die Chance auf ein Everton-Tor.",
+     "quellen": [
+      "S1",
+      "S3"
+     ]
+    }
+   ],
+   "momentum": "SPORT: Leeds L5 2.0 Tore, 0.6 Gegentore, 2.0 Punkte/Spiel (n=5, xG in 4 Spielen 1.78/1.24), zuletzt 5:0 bei Hull; Everton L5 0.8 Tore, 1.6 Gegentore, 0.4 Punkte/Spiel, seit November ohne Ligasieg, am 29.12. 0:0 gegen City (n=5, xG in 4 Spielen 1.48/1.84); Leeds übertrifft seine xG leicht, Everton liegt unter seiner xG | ECOBET: Leeds auf das Team 2/2, gegen das Team 1/2, neutral 5/7; Everton auf das Team 1/1, gegen das Team 5/5, neutral 6/9 (alle Beleg C, Fallzahlen klein), die Mannschaften sind für den Master derzeit lesbar (A6 nicht ausgelöst) | MODELL: nur Momentaufnahme, Basis-Abstand 38 und angepasster 90.8 zeigen in dieselbe Richtung (kein Flip), keine Entwicklung beurteilbar, Everton-Anpassung auf Gate PARTIAL | MARKT: Siegmarkt 46/52 gesamt und 23/25 in den letzten 25 (Beleg A), Zelle 6/9 (Beleg C), Preis-Treffer 89 % bei 74 % implizit nur 18 Fälle; Premier League 2.88 Tore/Spiel, Over 2.5 54 %, BTTS 54 %; keine Quotenverläufe verfügbar.",
+   "stability_kritik": "Stability NIEDRIG, 34.5 Punkte, Rang 1 von 1 (Einzelspiel, Rang trennt nichts); Komponenten: A Szenarien 22.5, B Welten 0.0, C Pfade 2, D Datenabzug -5 (YELLOW), E Markt 15.0, Abdeckung der Spielstände 3 von 4. KONFLIKT: Master-Index NIEDRIG gegen mein Urteil VORSICHT mit spielbarem Markt (kein Widerspruch im Sinn von 6.4a, da ich nicht BESTAETIGT vergebe) | GEGENBELEG: der Datenabzug geht auf die fehlenden 29.12.-Spiele zurück, die beide in Richtung Leeds-Sieg zeigen; Welten-Breite 0 und Pfadüberlappung sind strukturell, keine sportliche Schwäche; das Unentschieden als Hauptbruch sehe ich wie der Master (COMPETING 1:1) | AUFGELOEST. Ich traue der Stability für dieses Spiel nur als Hinweis auf die Nähe von 1:1, nicht als Qualitätsurteil über den Siegmarkt.",
+   "profil_hinweise": "WETTBEWERB: Premier League ECOBET 105/146 (Beleg A), 2.88 Tore/Spiel, Over 2.5 54 %, BTTS 54 % | GRUPPE: Sieg 46/52 (88 %), letzte 25: 23/25 (Beleg A), Preis-Treffer 89 % gegen 74 % implizit bei 18 Fällen mit Quote (kleine Basis) | ZELLE: 6/9 (Beleg C, Beobachtung) | TEAM: Leeds auf das Team 2/2, gegen das Team 1/2, neutral 5/7; Everton auf das Team 1/1, gegen das Team 5/5, neutral 6/9 (alle Beleg C, Everton gesamt 12/15 Beleg B); Torfehler Leeds ZU_VIELE 2, Everton ZU_WENIGE 1 und ZU_VIELE 2 | TYP/KONSTELLATION: heimstarker Tabellenvierter mit Torgefahr gegen auswärtsschwaches Mittelfeldteam in Torflaute; die Vergleichsfälle (Brest-Troyes, Bournemouth-Forest, Lazio-Parma, Paris FC-Rennes) sind Siege von Favoriten aus anderen Ligen, nur bedingt vergleichbar | STABILITY: das Paket liefert kein Trefferbild nach Stability-Stufe, keine Aussage möglich.",
+   "anomalien": [
+    "A7 ausgelöst (je Team fehlt das Spiel vom 29.12.): Wirkung gering, beide Resultate stützen die Master-Richtung; EINZELFALL.",
+    "A3 und A8 NICHT_PRUEFBAR: eigene Verfügbarkeitsrecherche ohne abweichenden Befund, Master-Anomalie nicht auffindbar; Lücke, kein Entwarnungssignal.",
+    "Tabellenplatz Everton in Quellen uneinheitlich (13. laut Squawka, 14. laut Sports Mole): ohne Wirkung auf die Annahmen."
+   ],
+   "fehlermuster": [
+    "Gedächtnis leer, kein Abgleich möglich (gedaechtnis.md enthält keine Einträge, alle Rückblick-Fälle gelten höchstens als Stufe 1).",
+    "RUECKBLICK_HULL_LEEDS_0_5 | Stufe 1 | trifft nicht zu | Lehre damals: Leeds kann bei schwacher Gegnerabwehr hoch gewinnen; heute gibt es keinen vergleichbaren Gegnerbruch, Everton hat ein 0:0 gegen City gespielt, und der heutige Markt ist der Sieg, nicht ein Under.",
+    "RUECKBLICK_EVERTON_CITY_0_0 | Stufe 1 | trifft nicht zu | Evertons letzter Nuller stützt eher den Leeds-Sieg; der Fall zeigt aber der Fall, dass ein torarmes Unentschieden (0:0) ein reales Resultat ist, das den Siegmarkt verliert."
+   ],
+   "begruendung": "RISIKOREGISTER (FAVOURITE Leeds United to win, Quote 1.794):\nR1 [RELEVANT] Leeds bleibt ohne Tor oder ohne Sieg-Vorsprung (0:0, 0:1) | Annahme 1 | Bruch: Abschlussschwäche trotz Chancenplus | Hinweis heute: Leeds in 5 von letzten 10 Spielen torlos (Master-Teambuch, überwiegend Auswärts), aber Heimschnitt 1.9 Tore/1.89 xG (L10 Heim) und 5:0 bei Hull am 29.12. (Paket, S1)\nR2 [RELEVANT] Everton holt 1:1 oder führt (1:1, 1:2, 0:1) | Annahme 2 | Bruch: Evertons Auswärts-xG (1.38 bis 1.45, Master) wird effizienter verwertet als die 0.7 Auswärtstore; Leeds-Heimgegentore (0.5) liegen unter xGA (0.95) | Hinweis heute: Everton L5 0.8 Tore, am 29.12. 0:0 gegen City, seit Anfang November ohne Ligasieg; Grealish und Barry voraussichtlich zurück (S1, S3), Unentschieden-Quote 3.536 (Rohtabelle)\nR3 [RELEVANT] Richtungsstärke stützt sich stark auf die XI-Anpassung | Annahme 2 | Bruch: Basis-Elo-Abstand nur 38, angepasster 90.8; Everton-Anpassung -23.6 bei Gate PARTIAL und Fallback-Grund LOW_PLAYER_VALUE_COVERAGE | Hinweis heute: Siegmarkt ist richtungsabhängig (A1 NICHT_AUSGELOEST, Anpassung stützt Leeds); Anpassung auf teilweiser Datenbasis, Everton-Kader mit Grealish/Barry könnte stärker sein als angesetzt\nR4 [NEBENSAECHLICH] Eingabestand ohne 29.12. (A7) | Annahme 1 und 2 | Bruch: keiner, beide fehlenden Resultate (Leeds 5:0, Everton 0:0) stützen die Master-Richtung | Hinweis heute: Paket-Ergänzung\nR5 [NEBENSAECHLICH] Stability NIEDRIG (34.5, Rang 1 von 1) | keine Annahme berührt | Bruch: keiner | Hinweis heute: Komponente B (Welten) 0, Datenabzug -5 wegen fehlender 29.12.-Spiele; Einzelspiel-Rang ohne Trennschärfe\nR6 [NEBENSAECHLICH] Aufstellungen unbestätigt, Ausfälle Aaronson/Joseph (Leeds) und Nørgaard (Everton) | Annahme 3 | Bruch: keiner, keine tragende Rolle für den Siegmarkt | Hinweis heute: S1, S2, S3 (voraussichtliche Elf)\nVORSICHT statt BESTAETIGT: Zwei Annahmen (Leeds trifft, Everton holt keinen Punkt) tragen nur BEDINGT; das eine Risiko, das den Unterschied macht, ist das Unentschieden 1:1 (R2). Warum nicht FRAGIL: kein belegter aktueller Befund schwächt eine Annahme erheblich; Leeds ist zuhause seit acht Ligaspielen ungeschlagen (18 Punkte, S1), Everton hat nur einen Sieg in neun Auswärtsspielen. Stärkster Einwand gegen VORSICHT (Richtung BESTAETIGT): Leeds kassierte in 19 Heimspielen nur einmal zwei oder mehr Gegentore, Everton erzielt auswärts 0.7 Tore. Antwort: das stützt Leeds-Sieg oder 1:0, lässt aber 0:0 und 1:1 offen; Leeds-Tore und Everton-Tor sind zwei getrennte Bedingungen, der Sieg braucht beide. Stärkster Einwand gegen den Siegmarkt (Richtung FRAGIL): Master-Stabilität NIEDRIG und Leeds-Torflauten. Antwort: NIEDRIG ist ein Ordnungsindex mit begrenzter Trennschärfe, die Komponente ist durch Datenabzug und fehlende Welten-Breite erklärt, nicht durch sportliche Evidenz. Marktprüfung 6.7a Leeds United to win: Gewinn bei jedem Resultat mit mehr Leeds- als Everton-Toren (1:0, 2:0, 2:1, 3:1, 3:2 usw.), Verlust bei 0:0, 1:1, 2:2, 0:1, 1:2 und allen weiteren Unentschieden oder Everton-Siegen, kein PUSH. Preis 1.794: Nettogewinn 0.794 je Einheit, ein Verlust kostet 1 Einheit, rund 1.3 Gewinne gleichen einen Verlust aus; die Quote stammt aus der frühen Tageserhebung (02:05 UTC) und kann sich verändert haben. Historie: Siegmarkt 46/52 (A), Preis-Treffer 89 % gegen 74 % implizit bei nur 18 Fällen (Beobachtung).",
+   "hauptrisiko": "[RELEVANT] Everton holt ein 1:1 (oder 0:0) trotz Leeds-Chancenplus → Annahme 2 → Bruch: Everton verwertet seine Auswärts-xG (Grealish/Barry zurück), Leeds trifft nur einmal oder nicht",
+   "quellen": [
+    {
+     "id": "S1",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/top-four-race/preview/leeds-vs-everton-prediction-team-news-lineups_612101.html",
+     "datum": "2026-12-30 (aktualisiert 2026-12-31)",
+     "art": "FACHMEDIUM",
+     "aussage": "Seite abgerufen: Leeds ohne Joseph und Aaronson, Everton ohne Nørgaard, Grealish und Barry zurück; Leeds zuhause 18 Punkte aus 8, Everton ein Auswärtssieg in neun Spielen."
+    },
+    {
+     "id": "S2",
+     "url": "https://africasoccer.com/leeds-united-v-everton-predicted-line-ups-for-premier-league-clash-at-elland-road/",
+     "datum": "2026-12-30",
+     "art": "FACHMEDIUM",
+     "aussage": "Seite abgerufen: Leeds nur Joseph und Aaronson fehlen, Everton ohne neue Ausfälle; Leeds strebt fünften Heimsieg in Folge an; voraussichtliche Elf beider Teams."
+    },
+    {
+     "id": "S3",
+     "url": "https://www.sportsmole.co.uk/football/leeds-united/relegation-battle/predicted-lineups/grealish-barry-decisions-how-everton-could-line-up-vs-leeds_612105.html",
+     "datum": "2026-12-31",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Grealish war gegen City nicht spielberechtigt und kann zurückkehren, Barry war gegen City auf der Bank, Nørgaard einziger Ausfall."
+    },
+    {
+     "id": "S4",
+     "url": "https://www.squawka.com/ca/news/premier-league/match-preview-leeds-vs-everton-01-01-27-premier-league/",
+     "datum": "2026-12-31",
+     "art": "FACHMEDIUM",
+     "aussage": "Suchtreffer-Auszug: Tabellenstand (Leeds 4., 30 Punkte; Everton 13., 19 Punkte) und voraussichtliche Elf; Calvert-Lewin als möglicher Unterschiedsspieler."
+    }
+   ],
+   "empfehlung": {
+    "markt": "Leeds United to win",
+    "quelle": "FAVOURITE",
+    "quote": 1.794,
+    "quote_quelle": "ODDS",
+    "einstufung": "VERTRETBAR",
+    "skip_art": "KEIN_SKIP",
+    "warum_nicht_favourite": "Kein Marktwechsel: FAVOURITE bleibt die Empfehlung. Geprüfte Alternativen: Everton Team Goals Under 1.5 (1.25 SUPPLEMENT) wäre robuster gegen 1:1, ist aber kein Teil des Siegmarkts und zahlt nur rund vier Gewinne je Verlust; Leeds United or Draw (1.186 Rohtabelle, nur Vorprüfung) zahlt zu wenig für das Everton-Siegrisiko. Kein Wechsel allein wegen Quote."
+   },
+   "alternativen": [
+    {
+     "markt": "Everton Team Goals Under 1.5",
+     "quote": 1.25,
+     "urteil": "SAFE des Masters (SUPPLEMENT): verliert nur bei zwei oder mehr Everton-Toren (2:1, 2:2, 1:2), robuster gegen 1:1 und 0:0, aber kurzer Preis und kein Richtungsmarkt; nicht gewählt."
+    },
+    {
+     "markt": "Leeds United Team Goals Over 1.5",
+     "quote": 1.93,
+     "urteil": "AGGRESSIVE des Masters (SUPPLEMENT): verlangt zwei Leeds-Tore, verliert auch bei 1:0 und 1:1; strengere Bedingung als der Siegmarkt bei gleicher Gegenwelt, nicht gewählt."
+    },
+    {
+     "markt": "Match Total Over 1.5",
+     "quote": 1.321,
+     "urteil": "Rohtabelle; verliert bei 0:0, 1:0, 0:1, deckt aber 1:1 und 2:1; kein Bezug zur Richtung, nur Hinweis, nicht vollständig als Empfehlung geprüft."
+    }
+   ],
+   "luecken": [
+    "Keine bestätigten Aufstellungen (Anpfiff 21:00 CH, Lauf 08:10 CH); alle Angaben beruhen auf voraussichtlichen Elf.",
+    "Trainerlage, Taktik und Tempo nur aus Vorschauen, keine eigene Spielbeobachtung; keine Einzelresultate der letzten Spiele recherchiert ausser den Paketdaten.",
+    "Quoten stammen aus der frühen Tageserhebung (02:05 bis 02:11 UTC) und können sich bewegt haben; keine Quotenverläufe.",
+    "Gegnerniveau-Skala im Paket nicht dokumentiert, daher nur qualitative Aussage.",
+    "Anzahl Suchen und Seitenabrufe gering (drei Suchen, zwei Abrufe); zweite unabhängige Quelle für Evertons Grealish/Barry-Rückkehr nur als Suchauszug."
+   ],
+   "zeit": {
+    "nr": "01",
+    "match": "Leeds United – Everton",
+    "anpfiff_utc": "2027-01-01T20:00:00Z",
+    "anpfiff_ch": "21:00",
+    "frist_ch": "20:30",
+    "eingang_vor_frist": true,
+    "eingang_spiel_utc": "2027-01-01T07:12:44Z",
+    "begonnen": false,
+    "verspaetet": false
+   }
+  }
+ ],
+ "publication_id": "2027-01-01_COWORK_0820",
+ "status": "OK",
+ "date": "2027-01-01",
+ "veroeffentlichung": {
+  "eingang_utc": "2027-01-01T07:12:46Z",
+  "eingang_ch": "01.01.2027 08:12:46",
+  "publiziert_utc": "2027-01-01T07:20:02Z",
+  "publiziert_ch": "01.01.2027 08:20:02",
+  "gegencheck_sha256": "ff3bcbd3b871e18fec64cce614c7b505f6c798deda0486ee513c9d9f31f28428",
+  "auftrag_sha256": "24aaf13a518c7426508351be16a4b4053f0e41f9ed51198e3159674f502d6e3d",
+  "paket_sha256": "8d8e707e77327c22032c80b1d971f4542ef8601c61665bc584fb29e59f331983",
+  "warnungen": []
+ },
+ "master_kontext": {
+  "quelle": "2027-01-01_0210.json",
+  "master_spiele": 1,
+  "ausgeschlossen": [],
+  "spiele": {
+   "ENG2627_0553cad33dc2": {
+    "home": "Leeds United",
+    "away": "Everton",
+    "wettbewerb": "Premier League",
+    "anpfiff_utc": "2027-01-01T20:00:00+00:00",
+    "favourite": "Leeds United to win",
+    "stab_rang": 1,
+    "stab_stufe": "NIEDRIG",
+    "stab_score": 34.5,
+    "stab_ampel": "YELLOW"
+   }
+  }
+ }
+}
