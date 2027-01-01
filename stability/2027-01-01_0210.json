@@ -1,0 +1,169 @@
+{
+ "content_sha256": "75df4445b67226d757d8fa6557a543cff7838342da4602ac1d538a08cc5d255c",
+ "counts": {
+  "excluded": 0,
+  "fixtures": 1,
+  "not_evaluable": 0,
+  "ranked": 1,
+  "tiers": {
+   "HOCH": 0,
+   "MITTEL": 0,
+   "NIEDRIG": 1
+  }
+ },
+ "data_status": "AUTOMATIC_UNVALIDATED",
+ "data_status_note": null,
+ "disclaimer": "Modellinterne Stabilitaet der bestehenden FAVOURITE Prediction. Keine Trefferwahrscheinlichkeit, keine Quote, keine Erfolgsaussage. Punkte sind Ordnungspunkte, keine Prozent.",
+ "excluded": [],
+ "fixture_timing": {
+  "ENG2627_0553cad33dc2": "PRE_KICKOFF"
+ },
+ "generated_at_utc": "2027-01-01T04:10:01.140519+00:00",
+ "module_sha256": "245175de4afabec36ccd3b948a181d8f0eb7ea6dba25ddae6f72c3f2571fc9eb",
+ "not_evaluable": [],
+ "publication": {
+  "derived_file_sha256": "069df78a23c0f6774cc1e176cad376ea77ae35428bd4399b7df1af41a431ad12",
+  "logical_run_id": "ECOBET_LRUN_671d69815c5e4cdda4cd3798c8eddbf7",
+  "publication_id": "2027-01-01_0210",
+  "run_date": "2027-01-01"
+ },
+ "publication_id": "2027-01-01_0210",
+ "ranked": [
+  {
+   "away": "Everton",
+   "competition": "Premier League",
+   "coverage": {
+    "all": {
+     "confirmed": 3,
+     "of": 7
+    },
+    "four": {
+     "confirmed": 3,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      },
+      {
+       "confirms": false,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "3/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "fehlende Familien 1",
+      "points": -1
+     }
+    ],
+    "missing_families": 1,
+    "penalty": -5,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-01",
+   "favourite": "Leeds United to win",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ENG2627_0553cad33dc2",
+   "home": "Leeds United",
+   "kickoff_utc": "2027-01-01T20:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Everton Team Goals Under 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Leeds United Team Goals Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-01_0210",
+   "rank": 1,
+   "reason": "3/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt nicht als tragend genannt; Gegenwelt-Szenarien 0/1; Tail 0/3; Tail-Widerspruch aufgezeichnet; Gegenwelt als Bruchbedingung aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 5 Abzug. Punkte 34.5 -> NIEDRIG.",
+   "run_id": "ECOBET_LRUN_671d69815c5e4cdda4cd3798c8eddbf7",
+   "stability": {
+    "components": {
+     "A_scenarios": 22.5,
+     "B_worlds": 0.0,
+     "C_paths": 2,
+     "D_penalty": -5,
+     "E_market": 15.0,
+     "contradictions_penalty": 0
+    },
+    "score": 34.5,
+    "tier": "NIEDRIG"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1"
+    ],
+    "competing_scenarios": {
+     "confirmed": 0,
+     "of": 1
+    },
+    "competing_supports": false,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": true,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 0,
+     "of": 3
+    }
+   }
+  }
+ ],
+ "rules_sha256": "dbe03a83d9ebc39ec708ccaa3735af832f8d7802035ff3b749af1bb335aff307",
+ "rules_version": "FAVOURITE_STABILITY_V1_2",
+ "run_date": "2027-01-01",
+ "run_id": "ECOBET_LRUN_671d69815c5e4cdda4cd3798c8eddbf7",
+ "run_status": "RUN_COMPLETE",
+ "schema": "ECOBET_FAVOURITE_STABILITY_V1",
+ "source": {
+  "record_content_hash": "sha256:f2097ff2e841cd3f904a233d9814dda64ff026ec836efa5360cf67335120b584",
+  "source_file_sha256": "97eaff273e1366ad123292102a0859f8758a38d690d514d00e631da24222d242",
+  "source_schema": "2.1"
+ },
+ "tier_thresholds": {
+  "HOCH": 55,
+  "MITTEL": 40
+ }
+}
