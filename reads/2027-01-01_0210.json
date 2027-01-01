@@ -1,0 +1,93 @@
+{
+ "counts": {
+  "derived": 1,
+  "fixtures": 1,
+  "owner_favourite": {
+   "NO_READ": 1
+  }
+ },
+ "data_status": "AUTOMATIC_UNVALIDATED",
+ "data_status_note": null,
+ "disclaimer": "Modellinterne Einschaetzung, abgeleitet aus bereits veroeffentlichten ECOBET V2.4 Prediction-Ergebnissen. Keine Wahrscheinlichkeit, keine Quote, keine Erfolgsgarantie. Noch nicht validiert.",
+ "fixtures": [
+  {
+   "away": "Everton",
+   "direction": {
+    "coverage_status": "STAERKER_ABGEDECKT",
+    "covered_by": {
+     "expression": "Leeds United to win",
+     "roles": [
+      "BALANCED"
+     ]
+    },
+    "evidence": "MEDIUM",
+    "read": "1X",
+    "read_text": "Heimsieg oder Unentschieden",
+    "status": "READ"
+   },
+   "existing_predictions": {
+    "aggressive": "Leeds United Team Goals Over 1.5",
+    "balanced": "Leeds United to win",
+    "favourite": "Leeds United to win",
+    "favourite_source": "BALANCED",
+    "safe": "Everton Team Goals Under 1.5"
+   },
+   "fixture_id": "ENG2627_0553cad33dc2",
+   "goal_range": {
+    "coverage_status": "GLEICHWERTIG",
+    "covered_by": {
+     "expression": "Everton Team Goals Under 1.5",
+     "roles": [
+      "SAFE"
+     ]
+    },
+    "evidence": "STRONG",
+    "goals_max": 1,
+    "goals_min": 0,
+    "read": "Everton 0-1",
+    "scope": "AWAY",
+    "status": "READ",
+    "team": "Everton"
+   },
+   "home": "Leeds United",
+   "kickoff_utc": "2027-01-01T20:00:00+00:00",
+   "owner_favourite": {
+    "candidates": [],
+    "reason": "Rohreads fehlen oder bereits abgedeckt",
+    "selected": null,
+    "status": "NO_READ"
+   },
+   "run_id": "2027-01-01_0210",
+   "status": "DERIVED",
+   "timing": {
+    "generated_at_utc": "2027-01-01T04:05:01.147037+00:00",
+    "status": "PRE_KICKOFF"
+   }
+  }
+ ],
+ "generated_at_utc": "2027-01-01T04:05:01.147037+00:00",
+ "logical_run_id": "ECOBET_LRUN_671d69815c5e4cdda4cd3798c8eddbf7",
+ "publication_id": "2027-01-01_0210",
+ "rules": {
+  "coverage_and_owner_favourite": "RULES_COVERAGE_OWNERFAV_v1",
+  "direction": "DIRECTION_READ_SCENARIO_V1",
+  "goal_range": "GOAL_RANGE_EXT_V1_V2_STAB_MIN_0.67",
+  "imported_pins": {
+   "C:\\ECOBET\\reports\\OWNERFAV_V1_20261105\\RULES_COVERAGE_OWNERFAV_v1.md": "646b9b144e2d4bb88e1e91a61fbce0b2a57b961908abfbe1c67ff663a6ffa497",
+   "C:\\ECOBET\\reports\\OWNERFAV_V1_20261105\\coverage_ownerfav.py": "9af22a43803db0a6b21987ff216358f3d1f5451e0a605d7851216cd9be079158",
+   "C:\\ECOBET\\reports\\READS_SHADOW_V1\\RULES_READS_v1.md": "13dfcde3b206f858bbd41f1a5f62dc7625576c6ea9fd816a5402c3da2484bc60",
+   "C:\\ECOBET\\reports\\READS_SHADOW_V1\\reads_runner.py": "c025df64a96c1b46c62937528767bc03a96fc4d10a65f08b38a5da5f4b057089"
+  },
+  "rules_sha256": "7484a1a98baf3905f255f1ba65955ea4580b2fdaa84d9eb495c90f2aa505bf75",
+  "runner": "READS_RUNNER_V2_1"
+ },
+ "run_date": "2027-01-01",
+ "run_id": "2027-01-01_0210",
+ "schema": "ECOBET_READS_PUBLIC_V1",
+ "source": {
+  "derived_file_sha256": "b1c7e7d4bad4c6cc87ecc334c8bb79889405483598789e639b0a55a693346de9",
+  "published_at_utc": "2027-01-01T02:10:52.028683+00:00",
+  "record_content_hash": "sha256:f2097ff2e841cd3f904a233d9814dda64ff026ec836efa5360cf67335120b584",
+  "source_file_sha256": "97eaff273e1366ad123292102a0859f8758a38d690d514d00e631da24222d242"
+ }
+}
