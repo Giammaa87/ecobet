@@ -1,0 +1,2512 @@
+{
+ "content_sha256": "5c82964431c2b2847a2b72b339f74478d75a4f3b52ecdfe69ed630ae885a365a",
+ "counts": {
+  "excluded": 0,
+  "fixtures": 21,
+  "not_evaluable": 0,
+  "ranked": 21,
+  "tiers": {
+   "HOCH": 10,
+   "MITTEL": 7,
+   "NIEDRIG": 4
+  }
+ },
+ "data_status": "AUTOMATIC_UNVALIDATED",
+ "data_status_note": null,
+ "disclaimer": "Modellinterne Stabilitaet der bestehenden FAVOURITE Prediction. Keine Trefferwahrscheinlichkeit, keine Quote, keine Erfolgsaussage. Punkte sind Ordnungspunkte, keine Prozent.",
+ "excluded": [],
+ "fixture_timing": {
+  "ENG2627_1f228d7a44a1": "PRE_KICKOFF",
+  "ENG2627_3d78c346aafb": "PRE_KICKOFF",
+  "ENG2627_64e16cdbd20c": "PRE_KICKOFF",
+  "ENG2627_9b5a8139f76c": "PRE_KICKOFF",
+  "ENG2627_a03e6df2e211": "PRE_KICKOFF",
+  "ENG2627_b1bc0fc63608": "PRE_KICKOFF",
+  "ENG2627_f7fd9b89392b": "PRE_KICKOFF",
+  "ESP2627_5d557839bc03": "PRE_KICKOFF",
+  "ESP2627_60240d0d2362": "PRE_KICKOFF",
+  "ESP2627_6c14e08bad75": "PRE_KICKOFF",
+  "ESP2627_ac9223503ee1": "PRE_KICKOFF",
+  "FRA2627_555ec325fd65": "PRE_KICKOFF",
+  "FRA2627_6c539c6ff72d": "PRE_KICKOFF",
+  "FRA2627_a1548dafbd5c": "PRE_KICKOFF",
+  "FRA2627_ab986620f22b": "PRE_KICKOFF",
+  "FRA2627_b4fa9d9dd02f": "PRE_KICKOFF",
+  "ITA2627_3e54e1ca61f5": "PRE_KICKOFF",
+  "ITA2627_50dfab88d1df": "PRE_KICKOFF",
+  "ITA2627_9367a3b896c5": "PRE_KICKOFF",
+  "ITA2627_aab861710ff9": "PRE_KICKOFF",
+  "ITA2627_e50d5ef68e08": "PRE_KICKOFF"
+ },
+ "generated_at_utc": "2027-01-02T04:10:01.185325+00:00",
+ "module_sha256": "245175de4afabec36ccd3b948a181d8f0eb7ea6dba25ddae6f72c3f2571fc9eb",
+ "not_evaluable": [],
+ "publication": {
+  "derived_file_sha256": "bc47a03f1dfd131887ec37542ca6e8c9d2ba8db76713530288cbed180721a7ed",
+  "logical_run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+  "publication_id": "2027-01-02_0305",
+  "run_date": "2027-01-02"
+ },
+ "publication_id": "2027-01-02_0305",
+ "ranked": [
+  {
+   "away": "Nice",
+   "competition": "Ligue 1",
+   "coverage": {
+    "all": {
+     "confirmed": 7,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -4,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Monaco Team Goals 1-3",
+   "favourite_source": "BALANCED",
+   "fixture_id": "FRA2627_555ec325fd65",
+   "home": "Monaco",
+   "kickoff_utc": "2027-01-02T20:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Nice Team Goals Under 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Monaco Team Goals Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 1,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 1/1; Tail 3/4; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 4 Abzug. Punkte 65.0 -> HOCH. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 17.0,
+     "C_paths": 2,
+     "D_penalty": -4,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 65.0,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_draw",
+     "s_primary"
+    ],
+    "competing_scenarios": {
+     "confirmed": 1,
+     "of": 1
+    },
+    "competing_supports": true,
+    "competing_world": "s_draw",
+    "primary_supports": true,
+    "primary_world": "s_primary",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 3,
+     "of": 4
+    }
+   }
+  },
+  {
+   "away": "Venezia",
+   "competition": "Serie A",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -3,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Torino Team Goals 1-3",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ITA2627_aab861710ff9",
+   "home": "Torino",
+   "kickoff_utc": "2027-01-02T14:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Venezia Team Goals Under 2.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Torino to win",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 2,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 1/1; Tail 2/4; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 3 Abzug. Punkte 65.0 -> HOCH. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 16.0,
+     "C_paths": 2,
+     "D_penalty": -3,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 65.0,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s1",
+     "s2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 1,
+     "of": 1
+    },
+    "competing_supports": true,
+    "competing_world": "s2",
+    "primary_supports": true,
+    "primary_world": "s1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 2,
+     "of": 4
+    }
+   }
+  },
+  {
+   "away": "Marseille",
+   "competition": "Ligue 1",
+   "coverage": {
+    "all": {
+     "confirmed": 7,
+     "of": 9
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -4,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Match Goals 1-4",
+   "favourite_source": "BALANCED",
+   "fixture_id": "FRA2627_a1548dafbd5c",
+   "home": "Brest",
+   "kickoff_utc": "2027-01-02T16:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Marseille Team Goals Under 2.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Both Teams To Score: Yes",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 3,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 1/1; Tail 3/5; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 4 Abzug. Punkte 64.4 -> HOCH.",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 16.4,
+     "C_paths": 2,
+     "D_penalty": -4,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 64.4,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s1",
+     "s2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 1,
+     "of": 1
+    },
+    "competing_supports": true,
+    "competing_world": "s2",
+    "primary_supports": true,
+    "primary_world": "s1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 3,
+     "of": 5
+    }
+   }
+  },
+  {
+   "away": "Lazio",
+   "competition": "Serie A",
+   "coverage": {
+    "all": {
+     "confirmed": 5,
+     "of": 7
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-3"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-2"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -3,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Both Teams To Score: Yes",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ITA2627_e50d5ef68e08",
+   "home": "Fiorentina",
+   "kickoff_utc": "2027-01-02T14:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Match Total Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Lazio to win",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 4,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 1/3; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 3 Abzug. Punkte 64.3 -> HOCH.",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 15.3,
+     "C_paths": 2,
+     "D_penalty": -3,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 64.3,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_draw",
+     "s_primary"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "s_draw",
+    "primary_supports": true,
+    "primary_world": "s_primary",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 1,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Fulham",
+   "competition": "Premier League",
+   "coverage": {
+    "all": {
+     "confirmed": 7,
+     "of": 9
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-0"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -3,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Fulham Team Goals Under 1.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ENG2627_1f228d7a44a1",
+   "home": "Nottingham Forest",
+   "kickoff_utc": "2027-01-02T15:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Nottingham Forest or Draw",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "First Half Under 1.5",
+     "relation": "UNBEKANNT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 5,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 1/3; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE unbekannt. Markt SPEZIFISCH. Datenlage 3 Abzug. Punkte 63.3 -> HOCH.",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 15.3,
+     "C_paths": 1,
+     "D_penalty": -3,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 63.3,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 1,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Genoa",
+   "competition": "Serie A",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-0"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -3,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Match Total Under 2.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ITA2627_50dfab88d1df",
+   "home": "Cagliari",
+   "kickoff_utc": "2027-01-02T11:30:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Genoa Team Goals Under 2.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Both Teams To Score: No",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 6,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 0/2; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 3 Abzug. Punkte 63.0 -> HOCH.",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 14.0,
+     "C_paths": 2,
+     "D_penalty": -3,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 63.0,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 0,
+     "of": 2
+    }
+   }
+  },
+  {
+   "away": "Aston Villa",
+   "competition": "Premier League",
+   "coverage": {
+    "all": {
+     "confirmed": 5,
+     "of": 7
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-2"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -3,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Match Goals 1-3",
+   "favourite_source": "AGGRESSIVE",
+   "fixture_id": "ENG2627_3d78c346aafb",
+   "home": "Bournemouth",
+   "kickoff_utc": "2027-01-02T17:30:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Bournemouth Team Goals Under 2.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "First Half Over 0.5",
+     "relation": "UNBEKANNT",
+     "role": "BALANCED"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 7,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 0/2; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, BALANCED unbekannt. Markt SPEZIFISCH. Datenlage 3 Abzug. Punkte 62.0 -> HOCH. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 14.0,
+     "C_paths": 1,
+     "D_penalty": -3,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 62.0,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_away",
+     "s_primary"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "s_away",
+    "primary_supports": true,
+    "primary_world": "s_primary",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 0,
+     "of": 2
+    }
+   }
+  },
+  {
+   "away": "FC Barcelona",
+   "competition": "La Liga",
+   "coverage": {
+    "all": {
+     "confirmed": 4,
+     "of": 7
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "0-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-3"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-4"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -4,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "FC Barcelona to win",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ESP2627_6c14e08bad75",
+   "home": "RCD Espanyol de Barcelona",
+   "kickoff_utc": "2027-01-02T20:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "RCD Espanyol de Barcelona Team Goals Under 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Match Total Over 2.5",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 8,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 1/1; Tail 0/3; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 4 Abzug. Punkte 62.0 -> HOCH. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 14.0,
+     "C_paths": 2,
+     "D_penalty": -4,
+     "E_market": 20.0,
+     "contradictions_penalty": 0
+    },
+    "score": 62.0,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_open",
+     "s_primary"
+    ],
+    "competing_scenarios": {
+     "confirmed": 1,
+     "of": 1
+    },
+    "competing_supports": true,
+    "competing_world": "s_open",
+    "primary_supports": true,
+    "primary_world": "s_primary",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 0,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Hull City",
+   "competition": "Premier League",
+   "coverage": {
+    "all": {
+     "confirmed": 7,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-1"
+      },
+      {
+       "confirms": true,
+       "role": "TAIL",
+       "score": "0-0"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -3,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Match Total Under 3.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ENG2627_9b5a8139f76c",
+   "home": "Sunderland",
+   "kickoff_utc": "2027-01-02T15:00:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Sunderland Team Goals Under 2.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Match Total Under 2.5",
+     "relation": "STUETZT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 9,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 3/3; Tail 3/4; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE stuetzt. Markt MITTEL. Datenlage 3 Abzug. Punkte 61.0 -> HOCH.",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 17.0,
+     "C_paths": 7,
+     "D_penalty": -3,
+     "E_market": 10.0,
+     "contradictions_penalty": 0
+    },
+    "score": 61.0,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 3,
+     "of": 3
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 3,
+     "of": 4
+    }
+   }
+  },
+  {
+   "away": "Angers",
+   "competition": "Ligue 1",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 7
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "3-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -4,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Toulouse or Draw",
+   "favourite_source": "BALANCED",
+   "fixture_id": "FRA2627_6c539c6ff72d",
+   "home": "Toulouse",
+   "kickoff_utc": "2027-01-02T20:00:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Angers Team Goals Under 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Toulouse to win",
+     "relation": "STUETZT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 10,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 1/2; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE stuetzt. Markt MITTEL. Datenlage 4 Abzug. Punkte 59.0 -> HOCH.",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 16.0,
+     "C_paths": 7,
+     "D_penalty": -4,
+     "E_market": 10.0,
+     "contradictions_penalty": 0
+    },
+    "score": 59.0,
+    "tier": "HOCH"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s1",
+     "s2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "s2",
+    "primary_supports": true,
+    "primary_world": "s1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 1,
+     "of": 2
+    }
+   }
+  },
+  {
+   "away": "Rennes",
+   "competition": "Ligue 1",
+   "coverage": {
+    "all": {
+     "confirmed": 5,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 3,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-2"
+      },
+      {
+       "confirms": false,
+       "role": "ALTERNATIVE",
+       "score": "0-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-2"
+      }
+     ],
+     "text": "3/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -4,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Both Teams To Score: Yes",
+   "favourite_source": "BALANCED",
+   "fixture_id": "FRA2627_ab986620f22b",
+   "home": "Troyes",
+   "kickoff_utc": "2027-01-02T20:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Match Total Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Rennes Team Goals Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 11,
+   "reason": "3/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 2/4; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 4 Abzug. Punkte 51.5 -> MITTEL.",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 22.5,
+     "B_worlds": 16.0,
+     "C_paths": 2,
+     "D_penalty": -4,
+     "E_market": 15.0,
+     "contradictions_penalty": 0
+    },
+    "score": 51.5,
+    "tier": "MITTEL"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_draw",
+     "s_primary"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "s_draw",
+    "primary_supports": true,
+    "primary_world": "s_primary",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 2,
+     "of": 4
+    }
+   }
+  },
+  {
+   "away": "Crystal Palace",
+   "competition": "Premier League",
+   "coverage": {
+    "all": {
+     "confirmed": 7,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "3-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -3,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Match Total Over 1.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ENG2627_f7fd9b89392b",
+   "home": "Brentford",
+   "kickoff_utc": "2027-01-02T15:00:00+00:00",
+   "market_class": "BREIT",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Crystal Palace Team Goals Under 2.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Brentford Team Goals Over 1.5",
+     "relation": "STUETZT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 12,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 2/3; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE stuetzt. Markt BREIT (kein Zusatz). Datenlage 3 Abzug. Punkte 50.7 -> MITTEL.",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 16.7,
+     "C_paths": 7,
+     "D_penalty": -3,
+     "E_market": 0.0,
+     "contradictions_penalty": 0
+    },
+    "score": 50.7,
+    "tier": "MITTEL"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s1",
+     "s2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "s2",
+    "primary_supports": true,
+    "primary_world": "s1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 2,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Frosinone",
+   "competition": "Serie A",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 9
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "3-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "3-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -3,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "AS Roma Team Goals Over 1.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ITA2627_3e54e1ca61f5",
+   "home": "AS Roma",
+   "kickoff_utc": "2027-01-02T17:00:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Match Total Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "AS Roma to win",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 13,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 1/2; Tail 1/3; Tail-Widerspruch aufgezeichnet; Gegenwelt als Bruchbedingung aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt MITTEL. Datenlage 3 Abzug. Punkte 48.3 -> MITTEL. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 9.3,
+     "C_paths": 2,
+     "D_penalty": -3,
+     "E_market": 10.0,
+     "contradictions_penalty": 0
+    },
+    "score": 48.3,
+    "tier": "MITTEL"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 1,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": true,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 1,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Atlético de Madrid",
+   "competition": "La Liga",
+   "coverage": {
+    "all": {
+     "confirmed": 5,
+     "of": 7
+    },
+    "four": {
+     "confirmed": 3,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      },
+      {
+       "confirms": false,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      }
+     ],
+     "text": "3/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -4,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Atlético de Madrid or Draw",
+   "favourite_source": "SAFE",
+   "fixture_id": "ESP2627_5d557839bc03",
+   "home": "Rayo Vallecano",
+   "kickoff_utc": "2027-01-02T13:00:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Match Total Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "BALANCED"
+    },
+    {
+     "expression": "Atlético de Madrid to win",
+     "relation": "STUETZT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 14,
+   "reason": "3/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 1/1; Tail 1/3; Tail-Widerspruch aufgezeichnet. Pfade: BALANCED ueberlappt, AGGRESSIVE stuetzt. Markt MITTEL. Datenlage 4 Abzug. Punkte 48.3 -> MITTEL. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 22.5,
+     "B_worlds": 15.3,
+     "C_paths": 7,
+     "D_penalty": -4,
+     "E_market": 7.5,
+     "contradictions_penalty": 0
+    },
+    "score": 48.3,
+    "tier": "MITTEL"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_draw",
+     "s_primary"
+    ],
+    "competing_scenarios": {
+     "confirmed": 1,
+     "of": 1
+    },
+    "competing_supports": true,
+    "competing_world": "s_draw",
+    "primary_supports": true,
+    "primary_world": "s_primary",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 1,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "AC Milan",
+   "competition": "Serie A",
+   "coverage": {
+    "all": {
+     "confirmed": 7,
+     "of": 9
+    },
+    "four": {
+     "confirmed": 4,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-2"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "4/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -3,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "AC Milan Team Goals Over 0.5",
+   "favourite_source": "SAFE",
+   "fixture_id": "ITA2627_9367a3b896c5",
+   "home": "Monza",
+   "kickoff_utc": "2027-01-02T19:45:00+00:00",
+   "market_class": "BREIT",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "AC Milan or Draw",
+     "relation": "UEBERLAPPT",
+     "role": "BALANCED"
+    },
+    {
+     "expression": "AC Milan Team Goals Over 1.5",
+     "relation": "STUETZT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 15,
+   "reason": "4/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/3; Tail 2/3; Tail-Widerspruch aufgezeichnet. Pfade: BALANCED ueberlappt, AGGRESSIVE stuetzt. Markt BREIT (kein Zusatz). Datenlage 3 Abzug. Punkte 48.0 -> MITTEL.",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 30.0,
+     "B_worlds": 14.0,
+     "C_paths": 7,
+     "D_penalty": -3,
+     "E_market": 0.0,
+     "contradictions_penalty": 0
+    },
+    "score": 48.0,
+    "tier": "MITTEL"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_draw",
+     "s_primary"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 3
+    },
+    "competing_supports": true,
+    "competing_world": "s_draw",
+    "primary_supports": true,
+    "primary_world": "s_primary",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 2,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Ipswich Town",
+   "competition": "Premier League",
+   "coverage": {
+    "all": {
+     "confirmed": 6,
+     "of": 9
+    },
+    "four": {
+     "confirmed": 3,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "3-0"
+      },
+      {
+       "confirms": false,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      }
+     ],
+     "text": "3/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "fehlende Familien 1",
+      "points": -1
+     }
+    ],
+    "missing_families": 1,
+    "penalty": -5,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Arsenal Team Goals Over 1.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ENG2627_b1bc0fc63608",
+   "home": "Arsenal",
+   "kickoff_utc": "2027-01-02T15:00:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Ipswich Town Team Goals Under 2.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Arsenal to win",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 16,
+   "reason": "3/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 2/2; Tail 2/4; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt MITTEL. Datenlage 5 Abzug. Punkte 43.0 -> MITTEL.",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 22.5,
+     "B_worlds": 16.0,
+     "C_paths": 2,
+     "D_penalty": -5,
+     "E_market": 7.5,
+     "contradictions_penalty": 0
+    },
+    "score": 43.0,
+    "tier": "MITTEL"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_both_score",
+     "s_primary"
+    ],
+    "competing_scenarios": {
+     "confirmed": 2,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "s_both_score",
+    "primary_supports": true,
+    "primary_world": "s_primary",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 2,
+     "of": 4
+    }
+   }
+  },
+  {
+   "away": "Manchester United",
+   "competition": "Premier League",
+   "coverage": {
+    "all": {
+     "confirmed": 4,
+     "of": 7
+    },
+    "four": {
+     "confirmed": 3,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "3-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": false,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "3/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -3,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Brighton & Hove Albion Team Goals Over 1.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ENG2627_64e16cdbd20c",
+   "home": "Brighton & Hove Albion",
+   "kickoff_utc": "2027-01-02T12:30:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Manchester United Team Goals Under 2.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Brighton & Hove Albion to win",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 17,
+   "reason": "3/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 1/2; Tail 1/3; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt MITTEL. Datenlage 3 Abzug. Punkte 40.3 -> MITTEL.",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 22.5,
+     "B_worlds": 11.3,
+     "C_paths": 2,
+     "D_penalty": -3,
+     "E_market": 7.5,
+     "contradictions_penalty": 0
+    },
+    "score": 40.3,
+    "tier": "MITTEL"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_contest",
+     "s_primary"
+    ],
+    "competing_scenarios": {
+     "confirmed": 1,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "s_contest",
+    "primary_supports": true,
+    "primary_world": "s_primary",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 1,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "CA Osasuna",
+   "competition": "La Liga",
+   "coverage": {
+    "all": {
+     "confirmed": 5,
+     "of": 9
+    },
+    "four": {
+     "confirmed": 3,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "3-1"
+      },
+      {
+       "confirms": false,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "3/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -4,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Real Sociedad Team Goals Over 1.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ESP2627_ac9223503ee1",
+   "home": "Real Sociedad",
+   "kickoff_utc": "2027-01-02T17:30:00+00:00",
+   "market_class": "MITTEL",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Match Total Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Real Sociedad to win",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 18,
+   "reason": "3/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 1/2; Tail 1/4; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt MITTEL. Datenlage 4 Abzug. Punkte 39.0 -> NIEDRIG.",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 22.5,
+     "B_worlds": 11.0,
+     "C_paths": 2,
+     "D_penalty": -4,
+     "E_market": 7.5,
+     "contradictions_penalty": 0
+    },
+    "score": 39.0,
+    "tier": "NIEDRIG"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "S1",
+     "S2"
+    ],
+    "competing_scenarios": {
+     "confirmed": 1,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "S2",
+    "primary_supports": true,
+    "primary_world": "S1",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 1,
+     "of": 4
+    }
+   }
+  },
+  {
+   "away": "Valencia CF",
+   "competition": "La Liga",
+   "coverage": {
+    "all": {
+     "confirmed": 5,
+     "of": 7
+    },
+    "four": {
+     "confirmed": 3,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "1-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-2"
+      },
+      {
+       "confirms": false,
+       "role": "ALTERNATIVE",
+       "score": "0-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "0-2"
+      }
+     ],
+     "text": "3/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -4,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Match Total Over 1.5",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ESP2627_60240d0d2362",
+   "home": "Levante UD",
+   "kickoff_utc": "2027-01-02T15:15:00+00:00",
+   "market_class": "BREIT",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Valencia CF Team Goals Over 0.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Both Teams To Score: Yes",
+     "relation": "STUETZT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 19,
+   "reason": "3/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt traegt mit; Gegenwelt-Szenarien 1/2; Tail 2/3; Tail-Widerspruch aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE stuetzt. Markt BREIT (kein Zusatz). Datenlage 4 Abzug. Punkte 38.2 -> NIEDRIG.",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 22.5,
+     "B_worlds": 12.7,
+     "C_paths": 7,
+     "D_penalty": -4,
+     "E_market": 0.0,
+     "contradictions_penalty": 0
+    },
+    "score": 38.2,
+    "tier": "NIEDRIG"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_away_shutout",
+     "s_primary"
+    ],
+    "competing_scenarios": {
+     "confirmed": 1,
+     "of": 2
+    },
+    "competing_supports": true,
+    "competing_world": "s_away_shutout",
+    "primary_supports": true,
+    "primary_world": "s_primary",
+    "recorded_competing_world_dependency": false,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 2,
+     "of": 3
+    }
+   }
+  },
+  {
+   "away": "Coventry City",
+   "competition": "Premier League",
+   "coverage": {
+    "all": {
+     "confirmed": 4,
+     "of": 7
+    },
+    "four": {
+     "confirmed": 3,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "3-0"
+      },
+      {
+       "confirms": false,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "3/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "team_performance_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "fehlende Familien 1",
+      "points": -1
+     }
+    ],
+    "missing_families": 1,
+    "penalty": -5,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Liverpool to win",
+   "favourite_source": "BALANCED",
+   "fixture_id": "ENG2627_a03e6df2e211",
+   "home": "Liverpool",
+   "kickoff_utc": "2027-01-02T15:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Coventry City Team Goals Under 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Liverpool Team Goals Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 20,
+   "reason": "3/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt nicht als tragend genannt; Gegenwelt-Szenarien 0/2; Tail 1/2; Tail-Widerspruch aufgezeichnet; Gegenwelt als Bruchbedingung aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 5 Abzug. Punkte 36.5 -> NIEDRIG. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 22.5,
+     "B_worlds": 2.0,
+     "C_paths": 2,
+     "D_penalty": -5,
+     "E_market": 15.0,
+     "contradictions_penalty": 0
+    },
+    "score": 36.5,
+    "tier": "NIEDRIG"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s_primary"
+    ],
+    "competing_scenarios": {
+     "confirmed": 0,
+     "of": 2
+    },
+    "competing_supports": false,
+    "competing_world": "s_stalemate",
+    "primary_supports": true,
+    "primary_world": "s_primary",
+    "recorded_competing_world_dependency": true,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 1,
+     "of": 2
+    }
+   }
+  },
+  {
+   "away": "Auxerre",
+   "competition": "Ligue 1",
+   "coverage": {
+    "all": {
+     "confirmed": 4,
+     "of": 8
+    },
+    "four": {
+     "confirmed": 3,
+     "of": 4,
+     "scores": [
+      {
+       "confirms": true,
+       "role": "MODAL",
+       "score": "2-0"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "2-1"
+      },
+      {
+       "confirms": true,
+       "role": "ALTERNATIVE",
+       "score": "1-0"
+      },
+      {
+       "confirms": false,
+       "role": "ALTERNATIVE",
+       "score": "1-1"
+      }
+     ],
+     "text": "3/4"
+    },
+    "modal_confirms": true
+   },
+   "data_quality": {
+    "flags": [],
+    "items": [
+     {
+      "item": "strength_model PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_home PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "player_context_away PARTIAL",
+      "points": -1
+     },
+     {
+      "item": "match_context PARTIAL",
+      "points": -1
+     }
+    ],
+    "missing_families": 0,
+    "penalty": -4,
+    "stability_light": "YELLOW"
+   },
+   "date": "2027-01-02",
+   "favourite": "Lorient to win",
+   "favourite_source": "BALANCED",
+   "fixture_id": "FRA2627_b4fa9d9dd02f",
+   "home": "Lorient",
+   "kickoff_utc": "2027-01-02T20:00:00+00:00",
+   "market_class": "SPEZIFISCH",
+   "notes": [],
+   "path_support": [
+    {
+     "expression": "Lorient or Draw",
+     "relation": "UEBERLAPPT",
+     "role": "SAFE"
+    },
+    {
+     "expression": "Lorient Team Goals Over 1.5",
+     "relation": "UEBERLAPPT",
+     "role": "AGGRESSIVE"
+    }
+   ],
+   "publication_id": "2027-01-02_0305",
+   "rank": 21,
+   "reason": "3/4 Szenarien bestaetigen (modales Szenario bestaetigt). Hauptwelt traegt; Gegenwelt nicht als tragend genannt; Gegenwelt-Szenarien 0/1; Tail 1/4; Tail-Widerspruch aufgezeichnet; Gegenwelt als Bruchbedingung aufgezeichnet. Pfade: SAFE ueberlappt, AGGRESSIVE ueberlappt. Markt SPEZIFISCH. Datenlage 4 Abzug. Punkte 36.5 -> NIEDRIG. Punktgleich mit Nachbarplatz, Reihenfolge nach Tie-Break (A, E, B, Anpfiff).",
+   "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+   "stability": {
+    "components": {
+     "A_scenarios": 22.5,
+     "B_worlds": 1.0,
+     "C_paths": 2,
+     "D_penalty": -4,
+     "E_market": 15.0,
+     "contradictions_penalty": 0
+    },
+    "score": 36.5,
+    "tier": "NIEDRIG"
+   },
+   "world_support": {
+    "candidate_worlds": [
+     "s1"
+    ],
+    "competing_scenarios": {
+     "confirmed": 0,
+     "of": 1
+    },
+    "competing_supports": false,
+    "competing_world": "s2",
+    "primary_supports": true,
+    "primary_world": "s1",
+    "recorded_competing_world_dependency": true,
+    "recorded_tail_contradiction": true,
+    "tail_scenarios": {
+     "confirmed": 1,
+     "of": 4
+    }
+   }
+  }
+ ],
+ "rules_sha256": "dbe03a83d9ebc39ec708ccaa3735af832f8d7802035ff3b749af1bb335aff307",
+ "rules_version": "FAVOURITE_STABILITY_V1_2",
+ "run_date": "2027-01-02",
+ "run_id": "ECOBET_LRUN_79b80c16672b41629f3f2d38ebc07b41",
+ "run_status": "RUN_COMPLETE",
+ "schema": "ECOBET_FAVOURITE_STABILITY_V1",
+ "source": {
+  "record_content_hash": "sha256:78077e48ba017e56c04b5f0bb190907d2707763fc1f965b630586cae64560549",
+  "source_file_sha256": "9ee79cd6d866540deaa13abc7842fcb04a5c9781d4a65521ba5a36986a997ed3",
+  "source_schema": "2.1"
+ },
+ "tier_thresholds": {
+  "HOCH": 55,
+  "MITTEL": 40
+ }
+}
