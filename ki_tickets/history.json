@@ -1,6 +1,6 @@
 {
  "schema": "ECOBET_KI_TICKETS_HISTORY_V1",
- "erzeugt_utc": "2027-01-02T06:30:01Z",
+ "erzeugt_utc": "2027-01-02T08:30:02Z",
  "einsatz_chf": 5.0,
  "tage": {
   "2026-12-12": {
@@ -79,6 +79,12 @@
    "status": "KEIN_TICKET",
    "tickets": 0,
    "kein_ticket_grund": "Nur ein Spiel im Paket (Leeds United - Everton); der einzige Markt mit AUSWAHL: JA, Leeds United to win zu 1.794, trägt zwei BEDINGT-Annahmen und das Unentschieden als offenes Hauptrisiko. Eine Einzelwette unter der angestrebten Gesamtquote von etwa 3.0 ohne überzeugenden Mehrwert wird nicht aufgefüllt; die dokumentierten Kombinationsquoten (z. B. Home/Over 1.5 2.25) würden Zusatzbedingungen schaffen, die keine Schwäche des Siegmarkts beheben.",
+   "abgelehnt": 0
+  },
+  "2027-01-02": {
+   "status": "OK",
+   "tickets": 2,
+   "kein_ticket_grund": null,
    "abgelehnt": 0
   }
  },
@@ -450,6 +456,188 @@
      "quote_quelle": "ODDS",
      "ergebnis": "GEWONNEN",
      "resultat": "1:3"
+    }
+   ]
+  },
+  {
+   "ticket_id": "2027-01-02_T1",
+   "datum": "2027-01-02",
+   "ticket_nr": 1,
+   "typ": "KOMBI_SPIELUEBERGREIFEND",
+   "anzahl_spiele": 4,
+   "anzahl_maerkte": 4,
+   "gesamtquote": 1.92,
+   "einsatz_chf": 5.0,
+   "moegliche_auszahlung_chf": 9.61,
+   "enthaelt_spielintern": false,
+   "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+   "abrechnung": {
+    "status": "OFFEN",
+    "beine": [
+     {
+      "fixture_id": "ENG2627_f7fd9b89392b",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "ENG2627_1f228d7a44a1",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "ESP2627_6c14e08bad75",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "FRA2627_6c539c6ff72d",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     }
+    ],
+    "auszahlung_chf": null,
+    "netto_chf": null,
+    "effektive_quote": null
+   },
+   "beine": [
+    {
+     "fixture_id": "ENG2627_f7fd9b89392b",
+     "spiel": "Brentford – Crystal Palace",
+     "wettbewerb": "Premier League",
+     "anpfiff_utc": "2027-01-02T15:00:00Z",
+     "markt": "Match Total Over 1.5",
+     "typ": "EINZEL",
+     "quote": 1.166,
+     "quote_quelle": "ODDS",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "ENG2627_1f228d7a44a1",
+     "spiel": "Nottingham Forest – Fulham",
+     "wettbewerb": "Premier League",
+     "anpfiff_utc": "2027-01-02T15:00:00Z",
+     "markt": "Fulham Team Goals Under 1.5",
+     "typ": "EINZEL",
+     "quote": 1.28,
+     "quote_quelle": "SUPPLEMENT",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "ESP2627_6c14e08bad75",
+     "spiel": "RCD Espanyol de Barcelona – FC Barcelona",
+     "wettbewerb": "La Liga",
+     "anpfiff_utc": "2027-01-02T20:00:00Z",
+     "markt": "FC Barcelona to win",
+     "typ": "EINZEL",
+     "quote": 1.162,
+     "quote_quelle": "ODDS",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "FRA2627_6c539c6ff72d",
+     "spiel": "Toulouse – Angers",
+     "wettbewerb": "Ligue 1",
+     "anpfiff_utc": "2027-01-02T20:00:00Z",
+     "markt": "Toulouse or Draw",
+     "typ": "EINZEL",
+     "quote": 1.108,
+     "quote_quelle": "ODDS",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    }
+   ]
+  },
+  {
+   "ticket_id": "2027-01-02_T2",
+   "datum": "2027-01-02",
+   "ticket_nr": 2,
+   "typ": "KOMBI_SPIELUEBERGREIFEND",
+   "anzahl_spiele": 4,
+   "anzahl_maerkte": 4,
+   "gesamtquote": 2.54,
+   "einsatz_chf": 5.0,
+   "moegliche_auszahlung_chf": 12.68,
+   "enthaelt_spielintern": false,
+   "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+   "abrechnung": {
+    "status": "OFFEN",
+    "beine": [
+     {
+      "fixture_id": "ITA2627_50dfab88d1df",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "ITA2627_e50d5ef68e08",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "ITA2627_3e54e1ca61f5",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     },
+     {
+      "fixture_id": "FRA2627_555ec325fd65",
+      "ergebnis": "OFFEN",
+      "resultat": null
+     }
+    ],
+    "auszahlung_chf": null,
+    "netto_chf": null,
+    "effektive_quote": null
+   },
+   "beine": [
+    {
+     "fixture_id": "ITA2627_50dfab88d1df",
+     "spiel": "Cagliari – Genoa",
+     "wettbewerb": "Serie A",
+     "anpfiff_utc": "2027-01-02T11:30:00Z",
+     "markt": "Match Total Under 2.5",
+     "typ": "EINZEL",
+     "quote": 1.532,
+     "quote_quelle": "ODDS",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "ITA2627_e50d5ef68e08",
+     "spiel": "Fiorentina – Lazio",
+     "wettbewerb": "Serie A",
+     "anpfiff_utc": "2027-01-02T14:00:00Z",
+     "markt": "Match Total Over 1.5",
+     "typ": "EINZEL",
+     "quote": 1.165,
+     "quote_quelle": "ODDS",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "ITA2627_3e54e1ca61f5",
+     "spiel": "AS Roma – Frosinone",
+     "wettbewerb": "Serie A",
+     "anpfiff_utc": "2027-01-02T17:00:00Z",
+     "markt": "AS Roma Team Goals Over 1.5",
+     "typ": "EINZEL",
+     "quote": 1.2,
+     "quote_quelle": "SUPPLEMENT",
+     "ergebnis": "OFFEN",
+     "resultat": null
+    },
+    {
+     "fixture_id": "FRA2627_555ec325fd65",
+     "spiel": "Monaco – Nice",
+     "wettbewerb": "Ligue 1",
+     "anpfiff_utc": "2027-01-02T20:00:00Z",
+     "markt": "Match Total Over 1.5",
+     "typ": "EINZEL",
+     "quote": 1.184,
+     "quote_quelle": "ROHTABELLE",
+     "ergebnis": "OFFEN",
+     "resultat": null
     }
    ]
   }
