@@ -1,0 +1,345 @@
+{
+ "schema": "ECOBET_KI_TICKETS_DAY_V1",
+ "datum": "2027-01-02",
+ "publication_id": "2027-01-02_COWORK_0840",
+ "auftrag_version": "ECOBET-COWORK-AUFTRAG V3.3-20261212",
+ "auftrag_sha256": "24aaf13a518c7426508351be16a4b4053f0e41f9ed51198e3159674f502d6e3d",
+ "einsatz_chf": 5.0,
+ "erstellt_utc": "2027-01-02T07:40:02Z",
+ "eingang_utc": "2027-01-02T07:27:43Z",
+ "status": "OK",
+ "tickets": [
+  {
+   "ticket_id": "2027-01-02_T1",
+   "ticket_nr": 1,
+   "typ": "KOMBI_SPIELUEBERGREIFEND",
+   "anzahl_spiele": 4,
+   "anzahl_maerkte": 4,
+   "gesamtquote": 1.92,
+   "einsatz_chf": 5.0,
+   "moegliche_auszahlung_chf": 9.61,
+   "auswahlbegruendung": "Vier Spiele mit Urteil BESTAETIGT (10, 06, 17, 19), alle AUSWAHL: JA, je ein Einzelmarkt mit dokumentierter Quote; Gesamtquote ca. 1.922 (Produkt der Einzelquoten). Die Quote liegt bewusst unter 3.0: kein weiteres Spiel wurde nur zur Quotenerhöhung aufgenommen.",
+   "vergleich": "Ein fünftes Spiel (zum Beispiel 13 Roma oder 16 Milan) hätte die Quote gehoben, aber Urteil nur VORSICHT; darum auf Ticket 2 bzw. weggelassen. Andere Märkte derselben Spiele (Brentford Team Goals, Barca Over 2.5) sind riskanter bei kleinem Mehrertrag.",
+   "restrisiken": [
+    "Barcelona: Derby-Remis und Yamal-Status widersprüchlich (Paket out, Fachquelle verfügbar).",
+    "Fulham: zwei Tore gegen Forest möglich; Quote nur SUPPLEMENT (Median der unteren Hälfte).",
+    "Toulouse–Angers und Barcelona nur eine Fachquelle bzw. Paketdaten; Aufstellungen unbestätigt.",
+    "Alle Quoten früh am Tag (03:05 UTC) erhoben, können sich ändern."
+   ],
+   "beine": [
+    {
+     "fixture_id": "ENG2627_f7fd9b89392b",
+     "spiel": "Brentford – Crystal Palace",
+     "home": "Brentford",
+     "away": "Crystal Palace",
+     "typ": "EINZEL",
+     "begruendung": "Match Total Over 1.5: beide Teams in 94-100 % ihrer Spiele über 1.5, Palace-Abwehr auswärts GA 2.28, Brentford-Abwehr dezimiert; Urteil BESTAETIGT.",
+     "verlustszenarien": "0:0, 1:0, 0:1: Brentford-Clean-Sheet (39 % der Heimspiele) plus Palace-Angriff ohne Mateta/Sarr.",
+     "markt": "Match Total Over 1.5",
+     "komponenten": [
+      "Match Total Over 1.5"
+     ],
+     "quote": 1.166,
+     "quote_quelle": "ODDS",
+     "quote_stand": "2027-01-02T03:05:07Z",
+     "quote_hinweis": null,
+     "wettbewerb": "Premier League",
+     "anpfiff_utc": "2027-01-02T15:00:00Z",
+     "anpfiff_ch": "16:00",
+     "verspaetet": false,
+     "favourite": "Match Total Over 1.5",
+     "favourite_quote": 1.166,
+     "master": {
+      "stab_rang": 12,
+      "stab_stufe": "MITTEL",
+      "stab_score": 50.7
+     },
+     "ki": {
+      "urteil": "BESTAETIGT",
+      "rang_qualitaet": 3,
+      "rang_verwertung": 3,
+      "einstufung": "VERTRETBAR",
+      "auswahl": "JA",
+      "kurz_verwertung": "AUSWAHL: JA — Over 1.5 @1.166: beide Teams Over 1.5 ≥94 %, verliert nur bei 0:0/1:0/0:1; Restrisiko Brentford-Clean-Sheet plus dezimierter Palace-Angriff."
+     }
+    },
+    {
+     "fixture_id": "ENG2627_1f228d7a44a1",
+     "spiel": "Nottingham Forest – Fulham",
+     "home": "Nottingham Forest",
+     "away": "Fulham",
+     "typ": "EINZEL",
+     "begruendung": "Fulham Team Goals Under 1.5: Fulham GF L5 0.6, Saison 0.89, Angriff ohne Bobb/Sessegnon/King, Krise ohne Sieg; Urteil BESTAETIGT.",
+     "verlustszenarien": "1:2, 2:2, 2:1: Fulham trifft zweimal gegen Forest-Lücken (Dominguez, Cunha, Schlager fraglich).",
+     "markt": "Fulham Team Goals Under 1.5",
+     "komponenten": [
+      "Fulham Team Goals Under 1.5"
+     ],
+     "quote": 1.28,
+     "quote_quelle": "SUPPLEMENT",
+     "quote_stand": null,
+     "quote_hinweis": null,
+     "wettbewerb": "Premier League",
+     "anpfiff_utc": "2027-01-02T15:00:00Z",
+     "anpfiff_ch": "16:00",
+     "verspaetet": false,
+     "favourite": "Fulham Team Goals Under 1.5",
+     "favourite_quote": 1.28,
+     "master": {
+      "stab_rang": 5,
+      "stab_stufe": "HOCH",
+      "stab_score": 63.3
+     },
+     "ki": {
+      "urteil": "BESTAETIGT",
+      "rang_qualitaet": 4,
+      "rang_verwertung": 4,
+      "einstufung": "VERTRETBAR",
+      "auswahl": "JA",
+      "kurz_verwertung": "AUSWAHL: JA — Fulham Team Goals Under 1.5 @1.28 (SUPPLEMENT): Fulham GF L5 0.6, Ausfälle Bobb/King/Sessegnon/Lecomte; Restrisiko Forest-Lücken, Fulham zwei Tore."
+     }
+    },
+    {
+     "fixture_id": "ESP2627_6c14e08bad75",
+     "spiel": "RCD Espanyol de Barcelona – FC Barcelona",
+     "home": "RCD Espanyol de Barcelona",
+     "away": "FC Barcelona",
+     "typ": "EINZEL",
+     "begruendung": "FC Barcelona to win: zehn Siege in Folge, xG 3.0/0.96, Elo-Abstand 343; Urteil BESTAETIGT, Stability HOCH Rang 8.",
+     "verlustszenarien": "Remis (0:0, 1:1) oder Espanyol-Sieg: Espanyol L5 cs 60 %, Barcelona-Ausfälle (de Jong, Christensen, Gerard Martín gesperrt, Yamal unsicher).",
+     "markt": "FC Barcelona to win",
+     "komponenten": [
+      "FC Barcelona to win"
+     ],
+     "quote": 1.162,
+     "quote_quelle": "ODDS",
+     "quote_stand": "2027-01-02T03:05:07Z",
+     "quote_hinweis": null,
+     "wettbewerb": "La Liga",
+     "anpfiff_utc": "2027-01-02T20:00:00Z",
+     "anpfiff_ch": "21:00",
+     "verspaetet": false,
+     "favourite": "FC Barcelona to win",
+     "favourite_quote": 1.162,
+     "master": {
+      "stab_rang": 8,
+      "stab_stufe": "HOCH",
+      "stab_score": 62.0
+     },
+     "ki": {
+      "urteil": "BESTAETIGT",
+      "rang_qualitaet": 1,
+      "rang_verwertung": 1,
+      "einstufung": "VERTRETBAR",
+      "auswahl": "JA",
+      "kurz_verwertung": "AUSWAHL: JA — Barcelona to win @1.162: Formabstand, Stability HOCH Rang 8, Preis-Treffer 90 %; Restrisiko Derby-Remis und Yamal-Unsicherheit, Loss-Pfade 0:0, 1:1, Espanyol-Sieg geprüft."
+     }
+    },
+    {
+     "fixture_id": "FRA2627_6c539c6ff72d",
+     "spiel": "Toulouse – Angers",
+     "home": "Toulouse",
+     "away": "Angers",
+     "typ": "EINZEL",
+     "begruendung": "Toulouse or Draw: Angers L5 ppg 0.6, GF 0.8, xGF 0.72; nur ein Angers-Sieg verliert; Urteil BESTAETIGT.",
+     "verlustszenarien": "Angers-Sieg (0:1, 1:2, 0:2): Toulouse-Konversionsprobleme, Angers-Konter.",
+     "markt": "Toulouse or Draw",
+     "komponenten": [
+      "Toulouse or Draw"
+     ],
+     "quote": 1.108,
+     "quote_quelle": "ODDS",
+     "quote_stand": "2027-01-02T03:05:07Z",
+     "quote_hinweis": null,
+     "wettbewerb": "Ligue 1",
+     "anpfiff_utc": "2027-01-02T20:00:00Z",
+     "anpfiff_ch": "21:00",
+     "verspaetet": false,
+     "favourite": "Toulouse or Draw",
+     "favourite_quote": 1.108,
+     "master": {
+      "stab_rang": 10,
+      "stab_stufe": "HOCH",
+      "stab_score": 59.0
+     },
+     "ki": {
+      "urteil": "BESTAETIGT",
+      "rang_qualitaet": 2,
+      "rang_verwertung": 2,
+      "einstufung": "VERTRETBAR",
+      "auswahl": "JA",
+      "kurz_verwertung": "AUSWAHL: JA — Toulouse or Draw @1.108: nur Angers-Sieg verliert, Angers L5 ppg 0.6; Restrisiko DC-Gruppe 73 % bei 84 %, Preis ohne Reserve."
+     }
+    }
+   ]
+  },
+  {
+   "ticket_id": "2027-01-02_T2",
+   "ticket_nr": 2,
+   "typ": "KOMBI_SPIELUEBERGREIFEND",
+   "anzahl_spiele": 4,
+   "anzahl_maerkte": 4,
+   "gesamtquote": 2.54,
+   "einsatz_chf": 5.0,
+   "moegliche_auszahlung_chf": 12.68,
+   "auswahlbegruendung": "Vier weitere Spiele mit AUSWAHL: JA und Urteil VORSICHT, VERTRETBAR (01, 05, 13, 18), kein Spiel aus Ticket 1; Gesamtquote ca. 2.536. Marktwechsel bei 05 und 18 auf Over 1.5 jeweils dokumentiert und dominant gegenüber dem Master-Markt.",
+   "vergleich": "Spiele 16 (Milan Team Goals Over 0.5 @1.14) und 20 (Troyes–Rennes Over 1.5 @1.16) trugen JA, wurden aber nicht aufgenommen, weil Milan wenig Quote bei eigenem Ausfallrisiko bringt und Troyes–Rennes nur Paketdaten hat; Ticket bleibt bei vier Beinen.",
+   "restrisiken": [
+    "Under 2.5 (Spiel 01) verliert bereits beim Dreitore-Spiel, Cagliari-xG-Rückfall möglich.",
+    "Drei Over-1.5-Beine (05, 18) und Roma Team Goals teilen das Risiko torarmer Spiele (0:0/1:0).",
+    "Quoten von 13 nur SUPPLEMENT, 18 nur Rohtabelle, Aufstellungen bei 18 nur aus Paket.",
+    "Quoten früh am Tag erhoben."
+   ],
+   "beine": [
+    {
+     "fixture_id": "ITA2627_50dfab88d1df",
+     "spiel": "Cagliari – Genoa",
+     "home": "Cagliari",
+     "away": "Genoa",
+     "typ": "EINZEL",
+     "begruendung": "Match Total Under 2.5: Stability Rang 6 HOCH, beide Teams torarm laut Paket, zwei Fachmedien bestätigen Ausfälle; Urteil VORSICHT, VERTRETBAR.",
+     "verlustszenarien": "Drei und mehr Tore (2:1, 1:2, 0:3, 2:2): Genoa verwertet Cagliari-Chancenzulassung, xG-Rückfall.",
+     "markt": "Match Total Under 2.5",
+     "komponenten": [
+      "Match Total Under 2.5"
+     ],
+     "quote": 1.532,
+     "quote_quelle": "ODDS",
+     "quote_stand": "2027-01-02T03:05:07Z",
+     "quote_hinweis": null,
+     "wettbewerb": "Serie A",
+     "anpfiff_utc": "2027-01-02T11:30:00Z",
+     "anpfiff_ch": "12:30",
+     "verspaetet": false,
+     "favourite": "Match Total Under 2.5",
+     "favourite_quote": 1.532,
+     "master": {
+      "stab_rang": 6,
+      "stab_stufe": "HOCH",
+      "stab_score": 63.0
+     },
+     "ki": {
+      "urteil": "VORSICHT",
+      "rang_qualitaet": 9,
+      "rang_verwertung": 10,
+      "einstufung": "VERTRETBAR",
+      "auswahl": "JA",
+      "kurz_verwertung": "AUSWAHL: JA — Under 2.5 @1.532: Stability Rang 6 HOCH, zwei Fachmedien; Restrisiko Dreitore-Spiel (2:1/1:2) durch xG-Rückfall; Quote 65 % gegen Risiko."
+     }
+    },
+    {
+     "fixture_id": "ITA2627_e50d5ef68e08",
+     "spiel": "Fiorentina – Lazio",
+     "home": "Fiorentina",
+     "away": "Lazio",
+     "typ": "EINZEL",
+     "begruendung": "Match Total Over 1.5 statt BTTS Ja: verliert nur bei 0:0, 1:0, 0:1; Marktwechsel dokumentiert; Urteil VORSICHT, VERTRETBAR.",
+     "verlustszenarien": "0:0, 1:0, 0:1: Fiorentina L5 60 % torlos, Lazio mit nur einem Tor.",
+     "markt": "Match Total Over 1.5",
+     "komponenten": [
+      "Match Total Over 1.5"
+     ],
+     "quote": 1.165,
+     "quote_quelle": "ODDS",
+     "quote_stand": "2027-01-02T03:05:07Z",
+     "quote_hinweis": null,
+     "wettbewerb": "Serie A",
+     "anpfiff_utc": "2027-01-02T14:00:00Z",
+     "anpfiff_ch": "15:00",
+     "verspaetet": false,
+     "favourite": "Both Teams To Score: Yes",
+     "favourite_quote": 1.512,
+     "master": {
+      "stab_rang": 4,
+      "stab_stufe": "HOCH",
+      "stab_score": 64.3
+     },
+     "ki": {
+      "urteil": "VORSICHT",
+      "rang_qualitaet": 5,
+      "rang_verwertung": 5,
+      "einstufung": "VERTRETBAR",
+      "auswahl": "JA",
+      "kurz_verwertung": "AUSWAHL: JA — Over 1.5 @1.165 statt BTTS: verliert nur 0:0/1:0/0:1; Restrisiko Fiorentina torlos und Lazio-Einzeltor; Quote früh am Tag."
+     }
+    },
+    {
+     "fixture_id": "ITA2627_3e54e1ca61f5",
+     "spiel": "AS Roma – Frosinone",
+     "home": "AS Roma",
+     "away": "Frosinone",
+     "typ": "EINZEL",
+     "begruendung": "AS Roma Team Goals Over 1.5: Roma GF 2.56 zuhause, Frosinone GA 2.0, Frosinone-Abwehr mit Ausfällen; Urteil VORSICHT, VERTRETBAR.",
+     "verlustszenarien": "1:0, 1:1, 0:0, 0:1: Roma trifft nur einmal (L5 GF 1.0), A1 gegen den FAVOURITE.",
+     "markt": "AS Roma Team Goals Over 1.5",
+     "komponenten": [
+      "AS Roma Team Goals Over 1.5"
+     ],
+     "quote": 1.2,
+     "quote_quelle": "SUPPLEMENT",
+     "quote_stand": null,
+     "quote_hinweis": null,
+     "wettbewerb": "Serie A",
+     "anpfiff_utc": "2027-01-02T17:00:00Z",
+     "anpfiff_ch": "18:00",
+     "verspaetet": false,
+     "favourite": "AS Roma Team Goals Over 1.5",
+     "favourite_quote": 1.2,
+     "master": {
+      "stab_rang": 13,
+      "stab_stufe": "MITTEL",
+      "stab_score": 48.3
+     },
+     "ki": {
+      "urteil": "VORSICHT",
+      "rang_qualitaet": 6,
+      "rang_verwertung": 6,
+      "einstufung": "VERTRETBAR",
+      "auswahl": "JA",
+      "kurz_verwertung": "AUSWAHL: JA — Roma Team Goals Over 1.5 @1.20 (SUPPLEMENT): Roma GF 2.56, Frosinone GA 2.0; Restrisiko A1 (82 Punkte) und Roma nur ein Tor; Preis 83 % vs. Gruppe 78 %."
+     }
+    },
+    {
+     "fixture_id": "FRA2627_555ec325fd65",
+     "spiel": "Monaco – Nice",
+     "home": "Monaco",
+     "away": "Nice",
+     "typ": "EINZEL",
+     "begruendung": "Match Total Over 1.5 statt Monaco Team Goals 1-3 ohne Quote: Monaco und Nice Over 1.5 ≥90 %, Monaco btts L5 100 %; Urteil VORSICHT, VERTRETBAR.",
+     "verlustszenarien": "0:0, 1:0, 0:1: beide Angriffe ohne Ertrag; Ausfälle Brunner, Vanderson, Mendy, Bombito nur aus Paket.",
+     "markt": "Match Total Over 1.5",
+     "komponenten": [
+      "Match Total Over 1.5"
+     ],
+     "quote": 1.184,
+     "quote_quelle": "ROHTABELLE",
+     "quote_stand": "2027-01-02T03:09:11Z",
+     "quote_hinweis": null,
+     "wettbewerb": "Ligue 1",
+     "anpfiff_utc": "2027-01-02T20:00:00Z",
+     "anpfiff_ch": "21:00",
+     "verspaetet": false,
+     "favourite": "Monaco Team Goals 1-3",
+     "favourite_quote": null,
+     "master": {
+      "stab_rang": 1,
+      "stab_stufe": "HOCH",
+      "stab_score": 65.0
+     },
+     "ki": {
+      "urteil": "VORSICHT",
+      "rang_qualitaet": 8,
+      "rang_verwertung": 7,
+      "einstufung": "VERTRETBAR",
+      "auswahl": "JA",
+      "kurz_verwertung": "AUSWAHL: JA — Over 1.5 @1.184 (Rohtabelle) statt Monaco Team Goals 1-3 ohne Quote: Monaco/Nice Over 1.5 ≥90 %; Restrisiko 0:0/1:0, Aufstellungen nur aus Paket."
+     }
+    }
+   ]
+  }
+ ],
+ "abgelehnt": [],
+ "kein_ticket_grund": null,
+ "gesamtbeurteilung": "Zwei Tickets aus zehn JA-Märkten; kein Ticket erreicht die Quote 3.0, weil die JA-Märkte alle zwischen 1.108 und 1.532 liegen; es wurde nichts aufgefüllt. Nur Einzelmärkte, keine spielinterne Kombination (Kombiquoten nur für einzelne Spiele geprüft, keine überzeugte gegenüber dem Einzelmarkt).",
+ "hinweise": []
+}
